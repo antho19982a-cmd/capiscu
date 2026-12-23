@@ -50,7 +50,7 @@ dessinV=(v,k)=>`<svg class="${k||''}" viewBox="0 0 91 200" role="img" aria-label
 // les vraies mesures : thermometres des aeroports, un message toutes les 30 minutes. Lues en direct, sinon dans notre copie
 AERO=[['LFKB','Bastia','de Bastia',42.5406,9.4853],['LFKC','Calvi','de Calvi',42.5228,8.7911],['LFKJ','Ajaccio','d’Ajaccio',41.9306,8.7928],['LFKF','Figari','de Figari',41.5006,9.0978],['LFKS','Solenzara','de Solenzara',41.9244,9.4056]],
 mesurer=async()=>{const N={};const met=(k,t,c)=>{const a=AERO.find(x=>x[0]===k||'à '+x[1]===k);if(a&&isFinite(c)&&c>-25&&c<50&&Date.now()-t<54e5&&t-Date.now()<6e5&&!(N[a[0]]&&N[a[0]].t>=t))N[a[0]]={n:a[1],de:a[2],la:a[3],lo:a[4],t,c}};
-await Promise.all([(async()=>{const q=new AbortController,z=setTimeout(()=>q.abort(),5000);try{const j=await(await fetch('https://mesonet.agron.iastate.edu/api/1/currents.json?'+AERO.map(a=>'station='+a[0]).join('&'),{signal:q.signal})).json();j.data.forEach(x=>x.tmpf!=null&&met(x.station,Date.parse(x.utc_valid),Math.round((x.tmpf-32)/1.8)))}catch(_){}clearTimeout(z)})(),
+await Promise.all([(async()=>{const q=new AbortController,z=setTimeout(()=>q.abort(),3000);try{const j=await(await fetch('https://mesonet.agron.iastate.edu/api/1/currents.json?'+AERO.map(a=>'station='+a[0]).join('&'),{signal:q.signal})).json();j.data.forEach(x=>x.tmpf!=null&&met(x.station,Date.parse(x.utc_valid),Math.round((x.tmpf-32)/1.8)))}catch(_){}clearTimeout(z)})(),
 copie('releves',72e5).then(L=>L.forEach(x=>met(x.n,x.t,x.c))).catch(()=>{})]);return AERO.map(a=>N[a[0]]).filter(Boolean)},
 loin=(m,la,lo)=>Math.hypot(m.la-la,(m.lo-lo)*.744)*111.2,
 // un village de plaine a moins de 8 km d'un aeroport : la courbe part de la mesure et rejoint la prevision en 4 heures le jour, et 2 heures apres le lever du soleil la nuit
@@ -63,6 +63,7 @@ if(v){$('vg').hidden=false;$('vg').innerHTML=`${dessinV(v)}<div><b>${h(v.titre)}
 $('vo').innerHTML='<p class="s" style="margin:0">La carte officielle, mise à jour en direct par Météo-France</p><iframe src="https://vigilance.meteofrance.fr/fr/widget-vigilance/vigilance" title="Carte de vigilance de Météo-France, aujourd’hui et demain" sandbox="allow-scripts allow-same-origin" tabindex="-1" loading="lazy"></iframe>'};
 document.body.insertAdjacentHTML('beforeend','<svg width="0" height="0" style="position:absolute" aria-hidden="true"><radialGradient id="so" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFB09A"/><stop offset=".5" stop-color="#FF7A68"/><stop offset="1" stop-color="#EE4F42"/></radialGradient></svg>');
 
+const MES=$('me')||document.body.dataset.c?mesurer():Promise.resolve([]);
 // un onglet rouvert apres plus de 30 minutes : la page se recharge, pour ne jamais montrer une vieille meteo
 if($('me')||document.body.dataset.c){const ne=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-ne>18e5&&scrollY<innerHeight*1.5)location.reload()})}
 // ---- pages meteo
@@ -85,7 +86,7 @@ if($('sl'))(async()=>{
 const L=[["Macinaghju","au Cap Corse",42.959,9.452,88.8,4.4,0,1],["Bastia","à Bastia",42.702,9.451,88.7,19.7,0,1],["Calvi","à Calvi",42.566,8.757,22.1,27.7,1,1],["Portu","à Porto",42.265,8.694,16.1,45.4,1,1],["Corti","à Corte",42.31,9.149,59.8,42.7,0,0],["Aleria","à Aléria",42.104,9.513,94.7,54.8,0,1],["Aiacciu","à Ajaccio",41.919,8.738,20.3,65.6,0,1],["Zonza","à Zonza",41.749,9.171,61.9,75.5,0,0],["Prupià","à Propriano",41.676,8.904,36.2,79.8,1,1],["Portivechju","à Porto-Vecchio",41.591,9.279,72.2,84.7,0,1],["Bunifaziu","à Bonifacio",41.387,9.157,60.5,96.6,1,1],["à Saint-Florent","à Saint-Florent",42.681,9.303,null,null,0,1],["à L’Île-Rousse","à L’Île-Rousse",42.637,8.938,null,null,0,1],["à Cargèse","à Cargèse",42.135,8.595,null,null,0,1],["à Porticcio","à Porticcio",41.885,8.786,null,null,0,1],["à Solenzara","à Solenzara",41.857,9.398,null,null,0,1],["à Moriani-Plage","à Moriani-Plage",42.375,9.527,null,null,0,1],["à Vizzavona","à Vizzavona",42.128,9.133,null,null,0,0],["à Calacuccia","à Calacuccia",42.336,9.016,null,null,0,0],["à Sartène","à Sartène",41.621,8.972,null,null,0,0],["à Évisa","à Évisa",42.254,8.804,null,null,0,0]],V=L.filter(l=>l[4]!=null),nV=V.length,sl=$('sl'),E=etiquettes('mv',V),mm=$('mm'),img=mm.querySelector('picture');let W,S,U,i0=0,fin=95,j=-1,joue=0;
 vigilance();
 try{W=await get(`https://api.open-meteo.com/v1/forecast?latitude=${L.map(v=>v[2])}&longitude=${L.map(v=>v[3])}&hourly=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day,sunshine_duration,precipitation&daily=sunrise,sunset&forecast_days=4${MF}`,'carte')}catch(_){$('mz').hidden=$('ou').hidden=$('ms').hidden=true;$('ph').textContent='La météo est indisponible pour le moment.';return}
-{const M=await mesurer();direct(M);W.forEach((w,k)=>recaler(w,M,L[k][2],L[k][3]))}
+{const M=await MES;direct(M);W.forEach((w,k)=>recaler(w,M,L[k][2],L[k][3]))}
 const T=W[0].hourly.time,D=W[0].daily,ok=W.map(w=>w.hourly.temperature_2m.findLastIndex(x=>x!=null));fin=Math.min(...ok);i0=Math.max(0,T.findLastIndex(t=>paris(t)<=Date.now()+18e5));
 sl.min=i0;sl.max=fin;sl.value=i0;
 const pct=i=>(i-i0)/(fin-i0)*100,nj=Math.floor(fin/24)+1;
@@ -134,7 +135,7 @@ else{for(let i=0;i<30;i++)pas(.05);const tour=t=>{const dt=Math.min(.05,(t-av)/1
 if(document.body.dataset.c)(async()=>{
 const[nom,la,lo]=JSON.parse(document.body.dataset.c),px=innerWidth<960?31:36;let r;
 try{r=await get(`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&hourly=temperature_2m,apparent_temperature,precipitation,snowfall,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day,sunshine_duration&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=4${MF}`,'communes/'+location.pathname.split('/')[2])}catch(_){$('np').textContent='La météo est indisponible pour le moment.';$('fr').hidden=$('jh').parentNode.hidden=$('ms').hidden=true;return}
-const M=await mesurer(),mes=recaler(r,M,la,lo),pres=!mes&&r.elevation<=130?M.filter(m=>loin(m,la,lo)<=20).sort((a,b)=>loin(a,la,lo)-loin(b,la,lo))[0]:null;
+const M=await MES,mes=recaler(r,M,la,lo),pres=!mes&&r.elevation<=130?M.filter(m=>loin(m,la,lo)<=20).sort((a,b)=>loin(a,la,lo)-loin(b,la,lo))[0]:null;
 const w=r.hourly,T=w.time,t=w.temperature_2m,fin=Math.min(95,t.findLastIndex(x=>x!=null)),i0=Math.max(0,T.findLastIndex(x=>paris(x)<=Date.now()+18e5)),mn=n=>Math.round(n*10)/10,tx=n=>String(mn(n)).replace('.',',');
 const NOM={clair:['Ciel dégagé','Plein soleil'],voile:['Quelques nuages','Du soleil et quelques nuages'],nuage:['Ciel couvert','Ciel couvert'],brume:['Brouillard','Brouillard'],pluie:['Pluie','Pluie'],neige:['Neige','Neige'],orage:['Orage','Orage']};
 // maintenant
