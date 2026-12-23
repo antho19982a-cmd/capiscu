@@ -1,0 +1,6 @@
+// ---- page des routes
+const mt=c=>`<svg viewBox="0 0 26 20" aria-hidden="true"><path d="M1 19 9.5 3 15 12 18 7.5 25 19Z" fill="${c}" stroke="#0A3439" stroke-width="1.5" stroke-linejoin="round"/></svg>`,no='<svg viewBox="0 0 26 20" aria-hidden="true"><circle cx="13" cy="10" r="9.5" fill="#FF6B5A"/><rect x="7" y="8" width="12" height="4" rx="1" fill="#fff"/></svg>';
+if(frais){const d=paris(rr.releve);$('rl').textContent=`Relevé le ${quand(d,{day:'numeric',month:'long'})} à ${heure(d)}`;$('rg').hidden=false;
+$('lr').innerHTML=rr.lignes.map(l=>{const e=ET[l.etat];return`<li>${e[1]?mt(e[1]):no}<div><h3>${h(l.nom)}</h3><span>${h(l.detail||e[0])}</span></div></li>`}).join('')}
+$('wz').addEventListener('click',()=>{const f=$('wf');f.hidden=false;$('wz').hidden=true;f.innerHTML='<iframe src="https://embed.waze.com/fr/iframe?zoom=9&lat=42.15&lon=9.1" title="Trafic en direct en Corse, carte Waze" loading="lazy"></iframe>';f.scrollIntoView({block:'nearest',behavior:'smooth'})});
+(async()=>{try{const c=await lireCols();$('cs').textContent=c.texte;pose(etiquettes('cv',CO),c.X.map(x=>({t:x.n,g:x.e,j:1,s:DC[x.e]})))}catch(_){$('cm').hidden=true;$('cs').textContent=INDISPO;$('cd').hidden=true}})();

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Capiscu, maquette du site</title>
+<meta name="claude:search" content="Maquette de la page d'accueil d'un média corse. Un décryptage en grand avec sa photo, l'état des cols et des routes sur une carte en relief, la météo des villes, un compteur de population et une recherche parmi les 360 communes, puis les décryptages et les brèves. Fond pétrole, accents corail.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--p:#0A3439;--p2:#0F464D;--k:#FF6B5A;--b:#CDE7EA;--e:#A3D3DA;--j:#FFD447}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--p);color:#fff;font:500 17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+h1{font-size:clamp(38px,9.6vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.04em;text-wrap:balance}
+h2{font-size:clamp(32px,7.4vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.035em}
+h3{font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.015em}
+a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--k);outline-offset:3px;border-radius:6px}
+.w{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.s{font-size:14px;color:var(--e);line-height:1.45}
+.ex{font-size:14px;font-weight:600;color:var(--e)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--p)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font-size:29px;line-height:1;font-weight:800;letter-spacing:-.035em;text-decoration:none;white-space:nowrap}
+.logo span{position:relative;display:inline-block}
+.logo svg{position:absolute;left:50%;top:-.012em;width:.41em;height:.319em;margin-left:-.2225em;overflow:visible}
+nav{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;font-size:15px;font-weight:600;text-decoration:none;padding:12px 0}
+@media(max-width:560px){header .w{display:block;height:auto;padding-top:14px}nav{justify-content:space-between;gap:12px;margin-top:2px}html{scroll-padding-top:100px}}
+@media(min-width:861px){#une img{height:100%;object-position:50% 78%}#une::after{background:linear-gradient(0deg,#0A3439,rgba(10,52,57,.72) 42%,rgba(10,52,57,0) 80%)}}
+#une{padding:0;position:relative;min-height:min(90svh,820px);display:flex;align-items:flex-end;background:#0A3439}
+#une img{position:absolute;left:0;top:0;width:100%;height:68%;object-fit:cover;object-position:78% 100%}
+#une::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0A3439 32.5%,rgba(10,52,57,.82) 44%,rgba(10,52,57,0) 66%)}
+#une .w{position:relative;z-index:1;width:100%;padding-bottom:44px}
+#une p{font-size:clamp(18px,4.6vw,22px);line-height:1.4;max-width:34em;margin:16px 0 22px}
+.go{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:0;border-radius:99px;background:var(--k);color:var(--p);font-weight:700;text-decoration:none;cursor:pointer}
+#une .s{display:block;margin-top:20px}
+</style>
+<header><div class="w">
+<a class="logo" href="#une" aria-label="capiscu">cap<span>ı<svg aria-hidden="true" viewBox="0 0 36 28"><circle cx="24.5" cy="9.5" r="10" fill="#FF6B5A"/><path d="M0 28 L12 5.5 L19.5 18 L24.5 12.5 L36 28 Z" fill="#fff"/></svg></span>scu</a>
+<nav aria-label="Rubriques"><a href="#decryptages">Décryptages</a><a href="#routes">Routes</a><a href="#meteo">Météo</a><a href="#commune">Communes</a></nav>
+</div></header>
+
+<section id="une"><img src="img/boules.jpg" alt="Partie de boules sur le port de Bonifacio en août 1975">
+<div class="w"><h1>Le peuple corse peut-il disparaître ?</h1>
+<p>La Corse n’a jamais enregistré aussi peu de naissances en 50 ans. Pourtant l’île a gagné 21 000 habitants en 6 ans, exclusivement par les arrivées.</p>
+<a class="go" href="#decryptages">Lire le décryptage</a>
+<span class="s">Bonifacio, août 1975. Photo Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, recadrée.</span></div></section>
+
+<style>
+#routes .w{display:grid;gap:32px}
+#routes .t{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px}
+.al{background:var(--k);color:var(--p);padding:22px 0}
+.al .w{display:block}
+.al b{display:block;font-size:clamp(23px,6vw,30px);line-height:1.12;font-weight:800;letter-spacing:-.025em}
+.al p{margin-top:6px;font-weight:600}.al .ex{color:var(--p);margin-top:8px}
+#routes .g{display:grid;gap:44px}#routes .carte{order:2}
+.carte{position:relative;width:min(100%,300px);margin:0 auto}
+.carte img{display:block;width:100%;height:auto}
+.m{position:absolute;display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:15px;font-weight:700;transform:translate(-13px,-50%);text-shadow:0 0 5px #0A3439,0 0 5px #0A3439,0 0 12px #0A3439,0 0 12px #0A3439}
+.m.gch{transform:translate(calc(-100% + 13px),-50%);flex-direction:row-reverse}
+.m svg{width:26px;height:20px;flex:none;filter:drop-shadow(0 0 3px #0A3439)}
+.l li{padding:17px 0;border-top:1px solid rgba(163,211,218,.28);display:grid;grid-template-columns:34px 1fr;gap:2px 10px;align-items:start}
+.l li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}
+.l svg{width:26px;height:20px;margin-top:4px}
+.l span{color:var(--b)}
+@media(min-width:860px){#routes .g{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:center}#routes .carte{order:0;width:min(100%,340px)}}
+</style>
+<div class="al" role="note"><div class="w"><b>Accident sur la RT 20 à Mezzavia</b><p>Gros bouchons vers Ajaccio, comptez 35 minutes de plus. Signalé à 17 h 42.</p><p class="ex">Exemple fictif. Ce bandeau n’apparaît qu’en cas de gros problème.</p></div></div>
+<section id="routes"><div class="w"><div class="t"><h2>Sur la route</h2><span class="s">Relevé le 23 décembre à 6 h 10</span></div>
+<div class="g"><div class="carte" id="carte"><img src="img/relief.webp" width="606" height="1341" alt="Carte en relief de la Corse"></div>
+<div><ul class="l" id="lr"></ul>
+<p class="s" style="margin:18px 0 20px">Source : Inforoutes, Collectivité de Corse. La situation peut changer vite, la carte officielle fait foi.</p>
+<a class="go" href="https://inforoutes.isula.corsica/">Voir la carte en direct</a></div></div></div></section>
+
+<style>
+#meteo{background:var(--p2)}
+.v{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:30px 20px;margin:30px 0 26px}
+.v b{display:block;font-size:58px;line-height:1;font-weight:800;letter-spacing:-.05em}
+.v h3{margin-bottom:6px}.v span{color:var(--b)}
+</style>
+<section id="meteo"><div class="w"><h2>La météo du jour</h2><div class="v" id="v"></div>
+<p class="s">Températures maximales prévues le mercredi 23 décembre. Prévisions : Open-Meteo.</p></div></section>
+
+<style>
+#commune .c{font-size:clamp(58px,17.5vw,132px);line-height:.95;font-weight:800;letter-spacing:-.055em;color:var(--k);font-variant-numeric:tabular-nums;margin:8px 0 12px;white-space:nowrap}
+.ch{position:relative;margin:52px 0 0;max-width:640px}
+.ch label{display:block;font-size:clamp(28px,6.6vw,40px);line-height:1.08;font-weight:800;letter-spacing:-.03em;margin-bottom:16px}
+#q{width:100%;height:62px;border:0;border-radius:16px;background:#fff;color:var(--p);padding:0 20px;font-size:20px;font-weight:600}
+#q::placeholder{color:#55757a}
+#o{position:absolute;left:0;right:0;top:100%;z-index:4;margin-top:6px;background:#fff;color:var(--p);border-radius:16px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+#o button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:50px;align-items:center;padding:0 20px;border:0;background:none;text-align:left;font-weight:600;cursor:pointer}
+#o button:hover,#o button.on{background:var(--b)}
+.f{display:grid;gap:34px;margin-top:40px}
+#n{font-size:clamp(30px,7.6vw,46px);line-height:1.05;font-weight:800;letter-spacing:-.03em}
+#h{font-size:clamp(64px,19vw,120px);line-height:1;font-weight:800;letter-spacing:-.055em;color:var(--k);white-space:nowrap}
+#r{font-size:20px;line-height:1.4;font-weight:600;margin-top:12px}
+.h{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;height:190px;margin:30px 0 10px}
+.h div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-size:14px;font-weight:600;text-align:center;line-height:1.3;white-space:nowrap}
+.h i{display:block;background:var(--e);border-radius:5px 5px 0 0;margin:4px 0 6px;transition:height .45s}
+.h div:last-child i{background:var(--k)}
+#cp{margin-top:20px}
+#k{display:block;width:min(100%,300px);margin:0 auto}
+#k path{fill:#17545C;stroke:#0A3439;stroke-width:1.2;cursor:pointer}
+#k path:hover{fill:#2B7681}#k path.on{fill:var(--k);stroke:#fff;stroke-width:3}
+@media(min-width:860px){.f{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:64px;align-items:center}#k{width:100%;max-width:370px}}
+</style>
+<section id="commune"><div class="w"><h2>La Corse compte environ</h2>
+<div class="c" id="c">369 000</div>
+<p style="max-width:36em">habitants. L’île en gagne 1 de plus toutes les 2&nbsp;h&nbsp;30 environ, le prochain dans <b id="nx" style="white-space:nowrap">…</b></p>
+<p class="s" style="margin-top:8px">Estimation calculée à partir des 365 600 habitants du 1er janvier 2026 et du rythme des 10 dernières années (Insee).</p>
+<div class="ch"><label for="q">Tape ta commune</label><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Par exemple Sartène" role="combobox" aria-expanded="false" aria-controls="o"><div id="o" hidden></div></div>
+<div class="f"><div aria-live="polite"><h3 id="n"></h3><div id="h"></div><p id="r"></p><div class="h" id="b"></div>
+<p class="s">Population municipale, Insee. Le rythme est la moyenne de 2015 à 2025.</p><button class="go" id="cp" type="button">Copier pour partager</button></div>
+<svg id="k" role="img" aria-label="Carte des 360 communes de Corse"></svg></div></div></section>
+
+<style>
+#decryptages{background:var(--b);color:var(--p)}
+#decryptages .s{color:#2c5a60}
+.cmp{position:relative;margin:26px 0 20px;aspect-ratio:1/1;max-height:640px;width:100%;overflow:hidden;border-radius:18px;touch-action:pan-y;--x:50%}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp img+img{clip-path:inset(0 0 0 var(--x))}
+.cmp::after{content:"";position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#fff}
+.cmp b{position:absolute;bottom:16px;z-index:1;color:#fff;font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1;text-shadow:0 0 14px #0A3439,0 0 6px #0A3439}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:3;touch-action:pan-y}
+.cmp u{position:absolute;top:50%;left:var(--x);z-index:2;width:50px;height:50px;margin:-25px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.cmp:focus-within{outline:3px solid var(--k);outline-offset:3px}
+.d li{border-top:1px solid rgba(10,52,57,.25);padding:22px 0}
+.d h3{font-size:clamp(23px,5.8vw,30px);font-weight:800;letter-spacing:-.025em}.d p{margin-top:4px;max-width:44em}
+@media(min-width:860px){.cmp{aspect-ratio:2/1}.d{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:28px}}
+</style>
+<section id="decryptages"><div class="w"><h2>Les décryptages</h2>
+<div class="cmp" id="cmp"><img src="img/ajaccio-1951.jpg" alt="Ajaccio vue du ciel en 1951"><img src="img/ajaccio-2024.jpg" alt="Ajaccio vue du ciel en 2024"><b style="left:18px">1951</b><b style="right:18px">2024</b><u aria-hidden="true"><svg width="26" height="16" viewBox="0 0 26 16" fill="none" stroke="#0A3439" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2 2 8l6 6M18 2l6 6-6 6"/></svg></u><input id="cx" type="range" min="0" max="100" value="50" aria-label="Comparer Ajaccio en 1951 et en 2024"></div>
+<h3 style="font-size:clamp(26px,6.6vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1.08">Comment les villes corses ont grandi depuis 1950</h3>
+<p style="margin:8px 0 6px;max-width:44em">Fais glisser la photo pour voir Ajaccio changer. La ville comptait 33 642 habitants en 1962. Elle en compte 76 706 en 2025.</p>
+<p class="s" style="margin-bottom:28px">Photos aériennes : IGN. Population : Insee.</p>
+<ul class="d"><li><h3>Autonomie, on en est où ?</h3><p>L’Assemblée a voté oui, le Sénat a voté non. Ce qui doit se passer maintenant.</p></li>
+<li><h3>Ces communes corses qui explosent</h3><p>À Porticcio, la commune a gagné 48 % d’habitants en 6 ans.</p></li>
+<li><h3>Le train corse en une carte</h3><p>232 km de voies et une seule gare où les deux lignes se rejoignent, Ponte-Leccia.</p></li></ul></div></section>
+
+<style>
+#breves{background:#fff;color:var(--p)}#breves .s,#breves .ex{color:#4b6d72}
+.br li{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid rgba(10,52,57,.16)}
+.br time{font-weight:800;font-size:19px;letter-spacing:-.02em}
+.br p{max-width:44em;margin-top:5px}
+footer{padding:44px 0 56px}footer .w{display:grid;gap:22px}
+footer p{color:var(--b)}
+@media(min-width:760px){.br li{grid-template-columns:120px 1fr}footer .w{grid-template-columns:1fr auto;align-items:end}}
+</style>
+<section id="breves"><div class="w"><h2>Les brèves</h2><p class="ex" style="margin:10px 0 12px">Exemples, avec les infos préparées pour aujourd’hui</p>
+<ul class="br">
+<li><time>20 h 00</time><div><h3>À Bastia, la musique en plein air s’arrêtera à 18 h 30 le 24 décembre</h3><p>Des riverains voulaient faire suspendre ces animations du réveillon dans le centre ancien, le tribunal a refusé.</p><p class="s">Corse Net Infos</p></div></li>
+<li><time>15 h 00</time><div><h3>Dernier jour pour le marché de Noël de Bastia</h3><p>Le groupe I Pignotti est en concert à 21 h place Saint-Nicolas.</p><p class="s">Isula.corsica</p></div></li>
+<li><time>12 h 00</time><div><h3>Ajaccio ne doit pas devenir une ville « impersonnelle », dit son premier adjoint</h3><p>Alexandre Farina demande plus de vigilance sur les permis de construire.</p><p class="s">Corse Net Infos</p></div></li>
+</ul></div></section>
+<footer><div class="w"><div><a class="logo" href="#une" style="font-size:44px" aria-label="capiscu, retour en haut">cap<span>ı<svg aria-hidden="true" viewBox="0 0 36 28"><circle cx="24.5" cy="9.5" r="10" fill="#FF6B5A"/><path d="M0 28 L12 5.5 L19.5 18 L24.5 12.5 L36 28 Z" fill="#fff"/></svg></span>scu</a>
+<p style="margin-top:14px">Instagram, TikTok, X et Facebook</p></div><p class="s">Maquette du 23 décembre 2026. Les liens et les mentions légales restent à ajouter.</p></div></footer>
+
+<script src="communes.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),nb=n=>n.toLocaleString('fr-FR').replace(/\s/g,' ');
+// routes
+const mt=c=>`<svg viewBox="0 0 26 20" aria-hidden="true"><path d="M1 19 9.5 3 15 12 18 7.5 25 19Z" fill="${c}" stroke="#0A3439" stroke-width="1.5" stroke-linejoin="round"/></svg>`;
+const no='<svg viewBox="0 0 26 20" aria-hidden="true"><circle cx="13" cy="10" r="9.5" fill="#FF6B5A"/><rect x="7" y="8" width="12" height="4" rx="1" fill="#fff"/></svg>';
+const J='#FFD447',C='#E8F3EA';
+const R=[['Station de Haut-Asco','Équipements spéciaux obligatoires',J,'Haut-Asco',38.03,37.23,1],['Station de Ghisoni','Équipements spéciaux obligatoires',J,'Ghisoni',59.94,57.2,0],['Col de Vizzavona, RT 20','Chaussée glissante, équipements recommandés',C,'Vizzavona',56.39,54,1],['Col de Vergio, RD 84','Chaussée glissante, équipements recommandés',C,'Vergio',33.8,43.99,1],['RD 159, route de Muratellu','Fermée au niveau du pont de Bala',0]];
+$('lr').innerHTML=R.map(r=>`<li>${r[2]?mt(r[2]):no}<div><h3>${r[0]}</h3><span>${r[1]}</span></div></li>`).join('');
+$('carte').insertAdjacentHTML('beforeend',R.filter(r=>r[2]).map(r=>`<div class="m${r[6]?' gch':''}" style="left:${r[4]}%;top:${r[5]}%">${mt(r[2])}<span>${r[3]}</span></div>`).join(''));
+// meteo
+$('v').innerHTML=[['Ajaccio',16,'Couvert'],['Bastia',15,'Averses'],['Calvi',15,'Couvert'],['Corte',13,'Couvert'],['Porto-Vecchio',15,'Couvert']].map(v=>`<div><h3>${v[0]}</h3><b>${v[1]}°</b><span>${v[2]}</span></div>`).join('');
+// compteur
+const T0=Date.UTC(2025,11,31,23),PAR=3520/31557600000,tic=()=>{const x=365600+(Date.now()-T0)*PAR,s=Math.floor((1-x%1)/PAR/1000);$('c').textContent=nb(Math.floor(x));$('nx').textContent=(s>=3600?Math.floor(s/3600)+' h ':'')+String(Math.floor(s/60)%60).padStart(2,'0')+' min '+String(s%60).padStart(2,'0')+' s'};
+tic();setInterval(tic,1000);
+// communes
+const A=[1962,1975,1990,2006,2015,2025],sa=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z]+/g,' ').trim(),
+rang=COMMUNES.map((c,i)=>i).sort((a,b)=>COMMUNES[b][1][5]-COMMUNES[a][1][5]),cle=COMMUNES.map(c=>sa(c[0]));
+const k=$('k');k.setAttribute('viewBox',VB);k.innerHTML=COMMUNES.map((c,i)=>`<path data-i="${i}" d="${c[2]}"/>`).join('');
+let cur=-1,txt='';
+const rythme=d=>{const h=87660/Math.abs(d);if(Math.abs(d)<5)return'Sa population est presque stable depuis 2015.';const q=h<48?`toutes les ${Math.round(h)} heures`:h<1440?`tous les ${Math.round(h/24)} jours`:h<17520?`tous les ${Math.round(h/730.5)} mois`:`tous les ${Math.round(h/8766)} ans`;return`1 habitant de ${d>0?'plus':'moins'} ${q} en moyenne.`};
+const show=i=>{cur=i;const[n,p]=COMMUNES[i],r=rang.indexOf(i)+1,m=Math.max(...p);$('n').textContent=n;$('h').textContent=nb(p[5]);
+const ry=rythme(p[5]-p[4]),rg=`C’est la ${r===1?'1re':r+'e'} commune de Corse sur 360.`;$('r').textContent=`habitant${p[5]>1?'s':''}. ${ry} ${rg}`;
+$('b').innerHTML=p.map((v,j)=>`<div>${nb(v)}<i style="height:max(2px,calc(${(v/m).toFixed(4)}*var(--hb,132px)))"></i>${A[j]}</div>`).join('');
+k.querySelector('.on')?.classList.remove('on');const e=k.querySelector(`[data-i="${i}"]`);e.classList.add('on');k.append(e);
+txt=`${n} compte ${nb(p[5])} habitants en 2025, contre ${nb(p[0])} en 1962. ${ry} (Capiscu, Insee)`;$('cp').textContent='Copier pour partager';
+try{localStorage.setItem('commune',n)}catch(_){}};
+let sel=0,li=[];const q=$('q'),o=$('o'),fin=()=>{o.hidden=true;q.setAttribute('aria-expanded','false')},
+liste=()=>{const s=sa(q.value);if(!s)return fin();li=cle.map((c,i)=>[c.startsWith(s)?0:(' '+c).includes(' '+s)?1:c.includes(s)?2:9,i]).filter(x=>x[0]<9).sort((a,b)=>a[0]-b[0]||rang.indexOf(a[1])-rang.indexOf(b[1])).slice(0,5).map(x=>x[1]);sel=0;
+o.innerHTML=li.length?li.map((i,j)=>`<button type="button" data-i="${i}" class="${j?'':'on'}"><span>${COMMUNES[i][0]}</span><span>${nb(COMMUNES[i][1][5])}</span></button>`).join(''):'<button type="button" disabled>Aucune commune trouvée</button>';o.hidden=false;q.setAttribute('aria-expanded','true')},
+pick=i=>{show(i);q.value='';fin();q.blur()};
+q.addEventListener('input',liste);q.addEventListener('keydown',e=>{if(o.hidden||!li.length)return;if(e.key==='Enter'){e.preventDefault();pick(li[sel])}else if(e.key==='Escape')fin();else if(/^Arrow(Up|Down)$/.test(e.key)){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+li.length)%li.length;[...o.children].forEach((b,j)=>b.classList.toggle('on',j===sel))}});
+o.addEventListener('click',e=>{const b=e.target.closest('[data-i]');b&&pick(+b.dataset.i)});
+document.addEventListener('pointerdown',e=>e.target.closest('.ch')||fin());
+k.addEventListener('click',e=>{e.target.dataset.i&&show(+e.target.dataset.i)});
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='Copié'}catch(_){$('cp').textContent='Copie impossible ici'}});
+let d='Borgo';try{d=localStorage.getItem('commune')||d}catch(_){}
+show(Math.max(0,COMMUNES.findIndex(c=>c[0]===d)));
+$('cx').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
+}
+</script></body></html>
