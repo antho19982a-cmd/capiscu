@@ -92,7 +92,7 @@ const Z={vigilance:'en vigilance sécheresse',alerte:'en alerte sécheresse',ale
 if(D.length)T.push(D.map(x=>`${x.c==='2A'?'La Corse-du-Sud':'La Haute-Corse'} est au moins en partie ${Z[x.n]}.`).join(' '));else if(O.eau&&O.eau.length>1)T.push('Aucune restriction d’eau signalée dans l’île.');
 $('ea').innerHTML=T.join(' ');$('ea').hidden=!T.length}
 // la carte : la couleur dit l'etat, l'epaisseur dit la quantite d'eau
-const large=v=>1.6+2.5*Math.log10(1+v),filet=k=>k===2||k===3?'#5FA9B8':'#fff',vite=v=>(3.4-Math.min(2.2,.8*Math.log10(1+v*4))).toFixed(1)+'s';
+const large=v=>1.5+1.9*Math.log10(1+v),filet=k=>k===2||k===3?'#5FA9B8':'#fff',vite=v=>(3.4-Math.min(2.2,.8*Math.log10(1+v*4))).toFixed(1)+'s';
 const S=$('es'),ch=l=>'M'+l.map(p=>p.map(v=>v.toFixed(1))).join('L');
 S.innerHTML=[...F].sort((a,b)=>(a.muet?0:a.s.v)-(b.muet?0:b.s.v)).map(f=>{const w=f.muet?1.6:large(f.s.v),d=ch(f.l),z=f.l.at(-1),e=f.e||null,t=e?[z[0]+e[0],z[1]+e[1],e[2]]:[f.x,f.y-9,'middle'];
 return`<g data-c="${f.c}" role="button" tabindex="0" aria-label="${maj(LE(f))}"><path class="fv" d="${d}" stroke="transparent" stroke-width="17"/><path class="fv z" d="${d}" stroke="#06262B" stroke-width="${(w+2.4).toFixed(1)}"/><path class="fv" d="${d}" stroke="${f.co}" stroke-width="${w.toFixed(1)}"/>${f.muet?'':`<path class="fv cx" d="${d}" style="stroke:${filet(f.k)};animation-duration:${vite(f.s.v)}"/>`}<text x="${t[0].toFixed(1)}" y="${t[1].toFixed(1)}" text-anchor="${t[2]}"${e?'':' data-i style="display:none"'}>${f.n}</text></g>`}).join('');
