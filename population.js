@@ -15,6 +15,7 @@ document.addEventListener('pointerdown',e=>e.target.closest('.ch')||fin())},slug
 const BASE=365636,T0=Date.UTC(2025,11,31,23),AN_S=31557600,NAI=2300,DEC=3500,MIG=4583,PAR=(NAI-DEC+MIG)/AN_S/1000,
 compteur=()=>{const x=BASE+(Date.now()-T0)*PAR,s=Math.floor((1-x%1)/PAR/1000);$('c').textContent=nb(Math.floor(x));$('nx').textContent=(s>=3600?Math.floor(s/3600)+' h ':'')+String(Math.floor(s/60)%60).padStart(2,'0')+' min '+String(s%60).padStart(2,'0')+' s'};
 compteur();setInterval(compteur,1000);
+$('cx').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
 // ---- page population : carte zoomable, courbe, classements
 {const an=+quand(new Date,{year:'numeric'}),t0=+paris(an+'-01-01T00:00'),maj3=()=>[['t1',NAI],['t2',DEC],['t3',MIG]].forEach(([i,v])=>$(i).textContent=nb(Math.floor((Date.now()-t0)/AN_S/1000*v)));maj3();setInterval(maj3,20000)}
 const D=ANS.length-1,[,,LM,HM]=VB.split(' ').map(Number),TOT=ANS.map((_,j)=>COMMUNES.reduce((s,c)=>s+c[1][j],0)),KM=COMMUNES.reduce((s,c)=>s+c[4],0),borne=(x,a,b)=>Math.max(a,Math.min(b,x)),fixe=matchMedia('(prefers-reduced-motion:reduce)').matches,

@@ -298,6 +298,8 @@ footer{padding:64px 0 72px}
 @media(hover:hover){.ra a:hover h3,.br summary:hover h3{text-decoration:underline var(--k) 3px;text-underline-offset:6px}}
 @media(min-width:960px) and (max-width:1180px){.fg{grid-template-columns:minmax(0,1fr) 340px;gap:0 48px}}
 
+#villes{background:var(--b);color:var(--p)}#villes .s{color:#2c5a60}#villes .cmp{margin:0 0 22px}#bref{padding-top:64px!important}
+@media(min-width:960px){#villes{padding:88px 0}#villes .cw{margin:0 auto}#villes .cmp{margin:0}#bref{padding-top:96px!important}.ct p:not(.s){font-size:20px;margin:18px 0 12px!important}}
 /* ---- page population */
 .pt .c{font-size:clamp(62px,19vw,150px);line-height:.95;font-weight:800;letter-spacing:-.06em;color:var(--k);font-variant-numeric:tabular-nums;margin:14px 0 12px;white-space:nowrap}.pc{font-size:20px;line-height:1.4;font-weight:600;max-width:26em}
 .ph2{font-size:26px!important;margin:44px 0 4px}.tr3 li{display:grid;grid-template-columns:minmax(118px,auto) 1fr;gap:16px;align-items:center;padding:13px 0;border-top:1px solid rgba(163,211,218,.28)}.tr3 li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}.tr3 b{font-size:36px;line-height:1;font-weight:800;letter-spacing:-.045em;font-variant-numeric:tabular-nums}.tr3 span{font-size:18px;font-weight:600;color:var(--b)}.tr3 .k b{color:var(--k)}.tr3+.s{margin-top:14px}
@@ -337,10 +339,9 @@ footer{padding:64px 0 72px}
 .ill figure{margin:60px 0 0}.ill img{display:block;width:100%;height:auto;border-radius:18px}
 .lire{display:block;text-decoration:none;color:#fff;margin-top:44px;padding-top:20px;border-top:1px solid rgba(163,211,218,.28)}.lire b{display:block;font-size:clamp(23px,6vw,30px);line-height:1.15;font-weight:800;letter-spacing:-.03em;text-decoration:underline var(--k) 3px;text-underline-offset:6px;margin-top:4px}.lire+.so{margin-top:34px}.so+.so{margin-top:0;border-top:0}.src p{font-size:16px;line-height:1.5;color:var(--b)}
 footer nav[aria-label="Pied de page"]{gap:0 20px}
-/* accueil : le décryptage précédent */
-.dk>a{display:block}.dk>a img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:60% 82%;border-radius:18px}.dk{margin-top:56px!important}.dk .ct{margin-top:18px}.dk .go{margin-top:14px}
+/* accueil : la liste des décryptages */
+.dq{display:grid;gap:44px;margin:26px 0 30px}.dq a{display:block;text-decoration:none}.dq img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:60% 82%;border-radius:18px}.dq li:first-child img{object-position:50% 40%}.dq h3{font-size:clamp(25px,6.6vw,34px);line-height:1.1;margin-top:18px;text-wrap:balance}.dq p{margin-top:8px;font-size:18px;line-height:1.45;max-width:32em}
 @media(max-width:379px){.tb th,.tb td{font-size:15px;padding-left:5px}.tb thead th{font-size:13px}.vx .bar div{grid-template-columns:96px minmax(0,1fr);font-size:15px}}
-.dk .s{margin-top:16px!important}
 @media(min-width:960px){
 .vx .ph img{object-position:50% 20%;height:min(62svh,660px)}
 .map2{margin:0}.map2 svg{width:min(100%,600px);margin:0 auto}.map2 figcaption{text-align:center}
@@ -348,6 +349,7 @@ footer nav[aria-label="Pied de page"]{gap:0 20px}
 .gd{margin-top:120px!important;display:grid;grid-template-columns:minmax(0,1fr) 640px;gap:0 96px;align-items:end}.gd h2{margin:0!important;font-size:72px!important}.gd p{margin:0!important}
 .bb .tb{max-width:640px}.tb th,.tb td{font-size:20px;padding:15px 0 15px 14px}.tb thead th{font-size:16px}.rk li{font-size:22px;padding:15px 0}.rk b{font-size:27px}
 .ill figure{margin:104px auto 0;max-width:1000px}
-.dk{margin-top:104px!important}.dk .ct{margin-top:0}
+.dq{grid-template-columns:1fr 1fr;gap:0 56px;margin:36px 0 34px}.dq p{font-size:20px}
 }
+@media(hover:hover){.dq a:hover h3{text-decoration:underline var(--k) 3px;text-underline-offset:6px}}
 @media(min-width:960px) and (max-width:1180px){.gd{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}}
