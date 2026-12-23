@@ -45,7 +45,7 @@ dessinV=(v,k)=>`<svg class="${k||''}" viewBox="0 0 91 200" role="img" aria-label
 // les vraies mesures : thermometres des aeroports, un message toutes les 30 minutes. Lues en direct, sinon dans notre copie
 AERO=[['LFKB','Bastia','de Bastia',42.5406,9.4853],['LFKC','Calvi','de Calvi',42.5228,8.7911],['LFKJ','Ajaccio','d’Ajaccio',41.9306,8.7928],['LFKF','Figari','de Figari',41.5006,9.0978],['LFKS','Solenzara','de Solenzara',41.9244,9.4056]],
 mesurer=async()=>{const N={};const met=(k,t,c)=>{const a=AERO.find(x=>x[0]===k||'à '+x[1]===k);if(a&&isFinite(c)&&c>-25&&c<50&&Date.now()-t<54e5&&t-Date.now()<6e5&&!(N[a[0]]&&N[a[0]].t>=t))N[a[0]]={n:a[1],de:a[2],la:a[3],lo:a[4],t,c}};
-await Promise.all([(async()=>{const q=new AbortController,z=setTimeout(()=>q.abort(),5000);try{const j=await(await fetch('https://mesonet.agron.iastate.edu/api/1/currents.json?'+AERO.map(a=>'station='+a[0]).join('&'),{signal:q.signal})).json();j.data.forEach(x=>x.tmpf!=null&&met(x.station,Date.parse(x.utc_valid),Math.round((x.tmpf-32)/1.8)))}catch(_){}clearTimeout(z)})(),
+await Promise.all([(async()=>{const q=new AbortController,z=setTimeout(()=>q.abort(),3000);try{const j=await(await fetch('https://mesonet.agron.iastate.edu/api/1/currents.json?'+AERO.map(a=>'station='+a[0]).join('&'),{signal:q.signal})).json();j.data.forEach(x=>x.tmpf!=null&&met(x.station,Date.parse(x.utc_valid),Math.round((x.tmpf-32)/1.8)))}catch(_){}clearTimeout(z)})(),
 copie('releves',72e5).then(L=>L.forEach(x=>met(x.n,x.t,x.c))).catch(()=>{})]);return AERO.map(a=>N[a[0]]).filter(Boolean)},
 loin=(m,la,lo)=>Math.hypot(m.la-la,(m.lo-lo)*.744)*111.2,
 // un village de plaine a moins de 8 km d'un aeroport : la courbe part de la mesure et rejoint la prevision en 4 heures le jour, et 2 heures apres le lever du soleil la nuit
@@ -58,5 +58,6 @@ if(v){$('vg').hidden=false;$('vg').innerHTML=`${dessinV(v)}<div><b>${h(v.titre)}
 $('vo').innerHTML='<p class="s" style="margin:0">La carte officielle, mise à jour en direct par Météo-France</p><iframe src="https://vigilance.meteofrance.fr/fr/widget-vigilance/vigilance" title="Carte de vigilance de Météo-France, aujourd’hui et demain" sandbox="allow-scripts allow-same-origin" tabindex="-1" loading="lazy"></iframe>'};
 document.body.insertAdjacentHTML('beforeend','<svg width="0" height="0" style="position:absolute" aria-hidden="true"><radialGradient id="so" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFB09A"/><stop offset=".5" stop-color="#FF7A68"/><stop offset="1" stop-color="#EE4F42"/></radialGradient></svg>');
 
+const MES=$('me')||document.body.dataset.c?mesurer():Promise.resolve([]);
 // un onglet rouvert apres plus de 30 minutes : la page se recharge, pour ne jamais montrer une vieille meteo
 if($('me')||document.body.dataset.c){const ne=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-ne>18e5&&scrollY<innerHeight*1.5)location.reload()})}
