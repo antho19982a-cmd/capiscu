@@ -17,8 +17,8 @@ let ok = 0, rates = [];
 const essai = async (nom, f) => { try { await f(); ok++ } catch (e) { rates.push(nom + ', ' + e.message) } };
 await fs.mkdir(OUT + '/communes', { recursive: true });
 
-// 1. les cartes, toutes les heures
-for (const [nom, u] of Object.entries(S.cartes)) await essai(nom, async () => ranger(nom, complet(await prendre(u))));
+// 1. les cartes, une fois par heure. Le 2e passage de l'heure ne prend que les mesures et la vigilance, pour respecter les limites d'Open-Meteo
+for (const [nom, u] of Object.entries(S.cartes)) { const v = await lire(nom); if (v && Date.now() - v.t < 27e5) continue; await essai(nom, async () => ranger(nom, complet(await prendre(u)))) }
 
 // 2. la vigilance de Météo-France, transmise par MeteoAlarm
 const DEP = { FR832: '2B', FR831: '2A' }, COUL = { Yellow: 'jaune', Orange: 'orange', Red: 'rouge' };
