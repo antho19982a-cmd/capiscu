@@ -1,5 +1,5 @@
 import re,os,shutil,json,sys
-R='/home/claude/site/'; exec(open(R+'src/article.py').read()); exec(open(R+'src/meteo.py').read()); exec(open(R+'src/ordi.py').read()); exec(open(R+'src/pages_meteo.py').read()); exec(open(R+'src/suivi.py').read()); exec(open(R+'src/courses.py').read()); exec(open(R+'src/accueil.py').read()); exec(open(R+'src/population.py').read()); exec(open(R+'src/vieux.py').read())
+R='/home/claude/site/'; exec(open(R+'src/article.py').read()); exec(open(R+'src/meteo.py').read()); exec(open(R+'src/ordi.py').read()); exec(open(R+'src/pages_meteo.py').read()); exec(open(R+'src/suivi.py').read()); exec(open(R+'src/courses.py').read()); exec(open(R+'src/accueil.py').read()); exec(open(R+'src/population.py').read()); exec(open(R+'src/vieux.py').read()); exec(open(R+'src/eau.py').read())
 v=open(R+'src/maquette-v1.html',encoding='utf-8').read()
 styles=re.findall(r'<style>\n?(.*?)</style>',v,re.S)
 css='\n'.join(s for s in styles)+CSS_ART+METEO_CSS+'''
@@ -12,13 +12,13 @@ footer .rs{margin-top:14px;gap:4px 22px}footer .rs a{font-size:18px;text-decorat
 footer nav{flex-wrap:wrap;overflow:visible;justify-content:flex-start}
 [hidden]{display:none!important}
 '''
-css+=ORDI_CSS+CSS_M+CSS_ACC+CSS_POP+CSS_VIEUX+CSS_SUIVI+CSS_COU
+css+=ORDI_CSS+CSS_M+CSS_ACC+CSS_POP+CSS_VIEUX+CSS_SUIVI+CSS_COU+CSS_EAU
 head=v[v.index('<header>'):v.index('</header>')+9]; logo=re.search(r'cap<span>.*?</span>scu',head,re.S).group(0)
 def r(s,a,b,c=1): assert s.count(a)==c,(a,s.count(a)); return s.replace(a,b)
-head=r(r(r(head,'href="#meteo"','href="@met"'),'href="#routes"','href="@rou"'),'href="#commune">Communes','href="@pop">Population</a><a class="do" href="@crs">Sport').replace('<a href="@rou">','<a href="@sui">Dossiers</a><a href="@rou">',1).replace('href="#','href="@home#').replace('@home#une','@home')
+head=r(r(r(head,'href="#meteo"','href="@met"'),'href="#routes"','href="@rou"'),'href="#commune">Communes','href="@pop">Population</a><a class="do" href="@eau">Eau</a><a class="do" href="@crs">Sport').replace('<a href="@rou">','<a href="@sui">Dossiers</a><a href="@rou">',1).replace('href="#','href="@home#').replace('@home#une','@home')
 RS=''.join(f'<a href="{u}" rel="me">{n}</a>' for n,u in (('Instagram','https://www.instagram.com/capiscu.corsica/'),('TikTok','https://www.tiktok.com/@capiscu'),('X','https://x.com/Capiscu'),('Facebook','https://www.facebook.com/capiscu.corsica')))
 foot=f'''<footer><div class="w"><div><a class="logo" href="@home" style="font-size:44px" aria-label="capiscu, retour à l’accueil">{logo}</a>
-<nav class="rs" aria-label="Réseaux sociaux">{RS}</nav></div><nav aria-label="Pied de page"><a href="@sui">Où en est-on ?</a><a href="@crs">Sport 2027</a><a href="@vie">On vit plus vieux</a><a href="@art">Le peuple corse</a><a href="@ml">Mentions légales</a></nav></div></footer>'''
+<nav class="rs" aria-label="Réseaux sociaux">{RS}</nav></div><nav aria-label="Pied de page"><a href="@sui">Où en est-on ?</a><a href="@eau">L’eau en Corse</a><a href="@crs">Sport 2027</a><a href="@vie">On vit plus vieux</a><a href="@art">Le peuple corse</a><a href="@ml">Mentions légales</a></nav></div></footer>'''
 # nom du compte GoatCounter ; vide = aucune mesure sur le site
 MESURE=os.environ.get('MESURE','capiscu')
 ML='''<div class="ml"><h1>Mentions légales</h1>
@@ -27,8 +27,8 @@ ML='''<div class="ml"><h1>Mentions légales</h1>
 <h2>Hébergement</h2><p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Le site est hébergé par le service GitHub Pages.</p>
 <h2>Corriger une erreur ou répondre</h2><p>Toute personne citée peut demander une correction ou un droit de réponse par ce même moyen. Les corrections importantes sont indiquées dans l’article.</p>
 <h2>Tes données</h2><p>Capiscu ne dépose pas de cookie publicitaire et n’utilise pas d’outil de mesure d’audience. La dernière commune que tu cherches et la dernière météo sont gardées uniquement dans ton navigateur. Si tu appuies sur « Autour de moi », ta position sert à trouver la commune la plus proche et reste sur ton appareil.</p>
-<p>La météo et la vigilance sont lues sur GitHub, où une copie est refaite toutes les heures. Si cette copie manque, la météo est demandée directement à Open-Meteo. Les températures mesurées dans les aéroports sont lues auprès de l’université d’État de l’Iowa, aux États-Unis. La vignette de vigilance vient de Météo-France. La carte du trafic vient de Waze et ne se charge que si tu appuies sur le bouton. Comme pour toute page web, ces services et l’hébergeur reçoivent ton adresse IP.</p>
-<h2>Photos et chiffres</h2><p>Photos aériennes et contours des communes : IGN. Position des villages : API Découpage administratif, Etalab. Populations : Insee. Prévisions météo : Météo-France, fournies par Open-Meteo, licence CC BY 4.0. Vigilance : Météo-France, transmise par MeteoAlarm (EUMETNET), avec un retard possible. Risque d’avalanche : Météo-France, diffusé par l’EAWS. Températures mesurées : messages météo des aéroports, diffusés par la NOAA et l’Iowa Environmental Mesonet. Relief : Mapzen et Copernicus. Bonifacio en août 1975 : Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, photo recadrée.</p>
+<p>La météo et la vigilance sont lues sur GitHub, où une copie est refaite toutes les heures. Si cette copie manque, la météo est demandée directement à Open-Meteo. Les températures mesurées dans les aéroports sont lues auprès de l’université d’État de l’Iowa, aux États-Unis. Le débit des fleuves est lu auprès de Hub’Eau, le service public des données sur l’eau. La vignette de vigilance vient de Météo-France. La carte du trafic vient de Waze et ne se charge que si tu appuies sur le bouton. Comme pour toute page web, ces services et l’hébergeur reçoivent ton adresse IP.</p>
+<h2>Photos et chiffres</h2><p>Photos aériennes et contours des communes : IGN. Position des villages : API Découpage administratif, Etalab. Populations : Insee. Prévisions météo : Météo-France, fournies par Open-Meteo, licence CC BY 4.0. Vigilance : Météo-France, transmise par MeteoAlarm (EUMETNET), avec un retard possible. Risque d’avalanche : Météo-France, diffusé par l’EAWS. Températures mesurées : messages météo des aéroports, diffusés par la NOAA et l’Iowa Environmental Mesonet. Débits et nappes : DREAL Corse, EDF et BRGM, par Hub’Eau. Restrictions d’eau : VigiEau. Vigilance crues : Vigicrues. Tracé des fleuves : BD TOPO, IGN. Relief : Mapzen et Copernicus. Bonifacio en août 1975 : Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, photo recadrée.</p>
 <p>Les textes et les visuels de Capiscu peuvent être cités avec un lien vers le site.</p></div>'''
 if MESURE:
     a_=' et n’utilise pas d’outil de mesure d’audience. La dernière'; assert ML.count(a_)==1; ML=ML.replace(a_,'. La dernière')
@@ -38,7 +38,7 @@ ML=re.sub(r' (?=[:?»])|(?<=«) ','\u00a0',ML); NB=lambda t:re.sub(r'(?<=[a-zé]
 JS=lambda n:open(R+'src/js/'+n+'.js',encoding='utf-8').read()
 _c=open(R+'communes.js',encoding='utf-8').read(); POP=sorted(([c[0],c[1][-1]] for c in json.loads('['+_c.split('COMMUNES=[')[1].rsplit('];',1)[0].strip()+']')),key=lambda c:-c[1]); assert len(POP)==360
 COLS_JS=rempl(JS('cols'),COLS=open(R+'src/cols.json').read()); code=lambda *x:'(()=>{'+''.join(x)+'})();'
-SITES={'courses.js':code(OUTILS,TEMPS,rempl(JS('courses'),C=js_(CJ))),'suivi.js':open(R+'src/js/suivi.js',encoding='utf-8').read(),'site.js':code(OUTILS,TEMPS,COLS_JS,JS('cherche'),JS('compteur'),rempl(JS('accueil'),V=js_(VI),POP=js_(POP))),'routes.js':code(OUTILS,TEMPS,COLS_JS,JS('routes')),'peuple.js':code(OUTILS,JS('cherche'),PEUPLE_JS),'vieux.js':code(OUTILS,VIEUX_JS),'population.js':code(OUTILS,JS('cherche'),JS('compteur'),JS('population'))}
+SITES={'eau.js':code(OUTILS,TEMPS,EAU_JS),'courses.js':code(OUTILS,TEMPS,rempl(JS('courses'),C=js_(CJ))),'suivi.js':open(R+'src/js/suivi.js',encoding='utf-8').read(),'site.js':code(OUTILS,TEMPS,COLS_JS,JS('cherche'),JS('compteur'),rempl(JS('accueil'),V=js_(VI),POP=js_(POP))),'routes.js':code(OUTILS,TEMPS,COLS_JS,JS('routes')),'peuple.js':code(OUTILS,JS('cherche'),PEUPLE_JS),'vieux.js':code(OUTILS,VIEUX_JS),'population.js':code(OUTILS,JS('cherche'),JS('compteur'),JS('population'))}
 def grand(css):   # le même style, agrandi pour les écrans d'au moins 1 800 px (chaque taille en px est multipliée par --z)
     css=re.sub(r'/\*.*?\*/','',css,flags=re.S); o=[]; i=0
     px=lambda b:''.join(q if q.startswith('url(') or q[:1]=='"' else re.sub(r'(?<![\w#.])(-?\d*\.?\d+)px',lambda m:m[0] if abs(float(m[1]))<=2 else f'calc({m[0]}*var(--z))',q) for q in re.split(r'(url\([^)]*\)|"[^"]*")',b))
@@ -62,7 +62,7 @@ ff=''
 for w in (500,600,700,800):
     shutil.copy(f'/home/claude/logos/node_modules/@fontsource/figtree/files/figtree-latin-{w}-normal.woff2',O+f'fonts/figtree-{w}.woff2'); ff+=f'@font-face{{font-family:Figtree;font-weight:{w};font-display:swap;src:url(/fonts/figtree-{w}.woff2) format("woff2")}}\n'
 open(O+'style.css','w').write(ff+css); open(O+'grand.css','w').write(grand(css)); [open(O+n,'w',encoding='utf-8').write(t) for n,t in SITES.items()]
-M={'@met':'/meteo/','@rou':'/routes/','@home#commune':'/population/','@pop':'/population/','@home#':'/#','@home':'/','@art':'/peuple-corse/','@vie':'/esperance-de-vie/','@sui':'/ou-en-est-on/','@crs':'/sport/','@dia':'/ou-en-est-on/place-du-diamant/','@aut':'/ou-en-est-on/autonomie/','@ml':'/mentions-legales/','@img/':'/img/','@exbr':''}
+M={'@met':'/meteo/','@rou':'/routes/','@home#commune':'/population/','@pop':'/population/','@home#':'/#','@home':'/','@art':'/peuple-corse/','@vie':'/esperance-de-vie/','@sui':'/ou-en-est-on/','@crs':'/sport/','@eau':'/eau/','@dia':'/ou-en-est-on/place-du-diamant/','@aut':'/ou-en-est-on/autonomie/','@ml':'/mentions-legales/','@img/':'/img/','@exbr':''}
 VIS=f'<script data-goatcounter="https://{MESURE}.goatcounter.com/count" async src="/visites.js"></script>' if MESURE else ''
 if MESURE: shutil.copy(R+'src/js/visites.js',O+'visites.js')
 def page(ch,ti,de,co,sc,extra='',corps='',img='partage'):
@@ -91,6 +91,7 @@ page('/ou-en-est-on/','Où en est-on ? Les grands dossiers corses','Les grands d
 page('/ou-en-est-on/place-du-diamant/','La place du Diamant est en retard, et la mairie ne donne plus de date','Dates annoncées, coût, conflit avec l’entreprise, commerçants. Où en est le chantier de la place du Diamant à Ajaccio.',DIAMANT,SU,img='partage-diamant')
 page('/ou-en-est-on/autonomie/','L’autonomie a été rejetée au Sénat, un nouveau vote est visé en janvier','Où en est l’autonomie de la Corse. Les étapes qui restent, le détail des votes, ce que dit le texte et la position de chacun.',AUTO,SU,img='partage-autonomie')
 page('/sport/','Le sport en Corse en 2027, la carte et les dates',f'La carte des {NC} compétitions de 2027 en Corse. Trail, course à pied, vélo, triathlon, rallye, voile, tennis, pétanque et courses de chevaux, avec les dates et les liens d’inscription.',COURSES,'<script type="application/ld+json">'+LDJ+'</script><script src="/courses.js"></script>',img='partage-courses')
+page('/eau/','L’eau en Corse, fleuves, nappes et barrages','Le débit des fleuves de Corse en direct, le niveau des nappes phréatiques et le remplissage des 15 barrages.',NB(EAU),'<script src="/eau.js"></script>',img='partage-eau')
 SM='<script src="/communes-meteo.js"></script><script src="/infos.js"></script><script src="/meteo.js"></script>'
 open(O+'communes-meteo.js','w').write('const CI='+js_([[n,s,la,lo] for n,s,la,lo in PAGES])+';')
 open(O+'meteo.js','w').write('(()=>{'+OUTILS+TEMPS+METEO_PAGE_JS+'})();')
@@ -101,17 +102,17 @@ os.makedirs(O+'courses'); open(O+'courses/index.html','w').write('<!DOCTYPE html
 os.makedirs(O+'communes'); open(O+'communes/index.html','w').write('<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><title>La population de la Corse</title><link rel="canonical" href="https://capiscu.fr/population/"><meta name="robots" content="noindex"><script>location.replace("/population/"+location.hash)</script><meta http-equiv="refresh" content="1;url=/population/"><p><a href="/population/">La population de la Corse</a></p></html>')
 open(O+'CNAME','w').write('capiscu.fr\n'); open(O+'.nojekyll','w').close(); shutil.copy('/home/claude/capiscu-repo/breves.json',O); open(O+'README.md','w').write('# capiscu.fr\n\nLe site de Capiscu, le média pour mieux comprendre l’actualité en Corse.\n\n- `infos.js` contient les infos saisies à la main : bandeau d’alerte, vigilance de secours, état des cols.\n- `breves.json` contient les brèves de l’accueil. On les modifie avec `node outils/breves.mjs`.\n- `communes.js` contient la population des 360 communes de 1936 à 2025 (Insee) et leurs contours (IGN).\n')
 open(O+'robots.txt','w').write('User-agent: *\nAllow: /\nSitemap: https://capiscu.fr/sitemap.xml\n')
-open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://capiscu.fr/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/</loc></url><url><loc>https://capiscu.fr/sport/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/place-du-diamant/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/autonomie/</loc></url><url><loc>https://capiscu.fr/esperance-de-vie/</loc></url><url><loc>https://capiscu.fr/peuple-corse/</loc></url><url><loc>https://capiscu.fr/meteo/</loc></url><url><loc>https://capiscu.fr/routes/</loc></url><url><loc>https://capiscu.fr/population/</loc></url>'+''.join(f'<url><loc>https://capiscu.fr/meteo/{p_[1]}/</loc></url>' for p_ in PAGES)+'</urlset>')
+open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://capiscu.fr/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/</loc></url><url><loc>https://capiscu.fr/sport/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/place-du-diamant/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/autonomie/</loc></url><url><loc>https://capiscu.fr/esperance-de-vie/</loc></url><url><loc>https://capiscu.fr/peuple-corse/</loc></url><url><loc>https://capiscu.fr/meteo/</loc></url><url><loc>https://capiscu.fr/routes/</loc></url><url><loc>https://capiscu.fr/eau/</loc></url><url><loc>https://capiscu.fr/population/</loc></url>'+''.join(f'<url><loc>https://capiscu.fr/meteo/{p_[1]}/</loc></url>' for p_ in PAGES)+'</urlset>')
 import cv2
 import hashlib,glob
-vv={n:hashlib.md5(open(O+n,'rb').read()).hexdigest()[:7] for n in ('style.css','grand.css','site.js','infos.js','communes.js','meteo.js','communes-meteo.js','routes.js','population.js','peuple.js','vieux.js','suivi.js','courses.js')}
+vv={n:hashlib.md5(open(O+n,'rb').read()).hexdigest()[:7] for n in ('style.css','grand.css','site.js','infos.js','communes.js','meteo.js','communes-meteo.js','routes.js','population.js','peuple.js','vieux.js','suivi.js','courses.js','eau.js')}
 for f in set(glob.glob(O+'**/index.html',recursive=True)):
     t_=open(f,encoding='utf-8').read()
     for n,h_ in vv.items(): t_=re.sub('"/'+re.escape(n)+r'(\?v=\w+)?"',f'"/{n}?v={h_}"',t_)
     open(f,'w',encoding='utf-8').write(t_)
 # ---------- tache automatique : meteo et vigilance copiees toutes les heures dans la branche « donnees »
 os.makedirs(O+'outils'); os.makedirs(O+'.github/workflows'); shutil.copy(R+'src/outils/meteo.yml',O+'.github/workflows/meteo.yml')
-for n in ('meteo.mjs','eau.mjs','cours.mjs','carte.mjs','breves.mjs','zones.py'): shutil.copy(R+'src/outils/'+n,O+'outils/')
+for n in ('meteo.mjs','eau.mjs','carte.mjs','breves.mjs','zones.py'): shutil.copy(R+'src/outils/'+n,O+'outils/')
 j_=lambda L:','.join(str(x) for x in L); MF_='&timezone=Europe%2FParis&models=meteofrance_seamless'; OM='https://api.open-meteo.com/v1/forecast?'; CO_=json.load(open(R+'src/cols.json'))
 pos=lambda L,a=2,b=3:f'latitude={j_(x[a] for x in L)}&longitude={j_(x[b] for x in L)}'
 json.dump({'cartes':{'accueil':OM+pos(VI)+'&hourly=temperature_2m,weather_code,is_day,sunshine_duration&forecast_days=2'+MF_,
@@ -127,5 +128,5 @@ json.dump({'cartes':{'accueil':OM+pos(VI)+'&hourly=temperature_2m,weather_code,i
 open(O+'outils/carte.html','w',encoding='utf-8').write(rempl(open(R+'src/outils/carte.html',encoding='utf-8').read(),OUTILS=OUTILS,TEMPS=TEMPS,V=js_(VI),LOGO=logo))
 open(O+'outils/alerte.html','w',encoding='utf-8').write(rempl(open(R+'src/outils/alerte.html',encoding='utf-8').read(),OUTILS=OUTILS,TEMPS=TEMPS,LOGO=logo))
 b=cv2.imread('/home/claude/photos/boules.jpg'); H,W_=b.shape[:2]; h=int(W_*630/1200); y=min(H-h,int(H*.36)); cv2.imwrite(O+'img/partage.jpg',cv2.resize(b[y:y+h],(1200,630),interpolation=cv2.INTER_AREA),[1,84])
-for f in glob.glob(O+'**/index.html',recursive=True): assert not re.search(r'@(home|art|vie|ml|img|exbr|met|rou|pop|sui|dia|aut|crs)',open(f).read()),f
+for f in glob.glob(O+'**/index.html',recursive=True): assert not re.search(r'@(home|art|vie|ml|img|exbr|met|rou|pop|sui|dia|aut|crs|eau)',open(f).read()),f
 print('ok',len(glob.glob(O+'meteo/*/index.html')),{x:os.path.getsize(O+x) for x in ('index.html','style.css','site.js','meteo.js','communes-meteo.js','meteo/index.html','meteo/corte/index.html')})

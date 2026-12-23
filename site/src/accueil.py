@@ -1,5 +1,6 @@
 # Page d'accueil allégée, page /routes/ et page /communes/
 CARTE_IMG='<picture><source media="(min-width:960px)" srcset="@img/meteo-grand.webp"><img src="@img/meteo.webp" width="591" height="1307" alt="Carte en relief de la Corse"></picture>'
+GOUTTE='<svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4c5.500 7 9.500 11.800 9.500 17.200a9.500 9.500 0 0 1-19 0C8.500 15.800 12.500 11 18 4Z" fill="#7FD0F0"/><path d="M13 21.500a5.200 5.200 0 0 0 4.500 5.200" fill="none" stroke="#0F464D" stroke-width="2.200" stroke-linecap="round"/></svg>'
 CHEV='<svg class="cv" viewBox="0 0 12 20" aria-hidden="true"><path d="M2 2l8 8-8 8" fill="none" stroke="#FF6B5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 CHAMP='<input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Par exemple Sartène" role="combobox" aria-expanded="false" aria-controls="o"%s><div id="o" hidden></div>'
 ACCUEIL=f'''<section id="une" class="uv"><img src="@img/banc.jpg" srcset="@img/banc.jpg 1200w, @img/banc-grand.webp 2084w" sizes="100vw" alt="Deux hommes âgés assis sur un banc, au soleil">
@@ -13,7 +14,8 @@ ACCUEIL=f'''<section id="une" class="uv"><img src="@img/banc.jpg" srcset="@img/b
 <div class="mb"><ul class="ra">
 <li><a href="@met"><i id="i1"></i><div><h3>La météo de ta commune</h3><p>Heure par heure, sur 4 jours.</p></div>{CHEV}</a></li>
 <li><a href="@met#vi"><i id="i2"></i><div><h3 id="vt_">Vigilance</h3><p id="vx">Elle se charge.</p></div>{CHEV}</a></li>
-<li><a href="@rou"><i id="i3"></i><div><h3>Sur la route</h3><p id="rt">Les prévisions se chargent.</p></div>{CHEV}</a></li></ul>
+<li><a href="@rou"><i id="i3"></i><div><h3>Sur la route</h3><p id="rt">Les prévisions se chargent.</p></div>{CHEV}</a></li>
+<li><a href="@eau"><i>{GOUTTE}</i><div><h3>L’eau en Corse</h3><p>Les fleuves en direct, les nappes et les barrages.</p></div>{CHEV}</a></li></ul>
 <p class="s" id="vd">Prévisions de Météo-France, par Open-Meteo. Vigilance transmise par MeteoAlarm.</p></div></div></section>
 <section id="breves" hidden><div class="w"><h2>Les brèves</h2><ul class="br" id="br"></ul></div></section>
 {BLOC_SUIVI}<section id="decryptages"><div class="w"><h2>Les décryptages</h2>
