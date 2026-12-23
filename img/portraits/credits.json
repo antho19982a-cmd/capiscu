@@ -78,5 +78,37 @@
   "licence": "CC BY-SA 4.0",
   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
   "page": "https://commons.wikimedia.org/wiki/File:Portrait_G._Larcher_2014_(cropped).jpg"
+ },
+ "jean-martin-mondoloni": {
+  "nom": "Jean-Martin Mondoloni",
+  "fichier": "jean-martin-mondoloni.webp",
+  "auteur": "la Collectivité de Corse",
+  "licence": "",
+  "licence_url": "",
+  "page": "https://www.isula.corsica/photos/Groupe-Un-soffiu-novu-un-souffle-nouveau-pour-la-Corse_ga1330643.html"
+ },
+ "paul-felix-benedetti": {
+  "nom": "Paul-Félix Benedetti",
+  "fichier": "paul-felix-benedetti.webp",
+  "auteur": "la Collectivité de Corse",
+  "licence": "",
+  "licence_url": "",
+  "page": "https://www.isula.corsica/index.php?autoclose=1&ibox=&id_photo=18875093&preaction=galerie"
+ },
+ "paul-toussaint-parigi": {
+  "nom": "Paul Toussaint Parigi",
+  "fichier": "paul-toussaint-parigi.webp",
+  "auteur": "le Sénat",
+  "licence": "",
+  "licence_url": "",
+  "page": "https://www.senat.fr/senateur/parigi_paul_toussaint20036x.html"
+ },
+ "nicolas-battini": {
+  "nom": "Nicolas Battini",
+  "fichier": "nicolas-battini.webp",
+  "auteur": "Paule Santoni, Corse Net Infos",
+  "licence": "",
+  "licence_url": "",
+  "page": "https://www.corsenetinfos.corsica/Legislatives-Nicolas-Battini-Mossa-Palatina-il-faut-preserver-l-identite-corse-et-lutter-contre-l-islamisme-et-l_a78814.html"
  }
 }
