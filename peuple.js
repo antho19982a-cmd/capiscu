@@ -15,31 +15,22 @@ const POPU=[[1954,175818],[1962,180862],[1968,205268],[1975,226991],[1976,228610
 // ---- décryptage « Le peuple corse »
 document.documentElement.classList.add('js');
 const fixe=matchMedia('(prefers-reduced-motion:reduce)').matches,tous=s=>[...document.querySelectorAll(s)],borne=(x,a,b)=>Math.max(a,Math.min(b,x)),rond=v=>nb(Math.round(v/100)*100),
-anime=(ms,f)=>{if(fixe)return f(1);const t0=performance.now(),g=t=>{const p=borne((t-t0)/ms,0,1);f(1-(1-p)**3);p<1&&requestAnimationFrame(g)};requestAnimationFrame(g)},
 vu=(e,f,s=.35)=>{const o=new IntersectionObserver(L=>{if(L.some(x=>x.isIntersecting)){o.disconnect();f()}},{threshold:s});o.observe(e)};
 // courbes : l'année suit le défilement. La valeur écrite est toujours une vraie donnée, celle de la dernière année connue
 const trace={s1:a=>{const k=POPU.filter(p=>p[0]<=a+.01).at(-1),i=POPU.indexOf(k),n=POPU[Math.min(i+1,POPU.length-1)],u=n[0]>k[0]?borne((a-k[0])/(n[0]-k[0]),0,1):0,x=8+(a-1954)*4.84;
 $('k1').firstElementChild.setAttribute('width',x);const c=document.querySelector('#s1 circle');c.setAttribute('cx',x);c.setAttribute('cy',186-(k[1]+(n[1]-k[1])*u)/380000*172);$('v1').textContent=rond(k[1]);$('a1').textContent='habitants en '+k[0]},
 s2:a=>{const j=borne(Math.floor(a+.01),1975,2025)-1975,m=Math.min(j+1,50),u=borne(a-1975-j,0,1),x=8+(a-1975)*6.88,y=v=>186-(v-2000)/1900*172;$('k2').firstElementChild.setAttribute('width',x+.5);
-document.querySelectorAll('#s2 circle').forEach((c,i)=>{const V=i?NA:DE;c.setAttribute('cx',x);c.setAttribute('cy',y(V[j]+(V[m]-V[j])*u))});$('v2').textContent=rond(DE[j]);$('v3').textContent=rond(NA[j]);$('a2').textContent=1975+j}};
-tous('.sc').forEach(S=>{const G=S.querySelector('.gr'),P=[...S.querySelectorAll('.et')],T=P.map(e=>e.firstElementChild),A=P.map(e=>+e.dataset.a),deb=S.id==='s2'?1975:1954;let der=-1,att=0;
+document.querySelectorAll('#s2 circle').forEach((c,i)=>{const V=i?NA:DE;c.setAttribute('cx',x);c.setAttribute('cy',y(V[j]+(V[m]-V[j])*u))});$('v2').textContent=rond(DE[j]);$('v3').textContent=rond(NA[j]);$('a2').textContent=1975+j},
+// avec les arrivées (0 à 1), puis sans (1 à 2)
+s3:a=>{const C=document.querySelectorAll('#s3 circle'),X=t=>8+(t-2019)*57.3,y=v=>150-v/21215*132,sg=v=>(v<0?'−':v>0?'+':'')+rond(Math.abs(v)),pose=(clip,c,v,V,u)=>{const an=2019+6*u,k=AN.findLastIndex(n=>n<=an+.01),m=Math.min(k+1,AN.length-1),f=m>k?(an-AN[k])/(AN[m]-AN[k]):0;$(clip).firstElementChild.setAttribute('width',X(an));c.setAttribute('cx',X(an));c.setAttribute('cy',y(V[k]+(V[m]-V[k])*f));$(v).textContent=sg(V[k])};
+pose('k3',C[0],'v4',AV,borne(a,0,1));pose('k4',C[1],'v5',SA,borne(a-1,0,1));const z=a>1.01;C[1].style.opacity=z?1:0;$('b5').style.opacity=z?1:0}};
+tous('.sc').forEach(S=>{const G=S.querySelector('.gr'),P=[...S.querySelectorAll('.et')],T=P.map(e=>e.firstElementChild),A=P.map(e=>+e.dataset.a),deb={s1:1954,s2:1975,s3:0}[S.id];let der=-1,att=0;
 const go=()=>{att=0;const r=G.getBoundingClientRect(),large=innerWidth>=960,bas=large?innerHeight*.2:r.bottom,ref=bas+(innerHeight-bas)*(large?.42:.5),C=T.map(p=>{const q=p.getBoundingClientRect();return q.top+q.height/2});
 let i=C.findLastIndex(c=>c<=ref+2),a;if(i<0&&C[0]-ref<innerHeight*.12)a=A[0];else if(i<0){const f=borne((ref+innerHeight*.5-C[0])/(innerHeight*.38),0,1);a=deb+(A[0]-deb)*f}else if(i===A.length-1)a=A[i];else a=A[i]+(A[i+1]-A[i])*borne(((ref-C[i])/(C[i+1]-C[i])-.28)/.54,0,1);
-const act=Math.max(0,C.reduce((m,c,k)=>Math.abs(c-ref)<Math.abs(C[m]-ref)?k:m,0));P.forEach((e,k)=>e.classList.toggle('on',k===act));if(Math.abs(a-der)>.02){der=a;trace[S.id](a)}},
-dem=()=>{att||(att=requestAnimationFrame(go))};if(fixe){P.forEach(e=>e.classList.add('on'));return trace[S.id](2025)}
+const act=Math.max(0,C.reduce((m,c,k)=>Math.abs(c-ref)<Math.abs(C[m]-ref)?k:m,0));P.forEach((e,k)=>e.classList.toggle('on',k===act));if(Math.abs(a-der)>(S.id==='s3'?.004:.02)){der=a;trace[S.id](a)}},
+dem=()=>{att||(att=requestAnimationFrame(go))};if(fixe){P.forEach(e=>e.classList.add('on'));return trace[S.id](A.at(-1))}
 addEventListener('scroll',dem,{passive:true});addEventListener('resize',dem);go()});
-// devinettes
-let faits=0,bons=0;const compte=ok=>{faits++;ok&&bons++;$('sco').hidden=false;$('sco').textContent=bons?`Tu as deviné ${bons} fois sur ${faits}.`:`Tu n’as pas deviné cette fois. Ces chiffres surprennent beaucoup de monde.`},
-rep=(D,ok,txt)=>{D.classList.add('fait');const r=D.querySelector('.dr');r.querySelector('.dj').textContent=txt;r.hidden=false;compte(ok);r.querySelectorAll('.bar').forEach(b=>requestAnimationFrame(()=>requestAnimationFrame(()=>b.classList.add('vu'))));const q=r.getBoundingClientRect();if(q.bottom>innerHeight)r.scrollIntoView({block:'center',behavior:fixe?'auto':'smooth'})};
-tous('.dv .dc').forEach(g=>{const D=g.closest('.dv'),bon=D.dataset.bon;g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const ok=b.dataset.v===bon;[...g.children].forEach(x=>{x.disabled=true;x.dataset.v===bon&&x.classList.add('bon')});ok||b.classList.add('non');rep(D,ok,ok?'Bien vu.':'Raté.')})});
-{const r=$('rg2'),o=$('ro'),m=()=>{o.textContent=r.value;r.style.setProperty('--p2_',`calc(17px + (100% - 34px)*${r.value/100})`)};r.addEventListener('input',m);m();
-$('rb').addEventListener('click',()=>{const v=+r.value,e=Math.abs(v-45);rep($('d2'),e<=5,e<1?'Exactement 45. Bien vu.':e<=5?`Bien vu, tu avais dit ${v}.`:e<=15?`Pas loin, tu avais dit ${v}.`:`Raté, tu avais dit ${v}.`);anime(900,p=>o.textContent=Math.round(v+(45-v)*p))})}
-tous('.bar').forEach(b=>b.closest('.dr')||vu(b,()=>b.classList.add('vu')));
-// avec ou sans les arrivées
-{const X=AN.map(a=>8+(a-2019)*57.3),y=v=>146-v/21215*122,dess=V=>{const d='M'+V.map((v,i)=>X[i].toFixed(1)+' '+y(v).toFixed(1)).join('L');$('tc').setAttribute('d',d);$('tf').setAttribute('d',d+`L${X.at(-1)} 146L${X[0]} 146Z`);$('tp').setAttribute('cx',X.at(-1));$('tp').setAttribute('cy',y(V.at(-1)));$('tv').textContent=(V.at(-1)<0?'−':'+')+rond(Math.abs(V.at(-1)))};
-let V=AV,sans=false;dess(V);$('tb').addEventListener('click',()=>{sans=!sans;const a=V,z=sans?SA:AV;$('tg').classList.toggle('sans',sans);$('tb').setAttribute('aria-pressed',sans);$('tb').textContent=sans?'Remettre les arrivées':'Enlever les arrivées';anime(1100,p=>{V=a.map((v,i)=>v+(z[i]-v)*p);dess(V)})})}
-// compteur depuis le 1er janvier
-{const an=+quand(new Date,{year:'numeric'}),t0=+paris(an+'-01-01T00:00'),L=tous('#ct b'),val=b=>Math.floor((Date.now()-t0)/31556952e3*b.dataset.r),aff=p=>L.forEach(b=>b.textContent=nb(Math.floor(val(b)*p)));aff(1);if(!fixe){aff(0);vu($('ct'),()=>{anime(1400,aff);setTimeout(()=>setInterval(()=>aff(1),5000),1600)})}}
+tous('.bar').forEach(b=>vu(b,()=>b.classList.add('vu')));
 // carte des communes
 {const k=$('kc'),E=COMMUNES.map((c,i)=>[c[1][5]-C19[i],(c[1][5]/C19[i]-1)*100]),coul=e=>e[0]<0?'#FF6B5A':e[0]===0?'#8A9DA1':e[1]>20?'#3E93A3':'#BFE0E4';k.setAttribute('viewBox',VB);k.innerHTML=COMMUNES.map((c,i)=>`<path data-i="${i}" d="${c[2]}" fill="${coul(E[i])}"/>`).join('');
 const show=(i,garde)=>{const[n,p]=COMMUNES[i],[d,q]=E[i],a=Math.abs(d),s=a>1?'s':'';k.querySelector('.on')?.classList.remove('on');const e=k.querySelector(`[data-i="${i}"]`);e.classList.add('on');k.append(e);
