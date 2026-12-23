@@ -8,7 +8,7 @@ ACCUEIL=f'''<section id="une" class="uv"><img src="@img/banc.jpg" srcset="@img/b
 <a class="go" href="@vie">Lire le décryptage</a>
 <span class="s">Photo d’illustration, Aysegul Aytören, Unsplash.</span></div></section>
 <div id="al"></div>
-<section id="meteo"><div class="w mt"><div class="mh"><h2>Aujourd’hui en Corse</h2><p id="ph" aria-live="polite">La météo se charge.</p></div>
+<section id="meteo"><div class="w mt"><div class="mh"><h2>Aujourd’hui en Corse</h2><p id="ph" aria-live="polite">La météo se charge.</p><p class="mes" id="me" aria-live="polite" hidden></p></div>
 <div class="mm" id="mm">{CARTE_IMG}<div id="mv"></div></div>
 <div class="mb"><ul class="ra">
 <li><a href="@met"><i id="i1"></i><div><h3>La météo de ta commune</h3><p>Heure par heure, sur 4 jours.</p></div>{CHEV}</a></li>

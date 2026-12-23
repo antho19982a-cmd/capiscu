@@ -15,14 +15,14 @@ A_=np.polyfit([v[5] for v in VI],[v[2] for v in VI],1); B_=np.polyfit([v[4] for 
 METEO_PAGE_JS=rempl(open(R+'src/js/meteo.js').read(),LIEUX=js_(LIEUX),LA0=f'{A_[1]:.5f}',LA1=f'({A_[0]:.7f})',LO0=f'{B_[1]:.5f}',LO1=f'{B_[0]:.7f}')
 CHERCHE='''<div class="ch"><label for="q">Ta commune</label><div class="cq"><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Par exemple Sartène" role="combobox" aria-expanded="false" aria-controls="o"><div id="o" hidden></div></div><button class="go b" id="gp" type="button">Autour de moi</button></div>'''
 PLAY='<button id="pl" type="button" aria-label="Lancer l’animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M8 5.500v13l11-6.500Z"/><path class="b" d="M7.500 5.500h3.500v13H7.500zM13.500 5.500H17v13h-3.500z"/></svg></button>'
-CARTE=f'''<section id="mt1"><div class="w mt"><div class="mh"><h1>La météo en Corse</h1><p id="ph" aria-live="polite">La météo se charge.</p></div>
+CARTE=f'''<section id="mt1"><div class="w mt"><div class="mh"><h1>La météo en Corse</h1><p id="ph" aria-live="polite">La météo se charge.</p><p class="mes" id="me" aria-live="polite" hidden></p></div>
 <div class="mz" id="mz"><div class="mm" id="mm"><picture><source media="(min-width:960px)" srcset="@img/meteo-grand.webp"><img src="@img/meteo.webp" width="591" height="1307" alt="Carte en relief de la Corse"></picture><canvas id="vt" aria-hidden="true"></canvas><div id="mv"></div></div>
 <div class="cu">{PLAY}<div class="cz"><output id="hl" for="sl"></output><input id="sl" type="range" min="0" max="95" step="1" aria-label="Choisir l’heure"><div id="jj" role="group" aria-label="Choisir le jour"></div></div></div></div>
 <div class="mb">{CHERCHE}<div class="ms" id="ms"></div></div></div></section>
 <section id="ou"><div class="w"><h2 id="ot">Où aller aujourd’hui</h2><ul class="ol" id="ol"></ul></div></section>
 <section id="vi"><div class="w"><div class="vw"><h2 class="vh">Vigilance</h2><div class="vg" id="vg" hidden></div><div id="vo"></div></div></div></section>
 '''
-SRC='<p class="s">Prévisions des modèles de Météo-France, fournies par Open-Meteo et mises à jour plusieurs fois par jour. La fiabilité baisse avec les jours.</p>'
+SRC='<p class="s">Prévisions des modèles de Météo-France, fournies par Open-Meteo et mises à jour plusieurs fois par jour. Mesures des aéroports, toutes les 30 minutes. La fiabilité baisse avec les jours.</p>'
 def par_lettre():
     L={}
     for p in PAGES: L.setdefault(p[1][0].upper(),[]).append(p)
@@ -38,6 +38,7 @@ def commune(p):
 <h2 class="vh">Juste à côté</h2><p class="lv">{' '.join(f'<a href="/meteo/{b}/">{a}</a>' for a,b,_,_ in v)}</p>{CHERCHE.replace('Ta commune','Une autre commune')}
 <p class="s"><span id="al2"></span>Modèles de Météo-France, fournis par Open-Meteo et mis à jour plusieurs fois par jour.</p></div></div></section>'''
 CSS_M='''
+.mes{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:14px;font-size:18px;font-weight:600;color:#fff}.mes[hidden]{display:none}.mes span:first-child{flex-basis:100%;font-size:16px;font-weight:600;color:var(--b)}.mes b{font-size:25px;font-weight:800;letter-spacing:-.03em}.nw small{display:block;margin-top:4px;font-size:16px;font-weight:500;color:var(--b)}
 /* ---- page meteo */
 .ol svg,.ms svg,#jh svg,.nw svg,#fr svg svg{overflow:visible}#fr{user-select:none;-webkit-user-select:none}
 #mt1,#vi{background:var(--p2)}#mt1{padding-top:34px;overflow:clip}#mt1 h1,#c1 h1{font-size:clamp(38px,10vw,64px)}

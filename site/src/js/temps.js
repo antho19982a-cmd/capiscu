@@ -14,8 +14,8 @@ ME=h=>h<.1?'Mer calme':h<.5?'Mer belle':h<1.25?'Mer peu agitée':h<2.5?'Mer agit
 MF='&timezone=Europe%2FParis&models=meteofrance_seamless',
 // notre propre copie de la meteo et de la vigilance, refaite toutes les heures par la tache automatique du depot
 copie=(n,max)=>new Promise((ok,ko)=>{const z=setTimeout(ko,4000);fetch('https://raw.githubusercontent.com/antho19982a-cmd/capiscu/donnees/'+n+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(c=>{clearTimeout(z);Date.now()-c.t<max?ok(c.d):ko()}).catch(ko)}),
-// la meteo est gardee 1 heure dans le navigateur. Si le service ne repond pas : nouveaux essais, puis derniere meteo connue (12 heures au plus)
-get=async(u,nom)=>{const K='meteo:'+u;let c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(_){}const age=c?Date.now()-c.t:1/0;if(age<36e5)return c.d;
+// la meteo est gardee 15 minutes dans le navigateur. Si le service ne repond pas : nouveaux essais, puis derniere meteo connue (12 heures au plus)
+get=async(u,nom)=>{const K='meteo:'+u;let c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(_){}const age=c?Date.now()-c.t:1/0;if(age<9e5)return c.d;
 let d;try{d=await copie(nom,nom.includes('/')?18e6:108e5)}catch(_){}
 try{d=d||await new Promise((ok,ko)=>{let n=0,rates=0,fini=0;const arret=f=>x=>{fini=1;f(x)},go=()=>{if(fini||n>3)return;n++;fetch(u).then(r=>{if(r.status===429)return arret(ko)();if(!r.ok)throw 0;return r.json().then(arret(ok))}).catch(()=>{if(++rates>3)arret(ko)();else if(rates===n)setTimeout(go,600)})};go();[2500,6000,12000].forEach(t=>setTimeout(go,t));setTimeout(arret(ko),26000)});
 try{const k=Object.keys(localStorage).filter(x=>x.startsWith('meteo:'));if(k.length>11)k.map(x=>[JSON.parse(localStorage.getItem(x)).t,x]).sort((a,b)=>a[0]-b[0]).slice(0,k.length-11).forEach(x=>localStorage.removeItem(x[1]));localStorage.setItem(K,JSON.stringify({t:Date.now(),d}))}catch(_){}return d}
@@ -42,8 +42,21 @@ return{hauteCorse:co('2B'),corseDuSud:co('2A'),couleur:mc,sujet:et(mp)||'',titre
 CV={vert:'#5DBB7A',jaune:'#FFD447',orange:'#FF9A3D',rouge:'#E5383B',gris:'#4B757C'},DP=__DEP__,
 dessinV=(v,k)=>`<svg class="${k||''}" viewBox="0 0 91 200" role="img" aria-label="Haute-Corse en ${v.hauteCorse}, Corse-du-Sud en ${v.corseDuSud}"><path d="${DP['2B']}" fill="${CV[v.hauteCorse]}" stroke="#0F464D" stroke-width="1.6" stroke-linejoin="round"/><path d="${DP['2A']}" fill="${CV[v.corseDuSud]}" stroke="#0F464D" stroke-width="1.6" stroke-linejoin="round"/></svg>`,
 // le bulletin de la copie, sinon celui saisi à la main dans infos.js
+// les vraies mesures : thermometres des aeroports, un message toutes les 30 minutes. Lues en direct, sinon dans notre copie
+AERO=[['LFKB','Bastia','de Bastia',42.5406,9.4853],['LFKC','Calvi','de Calvi',42.5228,8.7911],['LFKJ','Ajaccio','d’Ajaccio',41.9306,8.7928],['LFKF','Figari','de Figari',41.5006,9.0978],['LFKS','Solenzara','de Solenzara',41.9244,9.4056]],
+mesurer=async()=>{const N={};const met=(k,t,c)=>{const a=AERO.find(x=>x[0]===k||'à '+x[1]===k);if(a&&isFinite(c)&&c>-25&&c<50&&Date.now()-t<54e5&&t-Date.now()<6e5&&!(N[a[0]]&&N[a[0]].t>=t))N[a[0]]={n:a[1],de:a[2],la:a[3],lo:a[4],t,c}};
+await Promise.all([(async()=>{const q=new AbortController,z=setTimeout(()=>q.abort(),5000);try{const j=await(await fetch('https://mesonet.agron.iastate.edu/api/1/currents.json?'+AERO.map(a=>'station='+a[0]).join('&'),{signal:q.signal})).json();j.data.forEach(x=>x.tmpf!=null&&met(x.station,Date.parse(x.utc_valid),Math.round((x.tmpf-32)/1.8)))}catch(_){}clearTimeout(z)})(),
+copie('releves',72e5).then(L=>L.forEach(x=>met(x.n,x.t,x.c))).catch(()=>{})]);return AERO.map(a=>N[a[0]]).filter(Boolean)},
+loin=(m,la,lo)=>Math.hypot(m.la-la,(m.lo-lo)*.744)*111.2,
+// un village de plaine a moins de 8 km d'un aeroport : la courbe part de la mesure et rejoint la prevision en 4 heures le jour, et 2 heures apres le lever du soleil la nuit
+recaler=(w,M,la,lo)=>{const m=M.filter(x=>loin(x,la,lo)<=8).sort((a,b)=>loin(a,la,lo)-loin(b,la,lo))[0];if(!m||w.elevation>130)return null;const T=w.hourly.time.map(t=>+paris(t)),t=w.hourly.temperature_2m,a=w.hourly.apparent_temperature,k=T.findLastIndex(x=>x<=m.t);if(k<0||t[k]==null||t[k+1]==null)return null;
+const e=m.c-(t[k]+(t[k+1]-t[k])*(m.t-T[k])/36e5);if(Math.abs(e)>9)return null;const J=w.hourly.is_day,l=J[k]?k+4:J.indexOf(1,k+1)+2,du=Math.max(144e5,(T[l]||0)-m.t);for(let i=k+(T[k]<m.t?1:0);i<T.length&&T[i]<m.t+du;i++){const d=e*(1-(T[i]-m.t)/du)**.7;if(t[i]!=null)t[i]+=d;if(a&&a[i]!=null)a[i]+=d}return m},
+direct=M=>{const p=$('me');if(!p||!M.length)return;const x=Math.max(...M.map(m=>m.t)),L=M.filter(m=>x-m.t<36e5),y=Math.min(...L.map(m=>m.t));p.innerHTML=`<span>Mesuré ${y<x?`entre ${heure(new Date(y))} et`:'à'} ${heure(new Date(x))} dans les aéroports</span>`+L.map(m=>`<span>${m.n} <b>${deg(m.c)}</b></span>`).join('');p.hidden=false},
 lireVigi=async()=>{const m=INFOS.vigilance;try{const c=await copie('vigilance',108e5);if(!c.emise)throw 0;const v=vigi(c,new Date);return{...v,e:v.emise,s:', transmis par MeteoAlarm (EUMETNET). Un retard est possible.'}}catch(_){return m&&paris(m.fin)>Date.now()&&Date.now()-paris(m.emise)<36e6?{...m,e:paris(m.emise),s:'.'}:null}},
 vigilance=async()=>{const v=await lireVigi();
 if(v){$('vg').hidden=false;$('vg').innerHTML=`${dessinV(v)}<div><b>${h(v.titre)}</b><p>${h(v.texte)}</p><p class="s">Bulletin de Météo-France du ${quand(v.e,{day:'numeric',month:'long'})} à ${heure(v.e)}${v.s}</p></div>`}
 $('vo').innerHTML='<p class="s" style="margin:0">La carte officielle, mise à jour en direct par Météo-France</p><iframe src="https://vigilance.meteofrance.fr/fr/widget-vigilance/vigilance" title="Carte de vigilance de Météo-France, aujourd’hui et demain" sandbox="allow-scripts allow-same-origin" tabindex="-1" loading="lazy"></iframe>'};
 document.body.insertAdjacentHTML('beforeend','<svg width="0" height="0" style="position:absolute" aria-hidden="true"><radialGradient id="so" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFB09A"/><stop offset=".5" stop-color="#FF7A68"/><stop offset="1" stop-color="#EE4F42"/></radialGradient></svg>');
+
+// un onglet rouvert apres plus de 30 minutes : la page se recharge, pour ne jamais montrer une vieille meteo
+if($('me')||document.body.dataset.c){const ne=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-ne>18e5&&scrollY<innerHeight*1.5)location.reload()})}

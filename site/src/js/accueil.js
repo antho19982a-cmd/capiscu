@@ -1,8 +1,8 @@
 // ---- accueil
 $('i1').innerHTML=IC('voile',1);$('i3').innerHTML=mo_('#CDE7EA');
 {const VL=__V__;
-(async()=>{try{const W=await get(`https://api.open-meteo.com/v1/forecast?latitude=${VL.map(v=>v[2])}&longitude=${VL.map(v=>v[3])}&hourly=temperature_2m,weather_code,is_day,sunshine_duration&forecast_days=2${MF}`,'accueil'),i=Math.max(0,W[0].hourly.time.findLastIndex(t=>paris(t)<=Date.now()+18e5)),X=W.map(w=>({t:w.hourly.temperature_2m[i],g:ciel(w.hourly,i),j:w.hourly.is_day[i]}));
-if(X.some(x=>x.t==null))throw 0;pose(etiquettes('mv',VL),X);$('ph').textContent=phrase(X.map(x=>x.g),!X[0].j,VL);$('vd').textContent=`Prévisions de Météo-France pour ${heure(paris(W[0].hourly.time[i]))}, par Open-Meteo. Vigilance transmise par MeteoAlarm.`}catch(_){$('mm').hidden=true;$('ph').textContent='La météo est indisponible pour le moment.'}})()}
+(async()=>{try{const W=await get(`https://api.open-meteo.com/v1/forecast?latitude=${VL.map(v=>v[2])}&longitude=${VL.map(v=>v[3])}&hourly=temperature_2m,weather_code,is_day,sunshine_duration&forecast_days=2${MF}`,'accueil'),M=await mesurer(),rc=(direct(M),W.flatMap((w,k)=>recaler(w,M,VL[k][2],VL[k][3])?[VL[k][1]]:[])),i=Math.max(0,W[0].hourly.time.findLastIndex(t=>paris(t)<=Date.now()+18e5)),X=W.map(w=>({t:w.hourly.temperature_2m[i],g:ciel(w.hourly,i),j:w.hourly.is_day[i]}));
+if(X.some(x=>x.t==null))throw 0;pose(etiquettes('mv',VL),X);$('ph').textContent=phrase(X.map(x=>x.g),!X[0].j,VL);$('vd').textContent=`Sur la carte, prévisions de Météo-France pour ${heure(paris(W[0].hourly.time[i]))}, par Open-Meteo${rc.length?', recalées sur les mesures '+et(rc):''}. Vigilance transmise par MeteoAlarm.`}catch(_){$('mm').hidden=true;$('ph').textContent='La météo est indisponible pour le moment.'}})()}
 // vigilance : une seule phrase, le détail est sur la page météo
 (async()=>{const v=await lireVigi();$('i2').innerHTML=dessinV(v||{hauteCorse:'gris',corseDuSud:'gris'},'ve');
 if(!v){$('vx').textContent='Elle est indisponible pour le moment.';return}

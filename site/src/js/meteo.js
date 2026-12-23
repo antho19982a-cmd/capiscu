@@ -18,6 +18,7 @@ if($('sl'))(async()=>{
 const L=__LIEUX__,V=L.filter(l=>l[4]!=null),nV=V.length,sl=$('sl'),E=etiquettes('mv',V),mm=$('mm'),img=mm.querySelector('picture');let W,S,U,i0=0,fin=95,j=-1,joue=0;
 vigilance();
 try{W=await get(`https://api.open-meteo.com/v1/forecast?latitude=${L.map(v=>v[2])}&longitude=${L.map(v=>v[3])}&hourly=temperature_2m,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day,sunshine_duration,precipitation&daily=sunrise,sunset&forecast_days=4${MF}`,'carte')}catch(_){$('mz').hidden=$('ou').hidden=$('ms').hidden=true;$('ph').textContent='La météo est indisponible pour le moment.';return}
+{const M=await mesurer();direct(M);W.forEach((w,k)=>recaler(w,M,L[k][2],L[k][3]))}
 const T=W[0].hourly.time,D=W[0].daily,ok=W.map(w=>w.hourly.temperature_2m.findLastIndex(x=>x!=null));fin=Math.min(...ok);i0=Math.max(0,T.findLastIndex(t=>paris(t)<=Date.now()+18e5));
 sl.min=i0;sl.max=fin;sl.value=i0;
 const pct=i=>(i-i0)/(fin-i0)*100,nj=Math.floor(fin/24)+1;
@@ -66,11 +67,12 @@ else{for(let i=0;i<30;i++)pas(.05);const tour=t=>{const dt=Math.min(.05,(t-av)/1
 if(document.body.dataset.c)(async()=>{
 const[nom,la,lo]=JSON.parse(document.body.dataset.c),px=innerWidth<960?31:36;let r;
 try{r=await get(`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&hourly=temperature_2m,apparent_temperature,precipitation,snowfall,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day,sunshine_duration&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=4${MF}`,'communes/'+location.pathname.split('/')[2])}catch(_){$('np').textContent='La météo est indisponible pour le moment.';$('fr').hidden=$('jh').parentNode.hidden=$('ms').hidden=true;return}
+const M=await mesurer(),mes=recaler(r,M,la,lo),pres=!mes&&r.elevation<=130?M.filter(m=>loin(m,la,lo)<=20).sort((a,b)=>loin(a,la,lo)-loin(b,la,lo))[0]:null;
 const w=r.hourly,T=w.time,t=w.temperature_2m,fin=Math.min(95,t.findLastIndex(x=>x!=null)),i0=Math.max(0,T.findLastIndex(x=>paris(x)<=Date.now()+18e5)),mn=n=>Math.round(n*10)/10,tx=n=>String(mn(n)).replace('.',',');
 const NOM={clair:['Ciel dégagé','Plein soleil'],voile:['Quelques nuages','Du soleil et quelques nuages'],nuage:['Ciel couvert','Ciel couvert'],brume:['Brouillard','Brouillard'],pluie:['Pluie','Pluie'],neige:['Neige','Neige'],orage:['Orage','Orage']};
 // maintenant
-{const g=ciel(w,i0),j=w.is_day[i0];$('ni').innerHTML=IC(g,j);$('nt').textContent=deg(t[i0]);const s=[NOM[g][j]+'.'],a=w.apparent_temperature[i0];if(Math.abs(a-t[i0])>=2)s.push(`Ressenti ${deg(a)}.`);
-const q15=r.minutely_15,k=q15.time.findLastIndex(x=>paris(x)<=Date.now()),p=q15.precipitation.slice(k+1,k+9),d=p.findIndex(x=>x>=.1);if(p[0]>=.1){const f=p.findIndex(x=>!(x>=.1));if(f>0)s.push(`La pluie devrait s’arrêter dans ${f*15>=60?'1 heure environ':f*15+' minutes'}.`)}else if(d>0)s.push(`Pluie possible d’ici ${d*15>=60?(d*15>=105?'2 heures':'1 heure'):d*15+' minutes'}.`);$('np').textContent=s.join(' ')}
+{const g=ciel(w,i0),j=w.is_day[i0];$('ni').innerHTML=IC(g,j);if(mes)t[i0]=mes.c;$('nt').textContent=deg(t[i0]);const s=[NOM[g][j]+'.'],a=w.apparent_temperature[i0];if(Math.abs(a-t[i0])>=2)s.push(`Ressenti ${deg(a)}.`);
+const q15=r.minutely_15,k=q15.time.findLastIndex(x=>paris(x)<=Date.now()),p=q15.precipitation.slice(k+1,k+9),d=p.findIndex(x=>x>=.1);if(p[0]>=.1){const f=p.findIndex(x=>!(x>=.1));if(f>0)s.push(`La pluie devrait s’arrêter dans ${f*15>=60?'1 heure environ':f*15+' minutes'}.`)}else if(d>0)s.push(`Pluie possible d’ici ${d*15>=60?(d*15>=105?'2 heures':'1 heure'):d*15+' minutes'}.`);$('np').textContent=s.join(' ');const q=document.createElement('small');q.textContent=mes?`Mesuré à ${heure(new Date(mes.t))} à l’aéroport ${mes.de}.`:`Prévision pour ${H(T[i0])}.${pres?` L’aéroport ${pres.de} mesure ${deg(pres.c)}.`:''}`;$('np').append(q)}
 // la frise
 const n=fin-i0+1,larg=n*px,bas=Math.min(...t.slice(i0,fin+1)),haut=Math.max(...t.slice(i0,fin+1)),et_=Math.max(6,haut-bas),Y=v=>196-(v-bas)/et_*76,X=i=>(i-i0+.5)*px,pl=w.precipitation.slice(i0,fin+1).some(v=>v>=.1),nb2=i=>(T[i].slice(11,13)%2)===0;
 let g='';for(let i=i0;i<=fin;i++)if(!w.is_day[i]){let k=i;while(k<=fin&&!w.is_day[k])k++;g+=`<rect x="${(i-i0)*px}" y="0" width="${(k-i)*px}" height="336" fill="#06292E" opacity=".55"/>`;i=k}
@@ -82,7 +84,7 @@ for(let i=i0;i<=fin;i++){if(i!==i0&&(!nb2(i)||i===i0+1))continue;const x=i===i0?
 g+=`<svg x="${x-17}" y="52" width="34" height="34" viewBox="0 0 36 36">${dessin(ciel(w,i),w.is_day[i])}</svg><text x="${x+3}" y="${Y(t[i])-14}" class="ft">${deg(t[i])}</text><text x="${x}" y="284" class="fh">${H(T[i])}</text><g transform="translate(${x} 303) rotate(${Math.round(dg+90)})"><path d="M-7 0h9" stroke="#CDE7EA" stroke-width="2.4" stroke-linecap="round"/><path d="M1-4.500 8 0 1 4.500Z" fill="#CDE7EA"/></g><text x="${x}" y="327" class="fw">${Math.round(w.wind_speed_10m[i])}</text>`}
 const J=[];for(let k=0;k*24<=fin;k++){const a=Math.max(i0,k*24),b=Math.min(fin+1,k*24+24);if(b>a)J.push([k,a,b])}
 $('fr').innerHTML=`<div style="width:${larg}px"><svg width="${larg}" height="338" viewBox="0 0 ${larg} 338" role="img" aria-label="Températures, ciel, pluie et vent heure par heure à ${h(nom)}">${g}</svg>${J.map(([k,a,b])=>`<div class="fj" id="fj${k}" style="left:${(a-i0)*px}px;width:${(b-a)*px}px"><span>${(b-a)*px<104?'':jourNom(T[a])}</span></div>`).join('')}</div>`;
-$('fl').textContent=`La courbe donne la température${pl?', les barres bleues la pluie':''} et les flèches le vent en km/h.`;
+$('fl').textContent=`La courbe donne la température${pl?', les barres bleues la pluie':''} et les flèches le vent en km/h.${mes?' Elle part de la température mesurée, puis rejoint peu à peu la prévision.':''}`;
 // glisser a la souris
 {const f=$('fr');let x=null,s=0;f.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'){x=e.clientX;s=f.scrollLeft}});addEventListener('pointermove',e=>{if(x!==null)f.scrollLeft=s-e.clientX+x});addEventListener('pointerup',()=>x=null)}
 // les jours
