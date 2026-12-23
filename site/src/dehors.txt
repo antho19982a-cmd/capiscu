@@ -8,6 +8,7 @@ logos/node_modules/@fontsource/figtree/files/figtree-latin-800-normal.woff2
 longevite/geo/regions.geojson
 peuple/data.py
 peuple/img.py
+photos/boules.jpg
 photos/mariage.jpg
 photos/panneau.jpg
 posts/gen.py
