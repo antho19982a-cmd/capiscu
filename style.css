@@ -231,6 +231,7 @@ footer{padding:64px 0 72px}
 }
 @media(min-width:960px) and (max-width:1180px){.w{padding:0 32px}.art .tx,.sc{padding:0 32px}.sc,.bl,.cm,.du,.te{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}.art .map svg{width:360px}#meteo .mt{grid-template-columns:minmax(0,1fr) 420px;gap:0 40px}#meteo .mm{width:420px}#commune .w{grid-template-columns:minmax(0,1fr) 340px;gap:56px 48px}#k{width:320px}.cw,.d{gap:0 36px}.ct h3{font-size:32px!important}.vw{gap:8px 40px}#routes .w.mt{gap:0 40px}.br{gap:0 48px}.br li{grid-template-columns:84px 1fr}}
 
+.mes{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:14px;font-size:18px;font-weight:600;color:#fff}.mes[hidden]{display:none}.mes span:first-child{flex-basis:100%;font-size:16px;font-weight:600;color:var(--b)}.mes b{font-size:25px;font-weight:800;letter-spacing:-.03em}.nw small{display:block;margin-top:4px;font-size:16px;font-weight:500;color:var(--b)}
 /* ---- page meteo */
 .ol svg,.ms svg,#jh svg,.nw svg,#fr svg svg{overflow:visible}#fr{user-select:none;-webkit-user-select:none}
 #mt1,#vi{background:var(--p2)}#mt1{padding-top:34px;overflow:clip}#mt1 h1,#c1 h1{font-size:clamp(38px,10vw,64px)}

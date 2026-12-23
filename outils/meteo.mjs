@@ -61,6 +61,19 @@ export const lireReleves = (txt, now) => {
 };
 await essai('releves', async () => ranger('releves', lireReleves(await prendre(S.releves, 'text'), Date.now())));
 
+// 2 ter. le journal des écarts : ce que le site prévoyait, et ce que le thermomètre a mesuré
+await essai('ecarts', async () => {
+  const PRES = { 'à Ajaccio': 'ajaccio', 'à Bastia': 'lucciana', 'à Calvi': 'calvi', 'à Figari': 'figari', 'à Solenzara': 'solenzara' };
+  const J = (await lire('ecarts'))?.d || [], R = (await lire('releves'))?.d || [], vus = new Set(J.map(x => x.n + x.t));
+  for (const { n, t, c } of R) {
+    const p = PRES[n] && await lire('communes/' + PRES[n]); if (!p || vus.has(n + t) || p.t > t) continue;
+    const k = p.d.hourly.time.indexOf(paris(t, { year: 'numeric', month: '2-digit', day: '2-digit' }) + 'T' + paris(t, { hour: '2-digit', hourCycle: 'h23' }).replace(/\D/g, '').padStart(2, '0') + ':00'), a = p.d.hourly.temperature_2m;
+    if (k < 0 || a[k] == null || a[k + 1] == null) continue;
+    J.push({ n, t, c, p: Math.round((a[k] + (a[k + 1] - a[k]) * (t % 36e5) / 36e5) * 10) / 10 });
+  }
+  await ranger('ecarts', J.slice(-3000));
+});
+
 // 3. les 368 pages de communes, toutes les 3 heures et par paquets pour respecter les limites d'Open-Meteo
 const der = await lire('communes'), ex = await lire('communes/corte');
 if (!der || !ex || ex.d.elevation == null || Date.now() - der.t > 98e5) await essai('communes', async () => {
