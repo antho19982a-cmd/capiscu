@@ -9,13 +9,15 @@ const vieux=(f,max)=>{try{const c=JSON.parse(readFileSync(f));return now-c.t<max
 const rang=t=>{const d=new Date(t),a=Date.UTC(d.getUTCFullYear(),0,1);return(t-a)/J},
 quantiles=L=>{const P=[];for(let p=0;p<36;p++){const c=p*10.15+5,V=L.filter(x=>{const e=Math.abs(rang(x[0])-c);return Math.min(e,365-e)<=15}).map(x=>x[1]).sort((a,b)=>a-b),q=f=>V[Math.min(V.length-1,Math.round(f*(V.length-1)))];P.push(V.length<120?null:[.1,.25,.5,.75,.9].map(q))}return P},
 ans=L=>new Set(L.map(x=>new Date(x[0]).getUTCFullYear())).size;
+// barrage mis en service en 2013 en amont de Zoza : les annees d'avant ne sont pas comparables. Le debit a Tolla est regle par le barrage : pas de normale
+const DEPUIS={Y881000101:Date.parse('2013-07-01'),Y841000101:1/0},VR=2;
 const err=[];
 let R=vieux(D+'/eau-ref.json',30*J);
-if(!R){R={t:now,riv:[],nap:[]};
+if(!R||R.vr!==VR){R={t:now,vr:VR,riv:[],nap:[]};
  const S=(await lire(H+'v2/hydrometrie/referentiel/stations?code_departement=2A,2B&en_service=true&size=200')).data;
  for(const s of S)try{const L=await tout(H+`v2/hydrometrie/obs_elab?code_entite=${s.code_site}&grandeur_hydro_elab=QmnJ&size=20000&fields=code_station,date_obs_elab,resultat_obs_elab`),M=new Map;
   for(const x of L)if(x.resultat_obs_elab>=0&&(x.code_station===s.code_station||!M.has(x.date_obs_elab)))M.set(x.date_obs_elab,x.resultat_obs_elab/1000);
-  const V=[...M].map(([d,v])=>[Date.parse(d),v]);R.riv.push({c:s.code_station,n:s.libelle_station,r:s.libelle_cours_eau,v:s.libelle_commune,la:s.latitude_station,lo:s.longitude_station,ans:V.length?ans(V):0,j:V.length,de:V.length?jour(Math.min(...V.map(x=>x[0]).slice(0,5))):null,max:V.length?V.reduce((a,b)=>b[1]>a[1]?b:a):null,q:V.length>2500?quantiles(V):null})}catch(e){err.push(s.code_station+' '+e.message)}
+  const V=[...M].map(([d,v])=>[Date.parse(d),v]).filter(x=>x[0]>=(DEPUIS[s.code_station]||-1/0));R.riv.push({c:s.code_station,n:s.libelle_station,r:s.libelle_cours_eau,v:s.libelle_commune,la:s.latitude_station,lo:s.longitude_station,ans:V.length?ans(V):0,j:V.length,de:V.length?jour(Math.min(...V.map(x=>x[0]).slice(0,5))):null,max:V.length?V.reduce((a,b)=>b[1]>a[1]?b:a):null,q:V.length>2500?quantiles(V):null})}catch(e){err.push(s.code_station+' '+e.message)}
  const N=(await lire(H+`v1/niveaux_nappes/stations?code_departement=2A,2B&date_recherche=${jour(now-25*J)}&size=100`)).data;
  for(const s of N)try{const L=await tout(H+`v1/niveaux_nappes/chroniques?code_bss=${encodeURIComponent(s.code_bss)}&size=20000&fields=date_mesure,niveau_nappe_eau`),V=L.filter(x=>x.niveau_nappe_eau!=null).map(x=>[Date.parse(x.date_mesure),x.niveau_nappe_eau]);
   R.nap.push({c:s.code_bss,n:s.libelle_pe,v:s.nom_commune,la:s.y,lo:s.x,alt:+s.altitude_station,m:(s.noms_masse_eau_edl||[])[0]||null,ans:V.length?ans(V):0,j:V.length,q:V.length>1800?quantiles(V):null})}catch(e){err.push(s.code_bss+' '+e.message)}
@@ -24,7 +26,7 @@ if(!R){R={t:now,riv:[],nap:[]};
 const O={t:now,d:{riv:{},nap:{}}},per=t=>Math.min(35,Math.floor(rang(t)/10.15)),moy=L=>L.reduce((a,b)=>a+b,0)/L.length,ar=x=>+x.toPrecision(3);
 // rivieres : la semaine ecoulee, une valeur par heure
 const vus=new Set;
-for(const s of R.riv){if(s.j<200&&!s.q&&s.ans<1||vus.has(s.c.slice(0,8)))continue;try{
+for(const s of R.riv){if(!s.j&&!DEPUIS[s.c]||vus.has(s.c.slice(0,8)))continue;try{
  const V=(await tout(H+`v2/hydrometrie/observations_tr?code_entite=${s.c}&grandeur_hydro=Q&date_debut_obs=${new Date(now-7.2*J).toISOString().slice(0,19)}Z&timestep=60&size=1000&fields=code_station,date_obs,resultat_obs`)).filter(x=>x.resultat_obs!=null).map(x=>[Date.parse(x.date_obs),x.resultat_obs/1000]).sort((a,b)=>a[0]-b[0]);if(!V.length)continue;vus.add(s.c.slice(0,8));
  const z=V.at(-1),a=h=>{const c=z[0]-h*36e5,x=V.reduce((p,v)=>Math.abs(v[0]-c)<Math.abs(p[0]-c)?v:p);return Math.abs(x[0]-c)<54e5?ar(x[1]):null},m=V.filter(v=>v[0]>z[0]-864e5).map(v=>v[1]),q=s.q?s.q[per(z[0])]:null,mj=moy(m),k=[];
  for(let h=168;h>=0;h-=3)k.push(a(h));

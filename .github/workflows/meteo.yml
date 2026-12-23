@@ -28,7 +28,7 @@ jobs:
       - name: Récupérer les rivières et les nappes
         continue-on-error: true
         timeout-minutes: 8
-        run: node outils/eau.mjs donnees; node outils/cours.mjs donnees
+        run: node outils/eau.mjs donnees
       - name: Dessiner la carte du jour
         continue-on-error: true
         run: |
