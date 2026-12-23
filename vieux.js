@@ -9,7 +9,7 @@ document.documentElement.classList.add('js');
 const fixe=matchMedia('(prefers-reduced-motion:reduce)').matches,tous=s=>[...document.querySelectorAll(s)],borne=(x,a,b)=>Math.max(a,Math.min(b,x)),v1=v=>v.toFixed(1).replace('.',','),
 vu=(e,f,s=.35)=>{const o=new IntersectionObserver(L=>{if(L.some(x=>x.isIntersecting)){o.disconnect();f()}},{threshold:s});o.observe(e)};
 // carte des régions : moyenne, femmes ou hommes
-{const k=$('fr'),T={m:'Avec la moyenne des femmes et des hommes, la Corse est à 84 ans. C’est près de 3 ans de plus que dans les Hauts-de-France.',f:'Chez les femmes, l’espérance de vie atteint 86,3 ans en Corse. La moyenne française est de 85,9 ans.',h:'Chez les hommes, l’espérance de vie atteint 81,6 ans en Corse. C’est 3 ans et 2 mois de plus que dans les Hauts-de-France.'},
+{const k=$('frc'),T={m:'Avec la moyenne des femmes et des hommes, la Corse est à 84 ans. C’est près de 3 ans de plus que dans les Hauts-de-France.',f:'Chez les femmes, l’espérance de vie atteint 86,3 ans en Corse. La moyenne française est de 85,9 ans.',h:'Chez les hommes, l’espérance de vie atteint 81,6 ans en Corse. C’est 3 ans et 2 mois de plus que dans les Hauts-de-France.'},
 mel=(a,b,u)=>'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*u)).join()+')';
 const montre=m=>{const D=REG[m],V=Object.values(D),a=Math.min(...V),z=Math.max(...V);for(const r in D){const u=(D[r]-a)/(z-a),p=k.querySelector(`path[data-r="${r}"]`),t=k.querySelector(`text[data-r="${r}"]`),c=r==='94';p.style.fill=c?'#FF6B5A':mel([30,86,95],[199,227,231],u);t.textContent=v1(D[r]);t.style.fill=c?'#FF6B5A':u>.44?'#0A3439':'#fff'}
 $('cl').textContent=T[m].replace(/(\d) (?=ans)/g,'$1\u00a0');tous('.ch2 button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===m))};

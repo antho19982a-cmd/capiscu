@@ -378,7 +378,9 @@ footer nav[aria-label="Pied de page"]{gap:0 20px}
 .art .vt{font-size:20px;margin:4px 0 20px}.vo .ch2{margin:0 0 16px}.art .lg3{display:flex;gap:18px;font-size:15px;font-weight:600;color:var(--b);margin:0 0 8px}.lg3 span::before{content:"";display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:7px;vertical-align:-1px;background:#4d7d84}.lg3 .p::before{background:#7FE0C3}.lg3 .c::before{background:var(--k)}
 .js .vo [data-p]{display:none}.js .vo[data-m=se] [data-p=se],.js .vo[data-m=an] [data-p=an],.js .vo:not([data-m]) [data-p=se]{display:block}
 .li{margin:0 0 18px}.li li{list-style:none;padding:12px 0;border-top:1px solid rgba(163,211,218,.28);line-height:1.4}.li li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}
+.art .pho{padding-top:44px}.pho figure{margin:0}.pho img{display:block;width:100%;height:auto;border-radius:6px;background:var(--p2)}.pho figcaption{margin-top:12px;font-size:16px;line-height:1.4;color:#fff}.pho figcaption span{display:block;font-size:14px;color:var(--e)}.duo figure+figure{margin-top:30px}
 .sv .fs{padding-top:52px;padding-bottom:64px}
+@media(max-width:959px){.pho img{width:calc(100% + 40px);max-width:none;margin-left:-20px;border-radius:0}.duo figure:first-child img{aspect-ratio:1;object-fit:cover;object-position:50% 62%}}
 @media(min-width:960px){
 #suivi .dq{margin-top:36px}.ds h2{font-size:34px}.sui .dq{margin:52px 0 34px}.eta{font-size:19px}
 .jr{display:grid;grid-template-columns:auto 1fr;gap:0 48px;align-items:end;padding-top:88px!important}.jr p{margin:0 0 14px;font-size:36px}
@@ -387,10 +389,11 @@ footer nav[aria-label="Pied de page"]{gap:0 20px}
 .fz{margin:0}.pd .pdr{grid-area:1/2/3/3}.art .pa h3{font-size:22px}.bp{height:36px}.pa li{padding:11px 0}.sv .hs p{max-width:40em}.fz li{display:grid;grid-template-columns:172px minmax(0,1fr);gap:0 24px;padding:18px 0}.fz time{font-size:18px;line-height:1.6}.fz b{font-size:23px}.art .fz p{font-size:18px}
 .ep b{font-size:23px;padding-top:0}.ep span{font-size:18px}.ep li{padding-bottom:26px;grid-template-columns:52px 1fr;gap:1px 20px}.ep li::before{width:52px;height:52px;font-size:22px}
 .vo li{font-size:18px}.art .vt{font-size:23px}
-.sv .hs+.tr3{padding-top:22px}.tr3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 64px}.art .tr3 h3{margin-top:0!important}
+.sv .hs+.tro{padding-top:22px}.tro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 64px}.art .tro h3{margin-top:0!important}
+.art .pho{padding-top:88px}.pho figcaption{font-size:18px}.pho figcaption span{font-size:15px}.duo{display:grid;grid-template-columns:898fr 1753fr;gap:0 28px}.duo figure+figure{margin-top:0}
 .sv .bl>figure{align-self:start}.sv .du h2{font-size:38px}.sv .fs{padding-top:96px;padding-bottom:96px}
 }
-@media(min-width:960px) and (max-width:1180px){.qd>div{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}.tr3{gap:0 36px}}
+@media(min-width:960px) and (max-width:1180px){.qd>div{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}.tro{gap:0 36px}}
 
 /* ---- courses 2027 */
 .trail{--c:#FF6B5A}.course{--c:#FFD447}.velo{--c:#6FE3BE}.triathlon{--c:#fff}.mer{--c:#4FA8FF}.auto{--c:#FF52CB}.cheval{--c:#AC5CFF}

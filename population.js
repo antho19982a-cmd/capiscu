@@ -42,10 +42,10 @@ if(om.naturalWidth){cx.globalCompositeOperation='multiply';cx.globalAlpha=borne(
 cx.lineJoin='round';cx.strokeStyle='rgba(8,46,51,.85)';cx.lineWidth=borne(.7*Math.sqrt(Z.k),.7,2)/s;if(Z.k<2.6)cx.stroke(TR);else if(V.length>120)cx.stroke(TF);else for(const i of V)cx.stroke(CH[i]);
 for(const[i,c,w]of[[sur,'rgba(255,255,255,.9)',2],[sel,'#FFD447',3.5]])if(i>=0){cx.strokeStyle='#082E33';cx.lineWidth=(w+3)/s;cx.stroke(CH[i]);cx.strokeStyle=c;cx.lineWidth=w/s;cx.stroke(CH[i])}
 // noms : la plus peuplée d'abord, jamais deux noms l'un sur l'autre
-cx.setTransform(dp,0,0,dp,0,0);cx.textAlign='center';const B=[],f1='700 14.5px Figtree,sans-serif',f2='800 16px Figtree,sans-serif',j=Math.round(an);const loin=Z.k<1.6,VV=loin?GV:V;
-for(const i of sel>=0?[sel,...VV.filter(i=>i!==sel)]:VV){const c=COMMUNES[i],b=BO[i],x=c[3][0]*s+tx,y=c[3][1]*s+ty;if(x<8||x>L-8||y<20||y>H-14)continue;const t=mode==='h'?nb(c[1][j]):evo(c[1],j),w=Math.max(larg(i,c[0],f1,'n'),larg(i,t,f2,'v')),q=[x-w/2-5,y-20,x+w/2+5,y+21];
+cx.setTransform(dp,0,0,dp,0,0);cx.textAlign='center';const B=[],zz=+getComputedStyle(document.documentElement).getPropertyValue('--z')||1,f1=`700 ${14.5*zz}px Figtree,sans-serif`,f2=`800 ${16*zz}px Figtree,sans-serif`,j=Math.round(an);const loin=Z.k<1.6,VV=loin?GV:V;
+for(const i of sel>=0?[sel,...VV.filter(i=>i!==sel)]:VV){const c=COMMUNES[i],b=BO[i],x=c[3][0]*s+tx,y=c[3][1]*s+ty;if(x<8||x>L-8||y<20||y>H-14)continue;const t=mode==='h'?nb(c[1][j]):evo(c[1],j),w=Math.max(larg(i,c[0],f1,'n'+zz),larg(i,t,f2,'v'+zz)),q=[x-w/2-5,y-20*zz,x+w/2+5,y+21*zz];
 if(i!==sel&&!loin&&(b[2]-b[0])*s<w*.72)continue;if(q[0]<2||q[2]>L-2||B.some(a=>a[0]<q[2]&&a[2]>q[0]&&a[1]<q[3]&&a[3]>q[1]))continue;B.push(q);
-cx.strokeStyle='rgba(6,38,43,.82)';cx.lineWidth=4;cx.fillStyle='#fff';cx.font=f1;cx.strokeText(c[0],x,y-3);cx.fillText(c[0],x,y-3);cx.font=f2;cx.strokeText(t,x,y+14);cx.fillText(t,x,y+14)}
+cx.strokeStyle='rgba(6,38,43,.82)';cx.lineWidth=4*zz;cx.fillStyle='#fff';cx.font=f1;cx.strokeText(c[0],x,y-3*zz);cx.fillText(c[0],x,y-3*zz);cx.font=f2;cx.strokeText(t,x,y+14*zz);cx.fillText(t,x,y+14*zz)}
 if(performance.now()-h0>26&&++lent>5&&dmax>1.5){lent=0;dmax=dmax>2?1.8:1.4;taille()}};
 // ---- déplacements
 const ZA=(f,px,py)=>{const s=ech(),mx=(px-L/2)/s+Z.x,my=(py-HC)/s+Z.y;Z.k=borne(Z.k*f,1,16);const s2=ech();Z.x=mx-(px-L/2)/s2;Z.y=my-(py-HC)/s2;cale();dem()};

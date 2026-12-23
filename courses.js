@@ -68,7 +68,7 @@ for(let k=0;k<60;k++)P.forEach((a,i)=>P.forEach((b,j)=>{if(j<=i)return;let dx=b.
 P.sort((a,b)=>a.y-b.y);
 pi.innerHTML=P.map((p,i)=>{const ss=new Set(p.g.map(j=>C[j][1])),cl=ss.size>1?`url(#dg${i})`:CO_[C[p.g[0]][1]],dg=ss.size>1?`<linearGradient id="dg${i}" gradientUnits="userSpaceOnUse" x1="2" x2="28" y1="0" y2="0">${[...ss].map((x,n)=>`<stop offset="${n/ss.size}" stop-color="${CO_[x]}"/><stop offset="${(n+1)/ss.size}" stop-color="${CO_[x]}"/>`).join('')}</linearGradient>`:'',ok=p.g.some(j=>C[j][4]);return`<button type="button" data-i="${i}" style="left:${p.x}px;top:${p.y}px" aria-label="${h(p.c[6])}, ${p.g.length} compétition${p.g.length>1?'s':''}"><svg viewBox="0 0 30 38">${dg}${goutte(cl,ok,p.g.length)}</svg></button>`}).join('');
 // les noms sont posés là où il y a la place, en commençant par les communes qui ont le plus de compétitions
-const g2=gd?17:14,h2=gd?43:38,B=P.map(p=>[p.x-g2,p.y-h2,p.x+g2,p.y]),T=[],coupe=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],
+const zz=+getComputedStyle(document.documentElement).getPropertyValue('--z')||1,g2=gd?17*zz:14,h2=gd?43*zz:38,B=P.map(p=>[p.x-g2,p.y-h2,p.x+g2,p.y]),T=[],coupe=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],
 jour=c=>c[4]?c[11].replace(/^(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) /,'').replace(' 2027',''):c[11],
 // essaie les 4 côtés de l'épingle, sans couvrir une autre épingle ni un autre nom
 pose=(e,i)=>{const p=P[i],w=e.offsetWidth,ht=e.offsetHeight;for(const[x,y,g]of[[p.x+g2+4,p.y-h2*.62-ht/2,0],[p.x-g2-4-w,p.y-h2*.62-ht/2,1],[p.x-w/2,p.y+3,0],[p.x-w/2,p.y-h2-2-ht,0]]){const b=[x-2,y-1,x+w+2,y+ht+1];if(b[0]<-8||b[2]>W+8||b[1]<-40||B.some((o,k)=>k!==i&&coupe(b,o))||T.some((o,k)=>o&&k!==i&&coupe(b,o)))continue;e.style.left=x+'px';e.style.top=y+'px';e.className=g?'g':'';T[i]=b;return 1}};
@@ -83,7 +83,7 @@ const nom={'':'compétition',trail:'trail',course:'course à pied',velo:'course 
 $('nb').textContent=(n?`${n} ${n>1?pl:nom}`:S==='trail'||S==='triathlon'?'Aucun '+nom:'Aucune '+nom)+(L?en(C[[...V][0]][6]):'')+(Mo?` en ${MO_[Mo-1]}`:' en 2027');$('tt').hidden=!L},
 filtres=()=>{crs.querySelectorAll('.sps button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===S));const N={};C.forEach(c=>{if(!S||c[1]===S)N[+c[2].slice(5,7)]=1});[...$('mos').children].forEach(b=>{const m=+b.dataset.m;b.setAttribute('aria-pressed',m===Mo);b.disabled=!!m&&!N[m]})},
 // celles qui n'ont pas encore de lieu précis sont citées sous la carte
-sans=()=>{const X=vus().filter(i=>!C[i][5]);$('sl').innerHTML=X.length>3?`${X.length} compétitions n’ont pas encore de lieu précis, elles sont dans la liste.`:X.map(i=>`<b>${h(C[i][0])}</b>, ${h(C[i][6].replace(/^(?!Corse)./,x=>x.toLowerCase()))}`).join('<br>')},
+sans=()=>{const X=vus().filter(i=>!C[i][5]);$('slx').innerHTML=X.length>3?`${X.length} compétitions n’ont pas encore de lieu précis, elles sont dans la liste.`:X.map(i=>`<b>${h(C[i][0])}</b>, ${h(C[i][6].replace(/^(?!Corse)./,x=>x.toLowerCase()))}`).join('<br>')},
 tout=()=>{filtres();carte();sans();liste()},
 centre=()=>{const b=$('mos').querySelector('[aria-pressed=true]'),m=$('mos');if(b)m.scrollTo({left:b.offsetLeft-m.offsetLeft-m.clientWidth/2+b.offsetWidth/2,behavior:'smooth'})};
 crs.querySelector('.sps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S=b.dataset.s;L=null;if(Mo&&!vus().length)Mo=0;tout();centre()});
