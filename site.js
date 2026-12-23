@@ -82,7 +82,7 @@ $('vt_').textContent=vert?'Aucune vigilance en cours':'Vigilance '+v.titre[0].to
 (async()=>{const T=frais?rr.lignes.filter(l=>l.etat!=='ouvert').slice(0,2).map(l=>{const t=l.detail||ET[l.etat][0];return`${l.nom}, ${t[0].toLowerCase()+t.slice(1)}.`}):[];
 try{const c=await lireCols();$('i3').innerHTML=DC[c.pire];T.push(c.texte)}catch(_){T.length||T.push(INDISPO)}$('rt').textContent=T.join(' ')})();
 // brèves : le titre d'abord, le texte s'ouvre quand on appuie
-{const j=d=>quand(d,{day:'numeric',month:'short'}),A=j(new Date),H=j(new Date(Date.now()-864e5)),L=D.breves.filter(b=>paris(b.date)<=Date.now()).sort((a,b)=>a.date<b.date?1:-1).slice(0,4);
+{const j=d=>quand(d,{day:'numeric',month:'short'}),A=j(new Date),H=j(new Date(Date.now()-864e5)),L=D.breves.filter(b=>paris(b.date)<=Date.now()&&(!b.fin||paris(b.fin)>Date.now())).sort((a,b)=>a.date<b.date?1:-1).slice(0,4);
 $('breves').hidden=!L.length;$('br').innerHTML=L.map(b=>{const d=paris(b.date),k=j(d);return`<li><details><summary><time datetime="${b.date}">${k===A?'Aujourd’hui à '+heure(d):k===H?'Hier à '+heure(d):'Le '+k}, ${h(b.source)}</time><h3>${h(b.titre)}</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v14M1 8h14" stroke="#FF6B5A" stroke-width="2.6" stroke-linecap="round"/></svg></summary><p>${h(b.texte)}</p></details></li>`}).join('')}
 $('cx').addEventListener('input',e=>$('cmp').style.setProperty('--x',e.target.value+'%'));
 // compteur
