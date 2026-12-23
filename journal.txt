@@ -1,0 +1,25 @@
+== insee
+/tmp/dc.parquet 365431542
+[('GEO_REF', 'VARCHAR'), ('GEO_OBJECT', 'VARCHAR'), ('GEO_OBJECT_LABEL', 'VARCHAR'), ('GEO', 'VARCHAR'), ('GEO_LABEL', 'VARCHAR'), ('TIME_PERIOD', 'VARCHAR'), ('ID_TAB', 'VARCHAR'), ('ID_TAB_LABEL', 'VARCHAR'), ('DS', 'VARCHAR'), ('TAB_MEASURE', 'VARCHAR'), ('TAB_MEASURE_LABEL', 'VARCHAR'), ('OBS_VALUE', 'DOUBLE'), ('OBS_STATUS', 'VARCHAR'), ('UNIT_MEASURE', 'VARCHAR'), ('UNIT_MULT', 'INTEGER'), ('CONF_STATUS', 'VARCHAR')]
+[('2026', 'AAV2020', "Aire d'attraction des villes 2020", '001', 'Paris', '2026', 'TOU_T1', 'Nombre et capacité des hôtels au 1er janvier', 'DS_TOUR_CAP', 'PLACE_ACTIVITY_I551', 'Nombre de places – Hôtels et hébergement similaire', 170920.0, 'A', None, None, None), ('2026', 'AAV2020', "Aire d'attraction des villes 2020", '001', 'Paris', '2026', 'TOU_T1', 'Nombre et capacité des hôtels au 1er janvier', 'DS_TOUR_CAP', 'PLACE_ACTIVITY_I551_UNIT_LOC_RANKING_1', 'Nombre de places – Hôtels et hébergement similaire * 1 étoile', 4998.0, 'A', None, None, None), ('2026', 'AAV2020', "Aire d'attraction des villes 2020", '001', 'Paris', '2026', 'TOU_T1', 'Nombre et capacité des hôtels au 1er janvier', 'DS_TOUR_CAP', 'PLACE_ACTIVITY_I551_UNIT_LOC_RANKING_2', 'Nombre de places – Hôtels et hébergement similaire * 2 étoiles', 18643.0, 'A', None, None, None)]
+[('BV2022', 34186, 15), ('COM', 816555, 360), ('UU2020', 36441, 16), ('DEP', 6905, 3), ('FRANCE', 4568, 2), ('REG', 2302, 1)]
+2609677
+== dvf
+2020 2A HTTP Error 404: Not Found
+res/dvf-2021-2A.csv.gz 285659
+res/dvf-2022-2A.csv.gz 295337
+res/dvf-2023-2A.csv.gz 246224
+res/dvf-2024-2A.csv.gz 209967
+res/dvf-2025-2A.csv.gz 233588
+2026 2A HTTP Error 404: Not Found
+2020 2B HTTP Error 404: Not Found
+res/dvf-2021-2B.csv.gz 319409
+res/dvf-2022-2B.csv.gz 337745
+res/dvf-2023-2B.csv.gz 294040
+res/dvf-2024-2B.csv.gz 282339
+res/dvf-2025-2B.csv.gz 291947
+2026 2B HTTP Error 404: Not Found
+== osm
+osm 360
+== wikidata
+wikidata 1434
