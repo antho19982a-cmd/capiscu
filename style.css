@@ -258,4 +258,27 @@ footer{padding:64px 0 72px}
 }
 @media(hover:hover){#jh button:hover h3{text-decoration:underline var(--k) 3px;text-underline-offset:6px}.lc a:hover,.lv a:hover{text-decoration-color:var(--k)}}
 @media(min-width:960px) and (max-width:1180px){#mt1 .mt{grid-template-columns:minmax(0,1fr) 440px}.ol{gap:32px}.ol h3{font-size:34px}.c2{gap:48px}#fr{padding-left:32px}}
-.br time small{display:block;font-size:14px;font-weight:600;letter-spacing:0;color:#4b6d72;margin-top:2px}
+
+/* ---- accueil allégé */
+.ra{margin:6px 0 18px}.ra li{border-top:1px solid rgba(163,211,218,.28)}.ra li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}
+.ra a{display:grid;grid-template-columns:48px 1fr 12px;gap:16px;align-items:center;padding:18px 0;text-decoration:none}.ra i{display:grid;place-items:center;height:48px}.ra i svg{display:block;width:46px;height:46px;overflow:visible}.ra i svg.ve{width:auto;height:54px}
+.ra h3{font-size:22px}.ra p{color:var(--b);line-height:1.4;margin-top:3px}.cv{width:11px;height:19px}
+#meteo #ph{min-height:0;margin-bottom:0}#meteo .mm{margin:22px auto 26px}
+.br{margin-top:14px}.br li{display:block;padding:0}.br li:last-child{border-bottom:0}.br summary{display:grid;grid-template-columns:1fr 14px;gap:4px 18px;align-items:center;padding:19px 0;cursor:pointer;list-style:none}.br summary::-webkit-details-marker{display:none}
+.br time{grid-column:1/-1;font-size:15px;font-weight:600;letter-spacing:0;color:#4b6d72}.br h3{font-size:21px}.br summary svg{width:16px;height:16px;transition:transform .2s}.br [open] summary svg{transform:rotate(45deg)}.br details p{margin:-6px 0 20px;max-width:40em}
+.cmp{margin-top:0}.ct h2{font-size:clamp(29px,7.4vw,44px)}.ct p:not(.s){margin:12px 0 8px;max-width:36em;text-wrap:balance}
+#commune .cc .s{margin-top:8px}#commune .cc p{max-width:36em}#commune .ch{margin-top:44px}
+/* ---- pages routes et communes */
+.pg{padding-top:34px}.pg h1{font-size:clamp(38px,10vw,64px)}
+#fiche .ch{margin:22px 0 38px}#fiche .bt{margin-top:22px}#fiche #cp{margin:0}#fiche #k{margin-top:44px}
+@media(min-width:960px){
+.ra{margin:0 0 22px}.ra a{grid-template-columns:64px 1fr 12px;gap:22px;padding:24px 0}.ra i{height:60px}.ra i svg{width:58px;height:58px}.ra i svg.ve{height:66px}.ra h3{font-size:27px}.ra p{font-size:19px}
+#meteo .mm{margin:0}#meteo .mb{margin-top:44px}#meteo .mt{align-items:center}#meteo .mh{align-self:end}#meteo .mb{align-self:start}
+.br{gap:0 80px;align-items:start}.br li:nth-last-child(2):nth-child(odd){border-bottom:0}.br summary{padding:26px 0}.br time{font-size:16px}.br details p{font-size:18px}
+#decryptages .cw{margin:0 auto}.ct p:not(.s){font-size:20px;margin:18px 0 12px!important}
+#commune .w{align-items:center}#commune .ch{align-self:center;margin:0}
+.pg{padding:56px 0 88px}.pg h1{font-size:76px}#routes.pg .mh{padding-top:10px}
+.fg{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:0 96px;align-items:start}#fiche .ch{margin:34px 0 56px}#fiche #k{position:sticky;top:110px;width:100%;max-width:none;margin:0}
+}
+@media(hover:hover){.ra a:hover h3,.br summary:hover h3{text-decoration:underline var(--k) 3px;text-underline-offset:6px}}
+@media(min-width:960px) and (max-width:1180px){.fg{grid-template-columns:minmax(0,1fr) 340px;gap:0 48px}}
