@@ -16,7 +16,7 @@ concurrency:
 jobs:
   meteo:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - name: Reprendre les données précédentes
@@ -27,7 +27,7 @@ jobs:
         run: node outils/meteo.mjs donnees
       - name: Récupérer les rivières et les nappes
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 11
         run: node outils/eau.mjs donnees
       - name: Dessiner la carte du jour
         continue-on-error: true
