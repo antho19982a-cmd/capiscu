@@ -6,14 +6,15 @@
 .a{position:absolute}.logo{left:54px;top:54px;font-size:46px;line-height:1;font-weight:800;letter-spacing:-.035em;white-space:nowrap}.logo span{position:relative;display:inline-block}.logo svg{position:absolute;left:50%;top:-.012em;width:.41em;height:.319em;margin-left:-.2225em;overflow:visible}
 h1{left:54px;top:150px;font-size:104px;line-height:.98;font-weight:800;letter-spacing:-.045em;white-space:nowrap}
 .q{left:54px;top:376px;width:400px;font-size:44px;line-height:1.08;font-weight:800;letter-spacing:-.03em}.q small{display:block;font-size:30px;font-weight:500;letter-spacing:-.01em;color:#CDE7EA;margin-top:12px;line-height:1.25}
-.ile{left:300px;top:196px;width:500px;height:1105px;filter:drop-shadow(0 18px 26px rgba(2,24,27,.55));isolation:isolate}.ile svg{position:absolute;inset:0;width:100%;height:100%}.ile image{filter:grayscale(1) contrast(1.35) brightness(1.5);mix-blend-mode:multiply}
+.ile{left:300px;top:196px;width:500px;height:1105px;filter:drop-shadow(0 18px 26px rgba(2,24,27,.55));isolation:isolate}.ile svg{position:absolute;inset:0;width:100%;height:100%}.ile .re{filter:grayscale(1) contrast(1.35) brightness(1.5);mix-blend-mode:multiply}
 .z{left:826px;width:236px}.z b{display:block;font-size:33px;line-height:1.08;font-weight:800;letter-spacing:-.025em}.z i{display:block;font-style:normal;font-size:30px;font-weight:800;letter-spacing:-.02em;margin-top:6px}.z span{display:block;font-size:24px;line-height:1.25;font-weight:600;color:#CDE7EA;margin-top:3px;letter-spacing:-.01em}
+.z em{display:block;font-style:normal;font-size:22px;line-height:1.25;font-weight:500;color:#fff;margin-top:7px;letter-spacing:-.01em}
 .c{left:54px;top:1066px;width:330px;font-size:27px;line-height:1.28;font-weight:600;letter-spacing:-.015em}
 .s{left:54px;bottom:40px;font-size:14.5px;line-height:1.4;font-weight:500;color:#A3D3DA;opacity:.85}
 </style></head><body>
 <div class="a logo">cap<span>ı<svg aria-hidden="true" viewBox="0 0 36 28"><circle cx="24.5" cy="9.5" r="10" fill="#FF6B5A"/><path d="M0 28 L12 5.5 L19.5 18 L24.5 12.5 L36 28 Z" fill="#fff"/></svg></span>scu</div><h1 class="a" id="t"></h1><p class="a q" id="q"></p>
 <div class="a ile" id="ile"></div><div class="a z" id="z2B" style="top:440px"></div><div class="a z" id="z2A" style="top:836px"></div><p class="a c" id="c"></p>
-<p class="a s">Vigilance de Météo-France, transmise par MeteoAlarm.<br>Relief, Mapzen et Copernicus.</p>
+<p class="a s"><span id="so">Vigilance de Météo-France, transmise par MeteoAlarm.<br>Chaque département porte son niveau le plus élevé.</span><br>Relief, Mapzen et Copernicus.</p>
 <script>(()=>{const INFOS={};// ---- outils communs
 const $=i=>document.getElementById(i),nb=n=>n.toLocaleString('fr-FR').replace(/\s/g,' '),h=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),maj=s=>s[0].toUpperCase()+s.slice(1),
 quand=(d,o)=>new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',...o}).format(d),heure=d=>quand(d,{hour:'2-digit',minute:'2-digit'}).replace(/^0/,'').replace(':','\u00a0h\u00a0').replace(/\u00a000$/,''),
@@ -78,22 +79,39 @@ const top=Math.max(...F.map(x=>NV[x.c])),coul=top>2?'rouge':'orange',CC={jaune:'
 // « aujourd'hui de 18 h à minuit », « jusqu'à demain 6 h »
 const hh=d=>{const x=heure(d);return/^0.?h$/.test(x)||x==='00\u00a0h'?'minuit':x},fin=x=>new Date(x.z-1),J=d=>jr(d)===jr(now)?'':jr(d)===jr(dem)?'demain':quand(d,{weekday:'long'}),
 temps=x=>{const f=hh(x.z),jf=J(fin(x)),ja=J(x.a);if(x.a<=now)return'jusqu’à '+(jf?jf+(f==='minuit'?' minuit':' à\u00a0'+f):f);return(ja||'aujourd’hui')+(jr(x.a)===jr(fin(x))?` de ${hh(x.a)} à\u00a0${f}`:` à partir de ${hh(x.a)} et jusqu’à ${jf}${f==='minuit'?' ':' à\u00a0'}${f}`)};
+// les zones de Météo-France : une grille de 46 x 101 cases sur la Corse (v, j, o, r), ignorée si elle ne va pas avec la vigilance du département
+const GL=46,GH=101,LV={v:0,j:1,o:2,r:3},mer=y=>Math.log(Math.tan(Math.PI/4+y*Math.PI/360)),cs=(la,lo)=>[Math.floor((lo-8.534)/1.026*GL),Math.floor((mer(43.028)-mer(la))/(mer(43.028)-mer(41.366))*GH)],
+cx=document.createElement('canvas').getContext('2d'),IN={};for(const z of['2B','2A']){const pa=new Path2D(DP[z]);IN[z]=[];for(let j=0;j<GH;j++)for(let i=0;i<GL;i++)if(cx.isPointInPath(pa,(i+.5)*91/GL,(j+.5)*200/GH))IN[z].push(j*GL+i)}
+A.forEach(x=>{const jz=jr(x.a<now?now:x.a).split('/').reverse().join('-'),Z=(D.zones||[]).find(z=>z.p===x.p&&z.jour===jz&&z.g.length===GL*GH);if(!Z)return;const n=IN[x.d].map(i=>LV[Z.g[i]]),m=NV[x.c];if(n.filter(k=>k===m).length>=12&&n.filter(k=>k>m).length<12){x.g=Z.g;x.maj=Z.emise}});
+const SE={'2B':[['le Cap Corse',[42.95,9.38],[42.82,9.4]],['la région de Bastia',[42.67,9.42],[42.6,9.45]],['le Nebbiu',[42.66,9.25]],['la Balagne',[42.55,8.8],[42.55,8.95],[42.48,8.75]],['la Castagniccia',[42.42,9.4],[42.35,9.42]],['la Plaine orientale',[42.2,9.5],[42.05,9.46]],['le Centre-Corse',[42.3,9.12],[42.12,9.2],[42.4,9.1]]],
+'2A':[['la région de Porto',[42.27,8.66],[42.15,8.68]],['la région d’Ajaccio',[41.93,8.76],[41.86,8.83]],['le Valinco',[41.7,8.92],[41.6,8.9]],['la montagne',[42.03,9.03],[41.92,9.12],[41.83,9.17]],['la région de Porto-Vecchio',[41.72,9.34],[41.62,9.24]],['l’Extrême-Sud',[41.43,9.17],[41.47,9.05]]]},
+// les secteurs d'un département au niveau d'une vigilance (null : tout le département)
+sect=x=>{if(!x.g)return null;const T=SE[x.d],S=T.filter(([,...P])=>P.filter(p=>{const[i,j]=cs(...p);return LV[x.g[j*GL+i]]>=NV[x.c]}).length*2>P.length).map(y=>y[0]);return S.length===T.length?null:S.length>4?'presque':S},
+nomd=z=>z==='2B'?'la Haute-Corse':'la Corse-du-Sud',cap=(n,z)=>n==='la montagne'?'les montagnes de Corse-du-Sud':n,
+lieux=X=>{const R=X.map(x=>[x.d,sect(x)]);return et([...R.filter(r=>!r[1]).map(r=>nomd(r[0])),...R.filter(r=>r[1]==='presque').map(r=>'presque toute '+nomd(r[0])),...R.filter(r=>Array.isArray(r[1])).flatMap(r=>r[1].length?r[1].map(n=>cap(n,r[0])):['une partie de '+nomd(r[0])])])};
 // une ligne par couleur, phénomène et période, les départements réunis
-const G={};F.forEach(x=>{const k=x.c+'|'+x.p+'|'+temps(x);(G[k]=G[k]||{c:x.c,p:x.p,t:temps(x),a:+x.a,d:new Set}).d.add(x.d)});
+const G={};F.forEach(x=>{const k=x.c+'|'+x.p+'|'+temps(x);(G[k]=G[k]||{c:x.c,p:x.p,t:temps(x),a:+x.a,d:new Set,x:[]});G[k].d.add(x.d);G[k].x.push(x)});
 const L=Object.values(G).sort((a,b)=>NV[b.c]-NV[a.c]||a.a-b.a),ou=s=>s.size>1?'Toute la Corse':s.has('2B')?'La Haute-Corse':'La Corse-du-Sud',dans=s=>s.size>1?'dans toute la Corse':s.has('2B')?'en Haute-Corse':'en Corse-du-Sud';
 const p0=P[L[0].p]||[maj(L[0].p),'',"⚠️",''],PH=[...new Set(F.filter(x=>NV[x.c]===top).map(x=>(P[x.p]||[maj(x.p)])[0]))];
 // la carte
 $('t').innerHTML='Vigilance<br>'+coul;$('t').style.color=CC[coul];$('q').innerHTML=PH.join('<br>')+`<small>${maj(quand(now,{weekday:'long',day:'numeric',month:'long'}))}</small>`;
 const niv=z=>A.filter(x=>x.d===z).reduce((m,x)=>NV[x.c]>(NV[m]||0)?x.c:m,'vert');
-$('ile').innerHTML=`<svg viewBox="0 0 91 200" preserveAspectRatio="none"><path d="${DP['2B']}" fill="${niv('2B')==='vert'?'#5DBB7A':CC[niv('2B')]}" stroke="#0A3439" stroke-width="1"/><path d="${DP['2A']}" fill="${niv('2A')==='vert'?'#5DBB7A':CC[niv('2A')]}" stroke="#0A3439" stroke-width="1"/><clipPath id="co"><path d="${DP['2B']}"/><path d="${DP['2A']}"/></clipPath><g clip-path="url(#co)" style="mix-blend-mode:multiply"><image href="../img/meteo-grand.webp" width="91" height="200" preserveAspectRatio="none"/></g></svg>`;
-for(const z of['2B','2A']){const X=A.filter(x=>x.d===z).sort((a,b)=>NV[b.c]-NV[a.c]||a.a-b.a).slice(0,3);$('z'+z).innerHTML=`<b>${z==='2B'?'Haute-Corse':'Corse-du-Sud'}</b>`+(X.length?X.map(x=>`<i style="color:${CC[x.c]}">${(P[x.p]||[maj(x.p||'Vigilance')])[0]}</i><span>${maj(temps(x))}</span>`).join(''):'<span>Aucune vigilance</span>')}
+// chaque département : sa couleur, ou ses zones avec un fondu entre les niveaux
+const fond=z=>{const X=A.filter(x=>x.d===z),c=niv(z);if(!X.some(x=>x.g))return`<path d="${DP[z]}" fill="${c==='vert'?'#5DBB7A':CC[c]}"/>`;
+const N={};IN[z].forEach(i=>N[i]=Math.max(0,...X.map(x=>x.g?LV[x.g[i]]:NV[x.c])));const Q=IN[z].map(i=>[i%GL,Math.floor(i/GL),N[i]]),a=document.createElement('canvas'),b=document.createElement('canvas');a.width=GL;a.height=GH;b.width=GL*8;b.height=GH*8;const p=a.getContext('2d'),q=b.getContext('2d');
+for(let j=0;j<GH;j++)for(let i=0;i<GL;i++){let v=N[j*GL+i];if(v===undefined){let m=1e9;for(const[u,w,k]of Q){const e=(u-i)**2+(w-j)**2;if(e<m){m=e;v=k}}}p.fillStyle=['#5DBB7A','#FFD447','#FF9A3D','#FF5C5F'][v];p.fillRect(i,j,1,1)}
+q.imageSmoothingQuality='high';q.filter='blur(11px)';q.drawImage(a,-16,-16,b.width+32,b.height+32);q.filter='none';return`<clipPath id="k${z}"><path d="${DP[z]}"/></clipPath><g clip-path="url(#k${z})"><image href="${b.toDataURL()}" width="91" height="200" preserveAspectRatio="none"/></g>`};
+$('ile').innerHTML=`<svg viewBox="0 0 91 200" preserveAspectRatio="none">${fond('2B')}${fond('2A')}<path d="${DP['2B']}${DP['2A']}" fill="none" stroke="#0A3439" stroke-width="1"/><clipPath id="co"><path d="${DP['2B']}"/><path d="${DP['2A']}"/></clipPath><g clip-path="url(#co)" style="mix-blend-mode:multiply"><image class="re" href="../img/meteo-grand.webp" width="91" height="200" preserveAspectRatio="none"/></g></svg>`;
+const PX=A.filter(x=>x.g&&NV[x.c]>1);if(PX.length)$('so').textContent=`Zones d’après la carte de Météo-France mise à jour à ${+PX[0].maj.slice(11,13)} h${PX[0].maj.slice(14)==='00'?'':' '+PX[0].maj.slice(14)}.`;
+for(const z of['2B','2A']){const X=A.filter(x=>x.d===z).sort((a,b)=>NV[b.c]-NV[a.c]||a.a-b.a).slice(0,3);$('z'+z).innerHTML=`<b>${z==='2B'?'Haute-Corse':'Corse-du-Sud'}</b>`+(X.length?X.map(x=>`<i style="color:${CC[x.c]}">${(P[x.p]||[maj(x.p||'Vigilance')])[0]}</i><span>${maj(temps(x))}</span>${(S=>!S||NV[x.c]<2?'':`<em>${S==='presque'?'Presque partout':S.length?maj(et(S.map(n=>n.replace(/^la région d(e |’)/,'').replace(/-/g,'\u2011')))):'Sur une partie'}</em>`)(sect(x))}`).join(''):'<span>Aucune vigilance</span>')}
 $('c').textContent=p0[3];
 // les textes
 const n1=s=>s.replace(/\u00a0/g,' ').replace(/(\dh) (?=\d\d\b)/g,'$1').replace(/(\d) (?=h(?![a-zà-ÿ]))/g,'$1').replace(/(\dh) (?=\d\d\b)/g,'$1'),lg=t=>[...n1(t)].reduce((n,c)=>n+(c==='\ufe0f'?0:c.codePointAt(0)>0x2100?2:1),0);
-const l1=`${ou(L[0].d)} est concernée par un risque ${p0[1]} ${L[0].t}.`,sv=L.slice(1).map(g=>`Vigilance ${g.c} aussi ${dans(g.d)} pour ${g.p}, ${g.t}.`),
+const zo=g=>g.x.some(x=>sect(x)),l1=zo(L[0])?`Un risque ${p0[1]} concerne ${lieux(L[0].x)} ${L[0].t}.`:`${ou(L[0].d)} est concernée par un risque ${p0[1]} ${L[0].t}.`,sv=L.slice(1).map(g=>zo(g)?`Vigilance ${g.c} aussi pour ${g.p}, ${g.t}. Elle concerne ${lieux(g.x)}.`:`Vigilance ${g.c} aussi ${dans(g.d)} pour ${g.p}, ${g.t}.`),
 jn=['2B','2A'].filter(z=>niv(z)==='jaune').map(z=>`${z==='2B'?'La Haute-Corse':'La Corse-du-Sud'} est en vigilance jaune.`),S='(Météo-France)',te=`🔴${p0[2]} VIGILANCE ${coul.toUpperCase()} - `;
+if(zo(L[0])&&['2B','2A'].every(z=>A.some(x=>x.d===z))){const R=['2B','2A'].flatMap(z=>IN[z].map(i=>Math.max(...A.filter(x=>x.d===z).map(x=>x.g?LV[x.g[i]]:NV[x.c])))).filter(k=>k<2);if(R.length&&R.every(k=>k===1))jn.splice(0,9,'Le reste de la Corse est en vigilance jaune.')}
 let T;for(let k=sv.length;k>=0;k--){for(const j of[jn,[]])for(const c of[p0[3],'']){const t=[te+l1,[...sv.slice(0,k),...j].join(' '),c,S].filter(Boolean).join('\n\n');if(!T&&lg(t)<=280)T=t}}
-window.TWEET={jour:jr(now).split('/').reverse().join('-'),couleur:coul,cle:F.map(x=>[x.c,x.d,x.p,jr(x.a)].join(' ')).sort(),emise:v.emise,titre:'Vigilance '+coul+', '+PH.join(' et ').toLowerCase(),texte:n1(T),
+window.TWEET={jour:jr(now).split('/').reverse().join('-'),couleur:coul,cle:F.map(x=>[x.c,x.d,x.p,jr(x.a)].join(' ')).sort(),emise:v.emise,zones:PX.length>0,titre:'Vigilance '+coul+', '+PH.join(' et ').toLowerCase(),texte:n1(T),
 facebook:[`Vigilance ${coul} en Corse, ${quand(now,{weekday:'long',day:'numeric',month:'long'})}`,'⚠️ '+l1,[...sv,...jn].join(' '),[...new Set(L.map(g=>(P[g.p]||[])[3]).filter(Boolean))].join(' '),'La vigilance peut changer à tout moment. Les conseils complets sont sur https://vigilance.meteofrance.fr, et la météo de votre commune sur https://capiscu.fr/meteo/','(Météo-France, vigilance transmise par MeteoAlarm)'].filter(Boolean).join('\n\n'),
 alt:`Carte de la vigilance en Corse. Haute-Corse en ${niv('2B')}, Corse-du-Sud en ${niv('2A')}. ${l1}`};
 })()</script></body></html>
