@@ -6,6 +6,7 @@ logos/node_modules/@fontsource/figtree/files/figtree-latin-600-normal.woff2
 logos/node_modules/@fontsource/figtree/files/figtree-latin-700-normal.woff2
 logos/node_modules/@fontsource/figtree/files/figtree-latin-800-normal.woff2
 longevite/geo/regions.geojson
+peuple/data.py
 peuple/img.py
 photos/mariage.jpg
 photos/panneau.jpg
@@ -14,6 +15,7 @@ posts/gen6.py
 villages/communes.geojson
 villages/data.json
 villages/img.py
+villages/pop25.py
 work/corse.txt
 work/gares.json
 work/p_da.py
