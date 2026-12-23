@@ -38,6 +38,20 @@ export const lireVigilance = (xml, now) => {
 };
 await essai('vigilance', async () => ranger('vigilance', lireVigilance(await prendre(S.vigilance, 'text'), Date.now())));
 
+// 2 bis. les vrais relevés des aéroports (messages METAR), toutes les 30 minutes à la source
+const AERO = { LFKJ: 'à Ajaccio', LFKB: 'à Bastia', LFKC: 'à Calvi', LFKF: 'à Figari', LFKS: 'à Solenzara' };
+export const lireReleves = (txt, now) => {
+  const R = {};
+  for (const m of txt.matchAll(/(LFK[JBCFS]) (\d\d)(\d\d)(\d\d)Z([^\n]*)/g)) {
+    const t = m[5].match(/ (M?)(\d\d)\/(?:M?\d\d|\/\/)?(?= |$)/); if (!t) continue;
+    const d = new Date(now); d.setUTCDate(+m[2]); d.setUTCHours(+m[3], +m[4], 0, 0); if (d - now > 864e5) d.setUTCMonth(d.getUTCMonth() - 1);
+    if (now - d > 72e5 || d - now > 6e5) continue;
+    if (!R[m[1]] || +d > R[m[1]].t) R[m[1]] = { n: AERO[m[1]], t: +d, c: (t[1] ? -1 : 1) * +t[2] };
+  }
+  const L = Object.values(R); if (!L.length) throw Error('aucun relevé récent'); return L;
+};
+await essai('releves', async () => ranger('releves', lireReleves(await prendre(S.releves, 'text'), Date.now())));
+
 // 3. les 368 pages de communes, toutes les 3 heures et par paquets pour respecter les limites d'Open-Meteo
 const der = await lire('communes');
 if (!der || Date.now() - der.t > 98e5) await essai('communes', async () => {
