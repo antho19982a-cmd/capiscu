@@ -32,7 +32,7 @@ etiquettes=(id,V)=>{$(id).innerHTML=V.map(v=>`<div class="mv${v[6]?' g':''}" sty
 pose=(E,X)=>E.forEach((e,i)=>{const x=X[i],k=x.g+x.j;if(k!==e.k){e.i.innerHTML=x.s||IC(x.g,x.j);e.k=k}e.b.textContent=deg(x.t)}),
 // les massifs ou le risque d'avalanche est d'au moins 3 sur 5
 massifs=(v,now)=>{const a=v&&v.av;if(!a||a.jour!==quand(now,{year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('-'))return[];const g={};a.l.filter(x=>x.n>2).forEach(x=>{const k=x.n+'/'+x.alt;(g[k]=g[k]||{n:x.n,alt:x.alt,m:[]}).m.push(x.m)});return Object.values(g).sort((a,b)=>b.n-a.n)},
-lieuM=x=>(x.alt?`au-dessus de ${nb(x.alt)} m `:'')+(x.m.length>1?'dans les massifs du '+x.m.join(' et du '):'dans le massif du '+x.m[0]),
+lieuM=x=>(x.alt?`au-dessus de ${nb(x.alt).replace(/\s/g,'\u00a0')}\u00a0m `:'')+(x.m.length>1?'dans les massifs du '+x.m.join(' et du '):'dans le massif du '+x.m[0]),
 // les bulletins en cours, en une phrase simple
 vigi=(v,now)=>{const NV={vert:0,jaune:1,orange:2,rouge:3},j=x=>quand(x,{year:'numeric',month:'2-digit',day:'2-digit'}),hh=x=>heure(x).replace(/^0.h$/,'minuit'),A=v.l.map(x=>({...x,a:new Date(x.debut),z:new Date(x.fin)})),au=j(now),dm=j(new Date(+now+864e5)),act=A.filter(x=>x.z>now&&(x.a<=now||j(x.a)===au)),D=A.filter(x=>j(x.a)===dm||x.a<=now&&j(new Date(x.z-1))===dm),
 fort=L=>L.reduce((a,x)=>NV[x.c]>NV[a]?x.c:a,'vert'),co=z=>fort(act.filter(x=>x.d===z)),

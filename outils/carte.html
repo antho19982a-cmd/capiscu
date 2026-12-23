@@ -51,7 +51,7 @@ etiquettes=(id,V)=>{$(id).innerHTML=V.map(v=>`<div class="mv${v[6]?' g':''}" sty
 pose=(E,X)=>E.forEach((e,i)=>{const x=X[i],k=x.g+x.j;if(k!==e.k){e.i.innerHTML=x.s||IC(x.g,x.j);e.k=k}e.b.textContent=deg(x.t)}),
 // les massifs ou le risque d'avalanche est d'au moins 3 sur 5
 massifs=(v,now)=>{const a=v&&v.av;if(!a||a.jour!==quand(now,{year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('-'))return[];const g={};a.l.filter(x=>x.n>2).forEach(x=>{const k=x.n+'/'+x.alt;(g[k]=g[k]||{n:x.n,alt:x.alt,m:[]}).m.push(x.m)});return Object.values(g).sort((a,b)=>b.n-a.n)},
-lieuM=x=>(x.alt?`au-dessus de ${nb(x.alt)} m `:'')+(x.m.length>1?'dans les massifs du '+x.m.join(' et du '):'dans le massif du '+x.m[0]),
+lieuM=x=>(x.alt?`au-dessus de ${nb(x.alt).replace(/\s/g,'\u00a0')}\u00a0m `:'')+(x.m.length>1?'dans les massifs du '+x.m.join(' et du '):'dans le massif du '+x.m[0]),
 // les bulletins en cours, en une phrase simple
 vigi=(v,now)=>{const NV={vert:0,jaune:1,orange:2,rouge:3},j=x=>quand(x,{year:'numeric',month:'2-digit',day:'2-digit'}),hh=x=>heure(x).replace(/^0.h$/,'minuit'),A=v.l.map(x=>({...x,a:new Date(x.debut),z:new Date(x.fin)})),au=j(now),dm=j(new Date(+now+864e5)),act=A.filter(x=>x.z>now&&(x.a<=now||j(x.a)===au)),D=A.filter(x=>j(x.a)===dm||x.a<=now&&j(new Date(x.z-1))===dm),
 fort=L=>L.reduce((a,x)=>NV[x.c]>NV[a]?x.c:a,'vert'),co=z=>fort(act.filter(x=>x.d===z)),
@@ -95,11 +95,11 @@ if(ra[0]>=60)plus.push(`${RO[oc(ra[2])]} jusqu’à ${Math.round(ra[0]/5)*5} km/
 const he=x=>heure(new Date(x)).replace(/\u00a0/g,' '),RL=(D.releves||[]).filter(r=>now-r.t<72e5),hr=RL.length?RL.map(r=>r.t).sort((a,b)=>RL.filter(r=>r.t===b).length-RL.filter(r=>r.t===a).length||b-a)[0]:0,Q=RL.filter(r=>r.t===hr),
 par=[...new Set(Q.map(r=>r.c))].sort((a,b)=>a-b).map(c=>deg(c)+' à '+et(Q.filter(r=>r.c===c).map(r=>r.n.slice(2)))),max=`${deg(hm[0])} ${V[hm[1]][1]}`,vrai=Q.length>2,
 tot=vrai?`À ${he(hr)}, il faisait ${et(par)}.`:'',deux=['à Ajaccio','à Bastia'].map(n=>Q.find(r=>r.n===n)),court=vrai&&deux[0]&&deux[1]?`À ${he(hr)}, il faisait ${deg(deux[0].c)} à Ajaccio et ${deg(deux[1].c)} à Bastia.`:tot,ap=`Jusqu’à ${max} cet après-midi.`,
-fi=vrai?'(Météo-France, Open-Meteo, aéroports)':'(Météo-France via Open-Meteo)',lg=b=>[...b.join('\n\n')].reduce((n,c)=>n+(c==='\ufe0f'?0:c.codePointAt(0)>0x2100?2:1),0),te='🔴'+em+' MÉTÉO - ';
+fi=vrai?'(Météo-France, Open-Meteo, aéroports)':'(Météo-France via Open-Meteo)',net=s=>s.replace(/\u00a0/g,' ').replace(/(\d) (?=\d{3}\b)/g,'$1').replace(/(\d) (?=(?:m|km\/h|h)(?![a-zà-ÿ]))/g,'$1').replace(/(\dh) (?=\d\d\b)/g,'$1'),lg=b=>[...net(b.join('\n\n'))].reduce((n,c)=>n+(c==='\ufe0f'?0:c.codePointAt(0)>0x2100?2:1),0),te='🔴'+em+' MÉTÉO - ';
 let bouts;{// du plus complet au plus court : on garde toujours le ciel et la vigilance, dans la limite de X
 const vl=vi&&vi.n?`⚠️ Vigilance ${vi.titre[0].toLowerCase()+vi.titre.slice(1)}`:'',av=/avalanche/.test(vl)&&MA.length,VI_=vl?av?[vl+'. '+MA.map(x=>`Risque de ${x.n} sur 5 ${lieuM(x)}.`).join(' '),vl.replace(' pour les avalanches',' avalanches')+', '+MA.map(x=>`risque ${x.n} sur 5 ${lieuM(x)}`).join(', ')+'.',vl+'.']:[vl+'.']:[''],ap2=`Jusqu’à ${deg(hm[0])} cet après-midi.`,p2=p1.split('. ')[0].replace(/\.?$/,'.'),
 // chaque raccourci a un cout : on prend la version la moins raccourcie qui tient dans un tweet
 TE=[...(vrai?[[tot+' '+ap,0],[court+' '+ap,1],[court+' '+ap2,2]]:[]),[ap,vrai?6:0],[ap2,vrai?7:1],['',14]],VE=VI_.map((v,i)=>[v,av?[0,3,20][i]:0]);let mieux=99;
 for(const[p,cp]of[[p1,0],[p2,p2===p1?0:3]])for(const[t,ct]of TE)for(const[v,cv]of VE)for(let k=plus.length;k>=0;k--){const c=cp+ct+cv+5*(plus.length-k),b=[te+p,t,v,plus.slice(0,k).join(' '),fi].filter(Boolean);if(c<mieux&&lg(b)<=280){mieux=c;bouts=b}}}
-window.TWEET={jour:aj,titre:ti.replace(/<br>/g,' '),texte:bouts.join('\n\n').replace(/\u00a0/g,' '),alt:`Carte météo de la Corse, ${$('j').textContent}. `+V.map((v,q)=>`${v[0]} ${deg(W[q].hourly.temperature_2m[i])}`).join(', ')+'.'};
+window.TWEET={jour:aj,titre:ti.replace(/<br>/g,' '),texte:net(bouts.join('\n\n')),alt:`Carte météo de la Corse, ${$('j').textContent}. `+V.map((v,q)=>`${v[0]} ${deg(W[q].hourly.temperature_2m[i])}`).join(', ')+'.'};
 })()</script></body></html>
