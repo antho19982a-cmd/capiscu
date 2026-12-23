@@ -10,10 +10,10 @@ EAU=f'''<section id="e1"><div class="w mt"><div class="mh"><h1>L’eau en Corse<
 <div class="mz" id="ez"><div class="mm em">{CARTE_IMG}<svg id="es" viewBox="0 0 350 545" role="group" aria-label="Fleuves et rivières de Corse"></svg></div><p class="ei">Appuie sur un fleuve ou une rivière.</p><div class="cu">{PLAY.replace("Lancer l’animation","Revoir la semaine")}<div class="cz"><output id="hl" for="sl">En ce moment</output><input id="sl" type="range" min="0" max="168" value="168" step="any" aria-label="Revoir les 7 derniers jours"><div id="jj" role="group" aria-label="Choisir le jour"></div></div></div></div>
 <div class="mb" id="eb"><div id="ef" aria-live="polite"></div><div id="eg"></div></div></div></section>
 <section id="e6" hidden><div class="w"><h2>Se baigner en rivière</h2><p class="el" id="bt"></p><div id="bg"></div><p class="s" id="bs"></p></div></section>
-<section id="e5" hidden><div class="w"><h2>La pluie depuis septembre</h2><p class="el" id="pt"></p><ul class="bl" id="pr"></ul><p class="s" id="ps"></p></div></section>
+<section id="e5" hidden><div class="w"><h2>La pluie depuis septembre</h2><p class="el" id="pt"></p><ul class="jauges" id="pr"></ul><p class="s" id="ps"></p></div></section>
 <section id="e2" hidden><div class="w"><h2>Les nappes phréatiques</h2><p class="el" id="np"></p><div id="nl"></div></div></section>
 <section id="e3"><div class="w"><h2>Les barrages</h2><p class="el">Entre fin juin et fin août 2026, les réserves des 15 barrages sont passées de {BARR_J} à {BARR_T}&nbsp;%. {BARR_SUITE}</p>
-<ul class="bl">'''+''.join(map(_b,BARRAGES[:5]))+f'''</ul><details class="bd"><summary>Les {len(BARRAGES)-5} autres barrages</summary><ul class="bl">'''+''.join(map(_b,BARRAGES[5:]))+f'''</ul></details>
+<ul class="jauges">'''+''.join(map(_b,BARRAGES[:5]))+f'''</ul><details class="bd"><summary>Les {len(BARRAGES)-5} autres barrages</summary><ul class="jauges">'''+''.join(map(_b,BARRAGES[5:]))+f'''</ul></details>
 <p class="s">Remplissage au {BARR_DATE}, dernier bulletin publié. Le trait blanc marque le niveau de fin juin. DREAL Corse, EDF, Office d’équipement hydraulique de Corse, préfecture de la Haute-Corse.</p></div></section>
 <section id="e4"><div class="w"><p class="s">« Haut » ou « bas » compare la mesure à celles des autres années à la même période. Le niveau normal couvre la moitié des années. Un niveau haut n’est pas une alerte. En cas de crue, suis <a href="https://www.vigicrues.gouv.fr">Vigicrues</a> et les consignes de la préfecture.</p>
 <p class="s">Mesures brutes, parfois corrigées ensuite. Débits, DREAL Corse et EDF. Nappes, BRGM. Données Hub’Eau, Eaufrance. Pluie, Météo-France. Restrictions, VigiEau. Tracé des fleuves, IGN.</p></div></section>
@@ -42,15 +42,15 @@ CSS_EAU='''
 #nl li{padding:5px 0;color:var(--b)}#nl ul{padding:0 0 14px}#nl .jg{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;height:15px}#nl .jg i{border-radius:3px;background:rgba(163,211,218,.2)}#nl .jg i.o{background:var(--c)}
 #bg{margin-top:20px}#nl u,#bg u{width:13px;height:13px;background:linear-gradient(var(--k),var(--k)) center/13px 2.500px no-repeat,linear-gradient(var(--k),var(--k)) center/2.500px 13px no-repeat;transition:transform .2s}#nl [open] u,#bg [open] u{transform:rotate(45deg)}
 #bg summary{display:grid;grid-template-columns:6px 1fr auto 13px;gap:14px;align-items:center;padding:14px 0;font-size:19px;cursor:pointer;list-style:none}#bg summary i{align-self:stretch;border-radius:6px;background:var(--c)}#bg p{display:grid;gap:5px;padding:0 0 16px 20px;font-size:16px;color:var(--b)}#bg p b{color:#fff}#bg+.s{margin-top:16px}
-#e3{background:var(--p2)}.bl{margin:20px 0 14px}.bl li{display:grid;grid-template-columns:104px minmax(0,1fr) 62px;gap:14px;align-items:center;padding:8px 0}.bl b{font-size:17px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}.bl strong{font-size:19px;line-height:1;font-weight:800;letter-spacing:-.03em;text-align:right;white-space:nowrap}
-.bl i{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--c,#7FD0F0) var(--v),rgba(163,211,218,.16) 0)}.bl i:after{content:"";position:absolute;left:calc(var(--j) - 1px);top:-3px;width:2px;height:20px;background:#fff}
-.bd summary{padding:14px 0;font-size:18px;font-weight:700;cursor:pointer}.bd .bl{margin-top:0}#e5{background:var(--p)}#e2{padding-top:0!important}
+#e3{background:var(--p2)}.jauges{margin:20px 0 14px}.jauges li{display:grid;grid-template-columns:104px minmax(0,1fr) 62px;gap:14px;align-items:center;padding:8px 0}.jauges b{font-size:17px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}.jauges strong{font-size:19px;line-height:1;font-weight:800;letter-spacing:-.03em;text-align:right;white-space:nowrap}
+.jauges i{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,var(--c,#7FD0F0) var(--v),rgba(163,211,218,.16) 0)}.jauges i:after{content:"";position:absolute;left:calc(var(--j) - 1px);top:-3px;width:2px;height:20px;background:#fff}
+.bd summary{padding:14px 0;font-size:18px;font-weight:700;cursor:pointer}.bd .jauges{margin-top:0}#e5{background:var(--p)}#e2{padding-top:0!important}
 #e4{padding:34px 0 60px}#e4 .s+.s{margin-top:12px}#e4 a{color:inherit;text-underline-offset:3px}
 @media(min-width:960px){
 #e1{padding:56px 0 72px}#e1 h1{font-size:76px}#e1 .mt{grid-template-columns:minmax(0,1fr) 520px;grid-template-rows:auto 1fr}#e1 .mz{grid-column:2;grid-row:1/3}.em{width:100%!important;margin:0!important}#e1 .mb{margin-top:0}#ea{font-size:19px}
 #ef{margin-top:40px;padding-top:30px}#ef svg{max-width:640px}.el{font-size:21px;margin-top:18px}
 #nl{max-width:760px;margin-top:30px}#nl summary,#nl li{font-size:19px;grid-template-columns:1fr 170px 116px 13px}#nl summary b{font-size:22px}#bg{max-width:760px}
-.bl{max-width:760px}.bl li{grid-template-columns:150px minmax(0,1fr) 76px;gap:22px}.bl b{font-size:20px}.bl strong{font-size:23px}.em~.cu{margin-top:18px}
+.jauges{max-width:760px}.jauges li{grid-template-columns:150px minmax(0,1fr) 76px;gap:22px}.jauges b{font-size:20px}.jauges strong{font-size:23px}.jauges{display:block}#e1 #jj button{font-size:16px}
 }
 @media(min-width:960px) and (max-width:1180px){#e1 .mt{grid-template-columns:minmax(0,1fr) 440px}}
 '''
