@@ -23,12 +23,12 @@ if(!R){R={t:now,riv:[],nap:[]};
  console.log('normales :',R.riv.length,'rivieres dont',R.riv.filter(x=>x.q).length,'avec normale,',R.nap.length,'nappes dont',R.nap.filter(x=>x.q).length)}
 const O={t:now,d:{riv:{},nap:{}}},per=t=>Math.min(35,Math.floor(rang(t)/10.15)),moy=L=>L.reduce((a,b)=>a+b,0)/L.length,ar=x=>+x.toPrecision(3);
 // rivieres : la semaine ecoulee, une valeur par heure
-for(const g of['Q','H'])for(let i=0;i<R.riv.length;i+=20)try{const C=R.riv.slice(i,i+20).filter(s=>g==='Q'||!O.d.riv[s.c]);if(!C.length)continue;
- const L=await tout(H+`v2/hydrometrie/observations_tr?code_entite=${C.map(s=>s.c)}&grandeur_hydro=${g}&date_debut_obs=${new Date(now-7.2*J).toISOString().slice(0,19)}Z&timestep=60&size=20000&fields=code_station,date_obs,resultat_obs`);
- for(const s of C){const V=L.filter(x=>x.code_station===s.c&&x.resultat_obs!=null).map(x=>[Date.parse(x.date_obs),x.resultat_obs/1000]).sort((a,b)=>a[0]-b[0]);if(!V.length)continue;
-  const z=V.at(-1),a=h=>{const c=z[0]-h*36e5,x=V.reduce((p,v)=>Math.abs(v[0]-c)<Math.abs(p[0]-c)?v:p);return Math.abs(x[0]-c)<54e5?ar(x[1]):null},m=V.filter(v=>v[0]>z[0]-864e5).map(v=>v[1]),q=g==='Q'&&s.q?s.q[per(z[0])]:null,mj=moy(m),k=[];
-  for(let h=168;h>=0;h-=3)k.push(a(h));
-  O.d.riv[s.c]={g,t:z[0],v:ar(z[1]),h6:a(6),h24:a(24),m:ar(mj),e:q&&m.length>=12?q.filter(x=>mj>x).length:null,q,s:k}}}catch(e){err.push(g+i+' '+e.message)}
+const vus=new Set;
+for(const s of R.riv){if(s.j<200&&!s.q&&s.ans<1||vus.has(s.c.slice(0,8)))continue;try{
+ const V=(await tout(H+`v2/hydrometrie/observations_tr?code_entite=${s.c}&grandeur_hydro=Q&date_debut_obs=${new Date(now-7.2*J).toISOString().slice(0,19)}Z&timestep=60&size=1000&fields=code_station,date_obs,resultat_obs`)).filter(x=>x.resultat_obs!=null).map(x=>[Date.parse(x.date_obs),x.resultat_obs/1000]).sort((a,b)=>a[0]-b[0]);if(!V.length)continue;vus.add(s.c.slice(0,8));
+ const z=V.at(-1),a=h=>{const c=z[0]-h*36e5,x=V.reduce((p,v)=>Math.abs(v[0]-c)<Math.abs(p[0]-c)?v:p);return Math.abs(x[0]-c)<54e5?ar(x[1]):null},m=V.filter(v=>v[0]>z[0]-864e5).map(v=>v[1]),q=s.q?s.q[per(z[0])]:null,mj=moy(m),k=[];
+ for(let h=168;h>=0;h-=3)k.push(a(h));
+ O.d.riv[s.c]={t:z[0],v:ar(z[1]),h6:a(6),h24:a(24),m:ar(mj),e:q&&m.length>=12?q.filter(x=>mj>x).length:null,q,s:k}}catch(e){err.push(s.c+' '+e.message)}}
 // nappes
 for(const s of R.nap)try{const L=(await lire(H+`v1/niveaux_nappes/chroniques_tr?code_bss=${encodeURIComponent(s.c)}&date_debut_mesure=${jour(now-32*J)}&size=5000&sort=desc&fields=timestamp_mesure,niveau_eau_ngf`)).data.filter(x=>x.niveau_eau_ngf!=null).map(x=>[x.timestamp_mesure,x.niveau_eau_ngf]).sort((a,b)=>a[0]-b[0]);if(!L.length)continue;
  const z=L.at(-1),m=c=>{const V=L.filter(x=>Math.abs(x[0]-c)<432e5).map(x=>x[1]);return V.length?+moy(V).toFixed(2):null},v=m(z[0]-432e5),q=s.q?s.q[per(z[0])]:null,k=[];for(let d=30;d>=0;d--)k.push(m(z[0]-432e5-d*J));
@@ -38,7 +38,7 @@ try{O.d.eau=(await lire('https://api.vigieau.beta.gouv.fr/api/departements')).fi
 // vigilance crues sur les troncons corses
 try{const g=await lire('https://www.vigicrues.gouv.fr/services/1/InfoVigiCru.geojson'),xy=c=>Array.isArray(c[0])?xy(c[0]):c;
  O.d.crues=g.features.filter(f=>{const[x,y]=xy(f.geometry.coordinates);return x>8.3&&x<9.8&&y>41.2&&y<43.2}).map(f=>f.properties)}catch(e){err.push('vigicrues '+e.message)}
-const av=vieux(D+'/eau.json',3*J);if(Object.keys(O.d.riv).length<10&&av){console.log('trop peu de rivieres, copie precedente gardee');console.log(err.join('\n'));process.exit(0)}
+const av=vieux(D+'/eau.json',3*J);if(Object.keys(O.d.riv).length<10&&av&&Object.keys(av.d.riv).length){console.log('trop peu de rivieres, copie precedente gardee');console.log(err.join('\n'));process.exit(0)}
 for(const k of['eau','crues'])if(!O.d[k]&&av?.d[k]&&now-av.t<J/4)O.d[k]=av.d[k];
 O.err=err;writeFileSync(D+'/eau.json',JSON.stringify(O));
 console.log('eau :',Object.keys(O.d.riv).length,'rivieres,',Object.keys(O.d.nap).length,'nappes,',err.length,'erreurs');err.slice(0,20).forEach(x=>console.log(x));
