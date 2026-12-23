@@ -589,6 +589,9 @@ footer nav[aria-label="Pied de page"]{gap:0 calc(20px*var(--z))}
 .qi dt img,.qi dt>i{display:grid;place-items:center;width:100%;height:auto;aspect-ratio:1;border-radius:50%;background:#fff}
 .qi dt>i{background:var(--p2);box-shadow:inset 0 0 0 2px rgba(163,211,218,.5);font-style:normal;font-size:calc(24px*var(--z));letter-spacing:-.02em;color:var(--b)}
 .qi dd{margin-top:calc(14px*var(--z))}
+.qv .qi dt img{object-fit:cover;object-position:50% 12%}
+.qv .cpo{margin-top:calc(16px*var(--z))}
+.cpo a{color:inherit}
 .pr ul{margin:0}
 .pr li{list-style:none;display:grid;grid-template-columns:1fr auto;gap:2px calc(18px*var(--z));align-items:baseline;padding:calc(15px*var(--z)) 0;border-top:1px solid rgba(163,211,218,.28)}
 .pr li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}
