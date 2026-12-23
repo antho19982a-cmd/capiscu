@@ -36,7 +36,16 @@ export const lireVigilance = (xml, now) => {
   for (const x of C) { const k = x.d + x.p + jour(new Date(Date.parse(x.fin) - 1)); if (!vu[k] || x.emise > vu[k].emise) vu[k] = x }
   return { emise: bul ? new Date(bul).toISOString() : null, demain: L.some(x => neuf(x) && jour(new Date(x.debut)) === dem), l: Object.values(vu).map(({ d, c, p, debut, fin }) => ({ d, c, p, debut, fin })) };
 };
-await essai('vigilance', async () => ranger('vigilance', lireVigilance(await prendre(S.vigilance, 'text'), Date.now())));
+// risque d'avalanche par massif, bulletins de Météo-France diffusés au format européen (EAWS)
+const MASSIF = { 'FR-40': 'Cinto-Rotondo', 'FR-41': 'Renoso-Incudine' }, NIV = { low: 1, moderate: 2, considerable: 3, high: 4, very_high: 5 };
+export const lireAvalanches = j => Object.entries(MASSIF).map(([id, m]) => {
+  const R = (j.bulletins || []).filter(b => (b.regions || []).some(r => r.regionID === id)).flatMap(b => b.dangerRatings || []);
+  const n = Math.max(0, ...R.map(r => NIV[r.mainValue] || 0)), bas = R.filter(r => NIV[r.mainValue] === n).map(r => +(r.elevation && r.elevation.lowerBound) || 0);
+  return { m, n, alt: bas.length ? Math.min(...bas) : 0 };
+}).filter(x => x.n);
+let av = null; const auj = jour(new Date());
+await essai('avalanches', async () => { av = { jour: auj, l: lireAvalanches(await prendre(S.avalanches.replaceAll('JOUR', auj))) } });
+await essai('vigilance', async () => ranger('vigilance', { ...lireVigilance(await prendre(S.vigilance, 'text'), Date.now()), av }));
 
 // 2 bis. les vrais relevés des aéroports (messages METAR), toutes les 30 minutes à la source
 const AERO = { LFKJ: 'à Ajaccio', LFKB: 'à Bastia', LFKC: 'à Calvi', LFKF: 'à Figari', LFKS: 'à Solenzara' };
