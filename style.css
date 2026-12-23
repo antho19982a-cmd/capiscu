@@ -322,3 +322,31 @@ footer{padding:64px 0 72px}
 }
 @media(hover:hover){#ro2 button:hover span{text-decoration:underline var(--k) 3px;text-underline-offset:6px}.zb button:hover,#zr:hover{background:var(--b)}}
 @media(min-width:960px) and (max-width:1180px){.cg{grid-template-columns:minmax(0,1fr) 520px;gap:0 48px}.pt{grid-template-columns:minmax(0,1fr) 380px;gap:0 48px}.fa3{gap:28px}#ro2{column-gap:48px}}
+
+.vx .bar div i{width:calc((100% - 92px)*var(--l)/.72)}.vx .bar div b{margin-left:calc((100% - 92px)*var(--l)/.72 + 10px)}.js .vx .bar:not(.vu) i{width:0}
+/* ---- décryptage « On vit plus vieux » */
+.vx .ph img{object-position:50% 34%}
+#s4 .gl{gap:22px}#s4 .gl b{display:block;font-size:clamp(34px,10vw,50px)}#s4 .gl span{display:block;font-size:17px;margin-top:3px}#s4 .gl em{margin-left:auto;font-style:normal;font-size:clamp(24px,7vw,34px);font-weight:800;letter-spacing:-.04em;color:var(--e)}
+.vx .cm .ch2{margin-top:20px}.vx .cl{font-weight:700;margin-top:18px;min-height:4.7em}
+.map2{margin:20px 0 0}.map2 path{stroke:#0A3439;stroke-width:1.6;stroke-linejoin:round;transition:fill .25s}.map2 text{font-size:14.5px;font-weight:700;letter-spacing:-.02em}.map2 text[data-r="94"]{font-size:27px;font-weight:800;letter-spacing:-.045em}
+.vd{color:var(--k);font-weight:700;font-size:19px;margin-bottom:-2px}.vx .vd+h2{margin-top:2px;margin-bottom:12px}.art .vd{margin-top:60px}
+.gd{padding-top:12px!important}.gd h2{font-size:clamp(36px,9.6vw,56px)!important}
+.rk ol{list-style:none;margin:0;padding:0}.rk li{list-style:none}.rk li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-top:1px solid rgba(163,211,218,.28);font-size:20px;font-weight:600}.rk li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}.rk b{font-size:24px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}.rk .k{color:var(--k)}.rk .k span{font-weight:800}
+.tb table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.tb th,.tb td{padding:13px 0 13px 10px;text-align:right;font-size:18px;font-weight:700;border-top:1px solid rgba(163,211,218,.28);white-space:nowrap}.tb thead th{border-top:0;font-size:15px;font-weight:600;color:var(--e);padding-bottom:8px;vertical-align:bottom}.tb th:first-child{text-align:left;padding-left:0;font-weight:600}.tb tbody tr:last-child>*{border-bottom:1px solid rgba(163,211,218,.28)}.tb .k>*{color:var(--k)}
+.ill figure{margin:60px 0 0}.ill img{display:block;width:100%;height:auto;border-radius:18px}
+.lire{display:block;text-decoration:none;color:#fff;margin-top:44px;padding-top:20px;border-top:1px solid rgba(163,211,218,.28)}.lire b{display:block;font-size:clamp(23px,6vw,30px);line-height:1.15;font-weight:800;letter-spacing:-.03em;text-decoration:underline var(--k) 3px;text-underline-offset:6px;margin-top:4px}.lire+.so{margin-top:34px}.so+.so{margin-top:0;border-top:0}.src p{font-size:16px;line-height:1.5;color:var(--b)}
+footer nav[aria-label="Pied de page"]{gap:0 20px}
+/* accueil : le décryptage précédent */
+.dk>a{display:block}.dk>a img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:60% 82%;border-radius:18px}.dk{margin-top:56px!important}.dk .ct{margin-top:18px}.dk .go{margin-top:14px}
+@media(max-width:379px){.tb th,.tb td{font-size:15px;padding-left:5px}.tb thead th{font-size:13px}.vx .bar div{grid-template-columns:96px minmax(0,1fr);font-size:15px}}
+.dk .s{margin-top:16px!important}
+@media(min-width:960px){
+.vx .ph img{object-position:50% 20%;height:min(62svh,660px)}
+.map2{margin:0}.map2 svg{width:min(100%,600px);margin:0 auto}.map2 figcaption{text-align:center}
+.vd{font-size:21px}.art .vd{margin-top:0}.art .bl:has(>.ba>.vd){margin-top:104px}.art .du:has(.vd),.vx .du:has(h2){margin-top:104px}.vx .du h2{margin-top:0;margin-bottom:14px}.vx .du:has(h2) h3{margin-top:8px}
+.gd{margin-top:120px!important;display:grid;grid-template-columns:minmax(0,1fr) 640px;gap:0 96px;align-items:end}.gd h2{margin:0!important;font-size:72px!important}.gd p{margin:0!important}
+.bb .tb{max-width:640px}.tb th,.tb td{font-size:20px;padding:15px 0 15px 14px}.tb thead th{font-size:16px}.rk li{font-size:22px;padding:15px 0}.rk b{font-size:27px}
+.ill figure{margin:104px auto 0;max-width:1000px}
+.dk{margin-top:104px!important}.dk .ct{margin-top:0}
+}
+@media(min-width:960px) and (max-width:1180px){.gd{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}}
