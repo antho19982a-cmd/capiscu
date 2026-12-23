@@ -8,13 +8,13 @@ if (!D.carte) { console.log('pas de météo récente, pas de carte'); process.ex
 const b = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : { channel: 'chrome' });
 // MAINTENANT=2026-12-24T11:30:00Z permet de voir la carte d'un autre moment
 const M = process.env.MAINTENANT ? Date.parse(process.env.MAINTENANT) : 0;
-// la carte du jour, et les jours de fête celle de la soirée ou du lendemain (sinon carte.html ne rend rien)
-for (const [mode, nom] of [['', 'carte-du-jour'], ['soir', 'carte-soir'], ['demain', 'carte-demain']]) {
+// la carte du jour, les jours de fête celle de la soirée ou du lendemain, et l'alerte en cas de vigilance orange ou rouge (sinon rien)
+for (const [mode, nom] of [['', 'carte-du-jour'], ['soir', 'carte-soir'], ['demain', 'carte-demain'], ['alerte', 'alerte']]) {
   const p = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 2 });
   p.on('pageerror', e => { console.log('erreur', nom, e.message); if (!mode) process.exitCode = 1 });
   if (M) await p.addInitScript(F => { const R = Date; window.Date = class extends R { constructor(...a) { a.length ? super(...a) : super(F) } static now() { return F } } }, M);
   await p.addInitScript(([d, m]) => { window.D = d; window.MODE = m }, [D, mode]);
-  await p.goto(new URL('./carte.html', import.meta.url).href); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
+  await p.goto(new URL(mode === 'alerte' ? './alerte.html' : './carte.html', import.meta.url).href); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
   const r = await p.evaluate(() => window.TWEET);
   if (r && r.texte) {
     await p.screenshot({ path: `${OUT}/${nom}.jpg`, type: 'jpeg', quality: 90 });
