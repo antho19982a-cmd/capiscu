@@ -17,3 +17,6 @@ Cette branche contient ce qui fabrique le site. La branche `main` contient le si
 
 ## Règles d'écriture
 Phrases simples et complètes, avec des chiffres vérifiés à la source. Chiffres en chiffres (6 ans, 2 vols), « 18 h 30 » avec des espaces. Pas de deux-points dans les titres, pas de slogan, pas d'info répétée. Neutralité politique, présomption d'innocence, « selon » pour les accusations. Ne jamais prendre le portrait d'une personnalité sur le web. Chaque ajout a sa source en bas de page.
+
+## Alerte vigilance et zones
+`outils/zones.json` (dans le dépôt, pas dans l'atelier, jamais écrasé) contient les zones de Météo-France relevées par la tâche « Alerte vigilance » avec `outils/zones.py`, à partir d'un gros plan de la carte par phénomène de https://vigilance.meteofrance.fr/fr. `alerte.html` les utilise seulement si elles vont avec la vigilance du département (même phénomène, même jour, même niveau le plus élevé). Sinon, la carte colore les départements et l'écrit en bas.

@@ -111,7 +111,7 @@ for f in set(glob.glob(O+'**/index.html',recursive=True)):
     open(f,'w',encoding='utf-8').write(t_)
 # ---------- tache automatique : meteo et vigilance copiees toutes les heures dans la branche « donnees »
 os.makedirs(O+'outils'); os.makedirs(O+'.github/workflows'); shutil.copy(R+'src/outils/meteo.yml',O+'.github/workflows/meteo.yml')
-for n in ('meteo.mjs','carte.mjs','breves.mjs'): shutil.copy(R+'src/outils/'+n,O+'outils/')
+for n in ('meteo.mjs','carte.mjs','breves.mjs','zones.py'): shutil.copy(R+'src/outils/'+n,O+'outils/')
 j_=lambda L:','.join(str(x) for x in L); MF_='&timezone=Europe%2FParis&models=meteofrance_seamless'; OM='https://api.open-meteo.com/v1/forecast?'; CO_=json.load(open(R+'src/cols.json'))
 pos=lambda L,a=2,b=3:f'latitude={j_(x[a] for x in L)}&longitude={j_(x[b] for x in L)}'
 json.dump({'cartes':{'accueil':OM+pos(VI)+'&hourly=temperature_2m,weather_code,is_day,sunshine_duration&forecast_days=2'+MF_,
