@@ -1,0 +1,40 @@
+# Toutes les heures : météo (Open-Meteo) et vigilance (Météo-France via MeteoAlarm).
+# Le résultat va dans la branche « donnees », que le site lit. Rien d'autre n'est modifié.
+name: Météo et vigilance
+on:
+  schedule:
+    - cron: '9 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['outils/**', '.github/workflows/meteo.yml']
+permissions:
+  contents: write
+concurrency:
+  group: meteo
+jobs:
+  meteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reprendre les données précédentes
+        run: |
+          mkdir -p donnees
+          if git fetch --depth=1 origin donnees; then git archive FETCH_HEAD | tar -x -C donnees; fi
+      - name: Récupérer la météo et la vigilance
+        run: node outils/meteo.mjs donnees
+      - name: Dessiner la carte du jour
+        continue-on-error: true
+        run: |
+          npm i --no-save --no-package-lock --silent playwright-core@1.49.1
+          node outils/carte.mjs donnees
+      - name: Ranger dans la branche donnees
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd donnees
+          git init -q -b donnees
+          git add -A
+          git -c user.name="Capiscu" -c user.email="antho19982a-cmd@users.noreply.github.com" commit -qm "Météo et vigilance"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" donnees

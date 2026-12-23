@@ -1,0 +1,54 @@
+// Récupère la météo et la vigilance, puis les range dans le dossier donné en argument.
+// Si une source ne répond pas, la version précédente est gardée : le site voit son âge et s'adapte.
+import fs from 'node:fs/promises';
+const OUT = process.argv[2], S = JSON.parse(await fs.readFile(new URL('./sources.json', import.meta.url), 'utf8'));
+const dodo = ms => new Promise(r => setTimeout(r, ms));
+const prendre = async (u, type = 'json') => {
+  for (let n = 0; ; n++) try {
+    const r = await fetch(u, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'capiscu.fr' } });
+    if (!r.ok) throw Error('réponse ' + r.status);
+    return await r[type]();
+  } catch (e) { if (n > 2) throw e; await dodo(5000 * 3 ** n) }
+};
+const lire = async f => { try { return JSON.parse(await fs.readFile(`${OUT}/${f}.json`, 'utf8')) } catch { return null } };
+const ranger = async (f, d) => fs.writeFile(`${OUT}/${f}.json`, JSON.stringify({ t: Date.now(), d }));
+const complet = d => { for (const w of [d].flat()) if (w.hourly && !(w.hourly.temperature_2m || w.hourly.wind_speed_10m).slice(0, 30).every(x => x != null)) throw Error('données incomplètes'); return d };
+let ok = 0, rates = [];
+const essai = async (nom, f) => { try { await f(); ok++ } catch (e) { rates.push(nom + ', ' + e.message) } };
+await fs.mkdir(OUT + '/communes', { recursive: true });
+
+// 1. les cartes, toutes les heures
+for (const [nom, u] of Object.entries(S.cartes)) await essai(nom, async () => ranger(nom, complet(await prendre(u))));
+
+// 2. la vigilance de Météo-France, transmise par MeteoAlarm
+const DEP = { FR832: '2B', FR831: '2A' }, COUL = { Yellow: 'jaune', Orange: 'orange', Red: 'rouge' };
+const PH = [[/avalanche/i, 'les avalanches'], [/snow|ice/i, 'la neige et le verglas'], [/thunder/i, 'les orages'], [/flood/i, 'la pluie et les inondations'], [/rain/i, 'la pluie'], [/coast/i, 'les vagues'], [/high.?temp/i, 'la canicule'], [/low.?temp/i, 'le grand froid'], [/fire/i, 'les feux de forêt'], [/wind/i, 'le vent']];
+const paris = (d, o) => new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', ...o }).format(d);
+const jour = d => paris(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
+export const lireVigilance = (xml, now) => {
+  const tag = (e, n) => (e.match(new RegExp(`<${n}>([^<]*)</${n}>`)) || [])[1];
+  const L = xml.split('<entry>').slice(1).map(e => { const m = (tag(e, 'title') || '').match(/^(Yellow|Orange|Red) (.+?) Warning issued/); return m && { d: DEP[tag(e, 'value')], c: COUL[m[1]], p: (PH.find(x => x[0].test(m[2])) || [])[1] || null, debut: tag(e, 'cap:onset'), fin: tag(e, 'cap:expires'), emise: tag(e, 'cap:sent'), type: tag(e, 'cap:message_type'), st: tag(e, 'cap:status') } }).filter(x => x && x.type !== 'Cancel' && x.st === 'Actual');
+  if (!/<feed/.test(xml)) throw Error('flux illisible');
+  // dernier bulletin régulier (6 h ou 16 h) : il remplace tout ce qui a été émis avant
+  const reg = L.map(x => new Date(x.emise)).filter(d => { const [h, m] = paris(d, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).split(/\D+/).map(Number); return (h === 6 || h === 16) && m < 40 });
+  const bul = reg.length ? Math.max(...reg) : 0, neuf = x => Date.parse(x.emise) >= bul - 12e5, dem = jour(new Date(now + 864e5));
+  const C = L.filter(x => x.d && neuf(x) && Date.parse(x.fin) > now), vu = {};
+  for (const x of C) { const k = x.d + x.p + jour(new Date(Date.parse(x.fin) - 1)); if (!vu[k] || x.emise > vu[k].emise) vu[k] = x }
+  return { emise: bul ? new Date(bul).toISOString() : null, demain: L.some(x => neuf(x) && jour(new Date(x.debut)) === dem), l: Object.values(vu).map(({ d, c, p, debut, fin }) => ({ d, c, p, debut, fin })) };
+};
+await essai('vigilance', async () => ranger('vigilance', lireVigilance(await prendre(S.vigilance, 'text'), Date.now())));
+
+// 3. les 368 pages de communes, toutes les 3 heures et par paquets pour respecter les limites d'Open-Meteo
+const der = await lire('communes');
+if (!der || Date.now() - der.t > 98e5) await essai('communes', async () => {
+  const N = 80; let n = 0;
+  for (let i = 0; i < S.communes.length; i += N) {
+    const P = S.communes.slice(i, i + N); if (i) await dodo(16000);
+    const R = complet(await prendre(S.commune.replace('LAT', P.map(p => p[1])).replace('LON', P.map(p => p[2]))));
+    if (R.length !== P.length) throw Error('paquet incomplet');
+    for (let k = 0; k < P.length; k++, n++) { const { hourly, minutely_15, daily } = R[k]; await ranger('communes/' + P[k][0], { hourly, minutely_15, daily }) }
+  }
+  await ranger('communes', n);
+});
+console.log(ok, 'sources à jour'); rates.forEach(r => console.log('raté :', r));
+if (!ok) process.exit(1);
