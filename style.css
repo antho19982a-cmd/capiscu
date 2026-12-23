@@ -325,6 +325,7 @@ footer{padding:64px 0 72px}
 @media(hover:hover){#ro2 button:hover span{text-decoration:underline var(--k) 3px;text-underline-offset:6px}.zb button:hover,#zr:hover{background:var(--b)}}
 @media(min-width:960px) and (max-width:1180px){.cg{grid-template-columns:minmax(0,1fr) 520px;gap:0 48px}.pt{grid-template-columns:minmax(0,1fr) 380px;gap:0 48px}.fa3{gap:28px}#ro2{column-gap:48px}}
 
+.dd>div>:first-child{margin-top:0}.dd>div+div{margin-top:36px}.dd>div+div>p:first-child{margin-top:-20px}.dd .tb{margin-top:0}
 .ccl{text-wrap:balance;color:var(--k);font-weight:800;font-size:clamp(26px,7vw,34px)!important;line-height:1.14!important;letter-spacing:-.035em;margin-bottom:6px}
 .vx .bar div i{width:calc((100% - 92px)*var(--l)/.72)}.vx .bar div b{margin-left:calc((100% - 92px)*var(--l)/.72 + 10px)}.js .vx .bar:not(.vu) i{width:0}
 /* ---- décryptage « On vit plus vieux » */
@@ -343,6 +344,7 @@ footer nav[aria-label="Pied de page"]{gap:0 20px}
 .dq{display:grid;gap:44px;margin:26px 0 30px}.dq a{display:block;text-decoration:none}.dq img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:60% 82%;border-radius:18px}.dq li:first-child img{object-position:50% 34%}#une.uv img{object-position:28% 40%}@media(max-width:860px){#une.uv img{height:60%;object-position:48% 0}#une.uv::after{background:linear-gradient(0deg,#0A3439 40.5%,rgba(10,52,57,.74) 51%,rgba(10,52,57,0) 70%)}}.dq h3{font-size:clamp(25px,6.6vw,34px);line-height:1.1;margin-top:18px;text-wrap:balance}.dq p{margin-top:8px;font-size:18px;line-height:1.45;max-width:32em}
 @media(max-width:379px){.tb th,.tb td{font-size:15px;padding-left:5px}.tb thead th{font-size:13px}.vx .bar div{grid-template-columns:96px minmax(0,1fr);font-size:15px}}
 @media(min-width:960px){
+.bl:has(>.dd)>figure{grid-area:1/2;align-self:center}.bl>.dd{grid-area:2/1/3/3;display:grid;grid-template-columns:minmax(0,1fr) 640px;gap:0 96px;margin-top:52px}.bl>.dd>div,.dd>div+div>p:first-child{margin-top:0}.art:not(.vx) .bl:has(>.bb>h3:first-child)>figure{grid-area:1/2}
 .vx .ph img{object-position:50% 33%;height:min(62svh,660px)}
 .map2{margin:0}.map2 svg{width:min(100%,600px);margin:0 auto}.map2 figcaption{text-align:center}
 .vd{font-size:21px}.art .vd{margin-top:0}.art .bl:has(>.ba>.vd){margin-top:104px}.art .du:has(.vd),.vx .du:has(h2){margin-top:104px}.vx .du h2{margin-top:0;margin-bottom:14px}.vx .du:has(h2) h3{margin-top:8px}
@@ -352,4 +354,4 @@ footer nav[aria-label="Pied de page"]{gap:0 20px}
 .dq{grid-template-columns:1fr 1fr;gap:0 56px;margin:36px 0 34px}.dq p{font-size:20px}
 }
 @media(hover:hover){.dq a:hover h3{text-decoration:underline var(--k) 3px;text-underline-offset:6px}}
-@media(min-width:960px) and (max-width:1180px){.gd{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}}
+@media(min-width:960px) and (max-width:1180px){.gd,.bl>.dd{grid-template-columns:minmax(0,1fr) 460px;gap:0 48px}}
