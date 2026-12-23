@@ -10,8 +10,8 @@ EAU=f'''<section id="e1"><div class="w mt"><div class="mh"><h1>L’eau en Corse<
 <div class="mz" id="ez"><div class="mm em">{CARTE_IMG}<svg id="es" viewBox="0 0 350 545" role="group" aria-label="Fleuves et rivières de Corse"></svg></div><p class="ei">Appuie sur un fleuve ou une rivière.</p><div class="cu">{PLAY.replace("Lancer l’animation","Revoir la semaine")}<div class="cz"><output id="hl" for="sl">En ce moment</output><input id="sl" type="range" min="0" max="168" value="168" step="any" aria-label="Revoir les 7 derniers jours"><div id="jj" role="group" aria-label="Choisir le jour"></div></div></div></div>
 <div class="mb" id="eb"><div id="ef" aria-live="polite"></div><div id="eg"></div></div></div></section>
 <section id="e6" hidden><div class="w"><h2>Se baigner en rivière</h2><p class="el" id="bt"></p><div id="bg"></div><p class="s" id="bs"></p></div></section>
-<section id="e5" hidden><div class="w"><h2>La pluie depuis septembre</h2><p class="el" id="pt"></p><ul class="jauges" id="pr"></ul><p class="s" id="ps"></p></div></section>
-<section id="e2" hidden><div class="w"><h2>Les nappes phréatiques</h2><p class="el" id="np"></p><div id="nl"></div></div></section>
+<div class="dx"><section id="e5" hidden><div class="w"><h2>La pluie depuis septembre</h2><p class="el" id="pt"></p><ul class="jauges" id="pr"></ul><p class="s" id="ps"></p></div></section>
+<section id="e2" hidden><div class="w"><h2>Les nappes phréatiques</h2><p class="el" id="np"></p><div id="nl"></div></div></section></div>
 <section id="e3"><div class="w"><h2>Les barrages</h2><p class="el">Entre fin juin et fin août 2026, les réserves des 15 barrages sont passées de {BARR_J} à {BARR_T}&nbsp;%. {BARR_SUITE}</p>
 <ul class="jauges">'''+''.join(map(_b,BARRAGES[:5]))+f'''</ul><details class="bd"><summary>Les {len(BARRAGES)-5} autres barrages</summary><ul class="jauges">'''+''.join(map(_b,BARRAGES[5:]))+f'''</ul></details>
 <p class="s">Remplissage au {BARR_DATE}, dernier bulletin publié. Le trait blanc marque le niveau de fin juin. DREAL Corse, EDF, Office d’équipement hydraulique de Corse, préfecture de la Haute-Corse.</p></div></section>
@@ -52,5 +52,16 @@ CSS_EAU='''
 #nl{max-width:760px;margin-top:30px}#nl summary,#nl li{font-size:19px;grid-template-columns:1fr 170px 116px 13px}#nl summary b{font-size:22px}#bg{max-width:760px}
 .jauges{max-width:760px}.jauges li{grid-template-columns:150px minmax(0,1fr) 76px;gap:22px}.jauges b{font-size:20px}.jauges strong{font-size:23px}.jauges{display:block}#e1 #jj button{font-size:16px}
 }
-@media(min-width:960px) and (max-width:1180px){#e1 .mt{grid-template-columns:minmax(0,1fr) 440px}}
+@media(min-width:960px){
+#e1{padding:36px 0 56px}#e1 h1{font-size:56px}#e1 #ph{font-size:22px;margin-top:12px}#ea{font-size:16px;margin-top:10px}
+#e1 .mt{grid-template-columns:minmax(0,1fr) 440px;gap:0 88px}#e1 .mz{position:sticky;top:92px;align-self:start}#e1 .mm.em{width:min(100%,calc((100vh - 300px)*.642))!important;min-width:300px;margin:0 auto!important}
+.em text{font-size:13px}.em .on text{font-size:15.500px}.ei{font-size:15px}#e1 .cu{margin:12px 0 0;grid-template-columns:52px 1fr;gap:14px}#e1 #pl{width:52px;height:52px}#e1 #pl svg{width:27px;height:27px}#e1 #hl{font-size:22px}#e1 #sl{height:34px}#e1 #jj{height:30px}#e1 #jj button{height:30px;font-size:14px}
+#ef{margin-top:26px;padding-top:22px}#ef h2{font-size:36px}#ef .eq{margin-top:10px;font-size:20px}#ef .eq b{font-size:58px}#ef .et_{margin-top:8px;font-size:19px}#ef p.ep{font-size:17px;line-height:1.45}#ef svg{max-width:500px;margin-top:14px}#ef svg text{font-size:10.500px}
+#eg{margin:22px 0 0}#eg>div{padding:9px 0}#eg h3{font-size:17px}#eg button{font-size:16px;padding:4px 0}
+#e2,#e3,#e5,#e6{padding:56px 0}#e2 h2,#e3 h2,#e5 h2,#e6 h2{font-size:40px}.el{font-size:18px;margin-top:12px}
+.jauges,#nl,#bg{max-width:680px}.jauges li{padding:6px 0;grid-template-columns:120px minmax(0,1fr) 66px}.jauges b{font-size:17px}.jauges strong{font-size:19px}.jauges i{height:12px}.jauges i:after{height:18px}
+#nl{margin-top:20px}#nl summary{padding:11px 0}#nl summary,#nl li{font-size:17px;grid-template-columns:1fr 140px 100px 13px}#nl summary b{font-size:18px}
+}
+@media(min-width:960px) and (max-width:1180px){#e1 .mt{grid-template-columns:minmax(0,1fr) 400px;gap:0 48px}}
+@media(min-width:1100px){.dx{display:grid;grid-template-columns:1fr 1fr;gap:0 88px;width:min(1224px,100% - 96px);margin:0 auto}.dx .w{padding:0;max-width:none;width:auto;margin:0}.dx #e2{padding-top:56px!important}.dx .el{min-height:2.9em}}
 '''
