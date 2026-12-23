@@ -1,0 +1,8 @@
+// Une seule fois : trace des fleuves et rivieres suivis (BD TOPO, IGN). node outils/cours.mjs donnees -> donnees/cours.json
+import{writeFileSync,existsSync}from'node:fs';
+const F=(process.argv[2]||'donnees')+'/cours.json';if(existsSync(F))process.exit(0);
+const N=['golo','golu','tavignan','gravona','prunelli','taravo','taravu','rizzanes','liamon','fango','fangu','porto','portu','bevinc','luri','aliso','alisu','regin','figarell','asco','ascu','tartagin','casalun','restonic','vecchi','tagnon','tagnone','alesan','alisgian','bravon','fium','orb','travo','travu','solenzar','barac','ortol','abatesc'],L=[];
+for(const n of N)try{const r=await fetch('https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3:cours_d_eau&COUNT=300&OUTPUTFORMAT=application/json&SRSNAME=CRS:84&CQL_FILTER='+encodeURIComponent(`toponyme ILIKE '%${n}%' AND BBOX(geometrie,8.5,41.3,9.6,43.1,'CRS:84')`),{signal:AbortSignal.timeout(90000)});const j=await r.json();
+ for(const f of j.features){const g=f.geometry,M=g.type==='LineString'?[g.coordinates]:g.coordinates;let km=0;const S=M.map(l=>{const o=[l[0]];for(let i=1;i<l.length;i++){km+=Math.hypot((l[i][0]-l[i-1][0])*82.5,(l[i][1]-l[i-1][1])*111);const p=o.at(-1);if(i===l.length-1||Math.hypot((l[i][0]-p[0])*82.5,(l[i][1]-p[1])*111)>.12)o.push(l[i])}return o.map(p=>[+p[0].toFixed(4),+p[1].toFixed(4)])});
+  if(km>4&&!L.some(x=>x.id===f.id))L.push({id:f.id,n:f.properties.toponyme,km:+km.toFixed(1),l:S})}}catch(e){console.log(n,e.message)}
+console.log('cours :',L.map(x=>x.n+' '+x.km).join(', '));if(L.length>20)writeFileSync(F,JSON.stringify(L));
