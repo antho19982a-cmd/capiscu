@@ -1,5 +1,5 @@
 import re,os,shutil,json,sys
-R='/home/claude/site/'; exec(open(R+'src/article.py').read()); exec(open(R+'src/meteo.py').read()); exec(open(R+'src/ordi.py').read()); exec(open(R+'src/pages_meteo.py').read()); exec(open(R+'src/suivi.py').read()); exec(open(R+'src/courses.py').read()); exec(open(R+'src/accueil.py').read()); exec(open(R+'src/population.py').read()); exec(open(R+'src/vieux.py').read()); exec(open(R+'src/eau.py').read())
+R='/home/claude/site/'; exec(open(R+'src/article.py').read()); exec(open(R+'src/meteo.py').read()); exec(open(R+'src/ordi.py').read()); exec(open(R+'src/pages_meteo.py').read()); exec(open(R+'src/suivi.py').read()); exec(open(R+'src/courses.py').read()); exec(open(R+'src/accueil.py').read()); exec(open(R+'src/population.py').read()); exec(open(R+'src/vieux.py').read()); exec(open(R+'src/eau.py').read()); exec(open(R+'src/serre.py').read())
 v=open(R+'src/maquette-v1.html',encoding='utf-8').read()
 styles=re.findall(r'<style>\n?(.*?)</style>',v,re.S)
 css='\n'.join(s for s in styles)+CSS_ART+METEO_CSS+'''
@@ -12,7 +12,7 @@ footer .rs{margin-top:14px;gap:4px 22px}footer .rs a{font-size:18px;text-decorat
 footer nav{flex-wrap:wrap;overflow:visible;justify-content:flex-start}
 [hidden]{display:none!important}
 '''
-css+=ORDI_CSS+CSS_M+CSS_ACC+CSS_POP+CSS_VIEUX+CSS_SUIVI+CSS_COU+CSS_EAU
+css+=ORDI_CSS+CSS_M+CSS_ACC+CSS_POP+CSS_VIEUX+CSS_SUIVI+CSS_COU+CSS_SERRE+CSS_EAU
 head=v[v.index('<header>'):v.index('</header>')+9]; logo=re.search(r'cap<span>.*?</span>scu',head,re.S).group(0)
 def r(s,a,b,c=1): assert s.count(a)==c,(a,s.count(a)); return s.replace(a,b)
 head=r(r(r(head,'href="#meteo"','href="@met"'),'href="#routes"','href="@rou"'),'href="#commune">Communes','href="@pop">Population</a><a class="do" href="@eau">Eau</a><a class="do" href="@crs">Sport').replace('<a href="@rou">','<a href="@sui">Dossiers</a><a href="@rou">',1).replace('href="#','href="@home#').replace('@home#une','@home')
