@@ -17,7 +17,11 @@ fl=d=>`<svg viewBox="0 0 46 46" aria-hidden="true"><g transform="rotate(${Math.r
 rd='<svg viewBox="0 0 46 46" aria-hidden="true"><path d="M5 23q6-7 12 0t12 0 12 0" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/></svg>',calme=rd.replace('M5 23q6-7 12 0t12 0 12 0','M6 18h26M12 28h28'),
 ME=h=>h<.1?'Mer calme':h<.5?'Mer belle':h<1.25?'Mer peu agitée':h<2.5?'Mer agitée':h<4?'Mer forte':h<6?'Mer très forte':'Mer grosse',vg=n=>n.toFixed(1).replace('.',','),
 MF='&timezone=Europe%2FParis&models=meteofrance_seamless',
-get=async u=>{try{const c=JSON.parse(sessionStorage.getItem(u));if(c&&Date.now()-c.t<18e5)return c.d}catch(_){}let d;for(let n=0;;n++){const a=new AbortController,m=setTimeout(()=>a.abort(),7000);try{const r=await fetch(u,{signal:a.signal});if(!r.ok)throw 0;d=await r.json();break}catch(e){if(n>2)throw e;await new Promise(f=>setTimeout(f,500*(n+1)))}finally{clearTimeout(m)}}try{sessionStorage.setItem(u,JSON.stringify({t:Date.now(),d}))}catch(_){}return d},
+// la meteo est gardee 1 heure dans le navigateur. Si le service ne repond pas : nouveaux essais, puis derniere meteo connue (12 heures au plus)
+get=async u=>{const K='meteo:'+u;let c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(_){}const age=c?Date.now()-c.t:1/0;if(age<36e5)return c.d;
+try{const d=await new Promise((ok,ko)=>{let n=0,rates=0,fini=0;const arret=f=>x=>{fini=1;f(x)},go=()=>{if(fini||n>3)return;n++;fetch(u).then(r=>{if(r.status===429)return arret(ko)();if(!r.ok)throw 0;return r.json().then(arret(ok))}).catch(()=>{if(++rates>3)arret(ko)();else if(rates===n)setTimeout(go,600)})};go();[2500,6000,12000].forEach(t=>setTimeout(go,t));setTimeout(arret(ko),26000)});
+try{const k=Object.keys(localStorage).filter(x=>x.startsWith('meteo:'));if(k.length>11)k.map(x=>[JSON.parse(localStorage.getItem(x)).t,x]).sort((a,b)=>a[0]-b[0]).slice(0,k.length-11).forEach(x=>localStorage.removeItem(x[1]));localStorage.setItem(K,JSON.stringify({t:Date.now(),d}))}catch(_){}return d}
+catch(e){if(age<432e5)return c.d;throw e}},
 phrase=(g,nuit,V)=>{const n=k=>g.flatMap((x,i)=>k.includes(x)?[i]:[]),N=g.length,o=n(['orage']),p=n(['pluie']),e=n(['neige']),b=n(['clair','voile']),c=n(['nuage']),f=n(['brume']),ou=a=>a.length>=N-1?'partout':a.length>4?'sur une bonne partie de l’île':et(a.map(i=>V[i][1])),bo=nuit?'Un ciel dégagé':'Du soleil';
 if(o.length)return`Des orages ${ou(o)}.`;if(e.length)return`De la neige ${ou(e)}.${p.length?` De la pluie ${ou(p)}.`:''}`;if(p.length)return`De la pluie ${ou(p)}.${p.length>=N-1||!b.length&&c.length<5?'':b.length+p.length===N?` ${bo} ailleurs.`:b.length>3?` ${bo} et des nuages ailleurs.`:c.length>4?' Des nuages ailleurs.':''}`;
 if(b.length===N)return`${bo} partout.`;if(b.length>=N-3)return`${bo} presque partout.`;if(c.length>=N-2)return`Un ciel couvert ${c.length===N?'':'presque '}partout.`;if(f.length>3)return`Du brouillard ${ou(f)}.`;return b.length>c.length?`${bo}, avec des nuages ${ou(c)}.`:`Beaucoup de nuages. ${bo} ${b.length?ou(b):'par endroits'}.`},
@@ -75,7 +79,7 @@ maj_();
 get('https://marine-api.open-meteo.com/v1/marine?latitude=41.79,42.70&longitude=8.37,9.71&daily=wave_height_max,wave_direction_dominant&current=sea_surface_temperature&timezone=Europe%2FParis&forecast_days=4').then(s=>{S=s;lignes(+sl.value)}).catch(()=>{});
 
 // ===== le vent en filets
-const LA=[],LO=[],nA=9,nO=7,la0=41.2,lo0=8.2,pA=.25,pO=.28;for(let a=0;a<nA;a++)for(let b=0;b<nO;b++){LA.push((la0+a*pA).toFixed(2));LO.push((lo0+b*pO).toFixed(2))}
+const LA=[],LO=[],nA=7,nO=5,la0=41.2,lo0=8.25,pA=.33,pO=.4;for(let a=0;a<nA;a++)for(let b=0;b<nO;b++){LA.push((la0+a*pA).toFixed(2));LO.push((lo0+b*pO).toFixed(2))}
 try{const g=await get(`https://api.open-meteo.com/v1/forecast?latitude=${LA}&longitude=${LO}&hourly=wind_speed_10m,wind_direction_10m&forecast_days=4${MF}`);U=g.map(p=>p.hourly.wind_speed_10m.map((v,i)=>{const r=p.hourly.wind_direction_10m[i]*Math.PI/180;return[-(v||0)*Math.sin(r),(v||0)*Math.cos(r)]}))}catch(_){return}
 const cv=$('vt'),c=cv.getContext('2d'),doux=matchMedia('(prefers-reduced-motion:reduce)').matches;let w=0,ht=0,P=[],vu=true,av=0;
 // position ecran (en % de la carte) vers latitude et longitude
