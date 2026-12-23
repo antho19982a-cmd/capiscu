@@ -1,0 +1,20 @@
+# Collecte ponctuelle des données publiques des 360 communes. Ne touche ni au site, ni aux autres branches.
+name: Données des communes
+on:
+  push:
+    branches: [recherche]
+    paths: ['collecte.py', '.github/workflows/communes.yml']
+permissions:
+  contents: write
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q duckdb
+      - run: python3 collecte.py 2>&1 | tee journal.txt
+      - run: |
+          git add -A res journal.txt
+          git -c user.name="Capiscu" -c user.email="antho19982a-cmd@users.noreply.github.com" commit -qm "Résultats de la collecte" || exit 0
+          git push -q origin HEAD:recherche
