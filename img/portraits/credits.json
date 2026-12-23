@@ -1,1 +1,82 @@
-{}
+{
+ "gilles-simeoni": {
+  "nom": "Gilles Simeoni",
+  "fichier": "gilles-simeoni.webp",
+  "auteur": "mondeedition",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Gilles_Simeoni_(cropped).jpg"
+ },
+ "jean-christophe-angelini": {
+  "nom": "Jean-Christophe Angelini",
+  "fichier": "jean-christophe-angelini.webp",
+  "auteur": "Didier Chérel",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean-Christophe_Angelini_2.JPG"
+ },
+ "michel-castellani": {
+  "nom": "Michel Castellani",
+  "fichier": "michel-castellani.webp",
+  "auteur": "Jean-Luc Hauser",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Michel_Castellani.jpg"
+ },
+ "paul-andre-colombani": {
+  "nom": "Paul-André Colombani",
+  "fichier": "paul-andre-colombani.webp",
+  "auteur": "Jean-Luc Hauser",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul-Andr%C3%A9_Colombani.jpg"
+ },
+ "laurent-marcangeli": {
+  "nom": "Laurent Marcangeli",
+  "fichier": "laurent-marcangeli.webp",
+  "auteur": "TrisHR",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:20240709-P1030620_Laurent_Marcangeli_Wikipedia.jpg"
+ },
+ "francois-xavier-ceccoli": {
+  "nom": "François-Xavier Ceccoli",
+  "fichier": "francois-xavier-ceccoli.webp",
+  "auteur": "TrisHR",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:20240709-P1030533_Fran%C3%A7ois-Xavier_Ceccoli_Wikipedia_(cropped).jpg"
+ },
+ "jean-jacques-panunzi": {
+  "nom": "Jean-Jacques Panunzi",
+  "fichier": "jean-jacques-panunzi.webp",
+  "auteur": "Albinu",
+  "licence": "domaine public",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:JJ_Panunzi.jpg"
+ },
+ "emmanuel-macron": {
+  "nom": "Emmanuel Macron",
+  "fichier": "emmanuel-macron.webp",
+  "auteur": "la vice-présidence des États-Unis",
+  "licence": "domaine public",
+  "licence_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron.jpg"
+ },
+ "francoise-gatel": {
+  "nom": "Françoise Gatel",
+  "fichier": "francoise-gatel.webp",
+  "auteur": "l’Union européenne, 2025",
+  "licence": "réutilisation autorisée",
+  "licence_url": "https://www.consilium.europa.eu/fr/about-site/copyright/",
+  "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Gatel_2025_(cropped).jpg"
+ },
+ "gerard-larcher": {
+  "nom": "Gérard Larcher",
+  "fichier": "gerard-larcher.webp",
+  "auteur": "le Sénat",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_G._Larcher_2014_(cropped).jpg"
+ }
+}
