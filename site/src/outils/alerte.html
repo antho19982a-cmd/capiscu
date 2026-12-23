@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Alerte vigilance</title>
+<style>
+@font-face{font-family:Figtree;font-weight:500;src:url(../fonts/figtree-500.woff2)}@font-face{font-family:Figtree;font-weight:600;src:url(../fonts/figtree-600.woff2)}@font-face{font-family:Figtree;font-weight:700;src:url(../fonts/figtree-700.woff2)}@font-face{font-family:Figtree;font-weight:800;src:url(../fonts/figtree-800.woff2)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:Figtree;color:#fff;background:radial-gradient(75% 62% at 56% 54%,#0F4149,#0A3439 48%,#06262B)}
+.a{position:absolute}.logo{left:54px;top:54px;font-size:46px;line-height:1;font-weight:800;letter-spacing:-.035em;white-space:nowrap}.logo span{position:relative;display:inline-block}.logo svg{position:absolute;left:50%;top:-.012em;width:.41em;height:.319em;margin-left:-.2225em;overflow:visible}
+h1{left:54px;top:150px;font-size:104px;line-height:.98;font-weight:800;letter-spacing:-.045em;white-space:nowrap}
+.q{left:54px;top:376px;width:400px;font-size:44px;line-height:1.08;font-weight:800;letter-spacing:-.03em}.q small{display:block;font-size:30px;font-weight:500;letter-spacing:-.01em;color:#CDE7EA;margin-top:12px;line-height:1.25}
+.ile{left:300px;top:196px;width:500px;height:1105px;filter:drop-shadow(0 18px 26px rgba(2,24,27,.55));isolation:isolate}.ile svg{position:absolute;inset:0;width:100%;height:100%}.ile image{filter:grayscale(1) contrast(1.35) brightness(1.5);mix-blend-mode:multiply}
+.z{left:826px;width:236px}.z b{display:block;font-size:33px;line-height:1.08;font-weight:800;letter-spacing:-.025em}.z i{display:block;font-style:normal;font-size:30px;font-weight:800;letter-spacing:-.02em;margin-top:6px}.z span{display:block;font-size:24px;line-height:1.25;font-weight:600;color:#CDE7EA;margin-top:3px;letter-spacing:-.01em}
+.c{left:54px;top:1066px;width:330px;font-size:27px;line-height:1.28;font-weight:600;letter-spacing:-.015em}
+.s{left:54px;bottom:40px;font-size:14.5px;line-height:1.4;font-weight:500;color:#A3D3DA;opacity:.85}
+</style></head><body>
+<div class="a logo">__LOGO__</div><h1 class="a" id="t"></h1><p class="a q" id="q"></p>
+<div class="a ile" id="ile"></div><div class="a z" id="z2B" style="top:440px"></div><div class="a z" id="z2A" style="top:836px"></div><p class="a c" id="c"></p>
+<p class="a s">Vigilance de Météo-France, transmise par MeteoAlarm.<br>Relief, Mapzen et Copernicus.</p>
+<script>(()=>{const INFOS={};__OUTILS____TEMPS__
+// rien à publier s'il n'y a ni orange ni rouge
+window.TWEET=null;const v=D.vigilance;if(!v||!v.emise)return;
+const now=new Date,NV={jaune:1,orange:2,rouge:3},jr=d=>quand(d,{year:'numeric',month:'2-digit',day:'2-digit'}),dem=new Date(+now+864e5),A=v.l.map(x=>({...x,a:new Date(x.debut),z:new Date(x.fin)})).filter(x=>x.z>now),F=A.filter(x=>NV[x.c]>1&&x.p);if(!F.length)return;
+// phénomène : [nom court pour la carte, le risque, emoji, consigne de Météo-France]
+const P={'le vent':['Vent violent','de vent violent','💨','Limitez vos déplacements et rangez ce qui peut s’envoler.'],'les orages':['Orages violents','d’orages violents','⛈️','Abritez-vous et évitez les sorties en mer, en forêt et en montagne.'],'la pluie et les inondations':['Fortes pluies','de fortes pluies et d’inondations','🌧️','Ne vous engagez jamais sur une route inondée, même à pied.'],'la pluie':['Fortes pluies','de fortes pluies','🌧️','Ne vous engagez jamais sur une route inondée, même à pied.'],'la neige et le verglas':['Neige et verglas','de neige et de verglas','❄️','Évitez de prendre la route si vous le pouvez.'],'les vagues':['Fortes vagues','de fortes vagues','🌊','Restez loin du bord de mer et des digues.'],'la canicule':['Canicule','de canicule','🌡️','Buvez de l’eau et restez au frais aux heures les plus chaudes.'],'le grand froid':['Grand froid','de grand froid','🥶','Limitez les sorties et couvrez-vous bien.'],'les avalanches':['Avalanches','d’avalanches','🏔️','Évitez le ski et la randonnée en dehors des secteurs ouverts et sécurisés.'],'les feux de forêt':['Feux de forêt','de feux de forêt','🔥','N’allumez aucun feu et ne jetez pas de mégot dehors.']};
+const top=Math.max(...F.map(x=>NV[x.c])),coul=top>2?'rouge':'orange',CC={jaune:'#FFD447',orange:'#FF9A3D',rouge:'#FF5C5F'};
+// « aujourd'hui de 18 h à minuit », « jusqu'à demain 6 h »
+const hh=d=>{const x=heure(d);return/^0.?h$/.test(x)||x==='00\u00a0h'?'minuit':x},fin=x=>new Date(x.z-1),J=d=>jr(d)===jr(now)?'':jr(d)===jr(dem)?'demain':quand(d,{weekday:'long'}),
+temps=x=>{const f=hh(x.z),jf=J(fin(x)),ja=J(x.a);if(x.a<=now)return'jusqu’à '+(jf?jf+(f==='minuit'?' minuit':' à\u00a0'+f):f);return(ja||'aujourd’hui')+(jr(x.a)===jr(fin(x))?` de ${hh(x.a)} à\u00a0${f}`:` à partir de ${hh(x.a)} et jusqu’à ${jf}${f==='minuit'?' ':' à\u00a0'}${f}`)};
+// une ligne par couleur, phénomène et période, les départements réunis
+const G={};F.forEach(x=>{const k=x.c+'|'+x.p+'|'+temps(x);(G[k]=G[k]||{c:x.c,p:x.p,t:temps(x),a:+x.a,d:new Set}).d.add(x.d)});
+const L=Object.values(G).sort((a,b)=>NV[b.c]-NV[a.c]||a.a-b.a),ou=s=>s.size>1?'Toute la Corse':s.has('2B')?'La Haute-Corse':'La Corse-du-Sud',dans=s=>s.size>1?'dans toute la Corse':s.has('2B')?'en Haute-Corse':'en Corse-du-Sud';
+const p0=P[L[0].p]||[maj(L[0].p),'',"⚠️",''],PH=[...new Set(F.filter(x=>NV[x.c]===top).map(x=>(P[x.p]||[maj(x.p)])[0]))];
+// la carte
+$('t').innerHTML='Vigilance<br>'+coul;$('t').style.color=CC[coul];$('q').innerHTML=PH.join('<br>')+`<small>${maj(quand(now,{weekday:'long',day:'numeric',month:'long'}))}</small>`;
+const niv=z=>A.filter(x=>x.d===z).reduce((m,x)=>NV[x.c]>(NV[m]||0)?x.c:m,'vert');
+$('ile').innerHTML=`<svg viewBox="0 0 91 200" preserveAspectRatio="none"><path d="${DP['2B']}" fill="${niv('2B')==='vert'?'#5DBB7A':CC[niv('2B')]}" stroke="#0A3439" stroke-width="1"/><path d="${DP['2A']}" fill="${niv('2A')==='vert'?'#5DBB7A':CC[niv('2A')]}" stroke="#0A3439" stroke-width="1"/><clipPath id="co"><path d="${DP['2B']}"/><path d="${DP['2A']}"/></clipPath><g clip-path="url(#co)" style="mix-blend-mode:multiply"><image href="../img/meteo-grand.webp" width="91" height="200" preserveAspectRatio="none"/></g></svg>`;
+for(const z of['2B','2A']){const X=A.filter(x=>x.d===z).sort((a,b)=>NV[b.c]-NV[a.c]||a.a-b.a).slice(0,3);$('z'+z).innerHTML=`<b>${z==='2B'?'Haute-Corse':'Corse-du-Sud'}</b>`+(X.length?X.map(x=>`<i style="color:${CC[x.c]}">${(P[x.p]||[maj(x.p||'Vigilance')])[0]}</i><span>${maj(temps(x))}</span>`).join(''):'<span>Aucune vigilance</span>')}
+$('c').textContent=p0[3];
+// les textes
+const n1=s=>s.replace(/\u00a0/g,' ').replace(/(\dh) (?=\d\d\b)/g,'$1').replace(/(\d) (?=h(?![a-zà-ÿ]))/g,'$1').replace(/(\dh) (?=\d\d\b)/g,'$1'),lg=t=>[...n1(t)].reduce((n,c)=>n+(c==='\ufe0f'?0:c.codePointAt(0)>0x2100?2:1),0);
+const l1=`${ou(L[0].d)} est concernée par un risque ${p0[1]} ${L[0].t}.`,sv=L.slice(1).map(g=>`Vigilance ${g.c} aussi ${dans(g.d)} pour ${g.p}, ${g.t}.`),
+jn=['2B','2A'].filter(z=>niv(z)==='jaune').map(z=>`${z==='2B'?'La Haute-Corse':'La Corse-du-Sud'} est en vigilance jaune.`),S='(Météo-France)',te=`🔴${p0[2]} VIGILANCE ${coul.toUpperCase()} - `;
+let T;for(let k=sv.length;k>=0;k--){for(const j of[jn,[]])for(const c of[p0[3],'']){const t=[te+l1,[...sv.slice(0,k),...j].join(' '),c,S].filter(Boolean).join('\n\n');if(!T&&lg(t)<=280)T=t}}
+window.TWEET={jour:jr(now).split('/').reverse().join('-'),couleur:coul,cle:F.map(x=>[x.c,x.d,x.p,jr(x.a)].join(' ')).sort(),emise:v.emise,titre:'Vigilance '+coul+', '+PH.join(' et ').toLowerCase(),texte:n1(T),
+facebook:[`Vigilance ${coul} en Corse, ${quand(now,{weekday:'long',day:'numeric',month:'long'})}`,'⚠️ '+l1,[...sv,...jn].join(' '),[...new Set(L.map(g=>(P[g.p]||[])[3]).filter(Boolean))].join(' '),'La vigilance peut changer à tout moment. Les conseils complets sont sur https://vigilance.meteofrance.fr, et la météo de votre commune sur https://capiscu.fr/meteo/','(Météo-France, vigilance transmise par MeteoAlarm)'].filter(Boolean).join('\n\n'),
+alt:`Carte de la vigilance en Corse. Haute-Corse en ${niv('2B')}, Corse-du-Sud en ${niv('2A')}. ${l1}`};
+})()</script></body></html>

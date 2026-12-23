@@ -5,7 +5,7 @@ Cette branche contient ce qui fabrique le site. La branche `main` contient le si
 ## Remettre l'atelier en place dans une session neuve
 1. Cloner la branche `main` dans `/home/claude/capiscu-repo`, puis la branche `atelier` dans `/home/claude/atelier` (`git clone -b atelier …`).
 2. `bash /home/claude/atelier/installer.sh` (installe les fichiers dans `/home/claude/site` et fabrique le site dans `/home/claude/site/dist`).
-3. Avant de mettre en ligne, vérifier que l'atelier est à jour : après la fabrication, `diff -rq /home/claude/site/dist /home/claude/capiscu-repo -x .git -x breves.json -x images-archives` ne doit montrer que ce qui dépend de la date du jour, ou ce qu'on vient de changer. Sinon, s'arrêter et le dire.
+3. Avant de mettre en ligne, vérifier que l'atelier est à jour : après la fabrication, `diff -rq /home/claude/site/dist /home/claude/capiscu-repo -x .git -x breves.json -x images-archives` ne doit montrer que ce qui dépend de la date du jour, ou ce qu’on vient de changer, plus quelques anciennes images présentes seulement dans le dépôt. Sinon, s'arrêter et le dire.
 
 ## Mettre en ligne
 `bash /home/claude/site/deploy.sh "message"` : fabrique, vérifie, envoie sur `main`, puis sauvegarde l'atelier dans `atelier`. Attendre 110 secondes et vérifier la page avec `?n=1` à la fin de l'adresse.

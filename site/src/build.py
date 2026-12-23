@@ -125,6 +125,7 @@ json.dump({'cartes':{'accueil':OM+pos(VI)+'&hourly=temperature_2m,weather_code,i
  'commune':OM+'latitude=LAT&longitude=LON&hourly=temperature_2m,apparent_temperature,precipitation,snowfall,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day,sunshine_duration&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=4'+MF_,
  'communes':[[s,la,lo] for _,s,la,lo in PAGES]},open(O+'outils/sources.json','w'),separators=(',',':'))
 open(O+'outils/carte.html','w',encoding='utf-8').write(rempl(open(R+'src/outils/carte.html',encoding='utf-8').read(),OUTILS=OUTILS,TEMPS=TEMPS,V=js_(VI),LOGO=logo))
+open(O+'outils/alerte.html','w',encoding='utf-8').write(rempl(open(R+'src/outils/alerte.html',encoding='utf-8').read(),OUTILS=OUTILS,TEMPS=TEMPS,LOGO=logo))
 b=cv2.imread('/home/claude/photos/boules.jpg'); H,W_=b.shape[:2]; h=int(W_*630/1200); y=min(H-h,int(H*.36)); cv2.imwrite(O+'img/partage.jpg',cv2.resize(b[y:y+h],(1200,630),interpolation=cv2.INTER_AREA),[1,84])
 for f in glob.glob(O+'**/index.html',recursive=True): assert not re.search(r'@(home|art|vie|ml|img|exbr|met|rou|pop|sui|dia|aut|crs)',open(f).read()),f
 print('ok',len(glob.glob(O+'meteo/*/index.html')),{x:os.path.getsize(O+x) for x in ('index.html','style.css','site.js','meteo.js','communes-meteo.js','meteo/index.html','meteo/corte/index.html')})
