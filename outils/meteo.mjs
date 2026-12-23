@@ -62,14 +62,14 @@ export const lireReleves = (txt, now) => {
 await essai('releves', async () => ranger('releves', lireReleves(await prendre(S.releves, 'text'), Date.now())));
 
 // 3. les 368 pages de communes, toutes les 3 heures et par paquets pour respecter les limites d'Open-Meteo
-const der = await lire('communes');
-if (!der || Date.now() - der.t > 98e5) await essai('communes', async () => {
+const der = await lire('communes'), ex = await lire('communes/corte');
+if (!der || !ex || ex.d.elevation == null || Date.now() - der.t > 98e5) await essai('communes', async () => {
   const N = 80; let n = 0;
   for (let i = 0; i < S.communes.length; i += N) {
     const P = S.communes.slice(i, i + N); if (i) await dodo(16000);
     const R = complet(await prendre(S.commune.replace('LAT', P.map(p => p[1])).replace('LON', P.map(p => p[2]))));
     if (R.length !== P.length) throw Error('paquet incomplet');
-    for (let k = 0; k < P.length; k++, n++) { const { hourly, minutely_15, daily } = R[k]; await ranger('communes/' + P[k][0], { hourly, minutely_15, daily }) }
+    for (let k = 0; k < P.length; k++, n++) { const { elevation, hourly, minutely_15, daily } = R[k]; await ranger('communes/' + P[k][0], { elevation, hourly, minutely_15, daily }) }
   }
   await ranger('communes', n);
 });

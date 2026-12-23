@@ -147,6 +147,6 @@ $('jh').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)re
 // vent, soleil, altitude
 {const v=w.wind_speed_10m[i0],a=w.wind_direction_10m[i0],rf=w.wind_gusts_10m[i0],k=Math.floor(i0/24),so_=r.daily.sunset,le=r.daily.sunrise,c=paris(so_[k]),l=paris(le[k]),c2=paris(so_[k+1]||so_[k]),l2=paris(le[k+1]||le[k]),n=Date.now();
 $('ms').innerHTML=`<div>${v<10?calme:fl(a)}<div><h3>${v<10?'Vent faible':RO[oc(a)]}</h3><p>${v<10?`${Math.round(v)}\u00a0km/h en ce moment.`:`Vent ${PR[oc(a)]}, ${Math.round(v)}\u00a0km/h en ce moment.`}${rf>=40?` Rafales à ${Math.round(rf)}\u00a0km/h.`:''}</p></div></div><div>${IC('clair',1)}<div><h3>${n<l?`Le soleil se lève à ${heure(l)}`:n<c?`Le soleil se couche à ${heure(c)}`:`Le soleil se lève demain à ${heure(l2)}`}</h3><p>${n<l?`Il se couche à ${heure(c)}.`:n<c?`Il se lève demain à ${heure(l2)}.`:`Il se couche demain à ${heure(c2)}.`}</p></div></div>`;
-$('al2').textContent=`Prévision calculée à ${Math.round(r.elevation)}\u00a0m d’altitude, à l’endroit du village. `}
+if(r.elevation!=null)$('al2').textContent=`Prévision calculée à ${Math.round(r.elevation)}\u00a0m d’altitude, à l’endroit du village. `}
 })();
 })();
