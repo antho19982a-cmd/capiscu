@@ -90,9 +90,9 @@ if(!n('pluie','orage','neige')){if(aprem.length)plus.push(`La pluie arrive dans 
 if(ra[0]>=60)plus.push(`${RO[oc(ra[2])]} jusqu’à ${Math.round(ra[0]/5)*5} km/h en rafales ${V[ra[1]][1]}.`);
 // le matin : les vrais releves des aeroports, tous a la meme heure. Sinon, la prevision, et le texte le dit
 const he=x=>heure(new Date(x)).replace(/\u00a0/g,' '),RL=(D.releves||[]).filter(r=>now-r.t<72e5),hr=RL.length?RL.map(r=>r.t).sort((a,b)=>RL.filter(r=>r.t===b).length-RL.filter(r=>r.t===a).length||b-a)[0]:0,Q=RL.filter(r=>r.t===hr),
-par=[...new Set(Q.map(r=>r.c))].sort((a,b)=>a-b).map(c=>deg(c)+' '+et(Q.filter(r=>r.c===c).map(r=>r.n))),max=`${deg(hm[0])} ${V[hm[1]][1]}`,vrai=Q.length>2,
-tot=vrai?`À ${he(hr)}, il faisait ${et(par)}.`:`${deg(t8[mi])} ${V[mi][1]} et ${deg(t8[mx])} ${V[mx][1]} prévus à 8 h.`,court=vrai&&par.length>2?`À ${he(hr)}, il faisait ${par[0]} et ${par.at(-1)}.`:tot,ap=`Jusqu’à ${max} cet après-midi.`,
+par=[...new Set(Q.map(r=>r.c))].sort((a,b)=>a-b).map(c=>deg(c)+' à '+et(Q.filter(r=>r.c===c).map(r=>r.n.slice(2)))),max=`${deg(hm[0])} ${V[hm[1]][1]}`,vrai=Q.length>2,
+tot=vrai?`À ${he(hr)}, il faisait ${et(par)}.`:`${deg(t8[mi])} ${V[mi][1]} et ${deg(t8[mx])} ${V[mx][1]} prévus à 8 h.`,deux=['à Ajaccio','à Bastia'].map(n=>Q.find(r=>r.n===n)),court=vrai&&deux[0]&&deux[1]?`À ${he(hr)}, il faisait ${deg(deux[0].c)} à Ajaccio et ${deg(deux[1].c)} à Bastia.`:tot,ap=`Jusqu’à ${max} cet après-midi.`,
 fi=vrai?'(Relevés des aéroports, Météo-France, Open-Meteo)':'(Météo-France via Open-Meteo)',lg=b=>[...b.join(' ')].length+3,te='🔴'+em+' MÉTÉO - ';
-let bouts;{const n=plus.length;let ok=0;for(const[m,k]of[[tot,n],[court,n],['',n],[tot,n-1],[court,n-1],['',Math.min(n,1)]]){if(k<0)continue;bouts=[te+p1,(m+' '+ap).trim(),...plus.slice(0,k),fi];if(lg(bouts)<=265){ok=1;break}}if(!ok)bouts=[te+p1.split('. ')[0].replace(/\.?$/,'.'),ap,...plus.slice(0,1),fi]}
+let bouts;{const n=plus.length;let ok=0;for(const[m,k]of[[tot,n],[court,n],['',n],[tot,n-1],[court,n-1],['',Math.min(n,1)]]){if(k<0)continue;bouts=[te+p1,(m+' '+ap).trim(),...plus.slice(0,k),fi];if(lg(bouts)<=275){ok=1;break}}if(!ok)bouts=[te+p1.split('. ')[0].replace(/\.?$/,'.'),ap,...plus.slice(0,1),fi]}
 window.TWEET={jour:aj,titre:ti.replace(/<br>/g,' '),texte:bouts.join(' ').replace(/\u00a0/g,' '),alt:`Carte météo de la Corse, ${$('j').textContent}. `+V.map((v,q)=>`${v[0]} ${deg(W[q].hourly.temperature_2m[i])}`).join(', ')+'.'};
 })()</script></body></html>
