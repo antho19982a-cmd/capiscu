@@ -58,7 +58,7 @@ crs=$('crs'),mc=$('mc'),pi=$('pi'),LI=C.map((_,i)=>$('co'+i)),au=quand(new Date,
 let S='',Mo=0,L=null,P=[];
 const en=l=>/^Col /.test(l)?' au c'+l.slice(1):l==='Nebbiu'?' dans le Nebbiu':' à '+l;
 // le mois affiché au départ est celui de la prochaine course officielle
-const pr=C.find(c=>c[4]&&c[3]>=au);if(pr){const e=ecart(pr[2]);$('pro').textContent=`Prochaine compétition, ${pr[0]}${pr[5]?en(pr[6]):''}, ${e<1?'aujourd’hui':e===1?'demain':'dans '+e+' jours'}.`;Mo=+pr[2].slice(5,7)}
+const pr=C.find(c=>c[4]&&c[3]>=au);if(pr){const e=ecart(pr[2]);$('pro').textContent=`Prochaine compétition, ${pr[0]}${pr[5]?en(pr[6]):''}, ${e<1?'aujourd’hui':e===1?'demain':'dans '+e+'\u00a0jours'}.`;Mo=+pr[2].slice(5,7)}
 const goutte=(c,plein,n)=>plein?`<path d="M15 37C6 26 2 20 2 14a13 13 0 0 1 26 0c0 6-4 12-13 23Z" fill="${c}"/>${n>1?(c[0]==='u'?`<circle cx="15" cy="14" r="9" fill="#0A3439"/><text x="15" y="18.600" style="fill:#fff;font-size:13px">${n}</text>`:`<text x="15" y="19">${n}</text>`):'<circle cx="15" cy="14" r="4.600" fill="#0A3439"/>'}`:`<path d="M15 35.500C7 25 3.500 19.500 3.500 14a11.500 11.500 0 0 1 23 0c0 5.500-3.500 11-11.500 21.500Z" fill="#0A3439" stroke="${c}" stroke-width="3.200"/>${n>1?`<text x="15" y="19" style="fill:#fff">${n}</text>`:`<circle cx="15" cy="14" r="3.600" fill="${c}"/>`}`,
 vus=()=>C.map((c,i)=>i).filter(i=>(!S||C[i][1]===S)&&(!Mo||+C[i][2].slice(5,7)===Mo)),
 carte=()=>{const V=vus().filter(i=>C[i][5]),G={};V.forEach(i=>{const k=C[i][5]+C[i][6];(G[k]=G[k]||[]).push(i)});const W=mc.clientWidth,H=mc.clientHeight,gd=innerWidth>959;
@@ -68,9 +68,14 @@ for(let k=0;k<60;k++)P.forEach((a,i)=>P.forEach((b,j)=>{if(j<=i)return;let dx=b.
 P.sort((a,b)=>a.y-b.y);
 pi.innerHTML=P.map((p,i)=>{const ss=new Set(p.g.map(j=>C[j][1])),cl=ss.size>1?`url(#dg${i})`:CO_[C[p.g[0]][1]],dg=ss.size>1?`<linearGradient id="dg${i}" gradientUnits="userSpaceOnUse" x1="2" x2="28" y1="0" y2="0">${[...ss].map((x,n)=>`<stop offset="${n/ss.size}" stop-color="${CO_[x]}"/><stop offset="${(n+1)/ss.size}" stop-color="${CO_[x]}"/>`).join('')}</linearGradient>`:'',ok=p.g.some(j=>C[j][4]);return`<button type="button" data-i="${i}" style="left:${p.x}px;top:${p.y}px" aria-label="${h(p.c[6])}, ${p.g.length} compétition${p.g.length>1?'s':''}"><svg viewBox="0 0 30 38">${dg}${goutte(cl,ok,p.g.length)}</svg></button>`}).join('');
 // les noms sont posés là où il y a la place, en commençant par les communes qui ont le plus de compétitions
-const B=P.map(p=>[p.x-14,p.y-38,p.x+14,p.y]),coupe=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
-[...P.keys()].sort((a,b)=>P[b].g.length-P[a].g.length||(P[b].c[4]-P[a].c[4])).forEach(i=>{const p=P[i],e=document.createElement('span'),un=p.g.length<2&&Mo;e.innerHTML=h(p.c[6])+(un?`<em>${h(p.c[4]?p.c[11].replace(/^(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) /,'').replace(' 2027',''):p.c[11])}</em>`:'');pi.append(e);const w=e.offsetWidth,ht=e.offsetHeight;
-for(const[x,y,g]of[[p.x+17,p.y-24-ht/2,0],[p.x-17-w,p.y-24-ht/2,1],[p.x-w/2,p.y+3,0],[p.x-w/2,p.y-40-ht,0]]){const b=[x-2,y-1,x+w+2,y+ht+1];if(b[0]<-8||b[2]>W+8||B.some((o,j)=>j!==i&&coupe(b,o)))continue;e.style.left=x+'px';e.style.top=y+'px';if(g)e.className='g';B.push(b);p.e=e;return}e.remove()});
+const g2=gd?17:14,h2=gd?43:38,B=P.map(p=>[p.x-g2,p.y-h2,p.x+g2,p.y]),T=[],coupe=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],
+jour=c=>c[4]?c[11].replace(/^(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche) /,'').replace(' 2027',''):c[11],
+// essaie les 4 côtés de l'épingle, sans couvrir une autre épingle ni un autre nom
+pose=(e,i)=>{const p=P[i],w=e.offsetWidth,ht=e.offsetHeight;for(const[x,y,g]of[[p.x+g2+4,p.y-h2*.62-ht/2,0],[p.x-g2-4-w,p.y-h2*.62-ht/2,1],[p.x-w/2,p.y+3,0],[p.x-w/2,p.y-h2-2-ht,0]]){const b=[x-2,y-1,x+w+2,y+ht+1];if(b[0]<-8||b[2]>W+8||b[1]<-40||B.some((o,k)=>k!==i&&coupe(b,o))||T.some((o,k)=>o&&k!==i&&coupe(b,o)))continue;e.style.left=x+'px';e.style.top=y+'px';e.className=g?'g':'';T[i]=b;return 1}};
+const O=[...P.keys()].sort((a,b)=>P[b].g.length-P[a].g.length||(P[b].c[4]-P[a].c[4]));
+O.forEach(i=>{const p=P[i],e=document.createElement('span'),un=p.g.length<2&&Mo;e.innerHTML=h(p.c[6])+(un?`<em>${h(jour(p.c))}</em>`:'');pi.append(e);if(pose(e,i))p.e=e;else e.remove()});
+// sur ordinateur, le nom de la compétition remplace celui de la commune là où il tient
+if(gd&&Mo)O.forEach(i=>{const p=P[i],c=p.c;if(p.g.length>1||c[0].length>34)return;const e=document.createElement('span');e.innerHTML=h(c[0])+`<em>${h(c[6])}, ${h(jour(c))}</em>`;pi.append(e);if(pose(e,i)){if(p.e)p.e.remove();p.e=e}else e.remove()});
 marque()},
 marque=k=>{const s=k===undefined?L:k;[...pi.querySelectorAll('button')].forEach(b=>{const v=s&&P[b.dataset.i].c[5]+P[b.dataset.i].c[6]===s;b.classList.toggle('v',!!v);b.classList.toggle('o',!!s&&!v)})},
 liste=()=>{const V=new Set(vus().filter(i=>!L||C[i][5]+C[i][6]===L)),n=V.size;LI.forEach((l,i)=>{l.hidden=!V.has(i)});crs.querySelectorAll('.cl section').forEach(s=>{s.hidden=![...s.querySelectorAll('li')].some(l=>!l.hidden)});crs.classList.toggle('un',!!Mo);
