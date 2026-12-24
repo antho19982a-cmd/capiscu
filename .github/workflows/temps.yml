@@ -1,13 +1,13 @@
 name: La Corse à travers le temps, données
-on: { push: { branches: [recherche], paths: ['audit_temps.py','calcul_temps.py'] } }
+on: { push: { branches: [recherche], paths: ['calcul_temps.py'] } }
 permissions: { contents: write }
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: python3 audit_temps.py 2>&1 | tee journal-audit.txt
+      - run: pip install -q shapely pyproj && python3 calcul_temps.py 2>&1 | tee journal-calcul.txt
       - run: |
           git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
-          git add -A; git commit -qm "Audit des sources"; git pull -q --rebase; git push -q
+          git add -A; git commit -qm "Calculs"; git pull -q --rebase; git push -q
