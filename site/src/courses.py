@@ -86,6 +86,7 @@ CSS_COU='''
 #courses{background:#fff;color:var(--p)}#courses h2{color:var(--p)}.cp3{list-style:none;margin:22px 0 28px;padding:0}.cp3 li{border-top:1px solid rgba(10,52,57,.16)}.cp3 li[hidden]{display:none}.cp3 a{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center;padding:15px 0;color:inherit;text-decoration:none}.cp3 .dj i,.cp3 .cn>span{color:#3d6a70}
 /* le menu glisse sur le côté quand tout ne tient pas */
 @media(max-width:959px){header nav{overflow-x:auto;scrollbar-width:none;justify-content:flex-start;gap:22px;margin:0 -20px;padding:0 34px 0 20px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20px,#000 calc(100% - 46px),transparent);mask-image:linear-gradient(90deg,transparent 0,#000 20px,#000 calc(100% - 46px),transparent)}header nav::-webkit-scrollbar{display:none}header nav a{flex:none}}
+header .logo{flex:none}header nav{min-width:0}
 @media(min-width:700px) and (max-width:959px){header nav{-webkit-mask-image:none;mask-image:none;padding-right:20px}}
 @media(min-width:960px){
 .crs .w{display:grid;grid-template-columns:minmax(0,1fr) 560px;grid-template-rows:auto auto 1fr;gap:0 88px}.ch0{grid-area:1/1}.fil{grid-area:2/1;margin-top:32px}.cl{grid-area:3/1;margin-top:40px}.cz{grid-area:1/2/4/3;margin:0;position:sticky;top:20px;align-self:start}
