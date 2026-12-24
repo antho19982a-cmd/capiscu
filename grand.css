@@ -813,8 +813,6 @@ footer nav[aria-label="Pied de page"]{gap:0 calc(20px*var(--z))}
 .cp3 li[hidden]{display:none}
 .cp3 a{display:grid;grid-template-columns:calc(86px*var(--z)) 1fr;gap:calc(14px*var(--z));align-items:center;padding:calc(15px*var(--z)) 0;color:inherit;text-decoration:none}
 .cp3 .dj i,.cp3 .cn>span{color:#3d6a70}
-.do{display:none}
-@media(min-width:760px){.do{display:inline-block}}
 @media(min-width:960px){
 .crs .w{display:grid;grid-template-columns:minmax(0,1fr) calc(560px*var(--z));grid-template-rows:auto auto 1fr;gap:0 calc(88px*var(--z))}.ch0{grid-area:1/1}.fil{grid-area:2/1;margin-top:calc(32px*var(--z))}.cl{grid-area:3/1;margin-top:calc(40px*var(--z))}.cz{grid-area:1/2/4/3;margin:0;position:sticky;top:calc(20px*var(--z));align-self:start}
 .crs .mm{width:auto;margin:0 auto;height:min(calc(100vh - calc(110px*var(--z))),calc(872px*var(--z)));aspect-ratio:350/545;margin:0 auto}.crs .ac{max-width:30em}.crs .pro{font-size:calc(22px*var(--z))}
