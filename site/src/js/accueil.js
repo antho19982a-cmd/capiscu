@@ -15,7 +15,7 @@ try{const c=await lireCols();$('i3').innerHTML=DC[c.pire];T.push(c.texte)}catch(
 // brèves : le titre d'abord, le texte s'ouvre quand on appuie. Elles restent 2 jours, ou jusqu'à leur heure de fin
 fetch('/breves.json',{cache:'no-cache'}).then(r=>r.json()).then(B=>{const j=d=>quand(d,{day:'numeric',month:'short'}),A=j(new Date),H=j(new Date(Date.now()-864e5)),L=B.filter(b=>{const a=Date.now()-paris(b.date);return a>=0&&a<1728e5&&(!b.fin||paris(b.fin)>Date.now())}).sort((a,b)=>a.date<b.date?1:-1).slice(0,4);
 $('breves').hidden=!L.length;$('br').innerHTML=L.map(b=>{const d=paris(b.date),k=j(d);return`<li><details><summary><time datetime="${b.date}">${k===A?'Aujourd’hui à '+heure(d):k===H?'Hier à '+heure(d):'Le '+k}, ${h(b.source)}</time><h3>${h(b.titre)}</h3><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v14M1 8h14" stroke="#FF6B5A" stroke-width="2.6" stroke-linecap="round"/></svg></summary><p>${h(b.texte)}</p></details></li>`}).join('')}).catch(()=>{});
-chercher(__POP__,n=>location.href='/population/#'+slug(n));
+chercher(__POP__,n=>location.href='/communes/'+slug(n)+'/');
 
 // les 3 prochaines courses officielles
 {const a=quand(new Date,{year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('-');let n=0;[...$('cp3').children].forEach(l=>{l.hidden=l.dataset.d<a||n>2;if(!l.hidden)n++});if(!n)$('courses').hidden=true}

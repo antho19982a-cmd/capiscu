@@ -35,7 +35,7 @@ def commune(p):
 <div id="fr" tabindex="0" role="group" aria-label="Heure par heure, à faire défiler"></div>
 <div class="w"><p class="s" id="fl"></p></div></section>
 <section id="c2"><div class="w c2"><div><h2>Jour par jour</h2><ul id="jh"></ul></div><div class="cd"><div class="ms" id="ms"></div>
-<h2 class="vh">Juste à côté</h2><p class="lv">{' '.join(f'<a href="/meteo/{b}/">{a}</a>' for a,b,_,_ in v)}</p>{CHERCHE.replace('Ta commune','Une autre commune')}
+<p class="bt" style="margin-bottom:26px"><a class="go b" href="/communes/{s}/">La page {"d’" if n[0] in "AEIOUYÉÈÎ" else "de "}{n}</a></p><h2 class="vh">Juste à côté</h2><p class="lv">{' '.join(f'<a href="/meteo/{b}/">{a}</a>' for a,b,_,_ in v)}</p>{CHERCHE.replace('Ta commune','Une autre commune')}
 <p class="s"><span id="al2"></span>Modèles de Météo-France, fournis par Open-Meteo et mis à jour plusieurs fois par jour.</p></div></div></section>'''
 CSS_M='''
 .mes{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:14px;font-size:18px;font-weight:600;color:#fff}.mes[hidden]{display:none}.mes span:first-child{flex-basis:100%;font-size:16px;font-weight:600;color:var(--b)}.mes b{font-size:25px;font-weight:800;letter-spacing:-.03em}.nw small{display:block;margin-top:4px;font-size:16px;font-weight:500;color:var(--b)}

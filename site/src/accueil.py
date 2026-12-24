@@ -25,7 +25,7 @@ ACCUEIL=f'''<div id="al"></div>
 <div class="c" id="c">369 000</div>
 <p>habitants. L’île en gagne 1 de plus toutes les 2&nbsp;h&nbsp;35, le prochain dans <b id="nx" style="white-space:nowrap">…</b></p>
 <p class="s">Estimation à partir des chiffres de l’Insee.</p></div>
-<div class="ch"><label for="q">Et dans ta commune ?</label>{CHAMP%''}<a class="go vc" href="@pop">Voir la carte et les courbes</a></div></div></section>
+<div class="ch"><label for="q">Et dans ta commune ?</label>{CHAMP%''}<a class="go vc" href="/communes/">Voir les 360 communes</a></div></div></section>
 '''
 ROUTES=f'''<div id="al"></div>
 <section id="routes" class="pg"><div class="w mt"><div class="mh"><h1>Sur la route</h1><p id="cs" aria-live="polite">Les prévisions se chargent.</p></div>
