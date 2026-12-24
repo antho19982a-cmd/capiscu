@@ -60,7 +60,7 @@ COURSES=f'''<section class="pg crs" id="crs"><div class="w"><div class="ch0"><h1
 <p class="s">Il manque une compétition ou une date a changé, écris à <a href="https://www.instagram.com/capiscu.corsica/">Capiscu sur Instagram</a>.</p></div></div></section>'''
 _pr=[x for x in COU if x['ok']]
 BLOC_COU=f'''<section id="courses"><div class="w"><h2>Les prochaines compétitions</h2><ul class="cp3" id="cp3">{''.join(f'<li data-d="{(x["f"] or x["d"]).isoformat()}"{" hidden" if i>2 else ""}><a href="@crs#co{COU.index(x)}"><span class="dj"><b>{x["gr"]}</b><i>{_MO[x["d"].month-1]}</i></span><span class="cn"><b>{x["n"]}</b><span>{x["l"]}</span></span></a></li>' for i,x in enumerate(_pr))}</ul>
-<p><a class="go" href="@crs">Voir la carte des {NC} compétitions</a></p></div></section>
+<p><a class="go" href="@crs">Voir la carte des {NC} compétitions</a></p><p style="margin-top:18px"><a class="go" href="@fet">Voir aussi les fêtes catholiques de 2027</a></p></div></section>
 '''
 CSS_COU='''
 /* ---- courses 2027 */

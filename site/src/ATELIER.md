@@ -12,6 +12,7 @@ Cette branche contient ce qui fabrique le site. La branche `main` contient le si
 
 ## Où modifier
 - `site/src/courses_data.py` : les compétitions de sport. `OFF` = dates officielles, `EST` = dates estimées d'après 2026, puis les autres sports. Une date confirmée se déplace de `EST` à `OFF`. Les nombres affichés (167, 71) se recalculent tout seuls.
+- `site/src/fetes_data.py` : les fêtes catholiques (page /fetes-catholiques/). Une ligne par fête, avec 1 si le jour est connu et 0 s'il est à confirmer. `fetes.py` fabrique la page et réutilise le script de la carte du sport (`js/courses.js`). Une nouvelle fête apparaît aussi sur la page de sa commune.
 - `site/src/suivi.py` : les dossiers « Où en est-on ? » (place du Diamant, autonomie). `DATES([...])` = les dates, dernier chiffre 1 si la date est à venir. `FINP([...])` = les sources. `MAJ` = la date de mise à jour.
 - `site/src/build.py` assemble tout. Les fichiers `src/*.py` partagent le même espace de noms : ne pas laisser de variable de boucle qui traîne, et chercher si une classe CSS existe déjà avant d'en créer une.
 

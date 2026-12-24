@@ -82,6 +82,13 @@ def _sport(x):   # les compétitions de 2027 dans la commune
     L=_SP.get(x['s'],[])
     if not L: return ''
     return f'<div class="tx fcs"><h2>Le sport {A_(x["n"])} en 2027</h2><ul>'+''.join(f'<li><a href="/sport/#co{i}"><b>{c["n"]}</b><span>{c["q"][0].upper()+c["q"][1:]}{"" if c["ok"] else ", date à confirmer"}</span></a></li>' for i,c in L[:5])+'</ul>'+(f'<p class="s"><a href="/sport/" style="color:inherit">Voir les {len(L)} compétitions sur la carte</a></p>' if len(L)>5 else '')+'</div>'
+_FC={}
+for _i,_x in enumerate(FT_):
+    if _x['c']: _FC.setdefault(_x['c'],[]).append((_i,_x))
+def _fetes(x):   # les fêtes catholiques de 2027 dans la commune
+    L=_FC.get(x['s'],[])
+    if not L: return ''
+    return f'<div class="tx fcs"><h2>Les fêtes catholiques {A_(x["n"])} en 2027</h2><ul>'+''.join(f'<li><a href="/fetes-catholiques/#co{i}"><b>{c["n"]}</b><span>{c["q"][0].upper()+c["q"][1:]}{"" if c["ok"] else ", à confirmer"}</span></a></li>' for i,c in L[:5])+'</ul>'+(f'<p class="s"><a href="/fetes-catholiques/" style="color:inherit">Voir les {len(L)} fêtes sur la carte</a></p>' if len(L)>5 else '')+'</div>'
 def _rang(r):
     a,m=(r,'plus') if r<=250 else (361-r,'moins')
     return f'Commune la {m} peuplée de Corse' if a==1 else f'{a}e commune la {m} peuplée de Corse sur 360'
@@ -100,6 +107,7 @@ def FICHE(x):
 <div class="tx bl"><div class="ba"><h2>Le prix des logements</h2>{pr[0]}</div><figure>{pr[1]}</figure></div>
 <div class="tx du"><div><h2>Les revenus</h2>{rv}</div><div><h2>Sur place</h2>{eq_}</div></div>
 {_sport(x)}
+{_fetes(x)}
 <div class="tx fcf"><h2>Autour {D_(x["n"]) if not x["n"].startswith("Le ") else "du "+x["n"][3:]}</h2><p class="lv">{" ".join(f'<a href="/communes/{b}/">{a}</a>' for a,b in x["v"])}</p>
 <p class="bt" style="margin-top:28px"><a class="go" href="/meteo/{x["s"]}/">La météo {A_(x["n"])}</a><a class="go b" href="/communes/">Une autre commune</a></p>
 <p class="s" style="margin-top:28px">Insee, données DVF de la Direction générale des finances publiques, Agence d’urbanisme de la Corse, IGN.{" Nom corse, Wikidata et OpenStreetMap." if x["co"] else ""} Données récupérées le 23 décembre 2026. Une erreur ? Écris à <a href="https://www.instagram.com/capiscu.corsica/">Capiscu sur Instagram</a>.</p></div></article>''')
