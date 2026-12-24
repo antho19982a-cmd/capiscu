@@ -1,0 +1,1656 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Capiscu//Fetes catholiques//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fêtes catholiques en Corse
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:1f0850d29ec0ef45@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Saint-Antoine abbé\, Calvi
+LOCATION:Calvi\, Corse
+DESCRIPTION:La confrérie Saint-Érasme célèbre chaque année saint An
+ toine abbé\, le saint protecteur des animaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:328719bb5550200e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Saint-Antoine abbé\, Casamaccioli
+LOCATION:Casamaccioli\, Corse
+DESCRIPTION:La confrérie du village célèbre chaque année saint Antoi
+ ne abbé\, le saint protecteur des animaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02cd8cdae1852053@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Saint-Antoine abbé\, Speloncato
+LOCATION:Speloncato\, Corse
+DESCRIPTION:La confrérie du village célèbre chaque année saint Antoi
+ ne abbé\, le saint protecteur des animaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9b67c5ef3605e58@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Saint-Antoine abbé\, Corbara
+LOCATION:Corbara\, Corse
+DESCRIPTION:La confrérie du village célèbre chaque année saint Antoi
+ ne abbé\, le saint protecteur des animaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f61ded20922139ef@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Saint-Antoine abbé\, Feliceto
+LOCATION:Feliceto\, Corse
+DESCRIPTION:La confrérie du village célèbre chaque année saint Antoi
+ ne abbé\, le saint protecteur des animaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8d47f092094aa24@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Saint-Antoine abbé\, Cargèse
+LOCATION:Cargèse\, Corse
+DESCRIPTION:La confrérie du village célèbre chaque année saint Antoi
+ ne abbé\, le saint protecteur des animaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b283dc745f4e640c@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:San Bastianu\, Santo-Pietro-di-Venaco
+LOCATION:Santo-Pietro-di-Venaco\, Corse
+DESCRIPTION:Le village fête saint Sébastien.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6363df7930d84c12@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Santa Divota\, Lucciana
+LOCATION:Lucciana\, Corse
+DESCRIPTION:Une messe à l’église Saint-Michel\, puis une procession 
+ dans le village. Sainte Dévote\, patronne de la Corse\, a été martyr
+ isée à Mariana\, sur la commune\, vers l’an 304.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fbc55df7894c8c6@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Santa Divota\, Pietranera
+LOCATION:Pietranera\, Corse
+DESCRIPTION:Une messe et une procession à travers Pietranera\, dont sai
+ nte Dévote est la patronne. Son église est la première à lui avoir 
+ été consacrée\, en 1893.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0f2fea6e5871da@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Mercredi des Cendres
+LOCATION:Dans toute la Corse
+DESCRIPTION:Le début du Carême\, 46 jours avant Pâques. Les messes on
+ t lieu dans les paroisses.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8f046ab08643cd96@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270319
+SUMMARY:A Madunnuccia\, Ajaccio
+LOCATION:Ajaccio\, Corse
+DESCRIPTION:Ajaccio fête Notre-Dame de la Miséricorde\, sa patronne de
+ puis l’épidémie de peste de 1656. Le 17 au soir\, une procession pa
+ rt de la cathédrale vers la place Foch\, dans une ville éclairée aux
+  bougies. Le 18\, une grande messe est suivie de la procession de la st
+ atue. En 2026\, la veillée commençait à 21 h et la messe à 10 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d88f56448cda309@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Saint-Joseph\, Corte
+LOCATION:Corte\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Saint-Théophi
+ le.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b29f8ac1705e56c@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:San Ghjiseppu\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Le quartier Saint-Joseph fête l’un des patrons de la vill
+ e. La statue du saint est portée en procession jusqu’à la cathédra
+ le Sainte-Marie.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:204a48f0ad393044@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Dimanche des Rameaux
+LOCATION:Dans toute la Corse
+DESCRIPTION:Le début de la Semaine sainte. Les fidèles font bénir des
+  rameaux et des palmes tressées\, les crucette.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1fdea243c81a2c@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270327
+SUMMARY:A Granitula\, Corte
+LOCATION:Corte\, Corse
+DESCRIPTION:Le Jeudi saint au soir\, la procession s’enroule puis se d
+ éroule en spirale. Le lendemain soir\, le Christ et la Vierge sont por
+ tés dans les rues à la lueur des bougies.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c8a91fb761d77b8@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Procession des Sartenais\, Sartène
+LOCATION:Sartène\, Corse
+DESCRIPTION:La veille du Catenacciu\, le Jeudi saint au soir. En 2026\, 
+ le départ était à 21 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85cb0aa669887b8b@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270327
+SUMMARY:Procession des cinq confréries\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:Les cinq confréries sortent le Jeudi saint au soir\, puis l
+ e Vendredi saint le matin et le soir. Leurs membres avancent aux flambe
+ aux dans la haute ville\, au rythme des litanies\, avec les châsses de
+  leurs saints.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75630df251bc6d0b@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:A Cerca\, Erbalunga
+LOCATION:Erbalunga\, Corse
+DESCRIPTION:Dès le matin du Vendredi saint\, quatre confréries parcour
+ ent 12 km entre les hameaux de Brando et s’arrêtent dans onze églis
+ es et chapelles. Elles suivent le même circuit sans jamais se rejoindr
+ e.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ede5f86302c9dc51@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:A Granitula\, Calvi
+LOCATION:Calvi\, Corse
+DESCRIPTION:Le soir du Vendredi saint\, les confréries traversent la vi
+ lle et forment la granitula\, une spirale qui s’enroule puis se déro
+ ule.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36495dc197f2e634@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:A Granitula\, Calenzana
+LOCATION:Calenzana\, Corse
+DESCRIPTION:Une procession du Vendredi saint\, avec la cérémonie de la
+  granitula.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55c8fd518f10e816@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:L’Incatenatu\, Bisinchi
+LOCATION:Bisinchi\, Corse
+DESCRIPTION:Le pénitent enchaîné de Bisinchi\, moins connu que celui 
+ de Sartène.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c31f56f29a13f384@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Procession de la piève de Lota\, San-Martino-di-Lota
+LOCATION:San-Martino-di-Lota\, Corse
+DESCRIPTION:À l’aube du Vendredi saint\, les confréries de Figarella
+ \, de San-Martino et de Mandriale marchent de village en village.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:00127576b96d1ccd@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Procession du Vendredi saint\, Ajaccio
+LOCATION:Ajaccio\, Corse
+DESCRIPTION:Une grande procession et un chemin de croix dans les rues de
+  la vieille ville\, au départ de la cathédrale. En 2025\, le départ 
+ était à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2ccc7af97c81ef06@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Processions du Vendredi saint\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Plusieurs processions le même soir\, dans le quartier Saint
+ -Joseph\, à la citadelle et autour de Saint-Jean-Baptiste. En 2026\, e
+ lles partaient entre 20 h 30 et 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5051d33f3157fb98@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:U Catenacciu\, Sartène
+LOCATION:Sartène\, Corse
+DESCRIPTION:La plus connue des processions corses. Un pénitent anonyme\
+ , pieds enchaînés\, porte la croix sur près de 2 km et tombe trois f
+ ois\, comme le Christ. En 2026\, le départ était à 21 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca46d0447c57d0ef@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Vendredi saint\, Saint-Florent
+LOCATION:Saint-Florent\, Corse
+DESCRIPTION:La confrérie Santa Croce célèbre le Jeudi et le Vendredi 
+ saints\, avec la granitula.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f05756e36e374056@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Vendredi saint\, Santa-Reparata-di-Balagna
+LOCATION:Santa-Reparata-di-Balagna\, Corse
+DESCRIPTION:Une célébration de la confrérie Saint-Antoine de Padoue.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1a544603b5ef224@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Vendredi saint\, Speloncato
+LOCATION:Speloncato\, Corse
+DESCRIPTION:Une célébration de la confrérie Saint-Antoine abbé.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:566db7e1d74fb85a@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Vendredi saint\, Corbara
+LOCATION:Corbara\, Corse
+DESCRIPTION:Une célébration de la confrérie Sant’Antone Abbatu.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86c61ccaee166f9e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Vendredi saint\, Feliceto
+LOCATION:Feliceto\, Corse
+DESCRIPTION:Une célébration de la confrérie Saint-Antoine abbé.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eaa4c359f1e9fcd1@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Vendredi saint\, Lucciana
+LOCATION:Lucciana\, Corse
+DESCRIPTION:La confrérie Santa Divota célèbre le Jeudi et le Vendredi
+  saints.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:283d8a72d381d033@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Pâques
+LOCATION:Dans toute la Corse
+DESCRIPTION:Pâques tombe tôt en 2027. Les messes ont lieu dans les par
+ oisses\, avec des veillées le samedi soir.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a862f87fd693be66@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Bénédiction des campagnes\, Cargèse
+LOCATION:Cargèse\, Corse
+DESCRIPTION:Le lundi de Pâques\, la procession de l’église grecque\,
+  qui est catholique de rite byzantin\, avance jusqu’au belvédère au
+ -dessus du golfe de Sagone. Des participants portent le costume grec.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b4887129c2c8962@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Santa Restituta\, l’arrivée au village\, Calenzana
+LOCATION:Calenzana\, Corse
+DESCRIPTION:Le lundi de Pâques\, la statue de sainte Restitude quitte s
+ a chapelle en procession pour l’église San Biasgiu. Elle y reste jus
+ qu’à sa fête\, en mai.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae9876aeddbdfb4@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:U Cristu Negru\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Bastia honore le Christ noir des miracles\, un crucifix trou
+ vé en mer en 1428. Les pêcheurs\, les confréries et les fidèles des
+ cendent en procession de la citadelle au Vieux-Port\, pour la bénédic
+ tion de la mer.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3a3511a1a3fc3af@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Sainte-Croix\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:La confrérie Sainte-Croix sort sa châsse en procession. El
+ le pèse environ 500 kg.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d7526c79ec115c44@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Sainte-Croix\, Saint-Florent
+LOCATION:Saint-Florent\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Santa Croce.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8bc83447a30e2f7@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Ascension
+LOCATION:Dans toute la Corse
+DESCRIPTION:Un jeudi\, 39 jours après Pâques. Les messes ont lieu dans
+  les paroisses.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb291582ef6186de@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Pentecôte
+LOCATION:Dans toute la Corse
+DESCRIPTION:Un dimanche\, 49 jours après Pâques. Les messes ont lieu d
+ ans les paroisses.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a74a136935dadb69@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Santa Divota à la Canonica\, Lucciana
+LOCATION:Lucciana\, Corse
+DESCRIPTION:Le lundi de Pentecôte\, une messe est célébrée à la Can
+ onica\, l’ancienne cathédrale de Mariana\, puis les confréries part
+ ent en procession.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36bf591c74507699@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:San Teofalu\, Corte
+LOCATION:Corte\, Corse
+DESCRIPTION:Corte fête saint Théophile\, né dans la ville en 1676 et 
+ canonisé en 1930. Une procession dans les rues est suivie d’une mess
+ e. En 2024\, la fête avait eu lieu un dimanche avec environ 1 500 pers
+ onnes.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0f6995af5eb5026f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sant’Erasmu\, Ajaccio
+LOCATION:Ajaccio\, Corse
+DESCRIPTION:La fête du patron des pêcheurs. La statue descend au port\
+ , le prêtre bénit les barques et une couronne de fleurs est jetée à
+  la mer. Les habitants peuvent suivre la procession en bateau.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:816d8863c5533449@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sant’Erasmu\, Calvi
+LOCATION:Calvi\, Corse
+DESCRIPTION:La fête du patron des pêcheurs\, avec la confrérie Saint-
+ Érasme.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aad9eb2426ff4dd9@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sant’Erasmu\, Propriano
+LOCATION:Propriano\, Corse
+DESCRIPTION:La fête du patron des pêcheurs\, avec une messe et une pro
+ cession.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:002394dd931b7d40@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sant’Erasmu\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:La confrérie Saint-Érasme honore le patron des pêcheurs.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac470c85d9fd3e63@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sant’Erasmu\, Erbalunga
+LOCATION:Erbalunga\, Corse
+DESCRIPTION:La fête de la confrérie Saint-Érasme d’Erbalunga.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95be05b8d9acd074@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Sant’Erasmu\, Saint-Florent
+LOCATION:Saint-Florent\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Santa Croce.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60427a4faf6f7496@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Saint-Antoine de Padoue\, Santa-Reparata-di-Balagna
+LOCATION:Santa-Reparata-di-Balagna\, Corse
+DESCRIPTION:La fête du patron de la confrérie du village.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb8b545cb4bd1a87@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Saint-Antoine de Padoue\, Saint-Florent
+LOCATION:Saint-Florent\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Santa Croce.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8caab7675811ff29@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270625
+SUMMARY:San Ghjuvà\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Le feu de la Saint-Jean est allumé le 23 au soir. Le 24\, l
+ ’église Saint-Jean-Baptiste fête son patron.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:284a5e02c26958a5@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:Sainte-Marie-Madeleine\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:La confrérie Sainte-Marie-Madeleine sort la châsse de sa p
+ atronne.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:683d7b1622e6b70c@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:Sant’Anna\, Saint-Florent
+LOCATION:Saint-Florent\, Corse
+DESCRIPTION:La fête patronale de la ville.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:572478635f092b8f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270806
+SUMMARY:Notre-Dame des Neiges\, Col de Bavella
+LOCATION:Col de Bavella\, Corse
+DESCRIPTION:Le grand pèlerinage de l’été\, au pied des aiguilles de
+  Bavella. Une veillée a lieu le 4\, puis les pèlerins montent à pied
+  le 5. En 2026\, ils partaient de Zonza à 7 h 30 et le cardinal Bustil
+ lo présidait la journée.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c1b22336778ecef@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Pastoreccia
+LOCATION:Pastoreccia\, Corse
+DESCRIPTION:En 2026\, la messe commençait à 21 h la veille du 15 août
+ \, avec une procession aux flambeaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7c9253c7c192384@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Piedicorte-di-Gaggio
+LOCATION:Piedicorte-di-Gaggio\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 20 h 30
+ \, la veille du 15 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6da274168ddd525@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Prato-di-Giovellina
+LOCATION:Prato-di-Giovellina\, Corse
+DESCRIPTION:En 2026\, la messe commençait à 19 h la veille du 15 août
+ \, avant une procession.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14058c4e3ce8fa55@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Pietra-di-Verde
+LOCATION:Pietra-di-Verde\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 18 h\, 
+ la veille du 15 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:073fa8ff6833ef09@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Poggio-di-Nazza
+LOCATION:Poggio-di-Nazza\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 20 h\, 
+ la veille du 15 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8d5071929b94b8@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Serriera
+LOCATION:Serriera\, Corse
+DESCRIPTION:En 2026\, la messe commençait à 18 h 30 la veille du 15 ao
+ ût\, avant une procession dans le village.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f773af29690c0ef@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Assomption\, Guargualé
+LOCATION:Guargualé\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 18 h 30
+ \, la veille du 15 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9009052e282b53b9@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Moca-Croce
+LOCATION:Moca-Croce\, Corse
+DESCRIPTION:En 2026\, la procession partait à 21 h la veille du 15 aoû
+ t\, et la messe était à 10 h 30 le lendemain.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1120fd5c158d12e0@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Ajaccio
+LOCATION:Ajaccio\, Corse
+DESCRIPTION:La fête a lieu à la cathédrale\, le jour où la ville cé
+ lèbre aussi la naissance de Napoléon. En 2026\, la procession partait
+  à 19 h 30 la veille du 15 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45ae35fadda18164@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Une grande Vierge en argent\, de près d’une demi-tonne\, 
+ est portée en procession dans la vieille ville. En 2026\, la processio
+ n partait à 18 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36d27c981c57016c@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Calvi
+LOCATION:Calvi\, Corse
+DESCRIPTION:La statue de la Vierge traverse la vieille ville\, avant le 
+ feu d’artifice sur la baie. En 2026\, la procession partait à 17 h 3
+ 0.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa58a36a47cb8767@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:Une procession longe les falaises\, avant le feu d’artific
+ e. En 2026\, les vêpres commençaient à 18 h\, avant la procession.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50748c38dcb7ca72@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Corte
+LOCATION:Corte\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Saint-Théophi
+ le. En 2026\, la procession partait à 21 h la veille du 15 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61711b0ca8e7a7df@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Corbara
+LOCATION:Corbara\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Sant’Antone 
+ Abbatu. En 2026\, une messe était célébrée à 10 h 30 à la chapell
+ e et une autre à 11 h au couvent.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:299165b6466df73f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Cargèse
+LOCATION:Cargèse\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Saint-Antoine 
+ abbé. En 2026\, la procession suivait la messe de 9 h à l’église l
+ atine et celle de 11 h à l’église grecque.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d3cae0114fad67dc@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Lucciana
+LOCATION:Lucciana\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Santa Divota. 
+ En 2026\, la messe commençait à 10 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dcce0e2a1ed54504@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Saint-Florent
+LOCATION:Saint-Florent\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Santa Croce. E
+ n 2026\, la messe commençait à 10 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60da32047bb3ca9e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Borgo
+LOCATION:Borgo\, Corse
+DESCRIPTION:En 2026\, la messe commençait à 20 h\, avant la procession
+  aux flambeaux.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3de4ad6fdee7bbef@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Cagnano
+LOCATION:Cagnano\, Corse
+DESCRIPTION:En 2026\, la messe et la procession au couvent Notre-Dame d
+ ’Oveglia étaient suivies d’un pique-nique.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ceea0a4ccaa59942@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Pino
+LOCATION:Pino\, Corse
+DESCRIPTION:En 2026\, la célébration et la procession commençaient à
+  21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ceff11349a55d5f7@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Olmeta-di-Tuda
+LOCATION:Olmeta-di-Tuda\, Corse
+DESCRIPTION:En 2026\, la messe patronale et la procession commençaient 
+ à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68703befa308242f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Rapale
+LOCATION:Rapale\, Corse
+DESCRIPTION:En 2026\, la messe patronale commençait à 10 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e9516eee364045d@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Algajola
+LOCATION:Algajola\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 9 h 15.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:203e12d07df52474@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Calenzana
+LOCATION:Calenzana\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 10 h 30
+ .
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daaeb53edd18410d@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Galéria
+LOCATION:Galéria\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 10 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b947f014c7a3b4e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Lumio
+LOCATION:Lumio\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 10 h 30
+ .
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:677304014579be67@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Zilia
+LOCATION:Zilia\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 10 h 30
+ .
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57c5131d27906c24@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Albertacce
+LOCATION:Albertacce\, Corse
+DESCRIPTION:En 2026\, la messe était à 11 h et la procession à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d530572532303e2a@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Castifao
+LOCATION:Castifao\, Corse
+DESCRIPTION:En 2026\, la procession aux flambeaux partait à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e803e60b13428fed@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Loriani
+LOCATION:Loriani\, Corse
+DESCRIPTION:En 2026\, la messe était à 10 h 30 et la procession à 21 
+ h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c30966f8744d6e7e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Cervione
+LOCATION:Cervione\, Corse
+DESCRIPTION:En 2026\, la messe était à 11 h et la procession à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df5b20515646a301@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Ghisoni
+LOCATION:Ghisoni\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 17 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d8e3435a98ae7a8@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Ortale-d’Alesani
+LOCATION:Ortale-d’Alesani\, Corse
+DESCRIPTION:En 2026\, la messe était à 10 h et la procession à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ead4ac301169262@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Appietto
+LOCATION:Appietto\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 19 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:301309a052e4b84f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Bastelica
+LOCATION:Bastelica\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 18 h à
+  l’église Saint-Michel.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:927f9cde88e7bc08@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Tolla
+LOCATION:Tolla\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 11 h à
+  l’église Saint-Léonard.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:34d3efb2da27b0b4@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Villanova
+LOCATION:Villanova\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 10 h 30
+ .
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a13a0fa82a4637b1@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Balogna
+LOCATION:Balogna\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 18 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad27c27ab65fa2f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Cristinacce
+LOCATION:Cristinacce\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 11 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4632f4ab78c61d@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Marignana
+LOCATION:Marignana\, Corse
+DESCRIPTION:En 2026\, la messe et la procession commençaient à 20 h 30
+ .
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03fa5ba37f9142fa@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Piana
+LOCATION:Piana\, Corse
+DESCRIPTION:En 2026\, la messe était à 10 h 30 et la procession à 18 
+ h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab2450ab8c764060@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Soccia
+LOCATION:Soccia\, Corse
+DESCRIPTION:En 2026\, la procession partait à 21 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81bfd02e0a5fb856@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Vico
+LOCATION:Vico\, Corse
+DESCRIPTION:En 2026\, la procession partait à 21 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce56d51de3ca4a67@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Granace
+LOCATION:Granace\, Corse
+DESCRIPTION:En 2026\, la messe de la fête patronale commençait à 11 h
+ \, avant la procession.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9151a026974bac8@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Santa-Maria-Siché
+LOCATION:Santa-Maria-Siché\, Corse
+DESCRIPTION:En 2026\, la messe était à 11 h et la procession à 18 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:678e16bc0f24db38@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Assomption\, Sartène
+LOCATION:Sartène\, Corse
+DESCRIPTION:En 2026\, la messe était à 10 h 30 et la procession partai
+ t à 21 h 30 de l’église Sainte-Marie.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ec4ba775c73eebcb@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:San Roccu\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Des petits pains bénis sont distribués après la messe\, e
+ t une procession passe dans les ruelles de Terra Vechja. En 2026\, elle
+  partait à 18 h.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3dc185dd9329a29f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:San Roccu\, Feliceto
+LOCATION:Feliceto\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Saint-Antoine 
+ abbé.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:019fabcc414fd04d@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Saint-Barthélemy\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:La confrérie sort la plus lourde châsse de la ville\, envi
+ ron 800 kg.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2eedf7d587f2d390@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Sant’Eliseu\, Santo-Pietro-di-Venaco
+LOCATION:Santo-Pietro-di-Venaco\, Corse
+DESCRIPTION:Le plus haut pèlerinage de Corse. La chapelle est à 1 555 
+ m d’altitude\, et il faut monter environ 800 m à pied depuis le vill
+ age.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8728c064dc8ad510@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Saint-Jean-Baptiste\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:La confrérie Saint-Jean-Baptiste sort sa châsse pour la f
+ ête du martyre du saint.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c51869b661d31c71@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270909
+SUMMARY:A Nunziata\, Ciamannacce
+LOCATION:Ciamannacce\, Corse
+DESCRIPTION:Une procession aux flambeaux ouvre la fête le 7 au soir. Le
+  8\, après la messe\, le voile qui couvre l’image de la Vierge est r
+ etiré\, c’est la scupritura.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca2347879caa7ad@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270909
+SUMMARY:Notre-Dame de Pancheraccia\, Pancheraccia
+LOCATION:Pancheraccia\, Corse
+DESCRIPTION:Selon la tradition\, la Vierge est apparue ici au 18e siècl
+ e à une petite fille perdue et a fait jaillir une source. Une processi
+ on aux flambeaux a lieu le 7 au soir\, puis une messe le 8. En 2026\, e
+ lles étaient à 21 h et à 10 h 30.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbf2997325f8cbc@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:A Santa di u Niolu\, Casamaccioli
+LOCATION:Casamaccioli\, Corse
+DESCRIPTION:L’un des plus grands pèlerinages de Corse. Après la gran
+ d-messe\, la statue de la Vierge est portée au champ de foire et les c
+ onfrères forment la granitula. La foire commence quelques jours avant.
+  En 2026\, elle allait du 5 au 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78831a5879ee5ec7@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Notre-Dame de Lavasina\, Lavasina
+LOCATION:Lavasina\, Corse
+DESCRIPTION:Le sanctuaire du Cap Corse attire de nombreux fidèles. Selo
+ n la tradition\, une religieuse y a été guérie au 17e siècle par l
+ ’huile de la lampe qui éclairait le tableau de la Vierge. En 2026\, 
+ le programme commençait dès le 30 août.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0aaf88412b4c296@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Notre-Dame de la Trinité\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:Les Bonifaciens montent à pied à l’ermitage de la Trinit
+ é\, à environ 7 km de la ville\, pour une procession et une messe.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:116d61900a4a9deb@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:A Madonna di Ficaghjola\, Bastia
+LOCATION:Bastia\, Corse
+DESCRIPTION:Une fête de l’archiconfrérie Saint-Joseph\, fondée en 1
+ 634.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8068cc3339fb5dd9@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:A Santa di Moltifau\, Moltifao
+LOCATION:Moltifao\, Corse
+DESCRIPTION:L’honneur de porter la statue pendant la procession est mi
+ s aux enchères.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da0b0832a9384ae1@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:La Vierge à la cerise\, Alesani
+LOCATION:Alesani\, Corse
+DESCRIPTION:Le tableau original\, attribué au peintre siennois Sano di 
+ Pietro\, est porté en procession après les messes. Il repart ensuite 
+ au musée d’Aléria.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0d19894e47c7dfe@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Notre-Dame de Campitello\, Campitello
+LOCATION:Campitello\, Corse
+DESCRIPTION:Avec Pancheraccia\, l’un des deux lieux de Corse liés à 
+ une apparition de la Vierge.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53d00d406277ee8e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Ajaccio
+LOCATION:Ajaccio\, Corse
+DESCRIPTION:La ville fait partie de celles qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:361cb8aa863bdeb4@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Calvi
+LOCATION:Calvi\, Corse
+DESCRIPTION:La ville fait partie de celles qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb424a46425f01c1@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Corbara
+LOCATION:Corbara\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19f3e377a54e2ee9@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Cargèse
+LOCATION:Cargèse\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:263439e23796695a@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Cervione
+LOCATION:Cervione\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc98e949c8e5fbad@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Loreto-di-Casinca
+LOCATION:Loreto-di-Casinca\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a9501d739ccb8cf9@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Oletta
+LOCATION:Oletta\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc439fc3d2e0f53e@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Morsiglia
+LOCATION:Morsiglia\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be675076438ee40b@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Ghisoni
+LOCATION:Ghisoni\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fc66729d328b849@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Rusio
+LOCATION:Rusio\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01af4a74b0d09258@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Vallica
+LOCATION:Vallica\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e31bf5b196cf80f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Lavatoggio
+LOCATION:Lavatoggio\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15576228602ecb12@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Penta-Acquatella
+LOCATION:Penta-Acquatella\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7d0f19dd6b5c43@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Azilone-Ampaza
+LOCATION:Azilone-Ampaza\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aba178622770dacb@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Nativité de la Vierge\, Moca-Croce
+LOCATION:Moca-Croce\, Corse
+DESCRIPTION:Le village fait partie de ceux qui célèbrent la naissance 
+ de la Vierge chaque 8 septembre.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73cf4b1e2d770c45@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Exaltation de la Croix\, Bonifacio
+LOCATION:Bonifacio\, Corse
+DESCRIPTION:La deuxième fête de la confrérie Sainte-Croix\, après ce
+ lle de mai.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d49f36bb3ed26637@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Saint-Michel\, Lucciana
+LOCATION:Lucciana\, Corse
+DESCRIPTION:L’une des fêtes annuelles de la confrérie Santa Divota. 
+ L’église du village porte le nom du saint.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f94b2c8f0eac8f3f@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271103
+SUMMARY:Toussaint
+LOCATION:Dans toute la Corse
+DESCRIPTION:Le 1er novembre est la fête de tous les saints\, et le 2 le
+  jour des défunts.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04470f229cbc5bdf@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271112
+SUMMARY:San Martinu\, Patrimonio
+LOCATION:Patrimonio\, Corse
+DESCRIPTION:La fête du patron des vignerons. Les confréries chantent l
+ es vêpres le 10 au soir. Le 11\, la messe est suivie d’une processio
+ n et de la bénédiction du vin nouveau. Près de 1 000 personnes sont 
+ venues en 2026.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ada6ac5e031563@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Immaculée Conception\, L’Île-Rousse
+LOCATION:L’Île-Rousse\, Corse
+DESCRIPTION:L’Île-Rousse fait partie des villes où cette fête est l
+ a plus suivie.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39e1664765a5de55@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Immaculée Conception
+LOCATION:Dans toute la Corse
+DESCRIPTION:La Corse est placée sous la protection de la Vierge depuis 
+ 1735. Ce jour est aussi fêté sous le nom de Festa di a Nazione.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd487108fb0172bb@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Santa Lucia\, Santo-Pietro-di-Venaco
+LOCATION:Santo-Pietro-di-Venaco\, Corse
+DESCRIPTION:Le village fête sainte Lucie.
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:65ceda49463abdd1@capiscu.fr
+DTSTAMP:20261224T120000Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271226
+SUMMARY:Noël
+LOCATION:Dans toute la Corse
+DESCRIPTION:Les messes de la nuit et du jour ont lieu dans les paroisses
+ .
+URL:https://capiscu.fr/fetes-catholiques/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
