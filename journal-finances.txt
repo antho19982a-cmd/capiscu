@@ -1,0 +1,8 @@
+['carto_liste_communes', 'dotations-communes', 'georef-france-commune-millesimee', 'populations-ofgl-communes', 'actifs_communes', 'ofgl-base-communes', 'disponibilite-des-comptes-des-communes', 'ofgl-base-communes-consolidee', 'communes_formes_geo_svg', 'donnees_carto_communes']
+ofgl-champs ['visibility', 'fields', 'dataset_id', 'dataset_uid', 'has_records'] 15088
+finances-2A 46524 6558915
+finances-2B 88929 12518258
+taxe-champs raté 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte b''
+taxe-2A 620 462310
+taxe-2B 1180 877470
+taxe-20 0 2
