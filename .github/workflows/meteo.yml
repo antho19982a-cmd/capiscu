@@ -6,6 +6,10 @@ on:
     - cron: '4,34 * * * *'
     - cron: '25 5,6 * * *' # un passage de plus juste avant le tweet de 8 h (heure de Paris)
   workflow_dispatch:
+    inputs:
+      rapide:
+        description: 'oui = sans les rivières, pour la météo de 8 h'
+        default: ''
   push:
     branches: [main]
     paths: ['outils/**', '.github/workflows/meteo.yml']
@@ -26,6 +30,7 @@ jobs:
       - name: Récupérer la météo et la vigilance
         run: node outils/meteo.mjs donnees
       - name: Récupérer les rivières et les nappes
+        if: inputs.rapide != 'oui'
         continue-on-error: true
         timeout-minutes: 11
         run: node outils/eau.mjs donnees
