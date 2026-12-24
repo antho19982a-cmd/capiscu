@@ -36,4 +36,4 @@ Anthony a validé `site/src/modele/exemple-valide.jpg` le 24 décembre 2026 comm
 ## Fêtes catholiques, recherche par village (24 décembre 2026)
 - `fetes_plus.py` : messes de Noël 2026 (`NOE_`), processions du 15 août, saints des églises (`SAI`, seulement les cas sûrs), agenda `fetes.ics`. `js/fetes-village.js` : recherche autour d'un village.
 - Les messes disparaissent seules après leur début. Après le 25 décembre 2026, la page passe seule aux fêtes de 2027. Pour Pâques et Noël 2027, remplacer `NOE_` par les horaires publiés par les paroisses et adapter `inst()`, `jr()` et les titres.
-- Pratique (24 décembre) : temps en voiture par l'API itinéraire de l'IGN (data.geopf.fr, sans clé, 5 appels par seconde au plus), météo Open-Meteo à l'heure de la messe, tri, itinéraire, agenda, partage. Un lien `/fetes-catholiques/?v=corte` ouvre directement le village.
+- Pratique (24 décembre) : temps en voiture par l'API itinéraire de l'IGN (data.geopf.fr, sans clé, 5 appels par seconde au plus), météo à l'heure de la messe, tri, agenda, partage. Pas de bouton « Itinéraire », Anthony n'en veut pas. Un lien `/fetes-catholiques/?v=corte` ouvre directement le village.
