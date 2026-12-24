@@ -19,9 +19,10 @@ ACCUEIL=f'''<section id="une" class="uv"><img src="@img/banc.jpg" srcset="@img/b
 <p class="s" id="vd">Prévisions de Météo-France, par Open-Meteo. Vigilance transmise par MeteoAlarm.</p></div></div></section>
 <section id="breves" hidden><div class="w"><h2>Les brèves</h2><ul class="br" id="br"></ul></div></section>
 {BLOC_SUIVI}<section id="decryptages"><div class="w"><h2>Les décryptages</h2>
-<ul class="dq"><li><a href="@vie"><img src="@img/banc.jpg" alt="" width="1200" height="1136" loading="lazy"><h3>En Corse, on vit plus vieux malgré la pauvreté</h3><p>Le soleil, la famille, l’alimentation, on a vérifié chaque piste.</p></a></li>
+<ul class="dq t3"><li><a href="@tra"><img src="@img/catenacciu-procession.webp" alt="" width="790" height="750" loading="lazy"><h3>Pourquoi la Corse reste si attachée aux traditions chrétiennes</h3><p>Les processions, les confréries, les crèches. On a cherché d’où vient cet attachement.</p></a></li>
+<li><a href="@vie"><img src="@img/banc.jpg" alt="" width="1200" height="1136" loading="lazy"><h3>En Corse, on vit plus vieux malgré la pauvreté</h3><p>Le soleil, la famille, l’alimentation, on a vérifié chaque piste.</p></a></li>
 <li><a href="@art"><img src="@img/boules.jpg" alt="" width="1700" height="1133" loading="lazy"><h3>Le peuple corse <span style="white-space:nowrap">peut-il</span> disparaître ?</h3><p>Les naissances sont au plus bas depuis 50 ans, et pourtant la population augmente.</p></a></li></ul>
-<p class="s">Photos, Aysegul Aytören, Unsplash. Bonifacio en août 1975, Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, recadrée.</p></div></section>
+<p class="s">Photos, U Catenacciu à Sartène en 2009, Tiresa, Wikimedia Commons, domaine public, passée en noir et blanc. Aysegul Aytören, Unsplash. Bonifacio en août 1975, Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, recadrée.</p></div></section>
 {BLOC_COU}<section id="commune"><div class="w"><div class="cc"><h2>La Corse compte environ</h2>
 <div class="c" id="c">369 000</div>
 <p>habitants. L’île en gagne 1 de plus toutes les 2&nbsp;h&nbsp;35, le prochain dans <b id="nx" style="white-space:nowrap">…</b></p>
