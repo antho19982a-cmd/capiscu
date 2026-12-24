@@ -1,0 +1,13 @@
+name: Essai météo
+on: { push: { branches: [essai-meteo] } }
+permissions: { contents: write }
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: node essai.mjs
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add res; git commit -qm "Résultat"; git push -q
