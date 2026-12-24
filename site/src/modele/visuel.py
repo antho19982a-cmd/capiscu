@@ -10,7 +10,7 @@ D='7,30,34'; K_='#FF6B5A'; CR='#FFF6EA'; OM='text-shadow:0 2px 16px rgba(4,20,23
 d=json.load(open(sys.argv[1])); W_,H=1080,{'facebook':1350,'instagram':1440,'tiktok':1920}[d.get('format','facebook')]; tk=H==1920
 u=lambda f:f'data:image/{"png" if f.endswith("png") else "jpeg"};base64,'+base64.b64encode(open(f,'rb').read()).decode()
 FT='<style>'+''.join(f"@font-face{{font-family:Figtree;font-weight:{w};src:url(data:font/woff2;base64,{base64.b64encode(open(R+f'logos/node_modules/@fontsource/figtree/files/figtree-latin-{w}-normal.woff2','rb').read()).decode()}) format('woff2')}}" for w in (500,600,700,800))+'*{font-family:Figtree!important}</style>'
-L=d['titre']+[f'<span style="color:{K_}">{d["corail"]}</span>']; tx=d['texte']; ts=104; ty=262 if tk else 134; by=420 if tk else 84; bs=54 if tk else 56
+L=d['titre']+[f'<span style="color:{K_}">{d["corail"]}</span>']; tx=d['texte']; ts=112; ty=324 if tk else 190; by=452 if tk else 138; bs=60 if tk else 62   # textes rapprochés : ne pas laisser de grand vide au milieu
 def html(ts,bs):
     fin=ty+len(L)*ts*1.02; bas=H-by-len(tx)*bs*1.22; w,h=Image.open(d['photo']).size
     haut=fin-12; bloc=(H-haut) if not tk else (bas-fin+520); sc=max(bloc/h,W_/w); iw,ih=w*sc,h*sc; X=min(0,max(W_-iw,540-d.get('cadre',.5)*iw)); z=min(haut+ih,H)
@@ -19,10 +19,10 @@ def html(ts,bs):
     if d.get('sujet'):
         a,b=Image.open(d['sujet']).size; sh=bas-fin-40; sw=min(960 if tk else 880,sh*a/b); sh=sw*b/a
         o+=f'<img src="{u(d["sujet"])}" style="position:absolute;left:{(W_-sw)/2:.0f}px;top:{fin+(bas-fin-sh)/2:.0f}px;width:{sw:.0f}px;filter:drop-shadow(0 18px 26px rgba(2,24,27,.5))">'
-    o+=f'<div style="position:absolute;left:72px;top:{178 if tk else 62}px">{wm2(38,CR)}</div>'
+    o+=f'<div style="position:absolute;left:72px;top:{196 if tk else 76}px">{wm2(38,CR)}</div>'
     o+=f'<div class="t" style="position:absolute;left:70px;top:{ty}px;font-size:{ts}px;line-height:1.02;font-weight:800;letter-spacing:-.045em;color:{CR};white-space:nowrap;{OM}">{"<br>".join(L)}</div>'
     o+=f'<div class="t" style="position:absolute;left:72px;top:{bas:.0f}px;font-size:{bs}px;line-height:1.22;font-weight:700;letter-spacing:-.025em;color:{CR};white-space:nowrap;{OM}">{"<br>".join(tx)}</div>'
-    o+=f'<div class="s" style="position:absolute;left:72px;bottom:{376 if tk else 36}px;font-size:14px;font-weight:500;color:{CR};opacity:.72;white-space:nowrap;text-shadow:0 0 5px #000">{d["source"]}</div>'
+    o+=f'<div class="s" style="position:absolute;left:72px;bottom:{408 if tk else 90}px;font-size:14px;font-weight:500;color:{CR};opacity:.72;white-space:nowrap;text-shadow:0 0 5px #000">{d["source"]}</div>'
     return doc('#071E22',W,FT+o).replace('1350px',f'{H}px')
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:

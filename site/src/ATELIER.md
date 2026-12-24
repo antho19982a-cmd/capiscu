@@ -25,6 +25,7 @@ Phrases simples et complètes, avec des chiffres vérifiés à la source. Chiffr
 Anthony a validé `site/src/modele/exemple-valide.jpg` le 24 décembre 2026 comme exemple à suivre pour les prochains visuels. `python3 /home/claude/site/src/modele/visuel.py demande.json sortie.jpg` refait la même mise en page (mode d'emploi en haut du fichier). Regarder l'image avant de l'envoyer.
 - Petit logo en haut à gauche, titre en très gros sur 2 ou 3 lignes, la dernière en corail avec le lieu ou le mot fort.
 - Une vraie photo du lieu, reconnaissable tout de suite comme la Corse, qui se fond dans le vert foncé. Le sujet peut être détouré par-dessus, et « Montage » est alors écrit dans la source.
+- Titre et texte du bas rapprochés de la photo, sans grand vide au milieu (demande du 24 décembre).
 - 1 ou 2 lignes de texte en bas, sources et crédits photo en tout petit. Sigles peu connus évités en gros.
 - Formats : Facebook 1080 × 1350, Instagram 1080 × 1440 (3:4), TikTok 1080 × 1920. Sur X, la photo part sans texte ni logo.
 - Carrousel : chaque image commence par une petite phrase qui enchaîne avec la précédente, et on alterne photos et infographies.
