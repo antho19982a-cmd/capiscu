@@ -22,7 +22,7 @@ CARTE=f'''<section id="mt1"><div class="w mt"><div class="mh"><h1>La météo en 
 <section id="ou"><div class="w"><h2 id="ot">Où aller aujourd’hui</h2><ul class="ol" id="ol"></ul></div></section>
 <section id="vi"><div class="w"><div class="vw"><h2 class="vh">Vigilance</h2><div class="vg" id="vg" hidden></div><div id="vo"></div></div></div></section>
 '''
-SRC='<p class="s">Prévisions des modèles de Météo-France, fournies par Open-Meteo et mises à jour plusieurs fois par jour. Mesures des aéroports, toutes les 30 minutes. La fiabilité baisse avec les jours.</p>'
+SRC='<p class="s">Prévisions des modèles de Météo-France, fournies par Open-Meteo et mises à jour plusieurs fois par jour. Mesures des aéroports, toutes les 30 minutes. La fiabilité baisse avec les jours. La nuit et au petit matin, il peut faire jusqu’à 5 ou 6° de moins que prévu dans les vallées et les plaines, comme à Corte.</p>'
 def par_lettre():
     L={}
     for p in PAGES: L.setdefault(p[1][0].upper(),[]).append(p)
