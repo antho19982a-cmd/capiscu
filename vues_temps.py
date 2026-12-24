@@ -6,7 +6,8 @@ def merc(la,lo):r=6378137;return r*math.radians(lo),r*math.log(math.tan(math.pi/
 for n,(la,lo,w) in P.items():
     x,y=merc(la,lo);h=w/2/math.cos(math.radians(la))
     for e,(l,s) in E.items():
-        u='https://data.geopf.fr/wms-r/wms?'+urllib.parse.urlencode(dict(SERVICE='WMS',VERSION='1.3.0',REQUEST='GetMap',LAYERS=l,STYLES=s,CRS='EPSG:3857',BBOX=f'{x-h},{y-h},{x+h},{y+h}',WIDTH=900,HEIGHT=900,FORMAT='image/jpeg'))
+        if os.path.exists(f'res/temps/vues/{n}-{e}.jpg'):continue
+        u='https://data.geopf.fr/wms-r/wms?'+urllib.parse.urlencode(dict(SERVICE='WMS',VERSION='1.3.0',REQUEST='GetMap',LAYERS=l,STYLES='' if e<'2000' else s,CRS='EPSG:3857',BBOX=f'{x-h},{y-h},{x+h},{y+h}',WIDTH=900,HEIGHT=900,FORMAT='image/jpeg'))
         try:
             b=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'capiscu.fr'}),timeout=90).read();open(f'res/temps/vues/{n}-{e}.jpg','wb').write(b);print(n,e,len(b),b[:4])
         except Exception as x_:print(n,e,x_,getattr(x_,'read',lambda:b'')()[:200])
