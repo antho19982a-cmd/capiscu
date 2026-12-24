@@ -826,6 +826,13 @@ footer nav[aria-label="Pied de page"]{gap:0 calc(20px*var(--z))}
 }
 @media(hover:hover){.cl summary:hover .cn b,.cp3 a:hover .cn b{text-decoration:underline var(--k) 2px;text-underline-offset:calc(5px*var(--z))}}
 @media(prefers-reduced-motion:reduce){#pi button{transition:none}}
+.ssa{--c:#AC5CFF}
+.pel{--c:#6FE3BE}
+.vie{--c:#4FA8FF}
+.pat{--c:#FFD447}
+.eme{--c:#FF6B5A}
+.cal{--c:#fff}
+.fet .cl .go{margin-top:calc(28px*var(--z))}
 @media(min-width:960px){
 section{padding:calc(68px*var(--z)) 0}h2{font-size:calc(42px*var(--z))}.go{min-height:calc(50px*var(--z));padding:0 calc(26px*var(--z));font-size:calc(17px*var(--z))}#ph,#cs{font-size:calc(23px*var(--z));margin:calc(12px*var(--z)) 0 calc(26px*var(--z))}
 #une{min-height:min(76svh,calc(720px*var(--z)))}#une .w{padding-bottom:calc(48px*var(--z))}#une h1{font-size:clamp(calc(52px*var(--z)),4.4vw,calc(72px*var(--z)))}#une p{font-size:calc(20px*var(--z));margin:calc(16px*var(--z)) 0 calc(22px*var(--z))}

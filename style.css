@@ -449,6 +449,9 @@ footer nav[aria-label="Pied de page"]{gap:0 20px}
 @media(hover:hover){.cl summary:hover .cn b,.cp3 a:hover .cn b{text-decoration:underline var(--k) 2px;text-underline-offset:5px}}
 @media(prefers-reduced-motion:reduce){#pi button{transition:none}}
 
+/* ---- fêtes 2027 */
+.ssa{--c:#AC5CFF}.pel{--c:#6FE3BE}.vie{--c:#4FA8FF}.pat{--c:#FFD447}.eme{--c:#FF6B5A}.cal{--c:#fff}.fet .cl .go{margin-top:28px}
+
 @media(min-width:960px){
 section{padding:68px 0}h2{font-size:42px}.go{min-height:50px;padding:0 26px;font-size:17px}#ph,#cs{font-size:23px;margin:12px 0 26px}
 #une{min-height:min(76svh,720px)}#une .w{padding-bottom:48px}#une h1{font-size:clamp(52px,4.4vw,72px)}#une p{font-size:20px;margin:16px 0 22px}
