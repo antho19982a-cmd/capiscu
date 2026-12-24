@@ -1,0 +1,14 @@
+name: Détection sur les vieilles photos
+on: { push: { branches: [recherche], paths: ['detecte_temps.py'] } }
+permissions: { contents: write }
+jobs:
+  detecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q numpy opencv-python-headless && pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python3 detecte_temps.py 2>&1 | tee journal-detecte.txt
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add -A; git commit -qm "Détection sur les vieilles photos"; git pull -q --rebase; git push -q
