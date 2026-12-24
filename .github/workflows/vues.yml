@@ -1,0 +1,13 @@
+name: Vues d'Ajaccio
+on: { push: { branches: [recherche], paths: ['vues_temps.py'] } }
+permissions: { contents: write }
+jobs:
+  vues:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 vues_temps.py 2>&1 | tee journal-vues.txt
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add -A; git commit -qm "Vues d'Ajaccio"; git pull -q --rebase; git push -q
