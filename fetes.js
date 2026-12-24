@@ -143,11 +143,13 @@ de=n=>/^L’/.test(n)?'de '+n:(/^[AEIOUYÉÈÎ]/.test(n)?'d’':'de ')+n,
 FL={'':['Toutes',()=>1],soir:['Aujourd’hui',t=>t[0]===auj],dem:['Demain',t=>t[0]===auj+1],enf:['Avec les enfants',(t,n)=>/enfant|crèche|famille|jeunes/i.test(n[2])],min:['À minuit',t=>t[1]===1440]},
 tri=(R,k)=>R.map(x=>({n:x.n,H:x.H.filter(t=>FL[k][1](t,x.n))})).filter(x=>x.H.length);
 let agenda=[];
-// l'IGN calcule les trajets, 4 à la fois
-const trajets=async L=>{const v0=vil,v=VI_[v0],Q=[...new Set(L.map(x=>x.join()))].map(s=>s.split(',').map(Number)).filter(([a,b])=>dist(v[2],v[3],a,b)>=1.5&&!T.has(cl_(a,b)));if(!Q.length)return;
-const un=async()=>{let q;while(vil===v0&&(q=Q.shift())){const k=v0+'|'+q.join();let t=0;try{const r=await fetch(`https://data.geopf.fr/navigation/itineraire?resource=bdtopo-osrm&start=${v[3]},${v[2]}&end=${q[1]},${q[0]}&profile=car&optimization=fastest&getSteps=false&getBbox=false&geometryFormat=polyline&crs=EPSG:4326&distanceUnit=kilometer&timeUnit=minute`,{signal:AbortSignal.timeout(7e3)});if(r.ok)t=(await r.json()).duration||0}catch(_){}
-T.set(k,t);if(t&&vil===v0)rv.querySelectorAll(`[data-k="${q}"]`).forEach(e=>e.textContent=mn(t))}};
-await Promise.all([un(),un(),un(),un()]);if(vil===v0&&!rv.querySelector('details[open]'))voir()};
+// l'IGN calcule les trajets. Il accepte 5 demandes par seconde, on reste en dessous et on relance les refus
+let enc='';
+const trajets=async L=>{const v0=vil,v=VI_[v0],Q=[...new Set(L.map(x=>x.join()))].map(s=>s.split(',').map(Number)).filter(([a,b])=>dist(v[2],v[3],a,b)>=1.5&&!T.has(cl_(a,b))),cle=v0+'>'+Q.join(';');if(!Q.length||cle===enc)return;enc=cle;
+const pause=t=>new Promise(r=>setTimeout(r,t)),un=async(q,essai)=>{let r;try{r=await fetch(`https://data.geopf.fr/navigation/itineraire?resource=bdtopo-osrm&start=${v[3]},${v[2]}&end=${q[1]},${q[0]}&profile=car&optimization=fastest&getSteps=false&getBbox=false&geometryFormat=polyline&crs=EPSG:4326&distanceUnit=kilometer&timeUnit=minute`,{signal:AbortSignal.timeout(7e3)})}catch(_){}
+if(vil!==v0)return;if(!r||!r.ok){if(essai<3){await pause(1200*essai+Math.random()*600);return vil===v0&&un(q,essai+1)}T.set(v0+'|'+q.join(),0);return}
+let t=0;try{t=(await r.json()).duration||0}catch(_){}T.set(v0+'|'+q.join(),t);if(t&&vil===v0)rv.querySelectorAll(`[data-k="${q}"]`).forEach(e=>e.textContent=mn(t))},W=[];
+for(const q of Q){if(vil!==v0)return;W.push(un(q,1));await pause(280)}await Promise.all(W);if(vil===v0&&!rv.querySelector('details[open]'))voir()};
 const voir=()=>{const R0=reste();LB.textContent=R0.length?'Trouve la messe de Noël la plus proche':'Trouve les fêtes près de ton village';$('tn').hidden=!R0.length;if(!R0.length)$('ai').textContent='Choisis ton village pour voir les processions, les pèlerinages et les fêtes patronales les plus proches.';
 let k=FI===null?(vil===null&&tri(R0,'min').length?'min':''):FI;if(!tri(R0,k).length)k='';const R=tri(R0,k),
 puces=R0.length?`<div class="ch2 fm" role="group" aria-label="Trier les messes">${Object.entries(FL).filter(([c])=>!c||tri(R0,c).length).map(([c,f])=>`<button type="button" data-f="${c}" aria-pressed="${c===k}">${f[0]}</button>`).join('')}</div>`:'';
@@ -158,7 +160,7 @@ const v=VI_[vil],D=(a,b)=>dist(v[2],v[3],a,b);
 // les fêtes à moins de 20 km, sinon les 4 plus proches
 const F=avenir().map(i=>[i,D(C[i][9],C[i][10])]).sort((a,b)=>a[1]-b[1]);let P=F.filter(x=>x[1]<20);if(P.length<4)P=F.slice(0,4);const nf=P.length;P.sort((a,b)=>C[a[0]][2]<C[b[0]][2]?-1:C[a[0]][2]>C[b[0]][2]?1:a[1]-b[1]);agenda=P.map(x=>x[0]).filter(i=>C[i][4]);P=P.slice(0,plus<9?6:99);
 // les plus proches à vol d'oiseau, puis classées par temps de route
-const M=R.map(x=>[x,D(x.n[4],x.n[5])]).sort((a,b)=>a[1]-b[1]),K=M.slice(0,Math.max(12,plus+6)),mi=([x,d])=>d<1.5?0:T.get(cl_(x.n[4],x.n[5]))||d*1.7,heu=(a,b)=>inst(a[0].H[0])-inst(b[0].H[0]);
+const M=R.map(x=>[x,D(x.n[4],x.n[5])]).sort((a,b)=>a[1]-b[1]),K=M.slice(0,plus+4),mi=([x,d])=>d<1.5?0:T.get(cl_(x.n[4],x.n[5]))||d*1.7,heu=(a,b)=>inst(a[0].H[0])-inst(b[0].H[0]);
 K.sort((a,b)=>mi(a)-mi(b)||heu(a,b));const route=[...K.map(x=>[x[0].n[4],x[0].n[5]]),...P.map(x=>[C[x[0]][9],C[x[0]][10]])],calc=route.some(q=>T.get(cl_(...q)));
 rv.innerHTML=`<h2>Autour ${h(de(v[0]))}</h2>${v[4]?`<p class="sa">${h(v[4])}</p>`:''}${K.length?`<h3>Messes de Noël</h3>${puces}<ul>${K.slice(0,plus).map(x=>lm(x[0])).join('')}</ul>${M.length>plus?'<div class="ab"><button type="button" data-a="plus">Voir plus de messes</button></div>':''}`:''}<h3>${K.length?'Prochaines fêtes':'Les prochaines fêtes'}</h3><ul>${P.map(x=>lf(x[0])).join('')}</ul><div class="ab">${nf>6&&plus<9?`<button type="button" data-a="plus">Voir les ${nf} fêtes</button>`:''}${agenda.length?'<button type="button" data-a="ag">Ajouter ces fêtes à mon agenda</button>':''}<button type="button" data-a="page">Envoyer cette liste</button></div><p class="s">${calc?'Temps en voiture calculés par l’IGN depuis le centre du village, hors neige et circulation.':'Distances à vol d’oiseau.'}</p>`;
 trajets(route)},
