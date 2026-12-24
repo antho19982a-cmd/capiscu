@@ -32,3 +32,7 @@ Anthony a validé `site/src/modele/exemple-valide.jpg` le 24 décembre 2026 comm
 - Formats : Facebook 1080 × 1350, Instagram 1080 × 1440 (3:4), TikTok 1080 × 1920. Sur X, la photo part sans texte ni logo.
 - Carrousel : chaque image commence par une petite phrase qui enchaîne avec la précédente, et on alterne photos et infographies.
 - Jamais de photo de presse ni de portrait d'une personnalité pris sur le web. Seulement ses photos, ou des photos libres de droits avec leur crédit.
+
+## Fêtes catholiques, recherche par village (24 décembre 2026)
+- `fetes_plus.py` : messes de Noël 2026 (`NOE_`), processions du 15 août, saints des églises (`SAI`, seulement les cas sûrs), agenda `fetes.ics`. `js/fetes-village.js` : recherche autour d'un village.
+- Les messes disparaissent seules après leur début. Après le 25 décembre 2026, la page passe seule aux fêtes de 2027. Pour Pâques et Noël 2027, remplacer `NOE_` par les horaires publiés par les paroisses et adapter `inst()`, `jr()` et les titres.
