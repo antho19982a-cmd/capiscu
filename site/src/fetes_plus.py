@@ -108,7 +108,8 @@ bastia|Bastia|Église Saint-Jean-Baptiste|25 11
 bastia|Cardo|Église Saint-Étienne, à Bastia|24 20:30|42.700,9.428
 bastia|Bastia|Cathédrale Sainte-Marie, à la Citadelle|24 24,25 9:30
 bastia|Bastia|Chapelle de Monserrato, messe en latin, veillée dès 23 h 30|24 24
-bastia|Bastia|Notre-Dame-de-Lourdes|24 17,24 19,24 21,25 10:30
+bastia|Bastia|Notre-Dame-de-Lourdes, messes des familles|24 17,24 19
+bastia|Bastia|Notre-Dame-de-Lourdes|24 21,25 10:30
 bastia|Bastia|Chapelle de l’Annonciade|24 20
 furiani|Furiani|Église Saint-Jean-Baptiste, avec crèche vivante|24 16
 bastia|Lupino|Notre-Dame-des-Victoires, à Bastia, avec crèche vivante|24 19|42.683,9.441
@@ -219,7 +220,7 @@ for l in NOE_.split('\n'):
     x=l.split('|'); assert x[0] in _ou,x[0]; p=tuple(map(float,x[4].split(','))) if len(x)>4 else _ou[x[0]][2:4]; H=[]
     for t in x[3].split(','):
         j,u=t.split(' '); a,_,b=u.partition(':'); H.append([int(j),int(a)*60+int(b or 0)])
-    NOE.append([x[0],x[1],x[2],H,round(p[0],3),round(p[1],3)])
+    NOE.append([x[0],x[1],x[2].replace(' h ','\u00a0h\u00a0').replace(' h','\u00a0h'),H,round(p[0],3),round(p[1],3)])
 NNO=sum(len(x[3]) for x in NOE); NNC=len({x[0] for x in NOE})
 _hh=lambda m:'minuit' if m==1440 else f'{m//60}\u00a0h'+(f'\u00a0{m%60:02d}' if m%60 else '')
 def _quandn(H):
@@ -277,12 +278,12 @@ CSS_FEP='''
 /* ---- autour de ton village */
 .av{padding:40px 0 10px}.av .ac{font-size:clamp(19px,4.8vw,23px);line-height:1.4;color:var(--b);margin-top:14px}.av .ch{margin:26px 0 0;max-width:none}.av .ch label{font-size:24px;margin-bottom:12px;text-wrap:balance}.av #gp{margin-top:12px}
 #rv{margin-top:34px;scroll-margin-top:100px}#rv h2{font-size:clamp(28px,7.4vw,38px);line-height:1.08;letter-spacing:-.035em;margin:0;text-wrap:balance}#rv .sa{font-size:18px;line-height:1.45;color:var(--b);margin:10px 0 0}#rv h3{font-size:21px;font-weight:800;letter-spacing:-.02em;margin:30px 0 8px}#rv h2+h3{margin-top:18px}
-#rv ul{list-style:none;margin:16px 0 0;padding:0}#rv h3+ul{margin-top:0}#rv li{border-top:1px solid rgba(163,211,218,.28)}#rv li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}#rv li>*{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 0;min-height:66px;color:#fff;text-decoration:none}
-#rv .dj b{font-size:25px}#rv .km{font-size:16px;font-weight:600;color:var(--e);white-space:nowrap}#rv .cn b{font-size:18px}#rv .cn>span+span{color:var(--e)}
+#rv ul{list-style:none;margin:16px 0 0;padding:0}#rv h3+ul{margin-top:0}#rv li{border-top:1px solid rgba(163,211,218,.28)}#rv li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}#rv li>a,#rv summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:14px;align-items:center;padding:13px 0;min-height:66px;color:#fff;text-decoration:none}
+#rv summary::-webkit-details-marker{display:none}#rv .dj b{font-size:25px}#rv .km{font-size:16px;font-weight:700;color:#fff;white-space:nowrap;text-align:right;display:flex;align-items:center;gap:9px}#rv .km:empty::before{content:none}#rv .km svg{width:12px;height:8px;flex:none;transition:transform .2s}#rv details[open] .km svg{transform:rotate(180deg)}#rv .dt{padding:0 0 18px 106px}#rv .dt p{font-size:17px;line-height:1.4;margin:0;display:flex;align-items:center;gap:10px;min-height:38px}#rv .dt p svg{width:38px;height:38px;flex:none}#rv .dt .ab{margin-top:4px}#rv .fm{margin:18px 0 0}#rv .fm+ul{margin-top:14px}#rv .fm+.sa{margin-top:14px}#rv .fm button{min-height:44px;font-size:15px;padding:0 13px}#rv .cn b{font-size:18px}#rv .cn>span+span{color:var(--e)}
 .ab{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}.ab button,.ab a{border:0;background:none;padding:10px 0;font-size:17px;font-weight:700;color:#fff;cursor:pointer;text-decoration:underline var(--k) 2px;text-underline-offset:6px}
 .av .s{margin-top:14px}.tn{margin-top:18px}.tn summary{cursor:pointer;font-size:17px;font-weight:700;padding:10px 0;text-decoration:underline var(--k) 2px;text-underline-offset:6px;list-style:none}.tn summary::-webkit-details-marker{display:none}.tn ul{list-style:none;margin:10px 0 0;padding:0;columns:280px;column-gap:48px}.tn li{break-inside:avoid;font-size:16px;line-height:1.4;color:var(--b);padding:7px 0}.tn li b{color:#fff;display:block}
 .av [hidden]{display:none}
-@media(min-width:960px){.av{padding:64px 0 20px}.av .w{display:grid;grid-template-columns:minmax(0,1fr) 560px;gap:0 88px;align-items:start}.av .g1{position:sticky;top:110px}.av .ch label{font-size:30px}#rv{margin:6px 0 0}#rv li>*{grid-template-columns:112px minmax(0,1fr) auto;padding:16px 0}#rv .dj b{font-size:30px}#rv .cn b{font-size:21px}.tn{grid-column:1/-1;margin-top:34px}.crs.fet{padding-top:44px}}
+@media(min-width:960px){.av{padding:64px 0 20px}.av .w{display:grid;grid-template-columns:minmax(0,1fr) 560px;gap:0 88px;align-items:start}.av .g1{position:sticky;top:110px}.av .ch label{font-size:30px}#rv{margin:6px 0 0}#rv li>a,#rv summary{grid-template-columns:112px minmax(0,1fr) auto;padding:16px 0}#rv .dj b{font-size:30px}#rv .cn b{font-size:21px}#rv .dt{padding-left:132px}#rv .km{font-size:18px}#rv .fm button{font-size:16px;padding:0 16px}.tn{grid-column:1/-1;margin-top:34px}.crs.fet{padding-top:44px}}
 @media(min-width:960px) and (max-width:1240px){.av .w{grid-template-columns:minmax(0,1fr) 430px;gap:0 44px}}
 @media(hover:hover){#rv a:hover .cn b{text-decoration:underline var(--k) 2px;text-underline-offset:5px}}
 '''
