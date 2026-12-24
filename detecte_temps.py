@@ -2,7 +2,7 @@
 # Le modèle apprend sur les bâtiments datés par le cadastre, et il est jugé sur des quartiers jamais vus.
 import json,struct,math,io,os,urllib.request,urllib.parse,time,concurrent.futures as cf,numpy as np,collections
 import cv2,torch,torch.nn as nn
-torch.set_num_threads(4);torch.manual_seed(1);np.random.seed(1)
+torch.set_num_threads(os.cpu_count());torch.manual_seed(1);np.random.seed(1)
 D='res/temps/';S0,W0,N0,E0=41.85,8.58,41.995,8.87
 C=20037508.342789244;TW=2*C/4096;Z=17
 def merc(la,lo):return lo*C/180,math.log(math.tan(math.pi/4+math.radians(la)/2))*C/math.pi
@@ -58,7 +58,7 @@ XX={e:prep(PATCH[e],MK) for e in E}
 class R(nn.Module):
     def __init__(s):
         super().__init__();c=lambda a,b:nn.Sequential(nn.Conv2d(a,b,3,padding=1,bias=False),nn.BatchNorm2d(b),nn.ReLU(),nn.Conv2d(b,b,3,padding=1,bias=False),nn.BatchNorm2d(b),nn.ReLU(),nn.MaxPool2d(2))
-        s.f=nn.Sequential(c(2,24),c(24,48),c(48,96),nn.AdaptiveAvgPool2d(1),nn.Flatten(),nn.Dropout(.3));s.h=nn.Linear(96+4,1)
+        s.f=nn.Sequential(nn.Conv2d(2,32,5,stride=2,padding=2,bias=False),nn.BatchNorm2d(32),nn.ReLU(),c(32,64),c(64,96),nn.AdaptiveAvgPool2d(1),nn.Flatten(),nn.Dropout(.3));s.h=nn.Linear(96+4,1)
     def forward(s,x,e):return s.h(torch.cat([s.f(x),nn.functional.one_hot(e,4).float()],1))[:,0]
 bloc=((CEN[:,0]*PX/1.34//900).astype(int)*7919+(CEN[:,1]*PX/1.34//900).astype(int)*104729);ub=np.unique(bloc);np.random.shuffle(ub);fold=np.searchsorted(np.sort(ub),bloc);perm=np.random.permutation(len(ub));fold=perm[fold]%5
 L=list(E);tr=[]

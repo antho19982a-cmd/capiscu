@@ -4,7 +4,7 @@ permissions: { contents: write }
 jobs:
   detecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q numpy opencv-python-headless && pip install -q torch --index-url https://download.pytorch.org/whl/cpu
