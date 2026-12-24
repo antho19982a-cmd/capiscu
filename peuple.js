@@ -35,7 +35,7 @@ tous('.bar').forEach(b=>vu(b,()=>b.classList.add('vu')));
 {const k=$('kc'),U=ANS.length-1,E=COMMUNES.map(c=>[c[1][U]-c[1][U-1],(c[1][U]/c[1][U-1]-1)*100]),coul=e=>e[0]<0?'#FF6B5A':e[0]===0?'#8A9DA1':e[1]>20?'#3E93A3':'#BFE0E4';k.setAttribute('viewBox',VB);k.innerHTML=COMMUNES.map((c,i)=>`<path data-i="${i}" d="${c[2]}" fill="${coul(E[i])}"/>`).join('');
 const show=(i,garde)=>{const[n,p]=COMMUNES[i],[d,q]=E[i],a=Math.abs(d),s=a>1?'s':'';k.querySelector('.on')?.classList.remove('on');const e=k.querySelector(`[data-i="${i}"]`);e.classList.add('on');k.append(e);
 $('cn').textContent=n;$('ce').textContent=d?(d>0?'+':'−')+(Math.abs(q)<10?Math.abs(q).toFixed(1).replace('.',','):Math.round(Math.abs(q)))+'\u00a0%':'Stable';$('ce').style.color=d<0?'#FF6B5A':'';
-$('cp2').textContent=`${nb(p[U])} habitant${p[U]>1?'s':''} en 2025, ${d?`${nb(a)} de ${d>0?'plus':'moins'} qu’en 2019`:'autant qu’en 2019'}.`;$('cl2').href='/population/#'+slug(n);if(garde)try{localStorage.setItem('commune',n)}catch(_){}},
+$('cp2').textContent=`${nb(p[U])} habitant${p[U]>1?'s':''} en 2025, ${d?`${nb(a)} de ${d>0?'plus':'moins'} qu’en 2019`:'autant qu’en 2019'}.`;$('cl2').href='/communes/'+slug(n)+'/';if(garde)try{localStorage.setItem('commune',n)}catch(_){}},
 trouve=n=>COMMUNES.findIndex(c=>c[0]===n);let d='';try{d=localStorage.getItem('commune')}catch(_){}show(Math.max(0,trouve(d)>=0?trouve(d):trouve('Grosseto-Prugna')));
 k.addEventListener('click',e=>{const i=e.target.dataset.i;i&&show(+i,1)});
 chercher(COMMUNES.map(c=>[c[0],c[1][U]]).sort((a,b)=>b[1]-a[1]),n=>show(trouve(n),1))}
