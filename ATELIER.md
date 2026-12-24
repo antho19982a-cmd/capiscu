@@ -41,3 +41,17 @@ Anthony a validé `site/src/modele/exemple-valide.jpg` le 24 décembre 2026 comm
 
 ## Règle météo (24 décembre 2026)
 Les prévisions brutes sont trop chaudes la nuit et au petit matin (en moyenne +4,6° à l'aéroport d'Ajaccio, +3,4° à Figari, 10° annoncés contre 4° chez Météo-France à Corte). Le jour, l'écart moyen reste autour de 1°. Donc aucun post ni aucune carte ne donne une température avant 11 h ou après 17 h, sauf si elle a été mesurée. Toute nouvelle publication compare d'abord ses chiffres aux pages de meteofrance.com.
+
+## Idées de côté (24 décembre 2026)
+- « Au même endroit » : refaire aujourd'hui, au même endroit, la photo d'une carte postale ancienne, avec un curseur pour passer d'une époque à l'autre. Anthony aime l'idée, pas urgent, 1 lieu par semaine au plus. À vérifier avant : les droits des cartes postales et si quelqu'un l'a déjà fait en Corse.
+- Refusées : « Les lumières de la Corse » (logements occupés hiver et été), « La Corse répond » (question du jour et carte des votes). Ne pas les reproposer.
+
+## Correction des températures (24 décembre 2026, PAS en ligne, en attente de l'accord d'Anthony)
+- Dossier `site/src/correction-meteo/`. Mesures : Météo-France, base horaire, fichier H_20_latest (56 stations en Corse). Prévisions de la veille : previous-runs-api d'Open-Meteo, 12 modèles, 90 jours (25 septembre au 24 décembre).
+- Méthode : moyenne de 3 modèles (Météo-France, ICON-2I italien, ICON) puis régression heure par heure avec le relief, les nuages et le vent (`correction.json`, coefficients et relief des 368 pages). Testée sur des stations et des périodes jamais vues : erreurs de plus de 3° la nuit 14 % -> 6 %, nuits claires et calmes 23 % -> 9 %, jour 6 % -> 5 %.
+- Limite : Corte reste trop chaud (7° à 8 h le 25 décembre contre 4° chez Météo-France). Garder la règle « pas de température de nuit non mesurée dans les posts ». Refaire le calcul à chaque saison, il n'a appris que l'automne et le début de l'hiver.
+
+## L'argent des mairies (en ligne depuis le 24 décembre 2026)
+- `src/finances/` : `finances.json` (comptes 2018 à 2025 des 360 communes, OFGL, budgets consolidés, et taux de taxe foncière DGFiP), `finances.py` (section « La mairie dépense » des pages de communes et page /argent-des-mairies/). Collecte dans la branche « recherche » (`collecte_finances.py`).
+- L'OFGL met ses comptes à jour chaque été : relancer la collecte puis refaire `finances.json`.
+- Ensuite : la barre « Pose une question » (réponses fabriquées avec nos chiffres, sans IA payante), puis « Le radar des décisions publiques », à voir plus tard avec lui.

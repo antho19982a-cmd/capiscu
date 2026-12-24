@@ -105,17 +105,19 @@ def FICHE(x):
 <div class="tx bl"><div class="ba"><h2>{ps} % de résidences secondaires</h2><p>C’est {cmp_}, qui est de 37 %. En 1968, l’Insee {"en comptait "+n_(x["l68"]) if x["l68"] else "n’en comptait aucune"}, et {n_(s)} aujourd’hui.</p>
 <p>Dans l’intercommunalité {x["ep"]}, {str(x["mt"]).replace(".",",")} % des logements ont été proposés en location de vacances en 2025.</p></div><figure>{lo}</figure></div>
 <div class="tx bl"><div class="ba"><h2>Le prix des logements</h2>{pr[0]}</div><figure>{pr[1]}</figure></div>
+{_argent(x)}
 <div class="tx du"><div><h2>Les revenus</h2>{rv}</div><div><h2>Sur place</h2>{eq_}</div></div>
 {_sport(x)}
 {_fetes(x)}
 <div class="tx fcf"><h2>Autour {D_(x["n"]) if not x["n"].startswith("Le ") else "du "+x["n"][3:]}</h2><p class="lv">{" ".join(f'<a href="/communes/{b}/">{a}</a>' for a,b in x["v"])}</p>
 <p class="bt" style="margin-top:28px"><a class="go" href="/meteo/{x["s"]}/">La météo {A_(x["n"])}</a><a class="go b" href="/communes/">Une autre commune</a></p>
-<p class="s" style="margin-top:28px">Insee, données DVF de la Direction générale des finances publiques, Agence d’urbanisme de la Corse, IGN.{" Nom corse, Wikidata et OpenStreetMap." if x["co"] else ""} Données récupérées le 23 décembre 2026. Une erreur ? Écris à <a href="https://www.instagram.com/capiscu.corsica/">Capiscu sur Instagram</a>.</p></div></article>''')
+<p class="s" style="margin-top:28px">Insee, données DVF de la Direction générale des finances publiques, Agence d’urbanisme de la Corse, IGN. Comptes de la mairie, OFGL.{" Nom corse, Wikidata et OpenStreetMap." if x["co"] else ""} Données récupérées le 23 décembre 2026. Une erreur ? Écris à <a href="https://www.instagram.com/capiscu.corsica/">Capiscu sur Instagram</a>.</p></div></article>''')
 _RAM=['#1C5C66','#2E7F8C','#5FAFBC','#B9DDE3','#FF9C8F','#FF6B5A']; _SE=[15,30,45,60,75]
 _ps=lambda x:100*x['log'][1]/max(1,sum(x['log'])); _cl=lambda v:next((i for i,s in enumerate(_SE) if v<s),5)
 _AZ={}
 for _x in sorted(FC,key=lambda x:_sl(x['n'])): _AZ.setdefault(_sl(_x['n'])[0].upper(),[]).append(_x)
-HUB=fr(f'''<section class="pg fch"><div class="w"><div class="fcx"><div><h1>Les 360 communes de Corse</h1><p class="ac">Choisis ton village. Sa population depuis 1936, ses maisons, leurs prix, ses revenus et ses commerces.</p>
+HUB=fr(f'''<section class="pg fch"><div class="w"><div class="fcx"><div><h1>Les 360 communes de Corse</h1><p class="ac">Choisis ton village. Sa population depuis 1936, ses maisons, leurs prix, ses revenus, ses commerces et les comptes de sa mairie.</p>
+<p><a href="/argent-des-mairies/" style="color:inherit">Voir l’argent des 360 mairies</a></p>
 <div class="ch">{CHAMP%' aria-label="Cherche ta commune"'}</div>
 <h2 class="vh">Les plus peuplées</h2><p class="lv">{" ".join(f'<a href="/communes/{x["s"]}/">{x["n"]}</a>' for x in _o[:14])}</p>
 <h2 class="vh">Les plus petites</h2><p class="lv">{" ".join(f'<a href="/communes/{x["s"]}/">{x["n"]}</a>' for x in _o[:-9:-1])}</p></div>
