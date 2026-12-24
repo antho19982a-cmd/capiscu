@@ -380,6 +380,20 @@ footer{padding:calc(64px*var(--z)) 0 calc(72px*var(--z))}
 #meteo .w.mt{grid-template-rows:auto 1fr}
 }
 @media(hover:hover){#jh button:hover h3{text-decoration:underline var(--k) calc(3px*var(--z));text-underline-offset:calc(6px*var(--z))}.lc a:hover,.lv a:hover{text-decoration-color:var(--k)}}
+#jour{background:var(--p2);padding:calc(34px*var(--z)) 0 calc(30px*var(--z))}
+#jour h2{font-size:calc(25px*var(--z))}
+#jour .jo{margin:calc(10px*var(--z)) 0 calc(14px*var(--z))}
+#jour .jo li:first-child{border-top:0}
+#jour .jo li:last-child{border-bottom:0!important}
+#jour .jo a{grid-template-columns:calc(42px*var(--z)) 1fr calc(12px*var(--z));gap:calc(14px*var(--z));padding:calc(13px*var(--z)) 0}
+#jour .jo i{height:calc(42px*var(--z))}
+#jour .jo i svg{width:calc(40px*var(--z));height:calc(40px*var(--z))}
+#jour .jo i svg.ve{height:calc(44px*var(--z))}
+#jour .jo h3{font-size:calc(19px*var(--z));line-height:1.2}
+#jour .jo p{font-size:calc(16px*var(--z));margin-top:2px}
+.eo{margin:calc(40px*var(--z)) 0 calc(26px*var(--z))}
+#une.uv h1{text-wrap:balance}
+body #une.uv img{object-position:42% 12%}
 .ra{margin:calc(6px*var(--z)) 0 calc(18px*var(--z))}
 .ra li{border-top:1px solid rgba(163,211,218,.28)}
 .ra li:last-child{border-bottom:1px solid rgba(163,211,218,.28)}
@@ -415,6 +429,8 @@ footer{padding:calc(64px*var(--z)) 0 calc(72px*var(--z))}
 #fiche #cp{margin:0}
 #fiche #k{margin-top:calc(44px*var(--z))}
 @media(min-width:960px){
+body #une.uv img{left:auto;right:0;width:64%;object-position:50% 14%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}body #une.uv::after{background:linear-gradient(0deg,#0A3439,rgba(10,52,57,0) 30%)}body #une.uv h1{max-width:11em;font-size:clamp(calc(50px*var(--z)),4.3vw,calc(76px*var(--z)))}body #une.uv p{max-width:24em}
+#jour{padding:calc(44px*var(--z)) 0 calc(36px*var(--z))}#jour h2{font-size:calc(30px*var(--z))}#jour .jo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 calc(56px*var(--z));margin:calc(14px*var(--z)) 0 calc(16px*var(--z))}#jour .jo li{border:0!important}#jour .jo a{align-items:start;grid-template-columns:calc(52px*var(--z)) 1fr calc(12px*var(--z));gap:calc(18px*var(--z));padding:calc(14px*var(--z)) 0}#jour .jo i{height:calc(52px*var(--z))}#jour .jo i svg{width:calc(50px*var(--z));height:calc(50px*var(--z))}#jour .jo i svg.ve{height:calc(54px*var(--z))}#jour .cv{margin-top:calc(16px*var(--z))}#jour .jo h3{font-size:calc(21px*var(--z))}#jour .jo p{font-size:calc(17px*var(--z))}.eo{margin:calc(52px*var(--z)) 0 calc(30px*var(--z))}
 .ra{margin:0 0 calc(22px*var(--z))}.ra a{grid-template-columns:calc(64px*var(--z)) 1fr calc(12px*var(--z));gap:calc(22px*var(--z));padding:calc(24px*var(--z)) 0}.ra i{height:calc(60px*var(--z))}.ra i svg{width:calc(58px*var(--z));height:calc(58px*var(--z))}.ra i svg.ve{height:calc(66px*var(--z))}.ra h3{font-size:calc(27px*var(--z))}.ra p{font-size:calc(19px*var(--z))}
 #meteo .mm{margin:0}#meteo .mb{margin-top:calc(44px*var(--z))}#meteo .mt{align-items:center}#meteo .mh{align-self:end}#meteo .mb{align-self:start}
 .br{gap:0 calc(80px*var(--z));align-items:start}.br li:nth-last-child(2):nth-child(odd){border-bottom:0}.br summary{padding:calc(26px*var(--z)) 0}.br time{font-size:calc(16px*var(--z))}.br details p{font-size:calc(18px*var(--z))}
