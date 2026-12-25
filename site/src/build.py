@@ -67,6 +67,9 @@ def lien(s,m):
     for k,x in m.items(): s=s.replace(k,x)
     return s
 head_ex='<p class="ex" style="margin:10px 0 0">Exemples, avec les infos préparées pour aujourd’hui</p>\n'
+S_MENU=os.path.dirname(os.path.abspath(__file__))+'/'
+MENU=True   # menu à 4 entrées et accueil, en ligne depuis le 25 déc. 2026
+exec(open(S_MENU+'menu.py',encoding='utf-8').read())
 # ---------- 1. vrai site
 O=R+'dist/'; shutil.rmtree(O,ignore_errors=True); os.makedirs(O+'fonts')
 shutil.copytree(R+'img',O+'img'); shutil.copy(R+'communes.js',O); shutil.copy(R+'src/infos.js',O); shutil.copy('/home/claude/logos/capiscu-photo-de-profil.svg',O+'favicon.svg')
@@ -87,12 +90,15 @@ def page(ch,ti,de,co,sc,extra='',corps='',img='partage'):
 <link rel="canonical" href="{u}"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/grand.css" media="(min-width:1800px)">
 <meta name="theme-color" content="#0A3439"><meta property="og:site_name" content="Capiscu"><meta property="og:type" content="{'article' if ch in ('/traditions-chretiennes/','/peuple-corse/','/esperance-de-vie/','/ou-en-est-on/place-du-diamant/','/ou-en-est-on/autonomie/') else 'website'}"><meta property="og:title" content="{ti}"><meta property="og:description" content="{de}"><meta property="og:url" content="{u}"><meta property="og:image" content="https://capiscu.fr/img/{img}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="fr_FR"><meta name="twitter:card" content="summary_large_image">{extra}
 </head><body{corps}>
-{lien(head,M)}
-<main>{lien(co,M)}</main>
+{lien(head_menu(ch) if MENU else head,M)}
+<main>{sous_menu(ch) if MENU else ''}{lien(co,M)}</main>
 {lien(foot,M)}
 {sc}{VIS}</body></html>'''
     d=O+ch.strip('/'); os.makedirs(d,exist_ok=True); open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(h)
 S='<script src="/infos.js"></script><script src="/site.js"></script>'
+if MENU:
+    [shutil.copy(f_,O+'img') for f_ in glob.glob(S_MENU+'menu_img/*.webp')]
+    page('/decryptages/','Les décryptages de Capiscu','Tous les décryptages et les grands dossiers corses suivis dans la durée.',DECRYPT,'')
 page('/','Capiscu, la Corse décryptée','Décryptages, routes, météo et chiffres des 360 communes de Corse.',NB(ACCUEIL),S)
 page('/routes/','Routes de Corse, gel et neige sur les cols','Le gel, le verglas et la neige prévus sur les grands cols de Corse, et le trafic en direct.',ROUTES,'<script src="/infos.js"></script><script src="/routes.js"></script>')
 page('/population/','La population de la Corse, commune par commune','Le nombre d’habitants de la Corse en direct, la carte des 360 communes et leur évolution depuis 1936.',NB(POPULATION),'<script src="/communes.js"></script><script src="/population.js"></script>')
@@ -122,10 +128,10 @@ os.makedirs(O+'courses'); open(O+'courses/index.html','w').write('<!DOCTYPE html
 if 1:
     shutil.copytree(R+'src/histoire/img',O+'communes/histoire'); [shutil.copy(f_,O+'communes/histoire') for f_ in (glob.glob(R+'attente/histoire/img/*.webp') if HIST_LOT else [])]
     page('/communes/','Les 360 communes de Corse, une page par village','La population depuis 1936, les résidences secondaires, le prix des maisons, les revenus et les commerces des 360 communes de Corse.',HUB,'<script>if(location.hash)location.replace("/population/"+location.hash)</script><script src="/fiches.js"></script>')
-    for x_ in FC: page('/communes/'+x_['s']+'/',f"{x_['n']}, population, prix des maisons et résidences secondaires",f"{n_(x_['pop'][-1])} habitants {A_(x_['n'])}. La population depuis 1936, l’âge, les résidences secondaires, le prix des logements, les revenus et les commerces.",FICHE(x_),'')
+    for x_ in FC: page('/communes/'+x_['s']+'/',f"{x_['n']}, {'histoire, population et prix des maisons' if MENU else 'population, prix des maisons et résidences secondaires'}",f"{'L’histoire et les photos d’hier '+A_(x_['n'])+'. ' if MENU else ''}{n_(x_['pop'][-1])} habitants {A_(x_['n'])}. La population depuis 1936, l’âge, les résidences secondaires, le prix des logements, les revenus et les commerces.",FICHE(x_),'')
 open(O+'CNAME','w').write('capiscu.fr\n'); open(O+'.nojekyll','w').close(); shutil.copy('/home/claude/capiscu-repo/breves.json',O); open(O+'README.md','w').write('# capiscu.fr\n\nLe site de Capiscu, le média pour mieux comprendre l’actualité en Corse.\n\n- `infos.js` contient les infos saisies à la main : bandeau d’alerte, vigilance de secours, état des cols.\n- `breves.json` contient les brèves de l’accueil. On les modifie avec `node outils/breves.mjs`.\n- `communes.js` contient la population des 360 communes de 1936 à 2025 (Insee) et leurs contours (IGN).\n')
 open(O+'robots.txt','w').write('User-agent: *\nAllow: /\nSitemap: https://capiscu.fr/sitemap.xml\n')
-open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://capiscu.fr/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/</loc></url><url><loc>https://capiscu.fr/argent-des-mairies/</loc></url><url><loc>https://capiscu.fr/sport/</loc></url><url><loc>https://capiscu.fr/fetes-catholiques/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/place-du-diamant/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/autonomie/</loc></url><url><loc>https://capiscu.fr/traditions-chretiennes/</loc></url><url><loc>https://capiscu.fr/esperance-de-vie/</loc></url><url><loc>https://capiscu.fr/peuple-corse/</loc></url><url><loc>https://capiscu.fr/meteo/</loc></url><url><loc>https://capiscu.fr/routes/</loc></url><url><loc>https://capiscu.fr/eau/</loc></url><url><loc>https://capiscu.fr/population/</loc></url><url><loc>https://capiscu.fr/communes/</loc></url>'+''.join(f'<url><loc>https://capiscu.fr/communes/{x_["s"]}/</loc></url>' for x_ in FC)+''.join(f'<url><loc>https://capiscu.fr/meteo/{p_[1]}/</loc></url>' for p_ in PAGES)+'</urlset>')
+open(O+'sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://capiscu.fr/</loc></url><url><loc>https://capiscu.fr/decryptages/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/</loc></url><url><loc>https://capiscu.fr/argent-des-mairies/</loc></url><url><loc>https://capiscu.fr/sport/</loc></url><url><loc>https://capiscu.fr/fetes-catholiques/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/place-du-diamant/</loc></url><url><loc>https://capiscu.fr/ou-en-est-on/autonomie/</loc></url><url><loc>https://capiscu.fr/traditions-chretiennes/</loc></url><url><loc>https://capiscu.fr/esperance-de-vie/</loc></url><url><loc>https://capiscu.fr/peuple-corse/</loc></url><url><loc>https://capiscu.fr/meteo/</loc></url><url><loc>https://capiscu.fr/routes/</loc></url><url><loc>https://capiscu.fr/eau/</loc></url><url><loc>https://capiscu.fr/population/</loc></url><url><loc>https://capiscu.fr/communes/</loc></url>'+''.join(f'<url><loc>https://capiscu.fr/communes/{x_["s"]}/</loc></url>' for x_ in FC)+''.join(f'<url><loc>https://capiscu.fr/meteo/{p_[1]}/</loc></url>' for p_ in PAGES)+'</urlset>')
 import cv2
 import hashlib,glob
 vv={n:hashlib.md5(open(O+n,'rb').read()).hexdigest()[:7] for n in ('style.css','grand.css','site.js','infos.js','communes.js','meteo.js','communes-meteo.js','routes.js','population.js','peuple.js','vieux.js','suivi.js','courses.js','fetes.js','eau.js','argent.js','argent-cherche.js')}

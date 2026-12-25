@@ -95,3 +95,6 @@ Lot 3 (50 villages) en ligne le 25 décembre 2026 : `src/histoire/lot3.py`. `san
 - Lot 8, 25 décembre au soir : les 87 dernières communes sont prêtes dans attente/histoire/lot8.py (fabriqué par rech/res/histoire/attente-lot8/ecrit8.py) et attendent le oui d'Anthony, comme le lot 7. Avec les 2 lots, les 360 communes ont leur histoire. Piège à vérifier à chaque fois : une notice citée dans l'article Wikipédia d'une commune peut concerner la commune voisine. Lire la ligne « Localisation » de la notice (Serravalle est à Prato-di-Giovellina, la chapelle Saint-Jean à Altiani).
 
 - 25 décembre, 16 h 40 : oui d'Anthony, les lots 7 et 8 (137 villages) sont mis en ligne. Les 360 communes ont leur histoire.
+
+## Menu à 4 entrées (en ligne depuis le 25 déc. 2026)
+Villages, Météo, Décryptages, Agenda. Tout est dans `src/menu.py` (menu, sous-menus `_RUB`, accueil, page `/decryptages/`, pied de page), photos dans `src/menu_img/`. Un nouveau décryptage s'ajoute dans `_li`, une nouvelle rubrique dans `_RUB`. La page test `/corse-dans-le-temps/` n'y figure pas. Piège : la classe `.vb` existe déjà (hauteur 14 px), utiliser `.vbt`.
