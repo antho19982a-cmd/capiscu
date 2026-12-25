@@ -1,0 +1,126 @@
+{{Infobox Commune de France
+| nom            = Sainte-Lucie-de-Tallano
+| image          = Santa Lucìa d'Attallà.jpg
+| légende        = Vue de Santa-Lucia-di-Tallano
+| région         = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Corse-du-Sud]]
+| arrondissement = [[Arrondissement de Sartène|Sartène]]
+| canton         = [[Canton du Sartenais-Valinco|Sartenais-Valinco]]
+| insee          = 2A308
+| cp             = 20112
+ | maire          = Jules Bartoli
+ | mandat maire   = [[Élections municipales de 2020 en Corse-du-Sud|2020]]-2026
+| intercomm      = [[Communauté de communes de l'Alta Rocca]]
+| longitude      = 9.06472222222
+| latitude       = 41.6986111111
+| altitude       = 450
+| alt mini       = 60
+| alt maxi       = 844
+| superficie     = 25.57
+| gentilé        = Tallanais
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = [[Aire d'attraction de Propriano|Propriano]] <br><small>(commune de la couronne)</small>
+ | population     = {{Population de France/dernière_pop}}<!-- Insertion automatique ne pas changer -->
+| année_pop      = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique ne pas changer -->
+| géoloc-département = Corse
+}}
+
+'''Sainte-Lucie-de-Tallano''' est une [[commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Tallano]] dont elle était le chef-lieu, en [[Alta Rocca]]. La commune portait le nom de '''Santa-Lucia-di-Tallano''' jusqu'en 1965.
+
+== Géographie ==
+=== Voies d'accès et transports ===
+==== Accès ====
+
+==== Transports ====
+Le village est distant, par route, de :
+* {{unité|9|km}} de [[Levie]],
+* {{unité|19|km}} de [[Sartène]],
+* {{unité|21|km}} de [[Propriano]],
+* {{unité|21|km}} du port de commerce de [[Propriano]],
+* {{unité|22|km}} d'[[Aullène]],
+* {{unité|48|km}} de [[Porto-Vecchio]],
+* {{unité|52|km}} de l'[[aéroport de Figari Sud Corse]], 
+* {{unité|88|km}} d'[[Ajaccio]],
+* {{unité|128|km}} de [[Corte]].
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Sainte-Lucie-de-Tallano est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=insee,fr|date=28 mai 2024 |consulté le= 27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2A308|sainte-lucie-de-tallano|Sainte-Lucie-de-Tallano}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Propriano]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|13|communes}}, est catégorisée dans les aires de moins de {{Unité|50000|habitants}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/540-propriano|titre=Liste des communes composant l'aire d'attraction de Propriano|site=insee.fr |consulté le= 27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=insee.fr |consulté le= 27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (86,7 % en 2018), néanmoins en diminution par rapport à 1990 (88,8 %). La répartition détaillée en 2018 est la suivante : 
+forêts (74,8 %), milieux à végétation arbustive et/ou herbacée (11,9 %), zones agricoles hétérogènes (10 %), prairies (1,7 %), zones urbanisées (1,6 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |url= https://remonterletemps.ign.fr/comparer/basic?x=9.06472222222&y=41.6986111111&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap|titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes|auteur=IGN |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2A308-Sainte-Lucie-de-Tallano-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+== Histoire ==
+{{...}}
+
+== Toponymie ==
+En [[Corse (langue)|corse]] la commune se nomme ''{{langue|co|Santa Lucìa di Tallà}}''.
+
+== Politique et administration ==
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu |Début= 1995 |Fin= 2011<ref>Site officiel de la commune, [http://www.sainteluciedetallano.com/], consulté le 6 mars 2011</ref>|Identité= Antoine Greani |Parti= [[Divers droite|DVD]] |Qualité=Vice-président du district de l'Alta Rocca (1995-2001)<br />Président de la [[communauté de communes de l'Alta Rocca]] (2001-2011)}}
+{{Élu actuel |Début= 2011|Fin=   |Identité=Jules Bartoli |Parti= [[Divers droite|DVD]]|Qualité=Fonctionnaire }}
+{{ÉluFin}}
+
+== Démographie ==
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+== Lieux et monuments ==
+* [[Église Saint-Jean de Sainte-Lucie-de-Tallano|Ancienne église Saint-Jean]], classée monument historique, du 12e siècle.
+* [[Église (édifice)|Église]] Saint-[[André (apôtre)|André]] de Sant'Andréa. Elle est inscrite à l'[[Inventaire général du patrimoine culturel]]<ref>{{Lien web |titre=Ancienne église paroissiale Saint-André |url=https://www.pop.culture.gouv.fr/notice/merimee/IA2A000334 |site=pop.culture.gouv.fr |consulté le=2022-03-18}}.</ref>.
+* Église Sainte-[[Lucie de Syracuse|Lucie]] de Sainte-Lucie-de-Tallano. Elle est inscrite à l'[[Inventaire général du patrimoine culturel]]<ref>{{Lien web |titre=Église paroissiale Sainte-Lucie |url=https://www.pop.culture.gouv.fr/notice/merimee/IA2A000300 |site=pop.culture.gouv.fr |consulté le=2022-03-18}}.</ref>.
+* Église Saint-[[François d'Assise|François]] de l'ancien couvent de Sainte-Lucie-de-Tallano.
+* Église Saint-[[Martin de Tours|Martin]] de Bisene.
+* Chapelle de Chialza.
+* Chapelle de Poggio.
+* Chapelle funéraire de Sainte-Lucie-de-Tallano.
+* Chapelle Saint-[[Roch de Montpellier|Roch]] de Sainte-Lucie-de-Tallano.
+* Maison fortifiée, dite Maison Giacomoni, classée Monument historique,
+
+== Personnalités liées à la commune ==
+* [[François Pupponi]], [[ancien maire]] de [[Sarcelles]] et [[ancien député]] de la [[huitième circonscription du Val-d'Oise]]
+* [[Don Sauveur Paganelli]] (1888-1979), [[Préfet (France)|préfet]] du Gard à la [[Libération de la France|Libération]]
+* [[Bernard Leccia]], ancien [[député]] des [[Bouches-du-Rhône]]
+* [[Antoine Leandri]], journaliste d'extrême-droite et maître-chanteur
+* [[Albert Glatigny]] (1839-1873), poète [[Parnasse (poésie)|parnassien]], séjourna dans le village en 1869<ref>Job-Lazare, ''Albert Glatigny : sa vie, son œuvre'', Paris : A. H. Bécus, 1878 [https://books.google.fr/books?id=UXEGAAAAQAAJ&dq=inauthor%3A%22Job%20Lazare%22&hl=fr&pg=PA157#v=onepage&q=Sainte-Lucie-de-Tallano&f=false]</ref>
+
+== Anecdote cinématographique ==
+Certaines scènes de l'adaptation cinématographique de la bande dessinée [[L'Enquête corse (film)|L'Enquête corse]] de [[René Pétillon]] ont été tournées à Sainte-Lucie-de-Tallano.
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets|commons=Category:Sainte-Lucie-de-Tallano}}
+=== Bibliographie ===
+*{{Article|langue=fr|prénom1=Patrick|nom1=Ferreira|titre=Les églises piévanes Saint-Jean-Baptiste de Sainte-Lucie de Tallano (Corse du Sud) et Saint-Pierre de Barbaggio (Haute-Corse)|périodique=[[Mélanges de l'École française de Rome|Mélanges de l’École française de Rome - Moyen Âge]]|numéro=133-2|pages=307–319|date=2021|issn=1123-9883|doi=10.4000/mefrm.9795|lire en ligne=https://journals.openedition.org/mefrm/9795}}.
+=== Articles connexes ===
+* [[Église Saint-Jean de Sainte-Lucie-de-Tallano]]
+* [[Liste des communes de la Corse-du-Sud]]
+
+=== Liens externes ===
+{{Liens}}
+* {{Site officiel|http://www.sainteluciedetallano.com}}
+* {{Autorité}}
+* {{Dictionnaires}}
+* {{Bases}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Corse-du-Sud|Sainte-Lucie-de-Tallano]]
+[[Catégorie:Ancien chef-lieu de district]]
+[[Catégorie:Ancien chef-lieu de canton en Corse]]
+[[Catégorie:Aire d'attraction de Propriano]]

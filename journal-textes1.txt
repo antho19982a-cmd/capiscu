@@ -1,0 +1,15 @@
+Syntax Warning: Illegal entry in bfchar block in ToUnicode CMap
+Syntax Warning: Illegal entry in bfchar block in ToUnicode CMap
+Syntax Warning: Illegal entry in bfchar block in ToUnicode CMap
+Syntax Warning: Illegal entry in bfchar block in ToUnicode CMap
+niolu 5305999
+vecchju 7333864
+ECHEC https://core.ac.uk/download/224250687.pdf HTTP Error 403: Forbidden
+niolu-article 1504319
+tallano 658482
+hiscod-calacuccia 9027
+splann 18889368
+levie-pianu 2011191
+paoli 1026322
+cni-nonza 5559
+ECHEC https://monumentum.fr/musee-de-france/M0331/morosaglia-musee-pascal-paoli HTTP Error 503: Service Temporarily Unavailable
