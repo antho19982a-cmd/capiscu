@@ -1,0 +1,410 @@
+{{autre|l'ancienne circonscription|Vivario (piève)}}
+{{Infobox Commune de France
+| nom                = Vivario
+| image              = Vivario-village.jpg
+| légende            = Vue du village de Gatti, chef-lieu de la commune. Au loin, les crêtes enneigées de la Punta Felicina.
+| région             = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Haute-Corse]]
+| arrondissement     = [[Arrondissement de Corte|Corte]]
+| canton             = [[Canton de Corte|Corte]]
+| insee              = 2B354
+| cp                 = 20219
+ | maire              = Venture Selvini
+ | mandat maire       = [[Élections municipales de 2020 en Haute-Corse|2020]]-2026
+| intercomm          = [[Communauté de communes du Centre Corse|Centre Corse]]
+| longitude          = 9.17083333333
+| latitude           = 42.1738888889
+| altitude           = 696
+| alt mini           = 400
+| alt maxi           = 2389
+| superficie         = 79.28
+| gentilé            = Vivariais
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = [[Aire d'attraction de Corte|Corte]] <br><small>(commune de la couronne)</small>
+ | population         = {{Population de France/dernière_pop}}<!-- Insertion automatique ne pas changer -->
+| année_pop          = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique ne pas changer -->
+| géoloc-département = Corse
+}}
+
+'''Vivario''' est une [[commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. La commune portait le nom de '''Gatti-di-Vivario''' jusqu'en 1920. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Vivario (piève)|Vivario]].
+
+== Géographie ==
+=== Localisation ===
+Vivario est une des sept communes composant le [[canton de Venaco]], en limite des départements de [[Haute-Corse]] et de [[Corse-du-Sud]]. Elle se trouve dans le « territoire de vie » appelé [[Centre Corse|''Centru di Corsica'']], du [[Parc naturel régional de Corse]] dont elle est adhérente. Elle était incluse dans la piève de [[Vivario (piève)|Vivario]].
+
+;Communes limitrophes
+{{Localisation ville
+|nord-ouest=[[Venaco]]
+|nord=[[Venaco]]
+|nord-est=[[Noceta]]
+|ouest=[[Guagno]]
+|ville=Vivario
+|est=[[Muracciole]]
+|sud-ouest=[[Pastricciola]]
+|sud=[[Bocognano]]
+|sud-est=[[Ghisoni]]
+|enclave=
+}}
+
+=== Géologie et relief ===
+[[Fichier:Vizzavona-Vue du col.jpg|vignette|Ruines du fort de Vizzavona et le Monte d'Oro.]]
+
+{{article détaillé|Monte d'Oro}}
+Vivario est une commune de montagne située au centre de la Corse culminant au [[Monte d'Oro]] ({{unité|2389|m}}). Elle est située à la jonction de la Corse [[hercynien]]ne et alpine, aux confins des massifs du [[Monte Rotondo]] au nord (Monte d'Oro, Migliarello) et du [[Monte Renoso]] au sud ([[Punta dell'Oriente]]) ; elle est adossée au flanc oriental de la dorsale de l'île.Son altitude est de 650 m (en moyenne), puisque la gare ferroviaire, en bas du village est à 616 m, et le haut du village culmine à 700 m d'altitude. Celle-ci constitue la limite du territoire communal entre la Bocca Manganello ({{unité|1800|m}}) au nord et la Punta Dell'Oriente ({{unité|2112|m}}) au sud. Son territoire s'étend sur la haute vallée de la rivière [[Vecchio]] et celle de son affluent le ruisseau Manganello qui sont les principaux cours d'eau prenant leur source sur la commune.
+
+=== Hydrographie ===
+[[Fichier:Vivario forêt de Vizzavona l'Agnone.jpg|vignette|L'Agnone dans la forêt de Vizzavona.]]
+
+{{article détaillé|Vecchio{{!}}Rivière Vecchio}}
+Commune de haute montagne, Vivario possède un réseau hydrographique dense.
+Le [[Vecchio]] affluent du [[Tavignano]], est son principal cours d'eau. Il naît à environ {{unité|1700}} mètres d'altitude, sous le nom de ruisseau de Fulminato, dans la [[forêt de Vizzavona]], entre le [[Monte d'Oro]] et la Punta di l'Oriente, sur le flanc oriental de la Punta Scarpiccia {{unité|1813|mètres}}.
+
+Le ruisseau de Manganello<ref>{{Sandre|id=Y9020560|nom=Ruisseau de Manganello}}.</ref> est son principal affluent. Celui-ci prend sa source au S-SO du [[lac de Bettaniella]] à {{unité|2321|m}} d'altitude, au pied du [[Monte Rotondo]] (sur le territoire de [[Venaco]]).
+
+Le ruisseau de Santa-Maria, autre affluent du [[Vecchio]], prend naissance dans la [[Forêt de Rospa-Sorba|forêt territoirale de Rospa Sorba]], sur le flanc nord de la Punta Muro ({{unité|1565|m}}), « à cheval » sur Muracciole et [[Ghisoni]]. Il délimite en partie Muracciole et Vivario. Il prend le nom de ruisseau de Forcaticcio<ref>{{Sandre|id=Y9020600|nom=Ruisseau de Forcaticcio}}.</ref> dès son entrée sur Vivario.
+
+Sommet emblématique de la commune, le Monte d'Oro a donné son nom à deux lacs d'origine glaciaire au nord-ouest : le [[grand lac d'Oro]] ({{unité|1970|m}}) et le [[petit lac d'Oro]] ({{unité|1563|m}}).
+
+[[Fichier:Vizzavona-Maison forestiere.jpg|vignette|Fontaine de Caracuto au pied de la maison forestière.]]
+Les sources et fontaines sont nombreuses. Citons celles qui sont nommées sur les cartes : fontaines de Vizzavona (Foce), d'Acqua Bollita, de Fulminato, d'Ajola, de Caracuto (maison forestière), de l'Occhio et de Cioccio (Tattone), de Marsiglio et de Cardiccia (San Petro), de Coste Maio (Canaglia), de Sambuco (Savaggio), de Varchisese (lieu-dit Filette).
+
+=== Climat et végétation ===
+La commune de Vivario est située à une altitude moyenne supérieure à {{unité|1000|mètres}}. Aussi, les hivers y sont rudes. Plusieurs fois en période hivernale, la neige perturbe la circulation sur la [[route territoriale 20]] pour le franchissement du [[col de Vizzavona]] dès le passage à niveau automatique de la voie ferrée à ({{unité|869|m}}).
+
+Quoique bâti sur une arête rocheuse à une altitude moyenne de {{unité|650|mètres}}, sur les flancs orientaux d'un petit chaînon montagneux orienté dans un axe sud-nord depuis la Punta Chiova ({{unité|1465|mètres}}), au nord du Monte Grosso, le village ne bénéficie pas d'un long ensoleillement journalier car entouré au sud et à l'est, d'une ligne de crête, celle d'un chaînon secondaire de la chaîne principale de l'île, articulé à la [[Punta dell'Oriente]] ({{unité|2112|m}}) et comprenant les sommets Punta Chiova ({{unité|1465|m}}), le [[col de Sorba]] ({{unité|1311|m}}), Punta Muro ({{unité|1565|m}}) Punta Paglia ({{unité|1528|m}}) et Punta di Tana ({{unité|1281|m}}), et à l'ouest par la haute ligne de crête de la dorsale corse, du [[Monte Rotondo]] au [[Monte d'Oro]].
+ 
+Son territoire est couvert en grande partie par des forêts :
+==== Forêt territoriale de Vizzavona ====
+{{Article détaillé|Forêt de Vizzavona}}
+La [[forêt de Vizzavona|forêt territoriale de Vizzavona]], au sud de la commune, célèbrement connue, était un lieu de villégiatures pour de nombreux Anglais jadis au début du {{s-|XX}} avec à l'époque deux hôtels situés à proximité de la gare. Elle a été chantée par [[Tino Rossi]]. D'une superficie de {{unité|1634|ha}}, elle est composée de grands [[Pin laricio de Corse|pins laricio]] (60 %) à l'étage inférieur et de hêtres (20 %) à partir de {{unité|1100|m}} d'altitude.
+
+==== Forêt communale de Vivario ====
+La [[forêt communale]] de Vivario au nord de la commune, s'étale sur {{unité|2821|ha}} de part et d'autre de la rivière [[Vecchio#Affluents|Manganello]] qui vient grossir la rivière Vecchio près du hameau de [[#Canaglia|Canaglia]]. Elle est composée de [[Pin laricio de Corse|pins laricio]].
+
+==== Forêt territoriale de Rospa Sorba ====
+{{Article détaillé|Forêt de Rospa-Sorba}}
+La [[forêt de Rospa-Sorba]] est une forêt territoriale de {{unité|766|ha}} que se partagent Vivario, [[Noceta]], [[Rospigliani]], [[Vezzani]] et [[Pietroso]]. Elle est également composée de pins laricio.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+[[Fichier:Vivario centre du village.jpg|vignette|Au cœur du village, la jonction des routes T20 et D 343 à droite vers Muracciole.|alt=]]
+{{Article détaillé|Col de Vizzavona}}
+Le village de Gatti est traversé par la [[route territoriale 20|T20]], route reliant les deux métropoles de l'île, que sont [[Ajaccio]] via le [[col de Vizzavona]] ({{unité|1163|m}}), et [[Bastia]] via [[Corte]], distantes respectivement de {{unité|59|km}} et de {{unité|90|km}}.
+
+Depuis 2017, il n'est plus desservi par la ligne régulière d'autocars qui assuraient la liaison Ajaccio - Bastia et vice versa.
+
+La traversée du village par la T20 n'est pas toujours chose aisée, surtout l'hiver, la neige perturbant la circulation aux cols de [[Col de Vizzavona|Vizzavona]] et de Sorba. La route est étroite, sinueuse au cœur du village; le stationnement y est difficile malgré quelques aires de parking créées. Les poids lourds et autocars ne peuvent s'y arrêter faute de place.
+
+Vivario est également relié aux villages voisins de [[Vezzani]] via [[Muracciole]] par la D343 (carrefour au cœur du bourg) et à [[Ghisoni]] via le col de Sorba ({{unité|1311|m}})  par la D69 (ancienne [[Route nationale 194|RN 194]] entre [[Corte]] et [[Sartène]]), le carrefour de la T20 - D69 dit « au Chalet » se situant au-dessus du bourg.
+À savoir, l'existence d'une [[station-service]] en bordure de la [[RN 193]], [[T20]] à Tattone, qui est la seule de la commune et des communes environnantes.
+
+==== Transports ====
+;Ferroviaires
+[[Fichier:Vivario gare.jpg|vignette|La gare de Vivario avant sa rénovation en 2015.]]
+La commune est traversée par la [[ligne de Bastia à Ajaccio]] des [[Chemins de fer de la Corse]]. De nombreux ouvrages d'art - ponts, tunnels - et deux passages à niveau de la route T20 traverse la voie ferrée. Sous le [[col de Vizzavona]], un [[Tunnel de Vizzavona|tunnel ferroviaire]] de {{unité|3.916|km}} a été mis en service en 1889. Une dizaine d'autres tunnels ont été percés jusqu'au [[#Viaduc sur le Vecchio|pont du Vecchio]], dont les tunnels de Fumaccie et de Forcalo.
+
+Deux gares sont exploitées sur la commune : 
+* la [[gare de Vivario]] ;
+* la [[gare de Vizzavona]], point de départ pour de nombreux randonneurs vers le [[GR 20]] et la "Cascade des Anglais".
+Il existe aussi une halte à Savaggio (''Savaghju'') appelé [[gare du Camping Savaggio]] et une autre à Tattone.
+
+;Aériens et maritimes
+Le village est distant, par route<ref>ViaMichelin.fr</ref>, de :
+{{colonnes|nombre=2|
+* {{unité|56|km}} de l'[[aéroport d'Ajaccio-Napoléon-Bonaparte]] ;
+* {{unité|73|km}} de l'[[aéroport de Bastia Poretta]] ;
+* {{unité|58|km}} du port de commerce d'[[Ajaccio]] ;
+* {{unité|83|km}} du port de commerce de [[L'Île-Rousse]] ;
+* {{unité|91|km}} du port de commerce de [[Bastia]] ;
+* {{unité|101|km}} du port de commerce de [[Porto-Vecchio]].
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Vivario est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=insee,fr|date=28 mai 2024 |consulté le= 27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B354|vivario|Vivario}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Corte]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|34|communes}}, est catégorisée dans les aires de moins de {{Unité|50000|habitants}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/414-corte|titre=Liste des communes composant l'aire d'attraction de Corte|site=insee.fr |consulté le= 27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=insee.fr |consulté le= 27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (99,9 % en 2018), une proportion identique à celle de 1990 (100 %). La répartition détaillée en 2018 est la suivante : 
+forêts (62,1 %), espaces ouverts, sans ou avec peu de végétation (21,3 %), milieux à végétation arbustive et/ou herbacée (16,5 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |url= https://remonterletemps.ign.fr/comparer/basic?x=9.17083333333&y=42.1738888889&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap|titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes|auteur=IGN |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2B354-Vivario-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Hameaux, lieux-dits, écarts ===
+Les habitations sont regroupées au bourg de Gatti et dans les hameaux éloignés de Tattone, Canaglia et [[Vizzavona]].
+
+==== Gatti ====
+{{Voir homonymes|Gatti}}
+[[Fichier:Vivariu.jpg|vignette|Le village de Gatti, chef-lieu de la commune.]]
+
+Gatti est le bourg d'une grande commune. Il comporte deux hameaux, Gatti Suprani le plus haut, et Costa côté gare. Le bâti est dans l'ensemble ancien mais rénové. Le village est flanqué au nord du Monte Grosso ({{unité|1004|m}}). Il est situé dans un petit cirque montagneux et domine la vallée du [[Vecchio]]. Au cœur du village se dresse l'église Saint-Pierre-aux-liens, en bordure de l'ex [[RN 193]]. Celle-ci passe en plein village ; sa traversée n'est pas toujours aisée pour les poids-lourds.
+
+Sur la place publique, se trouve la remarquable fontaine "Diane chasseresse".
+Le haut du village est appelé « ''la matticia'' ».
+
+Un peu plus loin, proche de la jonction des routes T20 et  , le [[monument aux morts]] supporte une [[Piéta]], remarquable œuvre du sculpteur corse [[Noël Bonardi]], en granit rose poli pesant 4 tonnes pour une hauteur de {{unité|3.50|m}}. L'œuvre la plus remarquable de l'artiste est certainement ''le Christ de Verghju'' au [[col de Vergio]] ({{unité|1478|m}} - [[Albertacce]]), une pièce unique de granit haute de {{unité|6|mètres}} et pesant {{unité|25|tonnes}}.
+
+==== Tattone ====
+Tattone (de son fondateur, de nom Antoine - ''Anton'' en [[Corse (langue)|langue corse]]) est un hameau sur la route Ajaccio-Bastia. S'y implantât en 1955, et malgré le ferme rejet de ses habitants effrayés, un [[sanatorium]] départemental au lieu-dit « le Cimetière des Allemands ». Devenu ensuite [[préventorium]], celui-ci est aujourd'hui l'un des trois sites du [[Corte#Centre hospitalier intercommunal Corte-Tattone]] à [[Corte]].
+
+Plus proche du village, le lieu-dit Savaggio où se trouve un camp de vacances de l'[[Ministère de l'Éducation nationale (France)|Éducation nationale]]. Les [[Chemins de fer de Corse]] y ont un arrêt. Tattone a une petite chapelle, San Pietro, entre la hameau et Savaggio. Le hameau a été équipé {{C'est à dire|récemment}} d'un réservoir d'eau pour l'alimentation du village et d'une station d'épuration. Le stade de football date des années 1950. Une station-service s'y trouve en bordure de la [[route territoriale 20]].
+
+==== Canaglia ====
+Hameau isolé dans les gorges du ruisseau de Manganello, sur la rive droite peu avant sa confluence avec la rivière [[Vecchio]], Canaglia est composé de quelques habitations. On y accède par la petite route D 23 à partir du col de Campo di Lupo sur la RT20. La D 23 sinueuse et étroite qui enjambe le Vecchio au pont de Mulinello un kilomètre avant le hameau, conduit au bout de {{unité|4|kilomètres}} à Canaglia. Sur la minuscule placette, se trouve une vieille fontaine. Un peu plus haut dans le vallon du Manganello, existe une ancienne maison forestière en ruine.
+
+Canaglia est traversé par le [[sentier de grande randonnée]] [[Mare a mare#Mare a mare nord|Mare a Mare Nord Variante]] qui longe le Manganello et rejoint le [[GR 20]] à la passerelle de [[Tolla]], sous les bergeries du même nom.
+
+==== Vizzavona ====
+{{Article détaillé|Vizzavona}}
+Vizzavona est un hameau situé au sud de la commune, à {{unité|900}} mètres d'altitude, au pied du [[Monte d'Oro]] ({{unité|2389|m}}), à {{unité|2.5|km}} au NE du [[col de Vizzavona]]. Vizzavona possède deux petites chapelles isolées dans la forêt.
+
+== Histoire ==
+=== Préhistoire ===
+L'Abri Southwell qui se situe au pied du [[Monte d'Oro]], témoigne de l'occupation du site durant la préhistoire. Cette petite grotte, fouillée et vidée de son contenu à la fin du {{s-|XIX}} par Forsyth-Major<ref>[http://www.persee.fr/web/revues/home/prescript/article/bspf_0249-7638_1925_num_22_6_5834 E. Passemard in ''Bulletin de la Société préhistorique de France'' - 1925]</ref>, savant [[Paléontologie|paléontologue]] anglais de la Société préhistorique française, avait été occupée durant deux périodes néolithiques distinctes et distantes dans le temps, au {{VIe}} et au {{IIIe}} millénaire.
+
+Par la suite, dans les déblais, le père Doazan<ref group="Note">Le père Doazan est natif de [[Lourdes]]. Il vient en Corse en 1951. Il est nommé professeur de sciences naturelles au petit séminaire d’Ajaccio, tenu par les pères Oblats de Marie depuis 1836. Il y crée un centre de documentation pédagogique et un musée scolaire constitué par les objets et spécimens collectés par ses élèves</ref>{{,}}<ref>[http://www.musee-corse.com/index.php/fre/Nos-collections/La-collection-Doazan/Biographie-du-pere-Doazan Biographie du père Doazan sur le site Museu di Corsica]</ref> ramassera quelques pièces lithiques qu'on peut voir au musée de préhistoire de [[Sartène]] :  27 pointes de flèche, 28 fragments de lames et 98 armatures tranchantes tout à fait caractéristiques du [[Néolithique]] ancien<ref>[http://www.prehistoire-corse.org/ Site Préhistoire de la Corse avec le concours de la C.T.C.]</ref>.
+
+=== Moyen Âge ===
+Dans le Haut Moyen Âge, Vivario était dominé par Amondino ancêtre des Amondaschi seigneurs en Casacconi, Costiere, Rostino, Giuvellina, Niolo, puis [[Talcini]], Venaco, Casinca et Marana. Amondino avait prêté son concours à Oberto ancêtre des Malaspina et des Obertenghi, un descendant de Boniface marquis toscan fondateur de Bonifacio, pour reconquérir le Nord-est de la Corse occupé par les [[Maures]]. Le légendaire [[Ugo Colonna]], patricien romain nommé comte de Corse par le Pape, avait démarré cette reconquête vers 860, avec ses fils et leurs compagnons dont Amondo Nasica souche des Amondaschi<ref name="Tardy">Alerius Tardy - ''Fascinant Cap Corse'' - Bastia-Toga 1994</ref>.
+
+{{Citation bloc|Dans la piève de Rogna, au-delà de la rivière, se trouve le pays de Vivario qui contient trois villages, le Muracciuole, le Arche et li Gatti ; trois autres se trouvent presque en dehors de Vivario, ce sont Noceta, Rospigliani et Antisanti, qui est le village le plus considérable des trois|[[Agostino Giustiniani|{{Mgr}} Giustiniani]] in ''Dialogo nominato Corsica'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse, Description de la Corse'' tome I {{p.|36}}.}}
+
+* 1486 - En lutte contre l'[[Office de Saint Georges]], [[Giovan Paolo di Leca]] qui s'était allié à [[Rinuccio Della Rocca]], après avoir franchi les Monts, avait tenu une ''veduta'' (assemblée générale) à Vivario avec Guglielmo d'Ortale, Lanfranco de Matra, les fils de Lupacciuolo et des gens du peuple<ref>Pier' Antonio Monteggiani, traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse, Chronique'', tome I {{p.|36}}.</ref>.
+
+=== Temps modernes ===
+Au début du {{s-|XVI}}, Vivario faisait partie des lieux habités de la piève de [[Rogna (piève)|Rogna]]. Vers 1520, la pieve comptait environ {{unité|4250|habitants}} et avait pour lieux habités : '''''li Gati''', le Murachiole, Arche, Herbajolo, la Valle di Sera, la Fosigia, la Lamella, Altiani, lo Petragio, lo Pè di la Corte, lo Lunello, Porra, lo Piano Buono, la Petra Serena, Santa Maria de Talsini, Corte, Omessa, Santa Lutia, Tralunca, lo Soarello, Castirla.''<ref name="ADECEC">Corse : Éléments pour un dictionnaire des noms propres - Recherches de A.-D. Monti sur une préface de J. Fusina ADECEC</ref>.
+
+Au {{s-|XVIII}}, malgré le découpage opéré (la Rogna a cédé du terrain aux pievi de Talcini et de Venaco), Vivario est toujours dans la Rogna qui, après le traité de Versailles du {{date|15 mai 1768}}, prend le nom de pieve du Tavignano.
+
+La commune de Vivario est située sur un passage stratégique de l'intérieur de la Corse. Seconde moitié du {{s-|XVIII}}, le général français [[Noël Jourda de Vaux#Gouverneur de Corse puis maréchal de France|Comte de Vaux]] alors Gouverneur de Corse, fit bâtir par ses troupes deux ouvrages de défense :
+* 1770 - Le fortin de Pasciolo est construit sur un piton rocheux à {{unité|792|m}} d'altitude pour surveiller la vallée du [[Vecchio]].
+:Sous la [[Convention nationale|Convention]] le [[Charles Antoine Morand|général Morand]] le fit transformer en prison pour y enfermer les rebelles du [[Fiumorbu]].
+* 1772 - Le Fort de Vaux est construit au [[col de Vizzavona]]. Plus communément appelé ''Fort di a Foce'', ce fort avait été construit au col même, à {{unité|1190|m}}, face au [[Monte d'Oro]]. Ses ruines sont encore visibles depuis la RT20.
+* 1789 - La Corse fait partie du royaume de France.
+* 1790 - Avec la [[Révolution française]], est créé le département de Corse, puis en 1793, celui du Golo (l'actuelle Haute-Corse). la pieve du Tavignano prend le nom de canton du [[Tavignano]]. La commune dans le district de Corte, portait le nom de Gatti-di-Vivario. Elle garde ce nom jusqu'en 1920, date à laquelle elle prend le nom de Vivario.
+* 1793 - Le canton de [[Tavignano]] devient le canton du Vecchio puis, en 1828, le [[canton de Venaco]]<ref name="Cassini"/>.
+* 1794 - Naissance du [[Royaume de Corse (1794-1796)|royaume de Corse]].
+:Le {{Date|19|juin}}, une ''Consulte'' générale du peuple corse à Corte vote une constitution qui fait de la Corse une nation indépendante sous la protection de l’Angleterre.
+* 1796 - L’ordre est donné à [[Gilbert Elliot-Murray-Kynynmound (1er comte de Minto)|Sir Elliot]] d’évacuer la Corse. Les troupes françaises reprennent l'île.
+* 1824 - Vivario ainsi que [[Muracciole]], [[Tallone]] et [[Zuani]] cèdent une partie de leurs terres pour la création de la commune d'[[Aléria]].
+* 1864 - Vivario et Vezzani cèdent des terres pour la création de la commune d'[[Aghione]].
+
+=== Époque contemporaine ===
+* 1954 - le canton de Venaco comprend les communes de [[Casanova (Haute-Corse)|Casanova]], [[Muracciole]], [[Poggio-di-Venaco]], [[Riventosa]], [[Santo-Pietro-di-Venaco]], [[Venaco]] et '''Vivario''' qui comptait 616 habitants en cette année<ref name="ADECEC"/>.
+
+== Toponymie ==
+En [[Corse (langue)|corse]], le toponyme ''{{langue|co|Vivariu}}'', prononcé {{API|[biˈwaːrju]}}, désigne non pas le chef-lieu en particulier mais la contrée regroupant les villages de Gatti, Arca (ruiné) et [[Muracciole]]. Ce nom provient du latin ''{{langue|la|vivarium}}'' signifiant « vivier ».
+
+Le village de Gatti s'écrit en corse ''{{langue|co|Ghjatti}}'' et est prononcé {{API|[ɟatːi]}}. Ses habitants sont les ''Ghjattulacci'' (Gattolais).
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu|Début=2001|Fin=2005|Identité=Jean-Pierre Combette|Parti=|Qualité=}}
+{{Élu|Début=2005|Fin=2008|Identité=Hélène de Meyer|Parti=|Qualité=}}
+{{Élu|Début=2008|Fin=2016|Identité=Hyacinthe Raffiani|Parti=|Qualité=}}
+{{Élu|Début=2016|Fin=En cours|Identité=Venture Selvini|Parti=|Qualité=}}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+{{Population de France/section}}
+
+=== Enseignement ===
+Vivario dispose d'une école élémentaire publique, située en contrebas de la piazza Diana, au centre administratif du village qui héberge mairie, poste et école.<br>
+Les établissements d'enseignements secondaire et supérieur : collège et lycée Pascal Paoli, et [[Université de Corse-Pascal-Paoli]], se trouvent à [[Corte]], ville distante de {{unité|22|km}} par la route [[Route territoriale 20|T20]] ou par voie de chemin de fer.
+
+=== Santé ===
+L'ancien sanatorium départemental à Tattone, aujourd'hui faisant partie de l'[[Corte#Centre hospitalier intercommunal Corte-Tattone|hôpital régional de Corte]], dispose de {{unité|80|lits}} et d'une maison d'accueil spécialisée.
+
+Les médecins les plus proches sont établis à [[Vezzani]] ({{unité|6.27|km}}) et à Venaco ({{unité|7.32|km}}).<br>
+La commune ne dispose pas de pharmacie. la pharmacie la plus proche est celle à [[Venaco]] ({{unité|7.32|km}}).
+
+=== Sports ===
+==== Randonnées ====
+[[Fichier:Monte d'Oro.jpg|vignette|Le Monte d'Oro enneigé]]
+* Le [[GR20]] : venant du refuge de Petra Piana ({{unité|1842|m}} - [[Venaco]]) du [[parc naturel régional de Corse|P.N.R.C.]], il descend au fond de la vallée du Manganello jusqu'à sa confluence avec le ruisseau de Grottaccia, remonte le cours de celui-ci, puis passe par le refuge de l'Onda ({{unité|1455|m}}) également du [[parc naturel régional de Corse|P.N.R.C.]], la Cascade des Anglais ({{unité|1111|m}}), la [[gare de Vizzavona]], traverse la RT 20 à proximité de la maison forestière de l'[[Office national des forêts|O.N.F.]] et se poursuit vers Bocca Palmente ({{unité|1657|m}} - [[Ghisoni]]). Une variante du GR20 balisée en jaune relie les deux refuges en suivant la crête de la Punta all'Altore<ref group="Note">La Punta all'Altore (telle qu'elle est notée sur les cartes de la première moitié du {{s-|XX}}) est nommée à tort pointe de Pinzi Corbini sur les cartes de l'[[Institut national de l'information géographique et forestière|IGN]], qui affectent le nom de Punta all'Altore à une modeste éminence située en contrebas de la précédente. Cette erreur résulte probablement d'une confusion avec les [[Pinzi Corbini]], crête déchiquetée située symétriquement de l'autre côté du [[col de Vizzavona]], à proximité de la [[Punta dell'Oriente]], dans le [[massif du Monte Renoso]].</ref> ({{unité|2021|m}}).
+* Le GR « Mare a Mare Nord variante ». Ce chemin passe au cœur du village et par le hameau de Canaglia. Il permet de rejoindre le [[GR20]] à la passerelle de Tolla ({{unité|942|m}}).
+* Un sentier balisé au dénivelé important permet d'atteindre le [[Monte d'Oro]] en passant par les bergeries de Pozzarelli. Son départ est situé à la chapelle Notre-Dame des Neiges de Vizzavona, à {{unité|942|mètres}} d'altitude, où passe également le [[GR 20]].
+* Le sentier archéologique de l'Abri Southwell. Ce sentier de découverte du patrimoine préhistorique, démarre de la gare de Vizzavona. Long d'environ {{unité|1.5|km}}, il longe la voie ferrée en direction du Nord-est. Son balisage est constitué de pictogrammes spécifiques à l'archéologie. Il emprunte d'abord une piste forestière longeant le [[Vecchio]] puis se poursuit par un sentier jusqu'à l'abri sous roche.
+* La Cascade des Anglais du ruisseau L'Agnone est sur le passage du [[GR20]]. Elle est le but de balades de nombreux résidents et vacanciers.
+:Un départ par une piste depuis la RT 20 sous l'établissement « A Muntagnera » au [[Col de Vizzavona]] permet d'y accéder rapidement. Faible dénivelé.
+* Il existe de nombreuses pistes forestières dans la [[forêt de Vizzavona]] et celle communale de Vivario, permettant promenades, excursions et escalades.
+* Le Monte d'Oro ({{unité|2389|m}}) est accessible par un sentier balisé depuis la hameau de [[Vizzavona]]. Au Nord-ouest à {{unité|500|m}} à « vol d'oiseau » se situe le lac d'Oro ({{unité|1970|m}} d'altitude) et plus au nord, le Petit lac d'Oro ({{unité|1563|m}}).
+* Parc aventure en [[forêt de Vizzavona]], avec plus de cent parcours dans les arbres.
+* Savaggio, camp de vacances de l'Éducation nationale.
+* Camping « le Soleil » à Tattone.
+
+=== Cultes ===
+Il existe plusieurs lieux de culte, tous catholiques, à Vivario. L'[[#Église Saint Pierre-aux-Liens|église paroissiale Saint Pierre-aux-Liens]] relève du [[diocèse d'Ajaccio]]. En été, des concerts y sont donnés.
+
+=== Manifestations culturelles et festivités ===
+* La fête patronale a lieu tous les {{date|1 août}}.
+* Le {{date|16 juillet}}, la confrérie des "Dames de la Miséricorde d'Ajaccio" vient fêter Notre-Dame du Mont Carmel à la chapelle Notre-Dame de la Forêt.
+
+== Économie ==
+=== Tourisme ===
+Vivario bénéficie d'une position géographique favorable dans le [[Cortenais]] avec les remarquables [[forêt de Vizzavona]] et [[Monte d'Oro]]. Déjà fin {{s-|XIX}} - début du {{s-|XX}}, une petite économie s'était développée à Vizzavona, lieu de villégiature prisé par les touristes britanniques. Subsistent de leur fréquentation la « Cascade des Anglais » ou encore l'« abri Southwell ». De nos jours, sur le passage de la [[route territoriale 20]] principal axe routier reliant les deux métropoles de l'île que sont [[Ajaccio]] et [[Bastia]], la commune dispose de plusieurs commerces : hôtels, restaurants et un camping, au village-même, à Vizzavona (forêt et gare) et à Savaggio. Le plus fréquenté est « le Chalet », une halte en toute saison pour beaucoup de voyageurs, située au carrefour des routes T20 et D69.
+
+=== Agriculture ===
+Depuis longtemps les forêts territoriales (Vizzavona et Rospa-Sorba) et communale ont été exploitées pour la qualité des bois produits ([[Pin laricio de Corse|pin laricio]]) et ce, malgré un relief rendant leur exploitation difficile.<br>
+L'agriculture pastorale (élevages d'ovins, caprins, porcins et veaux corses) reste une activité économique non négligeable même si le nombre d'éleveurs a fortement chuté ces dernières décennies. Le fromage produit par Mimi Costa, seul berger en activité, est du type ''[[Venaco (fromage)|Venachese]]'' et est présent chaque année à la ''[[Venaco#Fiera di U Casgiu|Fiera di U Casgiu]]''.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+==== Monument aux morts ====
+Le [[monument aux morts]] de Vivario situé en bordure de la RT 20, en face à l'église paroissiale Saint-Pierre-aux-Liens, supporte une [[piéta]], remarquable œuvre du sculpteur corse [[Noël Bonardi]], en granite rose poli pesant 4 tonnes pour une hauteur de {{unité|3.50|m}}.
+
+==== Église Saint Pierre-aux-Liens ====
+L'[[église paroissiale]] Saint [[Pierre aux Liens|Pierre-aux-Liens]] est située au cœur du village, en bordure de la [[RN 193]]. Un classique clocher à trois étages lui est accolé, le dernier étant flanqué de pyramidions aux angles et présentant une horloge. Elle fut construite à la fin du XIXème siècle en remplacement de l’ancienne chapelle saint Nicolas (on peut voir son clocher représenté sur une gravure du XIXème siècle du village). Durant le temps de la construction, on se servit du grand platane devant l’église actuelle comme clocher temporaire en y accrochant les cloches. Ce patrimoine pittoresque est encore visible aujourd’hui puisque l’arbre est toujours présent sur le parvis de l’église (les cloches ayant bien sûr gagné le clocher depuis)<ref>{{Lien web |titre=Vivario |url=https://dignois.fr/kalliste/Vivario/ |site=dignois.fr |consulté le=20 août 2026}}.</ref>{{,}}<ref>Jérôme Couvreux in Storia di u mio paese Vivario, p. 272 et 284 - Associu Gatti di Vivariu 2005</ref>.
+
+==== Pont d’Olmitani (ou pont de Vivariu) ====
+Les restes de cet ancien pont génois à la limite des deux communes de Vivario et de Venaco, sont encore visibles en contrebas de la route T20 tout de suite après le pont Eiffel, au niveau de la stèle commémorant un accident, non loin de l’ancienne usine de sciage du Razzu Biancu. Il a été endommagé lors de la bataille de Vivario en 1769 par les patriotes corses, devenant ainsi définitivement impraticable, ce qui a conduit à construire une passerelle en bois au niveau de l’actuel pont routier du vecchio (l’assise en pierre est encore visible aujourd’hui en contrebas du pont moderne)<ref>Jérôme Couvreux in Storia di u mio paese Vivario p. 270, 271 - Associu Gatti di Vivariu 2005</ref>. Cette passerelle de fortune a été utilisée jusqu’à la construction aux alentours de 1827 du pont en pierre à arche unique sous le viaduc Eiffel. Le pont de Vivario est l’un des derniers témoins de ce qui constituait l’unique passage reliant Ajaccio à Corte avant l’avènement de la route royale au XVIIIe siècle dont le tracé s’est éloigné de l’ancien, et que nous empruntons encore aujourd’hui<ref>{{Lien web |titre=Les origines du marbre à Venacu<!-- Vérifiez ce titre --> |url=https://www.interromania.com/fr/spassighjata/venaco/les-origines-du-marbre-venacu-14632.html |site=interromania.com |consulté le=20 août 2026}}.</ref>. En outre, ce pont est relativement méconnu (actuellement, les seules sources faisant mention du nom de ce pont sont le cadastre napoléonien de 1847 et le plan terrier). Il représente un outil permettant l’interprétation des voies de communication anciennes dans l’île dont le tracé n’est aujourd’hui plus évident.
+
+Comme mentionné plus haut, ce pont a également été le théâtre de la bataille de Vivario, un des combats les plus importants de l’invasion française de la corse par le compte de Vaux, se déroulant au tout début du mois de Juin de l’année 1769, juste après la bataille de Ponte novu. C’est sur ce pont qu’a eu lieu l’affrontement des troupes françaises et des milices de Pascal Paoli, ce sont les armées corses qui ont coupé le pont en deux pour entraver la progression des soldats du compte de Vaux. La bataille se soldera par la capture et l’occupation du village de Vivario par le compte<ref>Jérôme Couvreux in Storia di u mio paese Vivario p. 58 à 63 - Associu Gatti di Vivariu 2005</ref>.
+
+Ce combat est le dernier que va mener le général de la nation corse contre les forces du roi Louis XV avant son départ pour l’exil, ce qui amène certains auteurs et historiens à considérer cette bataille comme au moins aussi importante, sinon plus, que la bataille de Ponte novu, devenant alors le combat décisif de la défaite de Pascal Paoli<ref>Damien BREGNARD, Jacques DENIS, Philippe RIAT in Des jurassiens à la conquête de la corse - 2002</ref>{{,}}<ref>Jérôme Couvreux in Storia di u mio paese Vivario p. 62 - Associu Gatti di Vivariu 2005</ref>
+
+En vue du patrimoine historique que représente ce pont du point de vue architectural, de son rôle clef dans les épisodes des guerres d’indépendance paolines, et aussi de l’interprétation des voies de passage ancestrales dans l’île, il est certain qu’il s’agit d’un ouvrage exceptionnel ainsi qu’un atout évident pour les deux communes qui le partagent : encore mal connu, il mériterait toute l’attention des élus et de la population en vue de sa conservation, de son rayonnement et de sa mise en valeur.
+
+==== Chapelle Notre-Dame des Neiges ====
+La chapelle Notre-Dame des Neiges se trouve au [[col de Vizzavona]], au lieu-dit ''la Foce'' sous le col de Vizzavona, dans la grande hêtraie de Vizzavona. Les offices, célébrés en période estivale compte tenu de la fréquentation du site, se font en plein air.
+
+==== Chapelle Notre-Dame de la Forêt ====
+La chapelle Notre-Dame de la Forêt se trouve sur le bord de la route d'accès au hameau de Vizzavona-gare. Le petit édifice religieux est de construction simple, tout comme son autel.
+
+==== Chapelle San Petro ====
+La petite [[chapelle]] San Petro (Saint-[[Pierre (apôtre)|Pierre]] et Saint-[[Paul de Tarse|Paul]]) se situe entre le hameau de Tattone et le lieu-dit « Savaggio », en contrebas de la voie ferrée. Il est accessible par un chemin démarrant au Centre de Vacances de l'Éducation Nationale de Savaggio. L'édifice, de base octogonale avec un soubassement de pierres de granit taillées et une charpente couverte de tuiles rouges, a été construit au milieu d'un bosquet de châtaigniers. En 2012 il est en réfection totale.
+
+<gallery mode="packed-hover">
+Vivario-St Pierre.jpg|L'église et le monument aux morts.
+Vizzavona-ND de la Forêt.jpg|Notre-Dame de la Forêt.
+Vizzavona-ND de la Forêt intérieur.jpg|Intérieur de Notre-Dame de la Forêt.
+Vivario-Notre Dame des Neiges Vizzavona.jpg|Notre-Dame des Neiges.
+Vivario Chapelle St-Pierre et St-Paul.jpg|Chapelle San Petro.
+</gallery>
+
+==== Fort de Vivario ====
+[[Fichier:Vivario les ruines du fortin de Pasciolo.jpg|vignette|Ruines de la redoute de Pasciolo]]
+[[Fichier:Fort de Vivario .jpg|vignette|Ruines de la redoute vue aérienne]]
+Le fort de Vivario ou redoute de Pasciolo<ref group="Note">On trouve aussi l'orthographe Pasciola, sur Mérimée notamment</ref> est en ruine. Il ne reste que quelques pans de mur. Le temps a fait son oeuvre, construit en 1771 sur un piton rocheux entouré d'une courtine, muni une citerne souterraine d'environ {{unité|90|m3}}, à {{unité |797|m}} d'altitude au nord-ouest du village. Il pouvait abriter une garnison ordinaire de 48 hommes et 84 hommes pendant une année en cas de nécessité. Sous l'[[Premier Empire|Empire]], le général Morand fit transformer l'ouvrage en prison. En 1849, abandonné, l'état des lieux montrait qu'il était déjà dans l'état de délabrement que l'on observe aujourd'hui<ref>Panneau d'information sur le fortin de Pasciola, au pied des vestiges.</ref>. Propriété privée, il est protégé et classé [[Monument historique (France)|Monument historique]] par arrêté du {{date|25 mars 1977}}<ref>{{Base Mérimée|PA00099259}}.</ref>.
+
+==== Fort de Vizzavona ====
+[[Fichier:Vivario Fort de Vaux Vizzavona.jpg|vignette|Ruines du Fort de Vaux]]
+Le fort de Vizzavona encore appelé "Fort De Vaux" ou ''Fort di a Foce'', fut construit en 1772 au col même, à {{unité|1190|m}}, par des maçons des troupes du général français [[Noël de Jourda|Comte de Vaux]] qui était à l'époque gouverneur de la Corse. De ce fort il ne reste que des ruines et vestiges, visibles au-dessus de la [[Route nationale 193|RN 193]], RT 20 côté ouest avec le [[Monte d'Oro]]. Il avait été construit, après la défaite des Nationaux, pour surveiller et contrôler le passage du [[col de Vizzavona]].
+
+Propriété de l'État, il est protégé et classé [[Monument historique (France)|Monument historique]] par arrêté du {{date|4 août 1992}}<ref>{{Base Mérimée|PA00099287}}.</ref>.
+
+==== Viaduc sur le Vecchio ====
+Le [[viaduc sur le Vecchio]] construit de 1891 à 1893, « à cheval » sur Vivario et sur [[Venaco]] permet à la ligne centrale des CFC de franchir la rivière. Propriété de l'État, il est inscrit [[Monument historique (France)|Monument historique]] par arrêté du {{date|29 juillet 1976}}<ref>{{Base Mérimée|PA00099260}}.</ref>.
+
+<gallery mode="packed-hover">
+Vivario-Fort Vizzavona.jpg|Fort de Vizzavona - Monte d'Oro.
+Vivario-Fortin Pasciolo.jpg|Fortin de Pasciolo.
+Venaco-3 ponts.jpg|Les 3 ponts sur le Vecchio.
+Pont du Vecchio.jpg|Le Vecchio et le pont Eiffel.
+</gallery>
+
+=== Patrimoine culturel ===
+==== Fontaine de Diane à la biche ====
+[[Fichier:Vivario fontaine de Diane à la biche.jpg|vignette|Fontaine de Diane à la biche]]
+Au cœur du village se trouve une fontaine sur un socle, avec bassin en pierres de granite, construite en 1878, surmontée d'une statue en fonte de fer de ''Diane à la biche''. Il s'agit d'une copie de la statue antique offerte à [[Henri II (roi de France)|Henri II]] par le pape [[Paul IV]]. Présentée au Louvre depuis 1798, l'original est aussi dite ''Diane de Versailles'' où elle avait été présentée sous le règne de [[Louis XIV]].
+
+L’œuvre est reprise à l'[[inventaire général du patrimoine culturel]]<ref>{{Base Mérimée|IA2B001770}}.</ref>.
+
+=== Patrimoine naturel ===
+==== Parc naturel régional ====
+{{article détaillé|Parc naturel régional de Corse}}
+Vivario est une commune adhérente au [[parc naturel régional de Corse]], dans son « territoire de vie » appelé [[Centre Corse]]<ref>[http://inpn.mnhn.fr/espace/protege/FR8000012 Le Parc naturel régional de Corse sur le site de l'INPN]</ref>.
+
+==== ZNIEFF ====
+Vivario est concernée par neuf [[zone naturelle d'intérêt écologique, faunistique et floristique|zones naturelles d'intérêt écologique, faunistique et floristique]] de {{2e|génération}} :
+;Chaos du Manganellu (940030391)<ref>{{ZNIEFF|type=2|no=940030391|nom=Chaos du Manganellu}}.</ref> ;
+
+;Cirque et lac glaciaire d'Oro (940004178)<ref>{{ZNIEFF|type=2|no=940004178|nom=Cirque et lac glaciaire d'Oro}}.</ref> ;
+
+;Crêtes et hauts versants asylvatiques du monte Renoso (940004214)<ref>{{ZNIEFF|type=2|no=940004214|nom=Crêtes et hauts versants asylvatiques du monte Renoso}}.</ref> ;
+
+;Crêtes et hauts versants asylvatiques du monte Rotondo (940004246)
+D'une superficie de {{unité|1870|ha}}, la zone concerne [[Guagno]], [[Corte]] et Venaco, et réunit l'ensemble de lacs montagnards permanents le plus important de l'île. Tous ces lacs ont une origine glaciaire et sont donc l'héritage de la dernière glaciation, il y a {{nombre|4000}} ans.
+C'est dans ce secteur que l'on trouve le plus grand lac d'altitude de Corse (lac du Rotondo : {{nombre|7.4}} hectares), le plus profond (Capitello : {{nombre|42}} mètres) et le plus haut (lac de Gardiola : {{nombre|2442}} mètres). D'intérêts patrimoniaux et complémentaires très variés, la zone fait l'objet de la fiche ZNIEFF 940004181 - Cirques et lacs glaciaires du monte Rotondo<ref>{{ZNIEFF|type=2|no=940004246|nom=Crêtes et hauts versants asylvatiques du monte Rotondo}}.</ref> ;
+
+;Forêt de Rospa-Sorba (940004216)
+La zone d'une superficie de {{unité|3068|ha}} située à l'est de Vivario, couvre les hauteurs de six communes : Muracciole, [[Noceta]], [[Pietroso]], [[Rospigliani]], [[Vezzani]] et '''Vivario'''.
+Ce vaste massif forestier occupe les versants nord-est et nord-ouest d'une petite chaîne montagneuse se présentant sous l'aspect d'un "V" renversé.
+
+L'essence principale est le pin laricio (''u large'' en [[Corse (langue)|langue corse]]), avec un sous-bois de bruyère arborescente. Est également présent le pin maritime en mélange aux altitudes inférieures et sur les versants les mieux exposés. Le chêne vert couvre des secteurs rocheux. Dans le fond des vallons se développe l'aulne glutineux<ref>{{ZNIEFF|type=2|no=940004216|nom=Forêt de Rospa-Sorba}}.</ref> ;
+
+;Hêtraie du col de Vizzavona (940004212)
+La hêtraie du col de Vizzavona couvre une superficie de {{unité|871|ha}}. Elle occupe le versant nord de la Punta dell'Oriente entre {{unité|850|mètres}} d'altitude, un peu en aval de la gare de Vizzavona, et {{unité|1600|mètres}}. Les conditions climatiques créées par une nébulosité importante sont très favorables au développement de la hêtraie<ref>{{ZNIEFF|type=2|no=940004212|nom=Hêtraie du col de Vizzavona}}.</ref> ;
+
+;Massif forestier de Vizzavona-Vivario-Venaco (940004243)
+Venaco et Vivario se partagent cette zone de {{unité|2949|ha}} de massif forestier, s'étalant entre {{unité|602|m}} et {{unité|2389|m}}. Elle fait l'objet de la fiche ZNIEFF 940004243 - Massif forestier de Vizzavona-Vivario-Venaco<ref>{{ZNIEFF|type=2|no=940004243|nom=Massif forestier de Vizzavona-Vivario-Venaco}}.</ref> ;
+
+;Sommets du monte d'Oro et de la punta Migliarello (940004179)<ref>{{ZNIEFF|type=2|no=940004179|nom=Sommets du monte d'Oro et de la punta Migliarello}}.</ref> ;
+
+;Tunnel de Muracciole (940030486)
+La zone d'une superficie de {{unité|16|ha}} d'origine artificielle, est un ancien tunnel ferroviaire creusé entre la route D343 et la voie de chemin de fer actuelle à {{unité|500|m}} au sud-ouest du village de Muracciole. Il n'a jamais été utilisé. C'est un gîte majeur pour les [[chiroptères]], découvert en 1986 par {{Mme}} Salotti<ref>{{ZNIEFF|type=2|no=940030486|nom=Tunnel de Muracciole}}.</ref>.
+
+==== Natura 2000 ====
+;Sites d'Intérêt Communautaire (Dir. Habitat)
+;;Monte d'Oro / Vizzavona
+:Le site abrite un [[Site d'intérêt communautaire|SIC]] de la directive « Habitats, faune, flore », d'une superficie de {{unité|2553|ha}}, inscrit à l'[[Inventaire national du patrimoine naturel]] sous la fiche FR9400579 - Monte d'Oro / Vizzavona<ref>{{Natura 2000 | FR9400579 | nom=Monte d'Oro / Vizzavona | texte=oui | consulté le=18 juin 2014 }}.</ref>.
+Il se situe principalement dans la série « Granite de Corse centrale à grain moyen ». Le Monte d'Oro est une enclave représentant le volcanisme rhyolithique. On y trouve également des zones de gabbros et diorites.
+Son importance réside dans ses richesses floristiques et faunistiques. Les eaux de ses torrents sont d'une grande pureté.
+
+=== Patrimoine culturel ===
+==== Casa di a Natura à Vizzavona ====
+C'est une ancienne maison cantonnière située à {{unité|1000|m}} d'altitude. Elle abritait les ouvriers ayant creusé de 1880 à 1888 sous le [[col de Vizzavona]] un tunnel ferroviaire de 4&nbsp;km. Elle est aujourd'hui une structure d'accueil et d'hébergement offrant des séjours nature à caractère pédagogique.<br>
+Gérée par le [[parc naturel régional de Corse|P.N.R.C.]], cette structure d'une capacité d'accueil de {{unité|34|places}} est agréée par le ministère de l'[[Ministère de l'Éducation nationale (France)|Éducation Nationale]] et déclarée auprès de celui de la Jeunesse et des Sports.
+
+==== A Casetta ====
+Face à la Maison forestière de Vizzavona et en contrebas de la RT 20, a été construite la ''casetta'' en bois, pour abriter une exposition pédagogique permanente sur la forêt, son histoire et héritage, les métiers de la forêt, l'[[Office national des forêts]], les devoirs de l'ONF Corse, les travaux en forêt, la faune endémique de Corse, le pin ''[[Pinus nigra|lariciu]]'' de Corse (''A large''), la flore endémique de Corse, les forêts publiques de Corse bénéficiant du régime forestier, le site Natura 2000 "les chauves-souris de l'ancien tunnel de Muracciole", etc.
+
+La ''casetta'' a la particularité d'avoir une couverture en bois faite de  « ''scandule'' ». C'est dans les zones boisées granitiques d'Asco au nord jusqu'à Quenza au sud que les ''scandule''<ref group="Note">''Scandula'' signifie bardeau, éclat de bois en français - INFCOR Base de données de la langue corse</ref> étaient utilisées pour la confection des toits de maisons de villages, de bergeries et d'autres bâtiments. Elles étaient confectionnées de bois de [[Castanea|châtaignier]] ou de [[Pin laricio de Corse|pin ''lariciu'']]. Cette technique permettait de valoriser des ressources locales. De nos jours, le châtaignier est avec le chêne, le plus utilisé. Ces matériaux assurent une longévité remarquable et une isolation phonique et thermique élevée.
+
+=== Personnalités liées à la commune ===
+* Le [[Formose (pape)|Pape Formose]] dont on dit qu'il serait né au hameau du Prellu en 816.
+* Le peintre [[Pierre Graziani]], né à Vivario en 1932, contemporain de l'école néo-réaliste de Nice (Ben). Élève aux beaux-arts de Marseille, connu pour ses peintures de nuages et de désert, ainsi que de la forêt africaine (Gabon notamment).
+* Toussaint Muraccioli, né en 1905 à Vivario, qui fut le père d'[[Antoine Muraccioli]], travaillait aux Travaux publics de ce qui s'appelait alors la France d'Outre-Mer.
+*[[Antoine (chanteur)|Antoine Muraccioli]] (Antoine tout court pour la chanson et le disque) a évoqué en 1984 le village de Vivario , berceau de sa famille, dans une chanson nostalgique intitulée Vivario, où il regrette le temps des bergers et conclut par son regret de ne pouvoir y vivre, entre gendarmes et plastiqueurs du [[Front de libération nationale corse|FLNC]]<ref>{{Lien web |nom=Jo |titre=les sensass sillons: Antoine - Vivario (1984) |url=http://leboncraignos.blogspot.com/2018/08/antoine-vivario-1984.html |site=les sensass sillons |date=2018-08-01 |consulté le=2021-03-12}}.</ref>.
+
+== Pour approfondir ==
+=== Bibliographie ===
+* E. Passemard, {{Dr}} de l'Université de Strasbourg, ''Trois gisements néolithique de la Corse'' - Bulletin de la Société préhistoire française, 1925 vol.22 {{p.|6–7}}.
+
+=== Articles connexes ===
+* [[Liste des communes de la Haute-Corse]]
+* Piève de [[Vivario (piève)|Vivario]]
+* [[Liste des lacs de Corse]]
+* [[Gare de Vivario]]
+* [[Gare de Vizzavona]]
+* [[Forêts de Corse]]
+
+=== Liens externes ===
+{{Autres projets| commons = category:Vivario}}
+
+* {{site officiel|http://www.commune-vivario.com}}
+* {{Site de l'Insee  |url=http://www.recensement.insee.fr/searchResults.action?zoneSearchField=&codeZone=2B354-COM  |nom=Vivario}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Haute-Corse]]
+[[Catégorie:Aire d'attraction de Corte]]

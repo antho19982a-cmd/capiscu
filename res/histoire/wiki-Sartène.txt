@@ -1,0 +1,573 @@
+{{Autre|le vin|sartène (AOC)}}
+{{Infobox Commune de France
+ | nom                      = Sartène
+ | image                    = Sartène vieille ville.jpg
+ | légende                  = Vue de Sartène.
+ | blason                   = Blason ville fr Sartène (Corse du Sud).svg
+ | légende blason           = #Héraldique
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Corse-du-Sud]]<br><small>([[sous-préfecture]])</small>
+ | arrondissement           = [[Arrondissement de Sartène|Sartène]] <br><small>([[chef-lieu]])</small>
+ | canton                   = [[Canton du Sartenais-Valinco|Sartenais-Valinco]]
+ | insee                    = 2A272
+ | cp                       = 20100
+ | maire                    = Paul-Félix Benedetti ([[Core in Fronte|CIF]])
+ | mandat maire             = 2026-2032
+ | intercomm                = [[Communauté de communes du Sartenais-Valinco|Sartenais-Valinco]]
+ | longitude                = 8.97416666667
+ | latitude                 = 41.6216666667
+ | altitude                 = 330
+ | alt mini                 = 0
+ | alt maxi                 = 1340
+ | superficie               = 200.4
+ | gentilé                  = Sartenais
+ | siteweb                  = http://communedesartene.corsica
+ | type                     = Bourg rural
+ | unité urbaine            = Sartène <br><small>(ville isolée)</small>
+ | aire d'attraction        = Hors attraction des villes
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | géoloc-département       = Corse-du-Sud
+}}
+
+'''Sartène''' est une [[commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de  [[Corse]]. Capitale du [[Sartenais]], Sartène a le rang de [[sous-préfecture]] de [[Corse-du-Sud]]. Ses habitants [[gentilé|sont appelés]] les Sartenais (en corse ''Sartinesi'').
+
+== Géographie ==
+=== Situation ===
+Sartène, sous-préfecture du département de la [[Corse-du-Sud]], se situe au Sud-Ouest de la Corse dans les montagnes, à quatorze kilomètres de [[Propriano]]. Elle est, par sa superficie, la plus grande commune de Corse et la quinzième des communes de France métropolitaine.
+{{multiple image | align =center | direction =horizontal | header =Représentations cartographiques de la commune | caption_align =center | image1 =Sartène OSM 01.png | caption1 =Carte OpenStreetMap. | image2 =Sartène OSM 02.png | caption2 =Carte topographique. }}
+
+{{Communes limitrophes
+ | commune     = Sartène
+ | nord-ouest  = [[Propriano]]
+ | nord        = [[Viggianello]], [[Arbellara]]
+ | nord-est    = [[Olmiccia]],<br>[[Granace]]
+ | ouest       = [[Belvédère-Campomoro]], [[Grossa]], [[Bilia]]
+ | est         = [[Foce]],<br>[[Levie]]
+ | sud-ouest   = [[Mer Méditerranée]]
+ | sud         = [[Mer Méditerranée]]
+ | sud-est     = [[Monacia-d'Aullène]], [[Pianottoli-Caldarello]]
+ | enclave     = [[Giuncheto]]
+}}
+=== Géologie et relief ===
+Le pays sartenais présente une géographie diversifiée de montagnes, de lacs, de rivières, de {{unité|33|km}} de côtes partiellement gérées par le [[Conservatoire du Littoral]] ainsi que des sites archéologiques d’une grande valeur.
+
+Son littoral va de ''Cala d'Arana'' au Nord jusqu'à ''[[Cala di Roccapina]]'' au Sud, comprenant notamment ''Capu Senetosa'' et son [[Phare de Sénétosa|grand phare]], la marine de Tizzano et les deux grandes plages de ''[[Plage de Tralicetu|Tralicetu]]'' et d'[[Plage d'Erbaju|''Erbaju''.]]
+
+[[Fichier:Sartene-panorama.jpg|vignette|centre|redresse=2|<center>Panorama sur la ville.</center>]]
+
+=== Hydrographie ===
+* L'[[Ortolo]] à Sartène (Moulin de Curgia)<ref>{{Lien web |titre=L'Ortolo à Sartène |url=http://www.hydro.eaufrance.fr/stations/Y8905010&procedure=synthese |site=eaufrance.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20220105131109/http://www.hydro.eaufrance.fr/stations/Y8905010&procedure=synthese |archive-date=5 janvier 2022}}.</ref>{{,}}<ref>{{Lien web |titre=L'eau dans la commune |url=https://sie-corse.eaurmc.fr/ |site=eaurmc.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20201205110812/https://sie-corse.eaurmc.fr/ |archive-date=5 décembre 2020}}.</ref>.
+* Le [[Rizzanese]].
+
+=== Climat et végétation ===
+Le climat d'une grande partie de la Corse-du-Sud est de type [[Climat méditerranéen|méditerranéen]] : chaud et sec en été, doux et pluvieux en hiver. Cependant, l’île connaît aussi des nuances du climat alpin, en particulier en hiver. Il n'est pas rare de voir les sommets des montagnes enneigés jusqu'à mai-juin.
+
+Climat classé Csb dans la [[classification de Köppen]] et Geiger<ref>[https://fr.climate-data.org/europe/france/corsica/sartene-109121/ Table climatique]</ref>.
+
+La Corse-du-Sud est le département français qui possède le plus haut taux de boisement avec un ratio d'environ 66 % de sa superficie<ref>[http://inventaire-forestier.ign.fr/spip/IMG/pdf/Int_memento_2013_BD.pdf taux de boisement des départements]</ref>.
+La Corse a une végétation composée essentiellement de :
+* [[Maquis (botanique)|maquis]], poussant sur sol acide, et qui regroupe des espèces comme l'[[arbousier]], le [[lentisque]] ou le [[chêne-liège]] ;
+* pinèdes, plantations de pins du genre ''[[Pinus]]'' ;
+* forêts de [[châtaignier]]s, de [[chêne]]s ou d'[[eucalyptus]] et également de [[pin laricio]].
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 20272004.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station SARTENE (20)       {{abréviation discrète|- alt|- altitude}} : {{Unité|62|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=41.652222_N_8.979167_E_scale:300000 lat : 41°39'08"N, lon : 8°58'45"E]</span><br><small>Records établis sur la période du {{date|01-09-1996}} au {{date|20-09-2026}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_20272004.pdf|titre=Fiche 20272004|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=4.3
+|tmin-fev=3.9
+|tmin-mar=5.6
+|tmin-avr=8.1
+|tmin-mai=11.3
+|tmin-jui=14.6
+|tmin-jul=16.7
+|tmin-aou=17
+|tmin-sep=14.5
+|tmin-oct=12
+|tmin-nov=8.5
+|tmin-dec=5.5
+|tmin-ann=10.2
+|tmoy-jan=9
+|tmoy-fev=8.9
+|tmoy-mar=11
+|tmoy-avr=13.6
+|tmoy-mai=17.3
+|tmoy-jui=21.3
+|tmoy-jul=23.7
+|tmoy-aou=23.9
+|tmoy-sep=20.6
+|tmoy-oct=17.5
+|tmoy-nov=13.2
+|tmoy-dec=10
+|tmoy-ann=15.8
+|tmax-jan=13.6
+|tmax-fev=14
+|tmax-mar=16.4
+|tmax-avr=19.2
+|tmax-mai=23.3
+|tmax-jui=28
+|tmax-jul=30.6
+|tmax-aou=30.9
+|tmax-sep=26.7
+|tmax-oct=23
+|tmax-nov=17.9
+|tmax-dec=14.5
+|tmax-ann=21.5
+|prec-jan=73.6
+|prec-fev=58.2
+|prec-mar=57.1
+|prec-avr=54.9
+|prec-mai=57.2
+|prec-jui=29.6
+|prec-jul=9.3
+|prec-aou=18.1
+|prec-sep=58.2
+|prec-oct=88.8
+|prec-nov=129.3
+|prec-dec=97.8
+|prec-ann=732.1
+|tmax-record-jan=21.4 | tmax-record-date-jan=<small>22.1.2007</small>
+|tmax-record-fev=23.5 | tmax-record-date-fev=<small>16.2.2014</small>
+|tmax-record-mar=29.8 | tmax-record-date-mar=<small>24.3.2001</small>
+|tmax-record-avr=31.1 | tmax-record-date-avr=<small>27.4.2012</small>
+|tmax-record-mai=36.4 | tmax-record-date-mai=<small>25.5.2009</small>
+|tmax-record-jui=41.6 | tmax-record-date-jui=<small>21.6.2023</small>
+|tmax-record-jul=43.4 | tmax-record-date-jul=<small>23.7.2009</small>
+|tmax-record-aou=42.1 | tmax-record-date-aou=<small>3.8.2017</small>
+|tmax-record-sep=37.1 | tmax-record-date-sep=<small>11.9.2008</small>
+|tmax-record-oct=34.7 | tmax-record-date-oct=<small>9.10.2014</small>
+|tmax-record-nov=26.9 | tmax-record-date-nov=<small>23.11.2014</small>
+|tmax-record-dec=22.4 | tmax-record-date-dec=<small>25.12.2012</small>
+|tmax-record-ann=43.4 | tmax-record-date-ann=<small>2009</small>
+|tmin-record-jan=-4.6 | tmin-record-date-jan=<small>25.1.2006</small>
+|tmin-record-fev=-4.8 | tmin-record-date-fev=<small>1.2.1999</small>
+|tmin-record-mar=-3.8 | tmin-record-date-mar=<small>8.3.2005</small>
+|tmin-record-avr=-1.9 | tmin-record-date-avr=<small>8.4.2021</small>
+|tmin-record-mai=3.9 | tmin-record-date-mai=<small>6.5.2002</small>
+|tmin-record-jui=5.9 | tmin-record-date-jui=<small>3.6.2006</small>
+|tmin-record-jul=8.6 | tmin-record-date-jul=<small>13.7.2000</small>
+|tmin-record-aou=10.3 | tmin-record-date-aou=<small>31.8.2010</small>
+|tmin-record-sep=7 | tmin-record-date-sep=<small>26.9.2004</small>
+|tmin-record-oct=0.4 | tmin-record-date-oct=<small>22.10.2007</small>
+|tmin-record-nov=-4.7 | tmin-record-date-nov=<small>22.11.1998</small>
+|tmin-record-dec=-4.3 | tmin-record-date-dec=<small>17.12.2001</small>
+|tmin-record-ann=-4.8 | tmin-record-date-ann=<small>1999</small>
+|pluie-record-jan=40.4 | pluie-record-date-jan=<small>21.1.2017</small>
+|pluie-record-fev=66 | pluie-record-date-fev=<small>26.2.2024</small>
+|pluie-record-mar=56.1 | pluie-record-date-mar=<small>24.3.2013</small>
+|pluie-record-avr=30.8 | pluie-record-date-avr=<small>16.4.2025</small>
+|pluie-record-mai=121.4 | pluie-record-date-mai=<small>29.5.2008</small>
+|pluie-record-jui=79.8 | pluie-record-date-jui=<small>18.6.2014</small>
+|pluie-record-jul=45.8 | pluie-record-date-jul=<small>27.7.2019</small>
+|pluie-record-aou=41.2 | pluie-record-date-aou=<small>9.8.2002</small>
+|pluie-record-sep=54.4 | pluie-record-date-sep=<small>18.9.2017</small>
+|pluie-record-oct=103.9 | pluie-record-date-oct=<small>1.10.2015</small>
+|pluie-record-nov=95.3 | pluie-record-date-nov=<small>18.11.2013</small>
+|pluie-record-dec=103.1 | pluie-record-date-dec=<small>19.12.2016</small>
+|pluie-record-ann=121.4 | pluie-record-date-ann=<small>2008</small>
+|pluie-jour+1mm-jan=8.9
+|pluie-jour+1mm-fev=8.1
+|pluie-jour+1mm-mar=7.6
+|pluie-jour+1mm-avr=7.3
+|pluie-jour+1mm-mai=5.8
+|pluie-jour+1mm-jui=3.3
+|pluie-jour+1mm-jul=1.1
+|pluie-jour+1mm-aou=2.0
+|pluie-jour+1mm-sep=5.6
+|pluie-jour+1mm-oct=7.0
+|pluie-jour+1mm-nov=10.9
+|pluie-jour+1mm-dec=9.3
+|pluie-jour+1mm-ann=76.9
+|pluie-jour+5mm-jan=4.3
+|pluie-jour+5mm-fev=3.7
+|pluie-jour+5mm-mar=3.7
+|pluie-jour+5mm-avr=3.6
+|pluie-jour+5mm-mai=2.9
+|pluie-jour+5mm-jui=1.4
+|pluie-jour+5mm-jul=0.5
+|pluie-jour+5mm-aou=1.0
+|pluie-jour+5mm-sep=3.4
+|pluie-jour+5mm-oct=4.6
+|pluie-jour+5mm-nov=6.5
+|pluie-jour+5mm-dec=5.1
+|pluie-jour+5mm-ann=40.6
+|pluie-jour+10mm-jan=2.6
+|pluie-jour+10mm-fev=1.7
+|pluie-jour+10mm-mar=1.8
+|pluie-jour+10mm-avr=1.9
+|pluie-jour+10mm-mai=1.6
+|pluie-jour+10mm-jui=1.0
+|pluie-jour+10mm-jul=0.2
+|pluie-jour+10mm-aou=0.7
+|pluie-jour+10mm-sep=2.2
+|pluie-jour+10mm-oct=3.3
+|pluie-jour+10mm-nov=4.2
+|pluie-jour+10mm-dec=3.1
+|pluie-jour+10mm-ann=24.4
+}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Sartène est catégorisée bourg rural, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine]] de Sartène<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une unité urbaine monocommunale constituant une ville isolée<ref>{{Lien web |titre=Unité urbaine 2020 de Sartène |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/2A103-sartene |site=insee.fr |consulté le=27 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|2A272|sartene|Sartène}}</ref>. La commune est en outre hors attraction des villes<ref name="AAV2020">{{Lien web |titre=Base des aires d'attraction des villes 2020. |url=https://www.insee.fr/fr/information/4803954 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+La commune, bordée par la [[mer Méditerranée]], est également une commune littorale au sens de la loi du {{date|3 janvier 1986}}, dite [[loi littoral]]<ref>{{Lien web |titre=Les communes soumises à la loi littoral. |url=https://www.observatoire-des-territoires.gouv.fr/kiosque/zonage-les-communes-soumises-la-loi-littoral |site=observatoire-des-territoires.gouv.fr |date=2021 |consulté le=27 juin 2024}}.</ref>. Des dispositions spécifiques d’urbanisme s’y appliquent dès lors afin de préserver les espaces naturels, les sites, les paysages et l’[[écologie|équilibre écologique]] du [[littoral]], tel le principe d'inconstructibilité, en dehors des espaces urbanisés, sur la bande littorale des {{nb|100|mètres}}, ou plus si le [[plan local d’urbanisme]] le prévoit<ref>{{Lien web |titre=Loi relative à l’aménagement, la protection et la mise en valeur du littoral. |url=https://www.cohesion-territoires.gouv.fr/loi-relative-lamenagement-la-protection-et-la-mise-en-valeur-du-littoral |site=cohesion-territoires.gouv.fr |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (78,6 % en 2018), une proportion identique à celle de 1990 (78,5 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (49 %), forêts (22,6 %), zones agricoles hétérogènes (10,5 %), prairies (7,7 %), espaces ouverts, sans ou avec peu de végétation (7 %), cultures permanentes (2,1 %), zones urbanisées (0,7 %), mines, décharges et chantiers (0,2 %), [[terres arables]] (0,2 %), eaux maritimes (0,1 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=8.97416666667&y=41.6216666667&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2A272-Sartène-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Morphologie de la commune ===
+[[Fichier:Sartene1.jpg|vignette|gauche|Sartène, construite sur d'énormes blocs rocheux ; on y entre par le pont de la Scaledda.]]
+Selon [[Prosper Mérimée]], Sartène est « la plus corse des villes corses » comme on peut le lire sur un panneau à l'entrée de la petite ville.
+
+La ville de Sartène semble être un prolongement de la montagne, perché en amphithéâtre sur les pentes du Monte Rosso et surplombant la vallée du [[Rizzanese]] de ses hautes maisons de granit gris. À partir du vieux quartier de Manichedda, la ville s'est agrandie vers Sant'Anna, le Borgu et Pacialedda.
+
+L'entrée de la ville se fait par le pont de la Scaledda, au pied de la vieille ville, construite sur d'énormes blocs rocheux. Le centre de la ville est la place de la Libération (plus couramment désignée par son ancien nom de place Porta). Ombragée de palmiers et d'ormes, c'est le lieu de rencontre des Sartenais. La place est dominée par l'[[Hôtel de ville de Sartène|hôtel de ville]], ancien palais des gouverneurs génois, et par l'église Sainte-Marie où sont exposées la croix et la chaîne portées par le pénitent du [[Catenacciu de Sartène|Catenacciu]]. En passant sous la voûte de l'hôtel de ville, on pénètre dans le quartier de Manichedda, par la place du Maggiu, avec en face la rue des Frères-Bartoli, et à gauche la rue Caramama. En descendant, on accède à l'échauguette du {{s-|XII}}, vestige des murailles qui enserraient la ville.
+
+Face à la place Porta, le cours Bonaparte traverse le quartier de Pacialedda avant d'arriver à l'énorme rocher dit "U Cantone di Francia" (Canton de France), d'où partent la route de Granace (à droite) et celle de Tallano et Aullène, qui rejoint le Rizzanese après le hameau de la Castagna.
+
+La rue principale -Sant'Anna avant la place Porta, cours Sœur Amélie au-delà- aboutit à un rond-point où s'embranchent, à gauche la route de Foce, à droite, le cours Saint-Damien, belle promenade ombragée ménageant une belle vue sur Sartène avant d'atteindre le couvent Saints-Côme-et-Damien qui surplombe la vallée. Au-delà, peu avant Bocca Albitrina, le cimetière s'étage à flanc de colline.
+
+La petite route de Mola offre également de belles vues sur la ville et le golfe de Valinco.
+
+[[Fichier:DJI 0260-2.jpg|vignette|Vue de Sartène depuis un drone.]]
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+La ville est distante, par route<ref>{{Lien web |titre=Itinéraires ViaMichelin |url=http://www.viamichelin.fr/web/Itineraires? |site=viamichelin.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20100102145858/http://www.viamichelin.fr:80/web/Itineraires |archive-date=2 janvier 2010}}.</ref>, de :
+{{colonnes|nombre=3|
+* {{unité|13|km}} de [[Propriano]] ;
+* {{unité|18|km}} de [[Fozzano]] ;
+* {{unité|17|km}} de [[Viggianello]] ;
+* {{unité|19|km}} de [[Sainte-Lucie-de-Tallano]] ;
+* {{unité|21|km}} d'[[Olmeto]] ;
+* {{unité|27|km}} de [[Levie]] ;
+* {{unité|34|km}} d'[[Aullène]] ;
+* {{unité|40|km}} de [[Figari]] ;
+* {{unité|51|km}} de [[Bonifacio]] ;
+* {{unité|60|km}} de [[Porto-Vecchio]] ;
+* {{unité|80|km}} d'[[Ajaccio]] ;
+* {{unité|106|km}} d'[[Aléria]] ;
+* {{unité|121|km}} de [[Vico (Corse-du-Sud)|Vico]] ;
+* {{unité|137|km}} de [[Cervione]] ;
+* {{unité|137|km}} de [[Corte]] ;
+* {{unité|179|km}} de [[Bastia]] ;
+* {{unité|189|km}} de [[Saint-Florent (Haute-Corse)|Saint-Florent]] ;
+* {{unité|199|km}} de [[L'Île-Rousse]] ;
+* {{unité|219|km}} de [[Rogliano]] ;
+* {{unité|225|km}} de [[Calvi]].
+}}
+==== Transports en commun ====
+* Autobus<ref>{{Lien web |titre=Transports en commun desservant la commune |url=https://www.mairie.com/transport-en-commun/sartene-2A-v.html |site=mairie.com}}.</ref>.
+
+== Toponymie ==
+Son nom proviendrait d'un lieu-dit local et aurait la même origine lointaine (peut-être étrusque) que «[[Sardaigne]]»{{référence nécessaire}}. En [[Corse (langue)|corse]] la commune se nomme ''{{langue|co|Sartè}}'' (prononcé {{API|[sar.ˈtɛ]}}).
+
+== Histoire ==
+=== Préhistoire ===
+De très nombreux vestiges attestent de l'[[Préhistoire de la Corse|occupation humaine préhistorique]] du Sartenais. En plusieurs endroits du territoire de la commune, on a découvert des menhirs et dolmens :
+* au Nord de la ville, les deux menhirs ''[[U Frati è a Sora]]'' proche du ''Rizzanese'' et du pont génois ''Spin'a cavallu'' ;
+* au Sud-Est en direction de Tizzano, de nombreux menhirs dont l'[[Palaghju|alignement de Palaghju]] ;
+* au Sud, le [[dolmen de Fontanaccia]], l'[[alignement d'I Stantari]] et celui du [[Alignement de Rinaghju|Renaju]].
+
+=== Époque romaine ===
+Sur la côte, un mouillage forain de l'époque romaine existait face au petit village de Tizzano sur le territoire de la commune de Sartène<ref>[https://www.corsematin.com/article/article/petit-mouillage-de-lepoque-romaine-dans-le-sartenais Mouillage de l'époque romaine]</ref>.
+
+=== Moyen Âge ===
+Malgré son aspect de vieille ville, Sartène, d'abord [[Piève (circonscription)|pieve]] pisane, ne fut fondée par les Génois qu'en 1507, avec l'élimination de [[Rinuccio della Rocca]] assassiné le {{date|11 avril 1511}} par les Génois.
+
+=== Temps modernes ===
+[[Fichier:Sartène - HdV.JPG|vignette|gauche|L'[[hôtel de ville de Sartène]], ancien palais des Lieutenants génois.]]
+[[Fichier:Echauguette de Sartene 03.jpg|vignette|redresse=.6|Échauguette, sur les fortifications.]]
+La ville édifiée par les Génois sur un promontoire rocheux difficile d’accès afin de garantir la sécurité des habitants : le premier noyau de peuplement fut le quartier d'u Pitraghju. Dans les années 1550-1552, Gênes fit construire des remparts. À cette époque, l'entrée de la ville se faisait sous la loggia, ce qui a donné son nom à la place Porta. Malgré la [[Bataille de Lépante|victoire de Lépante]] en 1571, les raids barbaresques connaissent une recrudescence. Le réseau des tours littorales chargées d'alerter les populations de l'intérieur est loin d'être achevé.
+
+Mais c’est le [[Turc]] [[Dragut]] qui, à la suite de ses assauts, « incita » les Génois à construire une cité fortifiée où pourraient se réfugier et réunir tous les habitants des hameaux environnants. Malheureusement, les fortifications ne suffirent pas pour arrêter [[Hassan Vénéziano|Hassan Veneziano]], roi d’Alger, qui en 1583, assisté de [[Mami Corso]], prit la ville et emmena quatre cents Sartenais en esclavage pour en tuer plus d’un<ref name="ref-1">« Guide Vert Michelin » (édition 2004, {{p.|334}})</ref>. La ville fut repeuplée par les paysans des villages environnants.
+
+À partir de 1630, un nouveau bourg ("u Borgu") fut construit hors des murailles, pour loger les journaliers qui travaillaient dans les grandes propriétés foncières. [[Luiggi Giafferi|Giafferi]] conquit la ville en 1732 après avoir battu le corps expéditionnaire autrichien.
+
+À l'époque de [[Pascal Paoli]], les notables lui interdirent d'abord l'accès par la Consulte d'Istria - 1758, avant d'accepter finalement son autorité en 1763.
+
+L'histoire de Sartène fut toujours agitée : luttes des paysans de la montagne contre les gros propriétaires terriens, luttes au {{s-|XIX}} entre les habitants des quartiers du Borgu (taravais d'origine) et ceux de Sant'Anna (Sartenais de souche), vendetta entre les Rocca Serra et les familles Ortoli et Pietri.
+
+=== Époque contemporaine ===
+Après la période sanglante et troublée du premier tiers du {{s-|XIX}}, Sartène et sa région connaissent une série de transformations décisives : désenclavement routier et maritime, forte croissance agricole. Dans l'[[entre-deux-guerres]], la population urbaine connaît un rapide renouvellement. Alors que l'exode rural prend de l'importance, de nombreuses familles paysannes s'établissent en ville, et une classe moyenne de petits commerçants, d'employés et d'enseignants se développe.
+
+Les relations sociales dans l'île n'ont jamais présenté les inégalités constatées en Sicile ou même en Sardaigne, la nature montagneuse ne permettant guère les propriétés latifundiaires et les grandes fortunes agricoles. Pourtant, à Sartène, les rapports sociaux gardèrent longtemps un aspect très inégalitaire. On s'adressait aux « sgiò » la casquette à la main et le regard baissé. Ce qui explique sans doute la vigueur des affrontements politiques, avec la lutte des ouvriers agricoles, bonapartistes, contre les [[sgiò]], d'abord légitimistes puis républicains [[Opportunisme|opportunistes]]. Ce clivage explique le fort ancrage ultérieur à gauche de la ville. Sartène, au cœur de la terre des Seigneurs, fut le berceau de [[Pierre Marie Pietri]] et [[Joseph Marie Pietri]], tous deux [[Préfecture de police|préfets de police]] sous le [[Second Empire]], de [[Nicolas Pietri]] et de [[François Piétri]], [[Liste des ministres français de la Marine et des Colonies|ministre de la Marine]] dans l'entre-deux guerres.
+
+Aux vieilles allégeances claniques se superposent dans les années 1920 des engagements idéologiques nettement affirmés. Une première section de la SFIO est créée en 1926. Le Parti communiste se renforce dans les années 1930. Le débat politique est très rude pendant le [[Front populaire (France)|Front populaire]], avec des grèves d'ouvriers agricoles dans l'[[Ortolo (microrégion)|Ortolo]]. C'est ainsi que Sartène, vieux bastion de tradition nobiliaire, deviendra une "ville rouge" dans un arrondissement rural marqué à droite. La mairie fut jusqu'à ces dernières années un fief de la gauche, socialiste puis communiste.
+
+Pendant la [[Seconde Guerre mondiale]], Toussaint Griffi et [[Laurent Preziosi]] de la [[mission secrète Pearl Harbour]] sont venus en {{date|février 1943}} pour coordonner les réseaux de résistance de cette sous-préfecture. Ils ont notamment rencontré le directeur d'école Filippi qui leur a signalé que la ville et ses environs était particulièrement occupée par les troupes italiennes (1 soldat pour 2 habitants). Néanmoins le réseau s'est organisé autour du [[Front national (Résistance)|Front National de la Résistance]]. Les membres de cette mission, repérés par l'Ovra (gestapo italienne) ont dû repartir par le sous-marin [[Casabianca (Q183)|Casabianca]] de [[Sari-Solenzara|Solenzara]] le {{date|10 mars 1943}} pour [[Alger]]. Ils avaient réussi leur mission en assurant la coordination politique de la Résistance sur toute la Corse, en rapportant les informations sur les implantations de l'ennemi et ayant participé aux livraisons importantes d'armes par le Casabianca le {{date|6 février}} avec l'appui du groupe de [[Jean Nicoli (résistant)|Jean Nicoli]]. Leur remplaçant [[Paulin Colonna d'Istria]] vint assurer la coordination militaire de la Résistance. La Corse fut le {{1er|département}} français libéré le {{date|4 octobre 1943}}.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2020 en Corse-du-Sud}}
+{{…}}
+
+En 2020, c'est la liste [[Divers droite|DVD]]<ref>
+{{Lien web
+ |url=https://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__municipales-2020/(path)/municipales-2020/02A/C202A272.html
+ |titre=Accueil Municipales 2020 > Corse-du-Sud (2A) > S > Listes de Sartène
+ |site=le site du ministère de l'Intérieur
+ |consulté le=16 mai 2021
+}}.</ref> conduite par Paul Quilichini, qui remporte les élections au second tour, avec 52,5 % des suffrages exprimés<ref>
+{{Lien web
+ |url=https://www.interieur.gouv.fr/Elections/Les-resultats/Municipales/elecresult__municipales-2020/(path)/municipales-2020/02A/02A272.html
+ |titre=Accueil Municipales 2020 > Corse-du-Sud (2A) > S > Résultats reçus 2d tour
+ |site=le site du ministère de l'Intérieur
+ |consulté le=16 mai 2021
+}}.</ref>.
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien archive|horodatage archive=20131113174701|url=http://www.atlaspol.com/CR/corse-du-sud.htm|titre=Atlas électoral de la Corse-du-Sud}}</ref> |Charte= commune}}
+<!-- {{Élu |Début=  |Fin=  |Identité=  |Parti=  |Qualité= }} -->
+|-
+|colspan="5" align="center" bgcolor="#f3fff3"| 
+{{boîte déroulante
+|titre= Liste des maires avant 1947
+|contenu=
+{{ÉluDébut |Titre=  |Charte= commune}}
+{{Élu |Début= 1772 |Fin= 1773 |Identité= Sébastien Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1773 |Fin= 1773 |Identité= Antoine-Marc Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1773 |Fin= 1782 |Identité= Jean-Paul Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1782 |Fin= 1783 |Identité= Paul Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1783 |Fin= 1787 |Identité= Antoine Lucien de Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1787 |Fin= 1788 |Identité= Don Charles de Peretti della Rocca |Parti=  |Qualité= }}
+{{Élu |Début= 1788 |Fin= 1798 |Identité= Jean-Paul Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1798 |Fin= 1799 |Identité= Antoine-Sylvestre Ortoli |Parti=  |Qualité= }}
+{{Élu |Début= 1799 |Fin= 1799 |Identité= Joseph Marie Mancini |Parti=  |Qualité= }}
+{{Élu |Début= 1799 |Fin= 1800 |Identité= Jean Dominique Sartena |Parti=  |Qualité= }}
+{{Élu |Début= 1800 |Fin= 1801 |Identité= Paul Nebbia |Parti=  |Qualité= }}
+{{Élu |Début= 1801 |Fin= 1804 |Identité= Joseph-Marie Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1804 |Fin= 1806 |Identité= Pierre-Marie Susini |Parti=  |Qualité= Capitaine de la Garde nationale}}
+{{Élu |Début= 1806 |Fin= 1806 |Identité= Joseph-Marie Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1806 |Fin= 1806 |Identité= Pierre-Paul Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1806 |Fin= 1809 |Identité= Antoine Sylvestre Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1809 |Fin= 1812 |Identité= Charles-Laurent Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1812 |Fin= 1816 |Identité= Antoine-Marc Pietri <small>(1755-1822)</small> |Parti=  |Qualité= }}
+{{Élu |Début= 1816 |Fin= 1818 |Identité= Jean-Paul Durazzo |Parti=  |Qualité= }}
+{{Élu |Début= 1818 |Fin= 1821 |Identité= Paul-Marie Durazzo |Parti=  |Qualité= }}
+{{Élu |Début= 1821 |Fin= 1823 |Identité= Jean-Paul Rocca Serra |Parti=  |Qualité= }}
+{{Élu |Début= 1823 |Fin= 1831 |Identité= Hugues Vincentello Rocca Serra |Parti=  |Qualité= }}
+{{Élu |Début= 1831 |Fin= 1837 |Identité= Antoine-François Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1837 |Fin= 1848 |Identité= Antoine Martin Casanova |Parti=  |Qualité= Propriétaire<br>[[Canton de Sartène|Conseiller général de Sartène]] <small>(1848 → 1852)</small><br>[[Canton de Sartène#Conseillers d'arrondissement (de 1833 à 1940)|Conseiller d'arrondissement]] <small>(1833 → 1845)</small>}}
+{{Élu |Début= 1848 |Fin= 1848 |Identité= Camille Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1848 |Fin= 1852 |Identité= Antoine-Vincent Rocca Serra |Parti=  |Qualité= }}
+{{Élu |Début= 1852 |Fin= 1860 |Identité= Pierre-Marie Désiré Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1860 |Fin= 1870 |Identité= Jean Baptiste d'Ortoli |Parti=  |Qualité= Juge de paix}}
+{{Élu |Début= 1870 |Fin= 1870 |Identité= Camille Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1870 |Fin= 1871 |Identité= Alexandre Bartoli |Parti=  |Qualité= }}
+{{Élu |Début= 1871 |Fin= 1875 |Identité= Antoine Geoffroy de Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1875 |Fin= 1875 |Identité= Jules Cesar Alexandre de Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1875 |Fin= 1877 |Identité= Raphaël D'Ortoli Italio |Parti=  |Qualité= }}
+{{Élu |Début= 1877 |Fin= 1878 |Identité= Paul Louis de Rocca Serra |Parti=  |Qualité= Avocat et propriétaire}}
+{{Élu |Début= 1878 |Fin= 1881 |Identité= Joseph Antoine Ortoli |Parti=  |Qualité= Propriétaire}}
+{{Élu |Début= 1881 |Fin= 1882 |Identité= Antoine Lertora |Parti= [[République|Républicain]] |Qualité= [[Canton de Sartène|Conseiller général de Sartène]] <small>(1883 → 1884)</small>}}
+{{Élu |Début= 1882 |Fin= 1882 |Identité= Paul Louis de Rocca Serra |Parti=  |Qualité= Avocat et propriétaire}}
+{{Élu |Début= 1882 |Fin= 1884 |Identité= Angelino Susini |Parti=  |Qualité= Propriétaire}}
+
+{{Élu |Début= 1884 |Fin= 1887 |Identité= Charles Souchard <small>(1826-1906)</small> |Parti=  |Qualité= Conducteur des Ponts et chaussées<br><small>[[Ordre du Mérite agricole|Officier du Mérite agricole]]</small>}}
+{{Élu |Début= 1887 |Fin= 1888 |Identité= Antoine Vincentello Pietri |Parti=  |Qualité= }}
+{{Élu |Début= 1888 |Fin= 1893 |Identité= Hector Bernardini |Parti=  |Qualité= }}
+{{Élu |Début= 1893 |Fin= 1896 |Identité= Charles Souchard <small>(1826-1906)</small> |Parti=  |Qualité= Conducteur des Ponts et chaussées<br><small>[[Ordre du Mérite agricole|Officier du Mérite agricole]]</small>}}
+{{Élu |Début= 1896 |Fin= mai 1900 |Identité= Philippe Rocca Serra |Parti=  |Qualité= }}
+{{Élu |Début= mai 1900 |Fin= mai 1904 |Identité= Don Charles [[Famille de Peretti|de Peretti della Rocca]] |Parti= [[République|Républicain]]<br>[[Emmanuel Arène|aréniste]] |Qualité= Juge de paix}}
+{{Élu |Début= mai 1904 |Fin= 1941 |Identité= Hyacinthe Quilichini |Parti= [[Parti républicain, radical et radical-socialiste|Rad.]] |Qualité= Avocat<br>[[Canton de Sartène|Conseiller général de Sartène]] <small>(1913 → 1925 et 1931 → 1940)</small>}}
+{{Élu |Début= 1941 |Fin= 1943 |Identité= Jean-Paul de Susini |Parti=  |Qualité= }}
+{{Élu |Début= 1943 |Fin= octobre 1947 |Identité= Joseph-Pascal Tramoni |Parti=  |Qualité= }}
+{{ÉluDonnées}}
+{{ÉluFin}}
+|align=left
+|alignT=center
+|alignB=center
+|label=
+|largeur=100%
+|couleurFondT=#f9f9f9
+|couleurFondB=#ddffdd
+}}
+{{Élu |Début= octobre 1947 |Fin= décembre 1950<br><small>(décès)</small> |Identité= [[Jean-Baptiste Ferracci]] |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité= Directeur d'une entreprise commerciale<br>[[Sénateur français|Sénateur]] de la [[Guinée française]] <small>(1947 → 1950)</small>}}
+{{Élu |Début= janvier 1951 |Fin= mai 1953 |Identité= [[Nicolas Pietri]] |Parti=  |Qualité= Homme d'affaires, administrateur<br>[[Maire (France)|Maire]] d'[[Olivese]] <small>(1919 → 1944)</small><br><small>Élu à la suite d'une élection municipale partielle</small>}} 
+{{Élu |Début= mai 1953 |Fin= mars 1959 |Identité= Dominique Nicolaï<ref>{{Lien web |titre=Notice NICOLAÏ Dominique par Jacques Girault, version mise en ligne le 16 juin 2013, dernière modification le 15 avril 2021 |url=https://maitron.fr/spip.php?article147263 |site=maitron.fr}}.</ref><br><small>(1902-1975)</small> |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité= Instituteur retraité, ancien résistant<br>[[Canton de Sartène|Conseiller général de Sartène]] <small>(1958 → 1964)</small>}}
+{{Élu |Début= mars 1959<ref>{{Article |titre= La municipalité de Sartène devient communiste |périodique= [[Le Monde]] |date= 20 mars 1959 |url= https://www.lemonde.fr/archives/article/1959/03/20/la-municipalite-de-sartene-devient-communiste_2150482_1819218.html}}.</ref> |Fin= 1968<br><small>(décès)</small> |Identité= Joseph Tramoni |Parti= [[Parti communiste français|PCF]]<ref>{{Article |titre= Plusieurs élus et mouvements corses demandent la suppression du vote par correspondance |périodique= [[Le Monde]] |date= 23 mars 1967 |url= https://www.lemonde.fr/archives/article/1967/03/23/plusieurs-elus-et-mouvements-corses-demandent-la-suppression-du-vote-par-correspondance_2616691_1819218.html}}.</ref> |Qualité=Employé de commerce, ancien résistant}} 
+{{Élu |Début= 1968 |Fin= mars 1977 |Identité= Antoine Benedetti<br><small>(1909-1990)</small> |Parti= [[Parti communiste français|PCF]]-[[Union progressiste (France)|UP]] |Qualité= [[Canton de Sartène|Conseiller général de Sartène]] <small>(1951 → 1958)</small>}}
+{{Élu |Début= mars 1977 |Fin= mars 2001 |Identité= [[Dominique Bucchini]] |Parti= [[Parti communiste français|PCF]] |Qualité= Professeur de lycée<br>[[Député européen]] <small>(1981 → 1984)</small><br>[[Assemblée de Corse|Conseiller territorial à l'Assemblée de Corse]] <small>(1984 → 2017)</small><br>[[Canton de Sartène|Conseiller général de Sartène]] <small>(1988 → 2001)</small>}}
+{{Élu |Début= mars 2001 |Fin= mars 2008 |Identité= Pierre Gori  |Parti= [[Rassemblement pour la République|RPR]]<br><small>puis</small> [[Divers droite|DVD]] |Qualité= Commerçant<br><small>[[Chevalier de la Légion d'honneur]]</small>}}
+{{Élu |Début= mars 2008 |Fin= février 2025<ref>{{Article |auteur= Marie Stouvenot |titre= Corse-du-Sud : Paul Quilichini, maire de Sartène, est décédé |périodique= [[Corse matin]] |date=28-02-2025 |url= https://www.corsematin.com/article/politique/325111750120814/corse-du-sud-paul-quilichini-maire-de-sartene-est-decede |consulté le= 01-03-2025}}</ref><br><small>(décès)</small> |Identité= Paul Quilichini |Parti= [[Divers droite|DVD]] |Qualité= Professeur d’économie en lycée, agriculteur<br>{{1er}} vice-président de la [[Communauté de communes du Sartenais-Valinco-Taravo|CC du Sartenais-Valinco-Taravo]] <small>( → 2025)</small>}}
+{{Élu |Début= mars 2025<ref>{{Article |auteur= Henri Mariani |titre= Corse-du-Sud : Bertrand D'Ortoli élu maire de Sartène au troisième tour de scrutin et au bénéfice de l'âge |périodique= [[Corse-Matin]] |date= 14/03/2025 |url= https://www.corsematin.com/article/politique/40069831906582/corse-du-sud-bertrand-dortoli-elu-maire-de-sartene-au-troisieme-tour-de-scrutin-et-au-benefice-de-lage |consulté le= 31/03/2025}}.</ref> |Fin= mars 2026 |Identité= Bertrand d'Ortoli |Parti= [[Divers droite|DVD]] |Qualité= Avocat, ancien premier adjoint}}
+
+{{Élu actuel |Début= mars 2026<ref>{{Article |auteur= Frédéric Bertocchini |titre= Municipales : Paul-Félix Benedetti devient maire de Sartène |date= 22/03/2026 |périodique= alta-frequanza.com |url= https://www.alta-frequenza.corsica/actu/municipales_paul_felix_benedetti_devient_maire_de_sartene_127980 |consulté le= 02/05/2026}}.</ref> |Date à jour= 28 juillet 2026 |Identité= Paul-Félix Benedetti |Parti= [[Core in Fronte|CIF]] |Qualité= Ingénieur<br>[[Liste des conseillers à l'assemblée de Corse|Conseiller territorial de Corse]] <small>(2010 → 2015 et 2021 → )</small><br>Président du groupe [[Core in Fronte]] à l'[[Assemblée de Corse]] }}
+{{ÉluFin}}
+
+=== Budget et fiscalité 2017 ===
+{{section à actualiser|date=décembre 2022|2017}}
+En 2017, le budget de la commune était constitué ainsi<ref>{{Lien web |titre=Les comptes de la commune |url=https://www.impots.gouv.fr/cll/zf1/communegfp/cll/zf1/accueil/flux.ex?_flowId=accueilcclloc-flow |site=impots.gouv.fr}}.</ref> :
+* total des produits de fonctionnement : {{unité|3584000|€}}, soit {{unité|1041|€}} par habitant ;
+* total des charges de fonctionnement : {{unité|3453000|€}}, soit {{unité|998|€}} par habitant ;
+* total des ressources d'investissement : {{unité|1441000|€}}, soit {{unité|419|€}} par habitant ;
+* total des emplois d'investissement : {{unité|1052000|€}}, soit {{unité|306|€}} par habitant ;
+* endettement : {{unité|1030000|€}}, soit {{unité|474|€}} par habitant.
+
+Avec les taux de fiscalité suivants :
+* taxe d'habitation : 12,79 % ;
+* taxe foncière sur les propriétés bâties : 17,73 % ;
+* taxe foncière sur les propriétés non bâties : 45,31 % ;
+* taxe additionnelle à la taxe foncière sur les propriétés non bâties : 0,00 % ;
+* cotisation foncière des entreprises : 0,00 %.
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+Établissements d'enseignements installés sur le territoire de la commune<ref>{{Lien web |titre=Établissements d'enseignements |url=https://www.journaldesfemmes.fr/maman/ecole/sartene/ville-2A272 |site=journaldesfemmes.fr}}.</ref> :
+* Une maternelle et une école primaire<ref>{{Lien web |langue=français |titre=Les écoles de la circonscription de SARTENE |url=http://web.ac-corse.fr/ia2a/Les-ecoles-de-la-circonscription-de-SARTENE_a123.html |site=web.ac-corse.fr |consulté le=18 juin 2019 |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20191210234749/http://web.ac-corse.fr/ia2a/Les-ecoles-de-la-circonscription-de-SARTENE_a123.html |archive-date=10 décembre 2019}}.</ref>, 
+* Un collège-lycée
+* Un lycée professionnel<ref>{{Lien web |langue=français |titre=Carte des lycées et collèges de Corse-du-Sud |url=http://web.ac-corse.fr/ia2a/Carte-des-lycees-et-colleges-de-Corse-du-Sud_a120.html |site=web.ac-corse.fr |consulté le=18 juin 2019 |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20201125143828/http://web.ac-corse.fr/ia2a/Carte-des-lycees-et-colleges-de-Corse-du-Sud_a120.html |archive-date=25 novembre 2020}}.</ref>.
+
+=== Santé ===
+La commune de Sartène bénéficie d'un [[Centre hospitalier (France)|centre hospitalier]] ainsi que d'un [[Établissement d'hébergement pour personnes âgées dépendantes|EHPAD]]. Le centre hospitalier Antoine Benedetti est doté d'une capacité de 80 lits, dont 30 pour long séjour<ref>{{Lien web |langue=français |titre=Centre hospitalier Antoine Benedetti (Sartène) |url=https://etablissements.fhf.fr/annuaire/hopital-fiche.php?id_struct=448 |site=etablissements.fhf.fr |date=11 décembre 2018 |consulté le=18 juin 2019}}.</ref>.
+
+== Économie ==
+Selon l'[[Institut national de la statistique et des études économiques|INSEE]], la part du commerce, transports et services divers représente 61,1 % des établissements actifs au {{date|1 décembre 2015}}<ref>{{Lien web |langue=français |titre=Commune de Sartène - Statistiques INSEE |url=https://www.insee.fr/fr/statistiques/1405599?geo=COM-2A272+DEP-2A |site=insee.fr |date=25 septembre 2018 |consulté le=18 juin 2019}}.</ref>. La part de l'agriculture représente 7,8 % des établissements (contre 2,8 % en [[Corse-du-Sud|Corse du Sud]]).
+
+Le taux de chômage atteint 16,6 %<ref>{{Lien web |langue=français |titre=Dossier complet - commune de Sartène |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-2A272 |site=insee.fr |date=25 février 2019 |consulté le=18 juin 2019}}.</ref> contre 12,1 % en moyenne en Corse du Sud (taux de chômage des 15-64 ans, au sens du [[Recensement de la population|recensement]]).
+
+En 2021, le revenu médian par unité de consommation s'établi à {{Unité|20130|€}} :
+
+{{Revenu median par communes}}
+
+=== Entreprises et commerces ===
+==== Agriculture ====
+* Lycée agricole<ref>{{Lien web |titre=Lycée agricole |url=https://www.educagri.fr/les-etablissements-publics/detail-dun-etablissement.html?num=873 |site=educagri.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20201125075402/https://www.educagri.fr/les-etablissements-publics/detail-dun-etablissement.html?num=873 |archive-date=25 novembre 2020}}.</ref>.
+* Exploitation agricole<ref>{{Lien web |titre=Exploitation agricole "U Rizzanese" |url=https://www.epl.sartene.educagri.fr/l-exploitation-agricole/ |site=educagri.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20191216122204/https://epl.sartene.educagri.fr/l-exploitation-agricole/ |archive-date=16 décembre 2019}}.</ref>.
+* Pépinière arboricole.
+
+==== Tourisme ====
+* Ferme et chambres d'hôtes<ref>{{Lien web |titre=Ferme de Minora et ses chambres d'hôtes |url=https://fermedeminora.fr/chambre-hote-sartene/ |site=fermedeminora.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20201024011409/https://www.fermedeminora.fr/chambre-hote-sartene/ |archive-date=24 octobre 2020}}.</ref>.
+
+==== Commerces ====
+* Tous commerces de détails : 1 Supermarché, des bars, restaurants, boulangerie{{etc.}}.
+
+=== Manifestations culturelles et festivités ===
+* Concerts et spectacles.
+
+=== Culte ===
+* Culte catholique, Ensemble interparoissial de Sartène, Lévie, Scopamène et Tallano<ref>{{Lien web |titre=Ensemble interparoissial de Sartène, Lévie, Scopamène et Tallano |url=https://www.corse.catholique.fr/le-diocese/les-paroisses-de-corse/unites-paroissiales-de-sartene-levie-scopamene-et-tallano/ |site=catholique.fr |brisé le=24 novembre 2026 |archive-url=https://web.archive.org/web/20220625050507/https://www.corse.catholique.fr/le-diocese/les-paroisses-de-corse/unites-paroissiales-de-sartene-levie-scopamene-et-tallano/ |archive-date=25 juin 2022}}.</ref>, [[Diocèse d'Ajaccio]].
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+* Le [[monument aux morts]] se dresse sur la place de la Libération, ancienne place Porta<ref>[https://monumentsmorts.univ-lille.fr/monument/40467/sartene-place/ Conflits commémorés] : Guerre [[1914-1918]]</ref>.
+
+==== Échauguette et rempart attenant ====
+[[Fichier:Sartène échauguette.jpg|vignette|L'échauguette et le rempart.]]
+L'[[échauguette]] de Sartène est le symbole de cette ville très pittoresque. Située place de Guardiola, elle date de la fin du {{s-|XVI}}. Elle était le seul élément du bastion de défense constitué par le quartier Pietraggio. Elle est inscrite au titre des Monuments historiques<ref>{{Base Mérimée|PA00099115}}.</ref>.
+
+==== Quartier Pietraggio ====
+« Le vieux quartier du ''Petraghju'' semble glisser vers la vallée ... Les maisons se bousculent, liées entre elles par des arcades. Séparées par d'étroites ruelles, elles montent vers la lumière, se transformant au fur et à mesure des étages ... et des siècles : ici, la pierre est différente entre le premier et le second niveau. Là, cette tourelle est postérieure à son support. Parfois, on tombe sur les ruines de l'ancien rempart. »<ref name="terres de corse">Extrait de ''Terres de Corse'', de Gabriel-Xavier Culioli.</ref>
+
+==== Place de la Libération ====
+Au centre de la cité se trouve la place de la Libération, anciennement ''Place Porta''. C'est un lieu très convivial où les habitants se retrouvent pour discuter, de politique principalement. « Là se dressait la guillotine jadis. Là discutaient les hommes de « bonne naissance », les ''sgio''. Au pied de l'église, dès l'aube, les ouvriers agricoles attendaient les offres de travail. »<ref name="terres de corse"/>
+Cette place ombragée, fort animée avec son marché et ses cafés, est orientée dans un axe Sud-Ouest/Nord-Est. Elle est dominée au Nord par la mairie, ancien palais du gouverneur sous l'[[Histoire de la Corse#La domination génoise|occupation génoise]]<ref name="ref-1"/>, et ''Sainte-Marie'', église caractéristique de la Corse : avec son [[clocher]] à trois niveaux munis de baies et surmonté d'un dôme. À son extrémité méridionale est accolée une [[esplanade]], la Piazza Pasquale Paoli où trône le buste du ''[[Pascal Paoli|Babbu di a patria]]'' depuis le {{Date|8|décembre|2006}}.
+
+==== Tour de Roccapina ====
+{{Article détaillé|Tour de Roccapina}}
+Le site de [[Roccapina]] se caractérise par la forme de ses rochers « le Lion de Roccapina », sa petite baie ''[[Cala di Roccapina]]'', sa plage de sable fin et sa tour génoise. À {{unité|22|km}} au sud de Sartène sur la route de [[Bonifacio]]. La tour du {{s-|XVII}} est inscrite au titre des Monuments historiques<ref>{{Base Mérimée|PA00132604}}.</ref>.
+
+==== Pont de Spina-Cavallu sur le Rizzanèse ====
+[[Fichier:Pont Spina Cavallu corse.jpg|vignette|Pont ''A spin'a cavallu'' du {{s-|XIII}}.]]
+Ce pont [[République de Pise|pisan]] puis [[République de Gênes|génois]] des {{s-|XIII}} et {{s-|XV}} sur le [[Rizzanese]], est appelé ''A spin'a cavallu'' : littéralement, « en forme de dos de cheval ». Il serait l'œuvre de l'architecte Maestro Maternato. Long de {{unité|64|m}} et large de {{unité|2.60|m}}, il s'élève à {{unité|8|mètres}} au-dessus de l'eau et c'est l'un des plus célèbres ponts de Corse, trait d'union entre les pièves de la Rocca et de [[Sartène (piève)|Sartène]]. Il offre à admirer une architecture au bel équilibre. Classé [[Monument historique (France)|Monument historique]] en 1992. Restauré en 1995 après la crue du Rizzanese et du [[Fiumicicoli]], c'est un pont [[Pont génois|pisan]] typique.
+
+==== Fortin de Tizzano ====
+Le fortin ruiné de Tizzano défendait l'entrée de la ''Cala di Tizzano'', un petit port abri pour les pêcheurs locaux. - Cette petite place forte s'est déployée dans la deuxième moitié du {{s-|XVIII}} à partir d'une tour génoise du {{s-|XVI}}. Il est inscrit au titre des Monuments historiques<ref>{{Base Mérimée|PA00099117}}.</ref>.
+
+==== Alignements de statues-menhirs dénommés Rinaiu et I Stantare ====
+C'est sur le plateau de Cauria que sont situés le dolmen de Fontanaccia, l'alignement de Stantari et celui du Renaju. Ces alignements de statues-menhirs sont classés au titre des Monuments historiques<ref>{{Base Mérimée|PA00099112}}.</ref>.
+
+==== Église paroissiale Sainte-[[Marie (mère de Jésus)|Marie]] ====
+L'église a été bâtie dès 1766 en remplacement de la précédente qui s'était effondrée l'année précédente. La construction du clocher a démarré deux années plus tard. L'édifice religieux est inscrit au titre des Monuments historiques<ref>{{Base Mérimée|PA00099116}}.</ref>.
+
+==== Église San Damiano ====
+[[Église (édifice)|Église]] Saint-[[Côme et Damien|Côme]]-et-Saint-[[Côme et Damien|Damien]] du couvent Saint-Damien de Sartène, Couvent San Damiano, de style néo classique, édifiée en 1766<ref>{{Lien web |titre=Église de l'Assomption, Couvent San Damiano |url=http://pormenaz.free.fr/Sartene.php |site=pormenaz.free.fr}}.</ref>.
+
+* [[Église de Mola]].
+* [[Chapelle]] Saint-[[Sébastien (martyr)|Sébastien]] de Sartène.
+
+==== Autres sites ====
+* [[Château de Baricci]].
+* Vallée de l'[[Ortolo|Ortolu]] : souvent comparée au [[Éden|Jardin d'Éden]], située sur la commune de Sartène : en direction de [[Bonifacio]], vers le Sud, elle est accessible par une route sinueuse en surplomb. Ce lieu est dominé par l'« [[Omu di Cagna]] », l'homme de pierre au sommet d'une chaîne de montagne rocailleuse.
+ 
+<gallery mode="packed-hover">
+Sartène église San Damiano.jpg|Église du couvent San Damiano (Saint Damien).
+Sartène ruelle étroite avec escalier.jpg|Ruelle typique.
+Rue de Sartène Corse (1 sur 1)-2.jpg|Rue.
+Cala di Roccapina plage.jpg|Cala di Roccapina et sa plage au fond de la baie.
+Corse Lion de Roccapina.jpg|Le Lion de Roccapina, couronné d'une tour génoise en ruines.
+Sartène - church 1.JPG|Église du couvent Saint-Damien, en bordure de Sartène.
+</gallery>
+
+=== Patrimoine culturel ===
+Le [[Musée d'archéologie de la Corse]] se situe à Sartène. Il est labélisé « [[Musée de France]] » en 2003<ref>{{Lien web |url=https://www.legifrance.gouv.fr/loda/id/LEGITEXT000005666687 |titre=Arrêté du {{date|17 septembre 2003}} attribuant l'appellation "musée de France" en application des dispositions de l'article 18-II de la loi {{numéro|2002-5}} du {{date|4 janvier 2002}}. |site=[[Légifrance]] |consulté le=02/05/2026}}.</ref>.
+
+=== Personnalités liées à la commune ===
+* [[Ange Chiappe|Ange Marie Chiappe]] (1760-1826), homme politique né à Sartène, député de la Corse à la [[Convention nationale]].
+* [[Michel Lorenzi de Bradi]] (1869-1945), journaliste, poète et écrivain
+*[[François Piétri|François Pietri]] (1882-1966), homme politique
+*[[Robert Antelme]] (1917-1990), poète, écrivain et [[résistant français]]
+* [[Dominique Bucchini]] (1943 - 2026), ancien [[député européen]] et président de l'[[assemblée de Corse]]
+* [[Jean-Paul Poletti]] (1949 -) et le [[Chœur de Sartène]] (en corse : ''U Cori di Sartè'')
+* [[Jérôme Ferrari]] (1968 -), écrivain, prix [[Prix Goncourt|Goncourt]] 2012
+* [[Famille de Peretti|Valère de Peretti della Rocca]] (1890 - 1915), médecin, mort des suites de blessures de guerre.
+
+=== Héraldique ===
+{{Article connexe|Armorial des communes de la Corse-du-Sud}}
+{{Blason commune
+ | commune       = Sartène
+ | image        = Blason ville fr Sartène (Corse du Sud).svg
+ | blasonnement  = D'azur à la tour d'argent posée sur un mont de sinople, soutenue par deux mouflons affrontés d'or et surmontée d'une tête de Maure au naturel, tortillée d'argent, accostée de deux mains de sable*, l'une dextre à dextre, l'autre senestre à senestre, leur majeur, annulaire et auriculaire repliés.
+ | explications  = {{armes fautives|sable sur azur}}
+}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Ouvrage|titre=Corsica L'île de beauté|éditeur=|année=|pages totales=91|isbn=979-10-97239-00-8}}{{Commentaire biblio|La région de Propriano et Sartène. Les incontournables : Sartène - Sarte, pp. 18 à 19}} 
+* {{Lien web |titre=Sartène |url=http://pormenaz.free.fr/Sartene.php |site=pormenaz.free.fr}}
+* {{Lien web |titre=Sartène, cité fortifiée |url=http://dignois.fr/kalliste/Sartene-cite/ |site=dignois.fr}}
+* {{Lien web |titre=Chiffres clés publiés par l'institut national de la statistique et des études économiques (INSEE). Dossier complet |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-2A272 |site=[[Institut national de la statistique et des études économiques|Insee]]}}
+* [https://inpn.mnhn.fr/collTerr/commune/2A272/tab/especes Inventaire national du patrimoine naturel de la commune]
+
+=== Articles connexes ===
+{{Autres projets|commons=Category:Sartène}}
+* [[Liste des communes de la Corse-du-Sud]]
+
+=== Liens externes ===
+{{Liens}}
+* [http://www.culture.gouv.fr/public/mistral/memoire_fr?ACTION=CHERCHER&FIELD_1=INSEE&VALUE_1=2A269 Le patrimoine de la commune sur le site officiel du ministère français de la Culture (base architecture et patrimoine), Ministère de la Culture (France), Médiathèque de l'architecture et du patrimoine (archives photographiques) diffusion RMN, et service de l'inventaire général de la Région Corse]
+* {{Lien web |titre=Site de la Direction Régionale de l’Environnement, de l'Aménagement et du Logement (DREAL) |url=http://www.corse.developpement-durable.gouv.fr/ |site=DREAL Corse}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes de Corse}}
+
+{{Portail|communes de France|Corse|mer Méditerranée}}
+
+[[Catégorie:Sartène|*]]
+[[Catégorie:Localité fortifiée]]
+[[Catégorie:Commune en Corse-du-Sud]]
+[[Catégorie:Unité urbaine de Sartène]]

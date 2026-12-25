@@ -1,0 +1,294 @@
+{{Voir homonyme|Antoine Sollacaro}}
+{{Infobox Commune de France
+| nom            = Sollacaro
+| image          = Sollacaro.jpg
+| légende        = Vue générale du centre du village.
+| région         = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Corse-du-Sud]]
+| arrondissement = [[Arrondissement de Sartène|Sartène]]
+| canton         = [[Canton de Taravo-Ornano|Taravo-Ornano]]
+| insee          = 2A284
+| cp             = 20140
+ | maire          = Jean-Jacques Bartoli
+ | mandat maire   = [[Élections municipales de 2020 en Corse-du-Sud|2020]]-2026
+| intercomm      = [[Communauté de communes du Sartenais-Valinco]]
+| longitude      = 8.91278
+| latitude       = 41.745
+| altitude       = 450
+| alt mini       = 0
+| alt maxi       = 814
+| superficie     = 23.89
+| gentilé        = Sollacarais
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = [[Aire d'attraction de Propriano|Propriano]] <br><small>(commune de la couronne)</small>
+ | population     = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+| année_pop      = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+| géoloc-département = Corse
+}}
+
+'''Sollacaro''' est une [[commune (France)|commune française]] dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de  [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Vallinco]].
+
+== Géographie ==
+=== Géographie physique ===
+À vol d'oiseau, Sollacaro est à 25&nbsp;km au sud-est de la préfecture [[Ajaccio]], 14&nbsp;km au nord de la sous-préfecture [[Sartène]] et 8&nbsp;km au sud-ouest de [[Petreto-Bicchisano]]<ref>Données à vol d'oiseau du site http://www.lion1006.com : [http://www.lion1906.com/Php/Resultats/Resultat_Proximite_Coord.php?RadLat1=0.728384&RadLong1=0.155625&LimitDebut=0], [http://www.lion1906.com/Php/Resultats/Resultat_Proximite_Coord.php?RadLat1=0.728384&RadLong1=0.155625&LimitDebut=20] et [http://www.lion1906.com/Php/Resultats/Resultat_Proximite_Coord.php?RadLat1=0.728384&RadLong1=0.155625&LimitDebut=50]</ref>, les distances par la route sont presque doublées<ref>Distances par la route du site http://www.viamichelin.fr
+[http://www.viamichelin.fr/web/Itineraires?strStartLocid=32NDJmMDc1MjAwMDAxMGNOREV1T1RFNE5qVT1jT0M0M016WTRPQT09&strDestLocid=32NDJmM2w1MjAxNDAxMGNOREV1TnpRME56Yz1jT0M0NU1USTNNdz09&intItineraryType=5&&distance=km],
+[http://www.viamichelin.fr/web/Itineraires?strStartLocid=32NDJmM2Y1MjAxMDAxMGNOREV1TmpJeE1EVT1jT0M0NU56STJNZz09&strDestLocid=32NDJmM2w1MjAxNDAxMGNOREV1TnpRME56Yz1jT0M0NU1USTNNdz09&intItineraryType=5]
+[http://www.viamichelin.fr/web/Itineraires?strStartLocid=32NDJmMnA1MjAxNDAxMGNOREV1Tnpnek5Uaz1jT0M0NU56a3lPUT09&strDestLocid=32NDJmM2w1MjAxNDAxMGNOREV1TnpRME56Yz1jT0M0NU1USTNNdz09&intItineraryType=5]
+</ref>.
+[[Image:Sollacaro depuis Tabio.jpg|centre|550px|<center>Sollacaro depuis le chemin de Tabio, au sud-ouest..</center>]]
+
+=== Géologie et relief ===
+Le [[village]] est situé à 450 m d'altitude dans la vallée du [[Taravo]], en grande partie sur le versant nord-ouest d'une colline, orientation qui le prive du soleil matinal<ref name="sat">[http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/carte_corse2.html Vue satellite]</ref>, les quartiers historiques et en particulier la tour (Torre) sont situés sur un éperon rocheux et bénéficient du soleil des 8 h en été.
+
+La colline est située entre les [[Route nationale 851|RD 302]] et 157A d'un côté et la [[Route nationale 196|RN 196]] de l'autre côté. Il est traversé par la route départementale 302 qui relie le col de Celaccia à Pisciatello (près d'[[Ajaccio]]) par [[Pila-Canale]].
+
+=== Sismicité ===
+Commune située dans une zone de sismicité 1.
+
+=== Hydrographie ===
+Cours d'eau sur la commune ou à son aval<ref>{{Lien web |titre=L'eau dans la commune |url=http://www.corse.eaufrance.fr/l-eau-pres-de-chez-vous/eau-sollacaro-2A284.php |site=eaufrance.fr |brisé le=6 décembre 2026 |archive-url=https://web.archive.org/web/20190923124021/http://www.corse.eaufrance.fr/l-eau-pres-de-chez-vous/eau-sollacaro-2A284.php |archive-date=23 septembre 2019}}.</ref> :
+* fleuve le taravo,
+* ruisseaux de petrera, de barcajolo, de candoli, de favale.
+
+Sollacaro dispose d'une station d'épuration d'une capacité de 1000 [[équivalent-habitant]]s<ref>{{Lien brisé |titre=Description de la station |url=http://assainissement.developpement-durable.gouv.fr/fiche.php?code=060920284001 |brisé le=6 décembre 2026 |note=HTTP 404}}.</ref>.
+
+=== Climat ===
+[[Climat méditerranéen]] classé Csb dans la [[classification de Köppen]] et Geiger<ref>[https://fr.climate-data.org/europe/france/corsica/sollacaro-725657/ Table climatique]</ref>.
+
+=== Voies de communications et transports ===
+==== Voies routières ====
+En contrebas, sur la RD 57, en direction de Porto Polo, se situent les [[hameau]]x de Calvese et, à quelques kilomètres, de [[Filitosa]].  Tous deux appartiennent à la commune.
+
+=== Transports en commun ===
+* Bus<ref>{{Lien web |titre=Réseau de transports en commun |url=https://www.ca-ajaccien.corsica/muvistrada/ |site=CAPA |date=19 mai 2019}}.</ref>.
+
+==== Lignes SNCF ====
+* [[Gare d'Ajaccio]].
+* [[Gare de Mezzana]].
+
+==== Ports ====
+* Le port de Propriano.
+* Le port d'Ajaccio Tino-Rossi<ref>{{Lien web |titre=Port d'Ajaccio Tino-Rossi |url=http://www.port-ajaccio.com/ |site=port-ajaccio.com}}.</ref>.
+
+==== Transports aériens ====
+* [[Aérodrome de Propriano]].
+* [[Aéroport d'Ajaccio-Napoléon-Bonaparte]].
+{{Clr|left}}
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Sollacaro est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2A284|sollacaro|Sollacaro}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Propriano]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|13|communes}}, est catégorisée dans les aires de moins de {{Unité|50000|habitants}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Propriano |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/540-propriano |site=insee.fr |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+[[Fichier:2A284-Sollacaro-Sols.png|vignette|redresse=1.4|alt=Carte en couleurs présentant l'occupation des sols.|Carte de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des territoires agricoles (49,7 % en 2018), en augmentation par rapport à 1990 (48,2 %). La répartition détaillée en 2018 est la suivante : 
+forêts (42,9 %), zones agricoles hétérogènes (37,3 %), prairies (10,9 %), milieux à végétation arbustive et/ou herbacée (6,4 %), [[terres arables]] (1,5 %), zones urbanisées (1 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>.
+
+L'[[Institut national de l'information géographique et forestière|IGN]] met par ailleurs à disposition un outil en ligne permettant de comparer l’évolution dans le temps de l’occupation des sols de la commune (ou de territoires à des échelles différentes). Plusieurs époques sont accessibles sous forme de cartes ou photos aériennes : la [[carte de Cassini]] ({{s-|XVIII|e}}), la [[carte d'état-major]] (1820-1866) et la période actuelle (1950 à aujourd'hui)<ref>{{Lien web |url=https://remonterletemps.ign.fr/comparer/basic?x= 8.91278&y= 41.745&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN-EXPRESS.STANDARD&layer2=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN50.1950&mode=vSlider|titre=Évolution de l'occupation des sols de la commune sur cartes et photos aériennes anciennes.|auteur =[[Institut national de l'information géographique et forestière|IGN]] |site = remonterletemps.ign.fr |consulté le= 28 mai 2021}}. Pour comparer l'évolution entre deux dates, cliquer sur le bas de la ligne séparative verticale et la déplacer à droite ou à gauche. Pour comparer deux autres cartes, choisir les cartes dans les fenêtres en haut à gauche de l'écran.</ref>.
+
+== Histoire ==
+
+=== Préhistoire et proto-histoire ===
+[[Image:Megalithfigur in Filitosa.jpg|vignette|100px|Figure mégalithique à [[Filitosa]].]]
+L'occupation humaine est attestée dans la vallée du Taravo dès la fin du [[néolithique]] et le début de l'[[âge du bronze]].  Sur le [[archéologie|site archéologique]] de [[Filitosa]], dans la commune de Sollacaro sur une butte en surplomb de la vallée, ont été trouvées des pointes flèches et de la poterie datant d'environ 3300 avant notre ère. Des [[statue-menhir|statues-menhirs]] humaines de deux à trois mètres de haut, représentant des [[visage]]s, armures et épées courtes, y ont été érigés vers 1500 à 1300 avant notre ère, comme gardiens probables surveillant une invasion imminente.
+
+Selon la théorie de Roger Grosjean, archéologue responsable des fouilles systématiques organisées depuis 1954, les Shardanes ou les Torréens, l'un des [[Peuples de la mer]] qui déferlent sur les côtes [[Mer Méditerranée|méditerranéennes]] achevant l'[[Hittites|Empire hittite]] et menaçant l'[[Égypte antique]], envahissent le Sud de la Corse et la [[Sardaigne]].
+
+À Filitosa, les statues-[[menhir]]s seront parfois réutilisées comme matériau de construction dans de grandes constructions circulaires, les ''torre'', autour desquelles ont été construites des agglomérations néolithiques fortifiées (castelli).
+
+=== Du Moyen Âge à l'époque moderne ===
+La construction du village en hauteur, caché de la mer, participe d'une tendance générale en Corse du {{sp|VIII|au|XVI}} afin de se protéger des « [[Piraterie|pirates]] barbaresques » qui assaillent les côtes. La construction centrale est une maison forte du {{s|XVI|e}}, œuvre d'une famille de notables qui domine alors la Corse, les [[Colonna d'Istria]]<ref name="village">[http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/village.html Le village]</ref>.
+
+Jusqu'à leur réunion dans la commune de Sollacaro en [[1853]], Sollacaro et Calvese appartiennent à la {{langue|co|''[[piève (circonscription)|pieve]]''}} d'[[Istria]], un découpage administratif antérieur au {{s|XI|e}} permettant un mode de vie [[autarcie|autarcique]]<ref name="village" /> .
+
+{{Clr|left}}
+
+== Population et société ==
+=== Démographie ===
+==== Évolution démographique ====
+{{Population de France/section}} 
+<!-- {{Histogramme2|ncol=1|valeurmax=700|légende='''Évolution démographique'''|labelwidth=.16|margin-bottom=2ex
+|[[1954]]|657
+|[[1962]]|411
+|[[1968]]|448
+|[[1975]]|355
+|[[1982]]|290
+|[[1990]]|324
+|[[1999]]|326
+|[[2006]]|340
+|[[2007]]|342}} -->
+
+==== Pyramide des âges ====
+La population de la commune est relativement âgée. En 2023, le taux de personnes d'un âge inférieur à {{nobr|40 ans}} s'élève à 32,1 %, soit en dessous de la moyenne départementale (41,5 %). À l'inverse, le taux de personnes d'âge supérieur à {{nobr|64 ans}} est de 32,8 % la même année, alors qu'il est de 25,0 % au niveau départemental<ref name="POP T1 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-2A284#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T1 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T1 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-2A#tableau-POP_T1 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+En 2023, la commune comptait {{nobr|192 hommes}} pour {{nobr|204 femmes}}, soit un taux de 51,52 % de femmes, inférieur au taux départemental (51,80 %)<ref name="POP T4 C">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - C |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-2A284#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>{{,}}<ref name="POP T4 D">{{Lien web |titre=Évolution et structure de la population en 2023 - POP T4 - D |url=https://www.insee.fr/fr/statistiques/2011101?geo=DEP-2A#tableau-POP_T4 |consulté le=2026-10-15 |auteur institutionnel=[[Institut national de la statistique et des études économiques|Insee]]}}.</ref>.
+
+Les pyramides des âges de la commune et du département s'établissent comme suit :
+
+{{Pyramide des âges communes de France
+ |tranches=2023
+ |année=2023
+ |département=Corse-du-Sud
+ |ref=<ref name="POP T4 C" />
+ |d-ref=<ref name="POP T4 D" />
+ |h80=7.1 |f80=10.5
+ |h65=24.7 |f65=23.8
+ |h55=17.1 |f55=17.1
+ |h40=20.1 |f40=16.1
+ |h25=14.0 |f25=14.6
+ |h15=4.5 |f15=6.1
+ |h00=12.5 |f00=11.8
+}}
+
+==== Structure de la population ====
+Malgré sa proximité du littoral, Sollacaro partage avec la plupart des communes rurales de l'intérieur un exode important jusque dans les [[années 1980]]<ref name="dc">[http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/demographie-corse.html L'évolution démographique et économique constatée à Sollacaro se retrouve-t-elle ailleurs en Corse ?]</ref> avec un [[solde migratoire]] de l'ordre de -10‰ entre 1968 et 1982.  Depuis, cette tendance s'est inversée avec un solde migratoire de 15‰ sur la période 1990-1990, compensant le [[Accroissement naturel|solde naturel]] de -14‰. Ainsi, passant de 448 à 290 habitants en 14 ans (1968–1982), la population s'est stabilisée autour de 324 habitants depuis 1990<ref name="evo-demo">INSEE, [http://www.recensement.insee.fr/chiffresCles.action?noScript=true&previousCodeZone=2A284-COM&zoneSearchField=SOLLACARO&codeZone=2A284-COM&idTheme=3&rechercher=Rechercher Sollacaro : évolution démographique 1968-2006]</ref>. Cet inversement de tendance est surtout observé dans le voisinage des grandes villes Ajaccio et Bastia : dans un phénomène de [[Périurbanisation|rurbanisation]], on assiste au retour des retraités et de certains actifs dans les villages.  L'effet reste faible à Sollacaro en raison de sa distance à ces agglomérations<ref name="dc" />.  De fait, seuls 44 % des nouveaux arrivants de la décennie 1990-1999 proviennent de la région ; 54 % habitaient en France métropolitaine en 1990. Sept venus de métropole sur dix sont des retraités (44 %) ou d'autres inactifs (28 %)<ref>INSEE, ''Migrations (caract socio-économique selon le lieu de résidence au 01/01/90)''</ref>, revenant dans leur village d'origine après une carrière professionnelle hors de Corse.{{Référence nécessaire}}
+
+La population actuelle est particulièrement âgée, les personnes de 60 ans et plus comptant pour près de la moitié (46 %). Cela explique le solde naturel fortement négatif : le [[taux de natalité]] est faible (5‰) et [[taux de mortalité|celui de mortalité]], élevé (19‰)<ref name="pyramide">INSEE, 
+[http://www.recensement.insee.fr/chiffresCles.action?noScript=true&previousCodeZone=2A284-COM&zoneSearchField=SOLLACARO&codeZone=2A284-COM&idTheme=3&rechercher=Rechercher Sollacaro : population par âge et par sexe (5 classes d'âge)] et [http://www.recensement.insee.fr/chiffresCles.action?noScript=true&previousCodeZone=2A284-COM&zoneSearchField=SOLLACARO&codeZone=2A284-COM&idTheme=3&rechercher=Rechercher Sollacaro : population par âge et par sexe (âge quinquennal)]</ref>.
+
+Après une chute importante de 1968 à 1982 en corollaire de l'exode, le nombre de résidences principales est remonté en 1999 près de son niveau d'origine, avec 2,1 personnes par résidence. Le nombre de résidences secondaires a fortement augmenté au cours de toute la période et dépasse actuellement le nombre de résidences principales<ref name="evo-demo" />.  Cela est grande partie lié à l'habitude des anciens Sollacarais d'y conserver une résidence secondaire<ref>''[http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/demographie.html Sollacaro : démographie]''</ref>.
+Seules deux résidences principales sur dix sont occupées par un locataire (21 %), sept sur dix (72 %) par leur propriétaire et 7 % à titre gratuit<ref>INSEE, ''Sollacaro : Logement : les occupants'' (site web indisponible en ce moment)</ref> ; plus de neuf sur dix (92 %) sont des maisons individuelles dont le nombre médian de pièces est 3<ref>INSEE, ''Sollacaro : caractère des résidences principales selon le nombre de pièces'' (site web indisponible)</ref> et dont la date de construction date d'avant 1949 (pour 75 %)<ref>INSEE, ''Sollacaro : Logements par catég selon l’époque d’achèvement'' (site web indisponible)</ref>.
+
+En 1999, moins de trois habitants de plus de 15 ans sur dix (28 %) exercent une activité professionnelle : 35 % sont retraités, 6 % à la recherche d'emploi et 31 % sont d'autres inactifs<ref name="csp">INSEE, [http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/secteuirs-activite-sollac-insee.htm Sollacaro : CSP]</ref>, qui sont essentiellement des femmes (75 %)<ref name="activite">INSEE, [http://www.recensement.insee.fr/chiffresCles.action?noScript=true&previousCodeZone=2A284-COM&zoneSearchField=SOLLACARO&codeZone=2A284-COM&idTheme=3&rechercher=Rechercher Population de 15 ans ou plus par sexe, âge et type d’activité].</ref> et des étudiants<ref name="csp" />. Le taux de [[chômage]] est élevé (16 %), surtout chez les hommes (19 %)<ref name="chomage">INSEE, ''Population active par sexe, âge et type d’activité'' (site web indisponible)</ref>, et deux chercheurs d'emploi sur trois sont [[Chômage en France|chômeurs de longue durée]]<ref name="chomage2">INSEE, ''Sollacaro : Chômeurs selon l’ancienneté de la recherche d’un emploi''</ref>
+
+Les [[agriculteur]]s ne représentent plus que 8 % de la population totale et 20 % des [[population active|actifs]], contre 13 % et 48 % respectivement 9 ans plus tôt ; les [[Artisanat|artisans]] et [[commerce de détail|commerçants]] ne représentent plus que 12 % des actifs ayant un emploi soit une baisse du tiers depuis 1990<ref name="csp" />. La [[Professions et catégories socioprofessionnelles en France|catégorie socio-professionnelle]] la plus représentée, avec quatre personnes ayant un emploi sur dix, est formée par les [[employé]]s (38 % des actifs), suivie par les agriculteurs (20 %) puis les professions intermédiaires (19 %)<ref name="recens">INSEE, [http://www.recensement.insee.fr/chiffresCles.action?noScript=true&previousCodeZone=2A284-COM&zoneSearchField=SOLLACARO&codeZone=2A284-COM&idTheme=3&rechercher=Rechercher  Sollacaro : recensement de la population].  La population active utilisée pour le calcul des pourcentages est celle donnée précédemment (98).</ref>{{,}}<ref name="csp" />. La diminution des occupations locales (artisanat, commerce, agriculture) s'accompagne par une augmentation du nombre de personnes travaillant à l'extérieur : six personnes sur dix exercent leur activité dans une autre commune (+ 85 % en 9 ans)<ref name="actifs">[http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/actifs.html Les actifs selon le recensement de l'INSEE]</ref>. Le mode de [[transport]] prépondérant est la [[Automobile|voiture]] particulière (85 % des personnes avec un emploi)<ref name="emploi">INSEE, [http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/emploi-sollacaro-insee.htm Sollacaro : Emploi]</ref>. En 1999, tous les salariés sont employés à temps plein, près de la moitié (46 %) sont titulaires de la [[fonction publique]], la même proportion d'un [[contrat à durée indéterminée]], et un peu moins d'un sur dix (8 %) a un emploi subventionné.
+
+Les étrangers représentent 1,8 % de la population ; sept habitants sur dix (71 %) sont nés en Corse, ce chiffre tombe à 55 % chez les 25-59 ans<ref name="recens" />, tranche d'âge correspondant à l'exode le plus important (des [[années 1950]] aux [[années 1970]]) : de nombreux Corses partent travailler en métropole lors des [[Trente Glorieuses]].{{Référence nécessaire}}
+
+=== Enseignement ===
+Le fait que de nombreux jeunes suivent leurs études hors de la commune ou sur le continent a eu des conséquences au niveau de l'[[Enseignement primaire|école primaire]] du village passant 150 élèves en 1945 à 8 en 1983.  Elle a un temps été regroupée avec celle de la commune voisine de [[Casalabriva]] (une année sur deux à Sollacaro). Le renouveau démographique a permis au village de récupérer une école à temps plein : elle compte actuellement une vingtaine d'élèves<ref name="village" />.
+
+Le nombre de personnes de plus de 15 ans non scolarisée sans aucun diplôme a diminué de moitié de 1990 à 1999, passant à 22 %. 16 % disposent d'un diplôme équivalent au [[Baccalauréat en France|baccalauréat]], au [[brevet professionnel]] ou supérieur<ref>INSEE, ''Sollacaro : Formation : scolarisation et diplômes'' (site web non disponible)</ref>.
+
+Établissements d'enseignements<ref>{{Lien web |titre=Établissements d'enseignements |url=https://www.journaldesfemmes.fr/maman/ecole/sollacaro/ville-2A284 |site=journaldesfemmes.fr}}.</ref> :
+* Écoles maternelles à Olmeto, Pila-Canale, Viggianello,
+* Écoles à Sollacaro,
+* Collèges à Petreto-Bicchisano, Propriano,
+* Lycées à Sartène.
+
+=== Santé ===
+Professionnels et établissements de santé :
+* Médecin à Olmeto,
+* Pharmacie à Olmeto,
+* Hôpital à Sartène.
+
+=== Cultes ===
+* Culte catholique, Ensemble interparoissial de Propriano et Olmeto<ref>{{Lien web |titre=Ensemble interparoissial de Propriano et Olmeto |url=https://www.corse.catholique.fr/le-diocese/les-paroisses-de-corse/unites-paroissiales-de-propriano-et-olmeto/ |site=Église catholique de Corse}}.</ref>, [[Diocèse d'Ajaccio]].
+
+== Économie ==
+L'économie est dominée par le [[secteur tertiaire]] avec trois quarts des emplois (74 %), avec une part significative pour le [[secteur primaire]] (20 %). La construction et l'[[industrie]] ne comptent que pour 6 %<ref>INSEE, ''Sollacaro : Population active ayant un emploi par sexe et statut selon l’activité économique'' (site web indisponible)</ref>.  Le [[chômage]] est élevé (16 % en 1999)<ref name="chomage" /> et comparable à la moyenne de la région (17,6 % en 2004, 12,9 % au niveau français)<ref name="chom-co">[http://management.journaldunet.com/ville/ville/donnee/36612/corse.shtml Corse] sur le site du ''Journal du Management''</ref> ; le revenu moyen par ménage est de 87 % de la moyenne corse (9 742 € en 2004, 65 % du revenu moyen français)<ref>[http://management.journaldunet.com/ville/ville/donnee/33061/sollacaro/ Sollacaro] sur le site du ''Journal du Management''</ref>{{,}}<ref name="chom-co" />.
+
+=== Production ===
+* Agriculture : [[olive]], [[huile d'olive]], [[vin]], [[fruit (alimentation humaine)|fruit]]s.
+* Élevage : [[Élevage ovin|ovins]], [[Élevage bovin|bovins]].
+* Artisanat.
+
+=== Tourisme ===
+Malgré sa proximité au littoral et le site archéologique de [[Filitosa]], la part du [[tourisme]] dans l'économie de la commune reste limitée : en 2003, la commune ne compte aucune place de [[camping]] et aucune chambre d'[[hôtel]] classée<ref name="actifs" />.
+
+Toutefois, Sollacaro offre plusieurs possibilités d'hébergements en gîtes et chambres d'hôtes, classés auprès des Gites de France Corse.
+
+== Politique et administration ==
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu |Début= 1912 |Fin= 1935|Identité=Célestin Caïtucoli  |Parti=|Qualité=}}
+{{Élu|Début=1965|Fin=1971|Identité=[[Charles Colonna d'Istria]]<ref name="cci">{{Lien web |titre=Charles Colonna d'Istria |url=http://www.ordredelaliberation.fr/fr_compagnon/227.html |site=ordredelaliberation.fr |brisé le=6 décembre 2026 |archive-url=https://web.archive.org/web/20100828150342/http://www.ordredelaliberation.fr:80/fr_compagnon/227.html |archive-date=28 août 2010}}.</ref>|Parti=|Qualité=}}
+{{Élu|Début=1971|Fin=198?|Identité=Paul Lorenzi|Parti=|Qualité=}}
+{{Élu|Début=1983|Fin=2014|Identité=Alexandre Mondoloni|Parti=Apparenté [[Parti communiste français|PCF]]|Qualité=}}
+{{Élu actuel|Début=2014|Identité=Jean-Jacques Bartoli|Parti=|Qualité=Professeur des écoles}}
+{{ÉluFin}}
+
+=== Budget et fiscalité 2017 ===
+En 2017, le budget de la commune était constitué ainsi<ref>{{Lien web |titre=Les comptes de la commune |url=https://www.impots.gouv.fr/cll/zf1/communegfp/cll/zf1/accueil/flux.ex?_flowId=accueilcclloc-flow |site=impots.gouv.fr}}.</ref> :
+* total des produits de fonctionnement : {{unité|526000|€}}, soit {{unité|149|€}} par habitant ;
+* total des charges de fonctionnement : {{unité|389000|€}}, soit {{unité|1102|€}} par habitant ;
+* total des ressources d'investissement : {{unité|901000|€}}, soit {{unité|2551|€}} par habitant ;
+* total des emplois d'investissement : {{unité|155000|€}}, soit {{unité|439|€}} par habitant ;
+* endettement : {{unité|453000|€}}, soit {{unité|1283|€}} par habitant.
+
+Avec les taux de fiscalité suivants :
+* taxe d'habitation : 13,37 % ;
+* taxe foncière sur les propriétés bâties : 9,39 % ;
+* taxe foncière sur les propriétés non bâties : 0,00 % ;
+* taxe additionnelle à la taxe foncière sur les propriétés non bâties : 0,00 % ;
+* cotisation foncière des entreprises : 0,00 %.
+
+Chiffres clés Revenus et pauvreté des ménages en 2016 : médiane en 2016 du revenu disponible, par unité de consommation<ref name=meta-insee/>.
+
+=== Intercommunalité ===
+Commune membre de la [[Communauté de communes du Sartenais-Valinco]].
+
+== Lieux et monuments ==
+* Sites archéologiques :
+** [[Filitosa|Site préhistorique de Filitosa]]<ref>{{Base Mérimée|PA00099120| Site préhistorique de Filitosa}}.</ref>.
+** Site préhistorique I Callanchi - Saparata Alta<ref>{{Base Mérimée|PA00099132| Site préhistorique I Callanchi - Saparata Alta}}.</ref>.
+** Dolmen du Tarava<ref>[http://www2.culture.gouv.fr/public/mistral/memoire_fr?ACTION=RETROUVER&FIELD_1=INSEE&VALUE_1=2A284&NUMBER=4&GRP=0&REQ=%28%282A284%29%20%3aINSEE%20%29&USRNAME=nobody&USRPWD=4%24%2534P&SPEC=9&SYN=1&IMLY=&MAX1=1&MAX2=1&MAX3=50&DOM=Tous Dolmen du Tarava]</ref>.
+* Patrimoine religieux :
+** Ancienne église paroissiale de Saint-Albert de Calvese<ref>{{Base Mérimée|PA2A000012| Ancienne église paroissiale de Saint-Albert de Calvese}}.</ref>.
+** [[Église (édifice)|Église]] Saint-[[Albert le Grand|Albert]]<ref>{{Base Mérimée|IA2A000676| église Saint-Albert}}.</ref>.
+** Église paroissiale de l'[[Assomption]]<ref>{{Base Mérimée|IA2A000675| église paroissiale de l'Assomption}}.</ref>.
+** [[Chapelle]] Saint-[[Roch de Montpellier|Roch]]<ref>{{Base Mérimée|IA2A000677| Chapelle Saint-Roch}}.</ref>.
+** Ancienne chapelle Saint-[[Laurent de Rome|Laurent]], actuellement remise<ref>{{Base Mérimée|IA2A000678| Ancienne chapelle Saint-Laurent}}.</ref>.
+* Patrimoine civil :
+** Pisciaredda- fontaine construite en 1869.
+** Serra-di-Ferro pont Caitucoli sur le Taravo.
+** Mairie-école<ref>{{Base Mérimée|IA2A000679| Mairie-école}}.</ref>.
+** Maisons de notables.
+** Maisons fortes.
+** Monuments aux morts - Architecte Ph. Poggionovo<ref>{{Base Mérimée|IA2A000680| monument aux morts de la guerre 1914-1918}}.</ref>.
+** Buste de Célestin Caitucoli - Ancien maire de Sollacaro<ref>{{Base Mérimée|IA2A000681| monument de Célestin Caïtucoli}}.</ref>.
+** Plaque commémorative Paul Poggionovo.
+
+=== Photos ===
+<gallery mode="packed">
+Image:Eglise-Sollacaro-1900.jpg|Photo de l'église prise en 1900.
+Image:Monument-aux-morts-sollacaro.jpg|Monument aux morts.
+Image:Buste-caitucoli-sollacaro.jpg|Buste Célestin Caitucoli.
+Image:Picharelle-sollacaro.jpg|Pisciaredda.
+Fichier:Grande-fontaine2.jpg|Grande fontaine (vue globale avec les bassins).
+Image:Filitosa Ausstellungsraum.jpg|Collections archéologiques [[Filitosa]].
+</gallery>
+
+== Personnalités liées à la commune ==
+* [[James Boswell]], [[écrivain]] [[Royaume-Uni|britannique]], y rencontre le chef de la [[constitution corse|Corse indépendante]] [[Pascal Paoli]] en 1766<ref>[http://www.ac-nice.fr/picasso/matieres/histoire/HP-sollacaro/classes/images/babbu.JPG Plaque commémorative]</ref>. L'auteur écrit par la suite {{langue|en|''An Account of Corsica''}}.
+* [[Alexandre Dumas]] (1802-1870) séjourna dans le village, ce qui lui inspira ''Les Frères corses'' (1845).
+* [[Célestin Caïtucoli]] (1865-1935), maire du village et [[député]] de la [[Troisième République (France)|{{IIIe}} République]]<ref>{{lien web|url=http://www.assemblee-nationale.fr/sycomore/fiche.asp?num_dept=1371|titre = Célestin,Marc CAÏTUCOLI| site = assemblee-nationale.fr|consulté le = 29 juillet 2011}}.</ref>.
+* [[Charles Colonna d'Istria]] (1911-1991), [[compagnon de la Libération]] et maire du village<ref name="cci" />.
+* [[Paul Poggionovo]] (1924-1944), résistant à l'occupation italienne<ref>[http://commons.wikimedia.org/wiki/File:Plaque_commémorative_Paul_Poggionovo.jpg Plaque en son honneur]</ref>{{,}}<ref>[http://psyray.free.fr/wikipedia/paul/photo-paul.jpg Photo de Paul Poggionovo hissant le drapeau français au palais Farnèse à Rome le 5 juin 1944]</ref>{{,}}<ref>[http://psyray.free.fr/wikipedia/paul/article-paul.jpg Article sur Paul Poggionovo paru le 30 novembre 1956 dans le journal "La Marseillaise" à l'occasion du rattachement de la Corse à la France]</ref>.
+
+== Notes  et références ==
+=== Notes ===
+{{Références| group="Note"}}
+
+=== Références ===
+{{Références}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Ouvrage|titre=Filitosa, capitale préhistorique de la Corse, 8000 ans de mystère et d'histoire |éditeur=imprimerie Chauveau|auteur=Fouilles archéologiques Roger Grosjean archéologue au Centre national de la recherche scientifique (CNRS); Crédit photographique : Collection Cesari et F. Rombaldi; Dessins : J. Mondoloni |volume=|titre volume=|langue=|jour=|mois=2ème trimestre|année=1987 |lieu=Sollacaro |pages=48 |isbn=2-9505084-1-3 |commentaire= }}
+* [http://www.editions-du-patrimoine.fr/Librairie/Guides-archeologiques-de-la-France/Corse-des-originesLa-prehistoire-d-une-ile Corse des origines : la préhistoire d'une île]
+* [http://www.culture.gouv.fr/Media/Regions/Drac-Corse/Files/Bilan-scientifique-de-la-region-Corse-2012-2013 Bilan scientifique de la région Corse - Ministère de la Culture], page 59 
+* [https://www.persee.fr/doc/piot_1148-6023_1961_num_52_1_1486 Filitosa et son contexte archéologique], par Roger Grosjean, Monuments et mémoires de la Fondation Eugène Piot  Année 1961  52-1  pp.&nbsp;3–96
+* {{Lien web |titre=Site préhistorique de Filitosa |url=https://www.la-corse.travel/decouvrir-filitosa.html |site=la-corse.travel}}
+* {{Lien web |titre=Chiffres clés publiés par l'institut national de la statistique et des études économiques (INSEE). Dossier complet |url=https://www.insee.fr/fr/statistiques/2011101?geo=COM-2A284 |site=[[Institut national de la statistique et des études économiques|Insee]]}}
+* {{Lien web |titre=Inventaire national du patrimoine naturel de la commune |url=https://inpn.mnhn.fr/collTerr/commune/2A284/tab/especes |site=mnhn.fr |brisé le=6 décembre 2026 |archive-url=https://web.archive.org/web/20191021105510/https://inpn.mnhn.fr/collTerr/commune/2A284/tab/especes |archive-date=21 octobre 2019}}
+
+=== Articles connexes ===
+{{Autres projets|commons=Category:Sollacaro}}
+* [[Filitosa]]
+* [[Liste des communes de la Corse-du-Sud]]
+* Piève d'[[Istria]]
+
+=== Liens externes ===
+{{Liens}}
+* {{Lien web |titre=Office du tourisme de Sollacaro |url=http://www.tourisme.fr/office-de-tourisme/sollacaro.htm |site=ADN Tourisme}}
+* {{Site de l'Insee  |url=http://www.recensement.insee.fr/searchResults.action?zoneSearchField=&codeZone=2A284-COM  |nom=Sollacaro}}
+* {{Lien web |titre=Le patrimoine architectural et mobilier des communes |url=http://www.culture.gouv.fr/culture/inventai/patrimoine/ |site=site officiel}}
+* {{fr}} [http://www.corse.developpement-durable.gouv.fr/ Site de la Direction Régionale de l’Environnement, de l'Aménagement et du Logement (DREAL)] et [http://www.corse.developpement-durable.gouv.fr/les-sites-classes-et-inscrits-de-corse-a1467.html Les sites classés et inscrits de Corse]
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Corse-du-Sud]]
+[[Catégorie:Aire d'attraction de Propriano]]

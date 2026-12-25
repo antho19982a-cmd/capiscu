@@ -1,0 +1,60 @@
+/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+wiki Brando 573
+wiki Corbara 265
+wiki Corte 114222
+wiki Piana 42742
+wiki La Porta 23194
+wiki Sartène 53497
+pop Sartène
+wiki Sollacaro 33369
+ECHEC https://fr.wikipedia.org/w/api.php?action=parse&page=Module%3ADonn%C3%A9es%2FSollacaro%2F%C3%A9volution+population&prop=wikitext&format=json&redirects=1 HTTP Error 429: Too Many Requests
+wiki Tolla 7238
+pop Tolla
+wiki Vico 2035
+wiki Vivario 49911
+pop Vivario
+brando terrier
+brando etatmajor
+brando 1951
+brando 2024
+corbara terrier
+corbara etatmajor
+corbara 1951
+corbara 2024
+corte terrier
+corte etatmajor
+corte 1951
+corte 2024
+piana terrier
+piana etatmajor
+piana 1951
+piana 2024
+porta terrier
+porta etatmajor
+porta 1951
+porta 2024
+sartene terrier
+sartene etatmajor
+sartene 1951
+sartene 2024
+sollacaro terrier
+sollacaro etatmajor
+sollacaro 1951
+sollacaro 2024
+tolla terrier
+tolla etatmajor
+tolla 1951
+tolla 2024
+vico terrier
+vico etatmajor
+vico 1951
+vico 2024
+vivario terrier
+vivario etatmajor
+vivario 1951
+vivario 2024
+brando-erbalunga terrier
+brando-erbalunga etatmajor
+brando-erbalunga 1951
+brando-erbalunga 2024

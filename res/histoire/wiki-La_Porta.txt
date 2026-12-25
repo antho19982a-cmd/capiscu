@@ -1,0 +1,281 @@
+{{Voir homonymes|Porta (homonymie)}}
+{{Infobox Commune de France
+ | nom                      = La Porta
+ | image                    = La Porta-pano-2.jpg
+ | légende                  = Vue de La Porta.
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Haute-Corse]]
+ | arrondissement           = [[Arrondissement de Corte|Corte]]
+ | canton                   = [[Canton de Casinca-Fiumalto]]
+ | insee                    = 2B246
+ | cp                       = 20237
+ | maire                    = Pascal Biaggi
+ | mandat maire             = [[Élections municipales de 2020 en Haute-Corse|2020]]-2026
+ | intercomm                = [[Communauté de communes de la Castagniccia-Casinca]]
+ | longitude                = 9.35333333333
+ | latitude                 = 42.4236111111
+ | alt mini                 = 220
+ | alt maxi                 = 1393
+ | superficie               = 5.16
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = [[Aire d'attraction de Bastia|Bastia]] <br><small>(commune de la couronne)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | gentilé                  = 
+ | géoloc-département       = Corse
+ | blason                   = 
+ | légende blason           = 
+ | drapeau                  = 
+ | légende drapeau          = 
+ | siteweb                  = 
+}}
+
+'''La Porta''' est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] d'[[Ampugnani]] dont elle était le chef-lieu, en [[Castagniccia]].
+
+== Géographie ==
+[[Fichier:La Porta-Ficaja.jpg|vignette|Vue de [[Ficaja]] depuis La Porta.|alt=]]
+=== Situation ===
+La Porta est une commune de est une commune de [[Haute-Corse]] qui se situe à 54 km
+<ref>{{Lien web |url=https://fr.distance.to/La Porta,D%C3%A9partement-de-la-Haute-Corse,Corse,FRA/Bastia,Haute-Corse,Corse,FRA|titre=Distance Bastia La Porta |site=distance.to |consulté le=28 septembre 2026}}.</ref>  au sud de [[Bastia]] préfecture du département et a 48km de [[Corte]] <ref>{{Lien web |url=https://fr.distance.to/La Porta,D%C3%A9partement-de-la-Haute-Corse,Corse,FRA/42.3037216984154,9.151033226463824|titre=Distance Corte La Porta |site=distance.to |consulté le=28 septembre 2026}}.</ref> sous-préfecture du département.
+
+{{maplink |type=shape |frame=yes |frame-height=300 |frame-width=300 |frame-align=left|fill=#000000 |fill-opacity=0 |stroke-color=#99694C  |stroke-width=2.5 |type2=point |marker2=town-hall |marker-size2=small |marker-color2=#F000FF |text=Carte de la commune avec localisation de la mairie.}}
+
+La Porta appartient à la microrégion de l'[[Ampugnani]] dont elle est historiquement le chef-lieu, au cœur de la [[Castagniccia]]. Aujourd'hui elle se situe dans le [[Canton_de_Casinca-Fumalto|Canton de Casinca Fiumalto]] qui comporte 25 commune. La commune se situe dans le « Deçà des monts », dans le « territoire de vie » [[Castagniccia#Territoire de vie du Parc naturel régional de Corse|Castagniccia]] du [[parc naturel régional de Corse]] auquel elle a adhéré.
+
+;Communes limitrophes
+{{Localisation ville
+|ville=La Porta 
+|nord-ouest=[[Quercitello]] 
+|nord=[[Quercitello]]
+|nord-est=[[Ficaja]] 
+|est=[[Ficaja]] 
+|sud-est=[[Croce (Haute-Corse)|Croce]]
+|sud=[[Croce (Haute-Corse)|Croce]] 
+|sud-ouest=[[Castineta]]
+|ouest=[[Quercitello]]  
+|enclave=
+}}
+
+=== Géologie et relief ===
+La Porta est une commune de moyenne montagne, sans façade littorale.
+Elle se situe dans la Corse schisteuse au nord-est de l'île, dans le prolongement de l'arête schisteuse du [[Cap Corse]] ou massif de la Serra, qui se poursuit avec le massif du [[Monte San Petrone|San Petrone]] et se termine au sud de la [[Castagniccia]]. Son culmen ({{unité|1393|m}}) se situe à l'extrémité sud-ouest communale, sur la dorsale du [[Monte San Petrone|San Petrone]], au nord de celui-ci, dans la forêt de Santo Pietro d'Accia (nord).
+
+Son territoire, orienté dans un axe N-NE - S-SO, se divise en trois parties : 
+* la partie septentrionale, qui est le flanc gauche de la vallée du ruisseau de Pozzo Bianco comportant un lieu habité : maisons de Razzola ;
+* la partie méridionale, qui s'étend au sud d'une ligne de crête, chaînon secondaire s'articulant sur la chaîne principale du San Petrone ; elle représente la majeure partie du bassin versant du ruisseau de Pozzo Bianco ;
+* la partie centrale qui relie les deux précédentes, occupe le flanc gauche de la vallée du ruisseau de Pozzo Bianco sous la forme d'une goulet d'une largeur à la base de {{unité|510|m}} et se resserrant à moins de {{unité|60|m}} à son extrémité.
+
+=== Hydrographie ===
+Le principal cours d'eau est le ruisseau de Pozzo Bianco<ref>{{Sandre|Y9310580|Ruisseau de Pozzo Bianco|consulté le=24 octobre 2013}}.</ref>, affluent du [[Fium'Alto]], qui prend sa source à près de {{unité|1040|m}} sous le nom de ruisseau de Sualello.
+Ses principaux affluents sur la commune sont les ruisseaux de : Alzeta (Y9311500), Funtana (Y9311520), Molaghina (Y9311660) et Forcione (Y9311700).
+
+=== Climat et végétation ===
+La microrégion bénéficie de conditions climatiques tempérées et humides. Aussi le territoire est très vert. Le sol est couvert d'une végétation arborescente dominée par des châtaigneraies, le plus souvent présentes sous forme de vergers ou de taillis, avec des chênaies. Les hêtraies succèdent directement en altitude aux châtaigneraies et aux bois de chênes verts et constituent un vaste manteau forestier qui recouvre les hauts sommets de la région. La hêtraie est un élément important dans le paysage de Castagniccia.
+
+Aux étages inférieurs, les sous-bois sont très denses, composés de hautes bruyères, d'arbousiers et de houx. Bovins et porcins y sont élevés en liberté.
+
+De petites ripisylves arborescentes, composées majoritairement d'aulnes au milieu desquels subsistent encore de grands noyers, longent les différents cours d’eau.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+On accède à la Porta :
+* par la D 205 qui relie le village à [[Folelli]] sur la [[Route territoriale 10|RT 10]] (ex-RN 198) via la D 506 puis la D 205
+* par la D 515 qui relie le village à [[Barchetta]] sur la [[Route territoriale 20|RT 20]] (ex-RN 193) via le col de Saint-Antoine ({{unité|687|m}}) et [[Giocatojo]]
+* par la D 71 qui relie le village à [[Ponte-Leccia]] sur la [[Route territoriale 20|RT 20]] (ex-RN 193) via [[Morosaglia]], le [[col de Prato]] ({{unité|985|m}}), Stoppia Nova et [[Quercitello]].
+
+Le village est distant, par route, de :
+{{colonnes|nombre=4|
+* {{unité|11|km}} de [[Morosaglia]],
+* {{unité|15|km}} de [[Piedicroce]],
+* {{unité|17|km}} de [[Campile]],
+* {{unité|19|km}} de [[Folelli]],
+* {{unité|22|km}} de [[Barchetta]],
+* {{unité|26|km}} de [[Ponte-Leccia]],
+* {{unité|27|km}} de [[Pero-Casevecchie]],
+* {{unité|28|km}} de [[Vescovato]],
+* {{unité|34|km}} de [[Valle-d'Alesani]],
+* {{unité|34|km}} de [[San-Nicolao]],
+* {{unité|37|km}} de [[Cervione]],
+* {{unité|47|km}} de [[Corte]],
+* {{unité|51|km}} de [[Bastia]],
+* {{unité|60|km}} d'[[Aléria]],
+* {{unité|61|km}} de [[Saint-Florent (Haute-Corse)|Saint-Florent]],
+* {{unité|66|km}} de [[l'Île-Rousse]],
+* {{unité|89|km}} de [[Calvi]],
+* {{unité|91|km}} de [[Rogliano]],
+* {{unité|108|km}} de [[Vico (Corse-du-Sud)|Vico]],
+* {{unité|126|km}} d'[[Ajaccio]],
+* {{unité|130|km}} de [[Porto-Vecchio]],
+* {{unité|158|km}} de [[Bonifacio]],
+* {{unité|166|km}} de [[Sartène]],
+* {{unité|168|km}} de [[Propriano]].
+}}
+
+==== Transports ====
+Il n'existe pas de ligne de chemins de fer en [[Castagniccia]]. La gare la plus proche se trouve à [[Barchetta]] et est distante de {{unité|22|km}}.<br />Les port et aéroport les plus proches sont ceux de [[Bastia]].
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, La Porta est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=insee,fr|date=28 mai 2024 |consulté le= 1 juillet 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B246|la porta|La Porta}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Bastia]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|93|communes}}, est catégorisée dans les aires de {{formatnum:50000}} à moins de {{Unité|200000|habitants}}<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/104-bastia|titre=Liste des communes composant l'aire d'attraction de Bastia|site=insee.fr |consulté le= 1 juillet 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=insee.fr |consulté le= 1 juillet 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (87,6 % en 2018), une proportion identique à celle de 1990 (87,6 %). La répartition détaillée en 2018 est la suivante : 
+forêts (73,2 %), milieux à végétation arbustive et/ou herbacée (14,4 %), zones agricoles hétérogènes (12,4 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |url= https://remonterletemps.ign.fr/comparer/basic?x=9.35333333333&y=42.4236111111&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap|titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes|auteur=IGN |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+
+<gallery mode="packed" heights=200px>
+2B246-La Porta-Sols.png|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).
+La Porta d'Ampugnani.jpg|La Porta d'Ampugnani.|alt=
+</gallery>
+
+=== La Porta ===
+Noyé dans les chataîgniers sur les flancs du [[Monte San Petrone]], le village est édifié sur une arête d'un chaînon secondaire du massif. Le bâti ancien est ici encore représenté par des maisons en schiste, moellons et ardoises, aux facades austères. On y constate la présence de quelques grosses maisons de notables.
+
+École primaire publique, bureau de la Poste et gendarmerie sont présents au village.
+
+La Porta est dominé au nord-est par le village de [[Quercitello]]. À l'est, il fait face au village de [[Ficaja]].
+
+=== Poggiale ===
+Poggiale son hameau est situé un peu plus haut. C'est là que se situe son réservoir d'eau.
+
+=== Maisons de Razzola ===
+Les Maisons de Razzola sont un autre lieu habité de la commune, au nord-est du bourg.
+
+== Toponymie ==
+{{...}}
+
+== Histoire ==
+La Porta était le centre principal de l'ancienne pieve d'[[Ampugnani]], située au cœur même de la [[Castagniccia]], région chargée d'histoire, et qui de tout temps, joua un rôle très important dans l'histoire de l'île de Corse.
+
+=== Moyen Âge ===
+La Corse se trouvait partagée en six évêchés ; l'évêché d'Accia fut soumis à l'archevêché de Gênes et comprit deux pièves, Ampugnani et Rostino. Le petit évêché d'Accia ne rapportait guère plus de deux cents ducats. {{citation|D'après ce qu'on lit dans un registre des ''Tasse del Papa'', les évêchés de Nebbio et d'Accia furent autrefois réunis}}<ref>[[Agostino Giustiniani|{{Mgr}} Giustiniani]] in ''Dialogo nominato Corsica'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse, Description de la Corse'' - Tome I, {{p.|80-81}}.</ref>.
+ 
+L'Ampugnani faisait partie d'un pays appelé autrefois les Cinq Pièves. Ces pièves sont [[Vallerustie]], [[Orezza]], Ampugnani, [[Rostino]] et [[Casacconi]]. Elle était une pieve de la « ''Terre del Comune'' ».
+
+{{citation|La piève d'Ampugnani contient environ vingt villages. [...] Le pays jouit d'un air sain, et est habité par de braves gens ; il produit des céréales et des châtaignes en assez grande quantité, du bois, des fruits et les meilleures cerises de l'île}}<ref>[[Agostino Giustiniani|{{Mgr}} Giustiniani]] in ''Dialogo nominato Corsica'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse, Description de la Corse'' - Tome I, {{p.|38-40}}.</ref>.
+
+Au {{s-|XI|e}}, vers la fin de sa vie, [[Famille Cortinco|Guglielmo Cortinco]] alla habiter à Ampugnani où il se fit seigneur, et construisit un château à Lunito. Il mourut, laissant un fils qui établit encore son autorité sur Moriani et Tavagna et bâtit un château dans chacune des pièves d'Ampugnani, de Moriani et de Tavagna, lesquelles obéissaient précédemment à Alberto de Loreto<ref>[[Giovanni della Grossa]] in ''Chronique'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse, Description de la Corse'' - Tome I, {{p.|141}}.</ref>.
+
+=== Temps modernes ===
+Au {{s-|XVII|e}}, vers 1520, la pieve d'Ampugnani avait pour lieux habités : ''la Casabianca, '''la Porta''', la Croce, Polveroso, Monte d’Olmo, lo Pruno, lo Selvarechio, la Casalta, lo Piano, Scata, Ficagia, lo Pomeragio, Stopianova, lo Catogio''<ref name="Monti">[http://www.adecec.net/adecec-net/parutions/nommi2.html] CORSE : Éléments pour un dictionnaire des noms propres</ref>.
+ 
+L'Ampugnani faisait alors partie de la province de Bastia et relevait de sa juridiction civile.
+
+* 1789 - la Corse fait partie du [[royaume de France]].
+* 1790 - Peu après la [[Révolution française]], est créé le département de Corse.
+* 1793 - Le département de Golo (l'actuelle Haute-Corse) est créé. La commune se trouvait dans le district de Bastia (qui devient en 1801 l'arrondissement de Bastia). Elle portait le nom de Porta (An II). En 1801 on retrouve le même nom au Bulletin des lois. Ce n'est que plus tard qu'elle prend son nom de La Porta.
+* 1793 - Le canton est celui d'Ampugnani. Il garde son nom en 1801. En 1828, il devient le canton de La Porta<ref name="Cassini"/>.
+
+=== Époque contemporaine ===
+En 1954, La Porta d'Ampugnani (341 habitants en 1954)<ref name="Monti"/>, était le chef-lieu du canton composé avec les communes de Casabianca, Casalta, Croce, Ficaja, Giocatojo, Piano, Poggio Marinaccio, Polveroso, Porta d’Ampugnani, Pruno, Quercitello, San Damiano, San Gavino d’Ampugnani, Scata et Silvareccio.
+
+En 1973, le canton de La Porta devient le canton Fiumalto-d'Ampugnani (chef-lieu La Porta).
+
+En 1975, La Porta passe dans le département de la Haute-Corse.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu|Début=1977|Fin=2001|Identité=Ours-Pierre Grimaldi|Parti = [[Union pour la démocratie française|UDF]]|Qualité=Conseiller général (1983-2015)}}
+{{Élu|Début=2001|Fin=2020|Identité=Stéphanie Grimaldi|Parti= [[Union pour un mouvement populaire|UMP]] -[[Les Républicains (parti français)|LR]]|Qualité=Cadre<br />Conseillère territoriale }}
+{{Élu actuel|Début=2020|Fin=en cours|Identité=Pascal Biaggi|Parti= |Qualité=Employé civil et agent de service de la fonction publique }}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie === 
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+
+Veuillez insérer votre texte après {{Population de France/section}} -->
+{{Population de France/section}}
+
+=== Enseignement ===
+{{...}}
+
+=== Santé ===
+{{...}}
+
+=== Manifestations culturelles et festivités ===
+{{...}}
+
+== Économie ==
+{{...}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+=== Patrimoine civil ===
+* Monument aux morts, situé sur la place du village, face à la mairie et à l'église Saint-Jean-Baptiste
+* Fontaine de la place du village
+
+==== Église Saint-Jean-Baptiste ====
+[[Fichier:La Porta-St-Jean-Baptiste-1.jpg|vignette|Église et campanile de La Porta.|alt=]]
+{{article détaillé|Église Saint-Jean-Baptiste de La Porta}}
+L'église et son campanile, de style baroque, ont été construits au {{s|XVIII|e}} (1700 - 1725) .
+
+==== Chapelle funéraire de la Maison Sebastiani-Conneau ====
+Le bâtiment est l'une des grandes demeures de notables construites par étapes du {{s2-|XVIII|e|XIX|e}}, selon les besoins de la famille. [[Henri Conneau]], médecin personnel de [[Napoléon III]], a fait rehausser, en 1853, le "Casone" de la chapelle funéraire d'un étage de réception, lors de son mariage avec Juliette Pasqualini, petite nièce du maréchal et ministre baron [[Horace Sébastiani|Horace François Bastien, comte Sebastiani]]. La chapelle funéraire est inscrite au titre des [[Monument historique (France)|Monuments historiques]]<ref>{{Base Mérimée|PA2B000016}}.</ref> pour son décor intérieur peint du {{s-|XIX|e}}.
+
+==== Chapelle funéraire ====
+[[Fichier:La Porta-St-Louis-Gonzagues.jpg|vignette|Chapelle funéraire Saint-Louis de Gonzague.|alt=]]
+La chapelle funéraire Saint-[[Louis de Gonzague]] est située au-dessus de la place du village. Elle a été restaurée {{C'est à dire|récemment}} (permis déposé le 08-07-2008). Elle est reprise à l'[[Inventaire supplémentaire des monuments historiques]].
+
+=== Patrimoine naturel ===
+==== Parc naturel régional ====
+{{article détaillé|Parc naturel régional de Corse}}
+La Porta est une commune adhérente au [[parc naturel régional de Corse]], dans son « territoire de vie » appelé [[Castagniccia]]<ref>{{Lien web |langue=fr |nom=Museum national d'Histoire naturelle |titre=INPN - Corse, Parc naturel régional - Overview |url=http://inpn.mnhn.fr/espace/protege/FR8000012 |site=inpn.mnhn.fr |consulté le=2025-03-06 |archive-url=http://web.archive.org/web/20230405001030/https://inpn.mnhn.fr/espace/protege/FR8000012 |archive-date=2023-04-05}}</ref>.
+
+==== ZNIEFF ====
+La commune est concernée par deux [[zone naturelle d'intérêt écologique, faunistique et floristique|zones naturelles d'intérêt écologique, faunistique et floristique]] de {{2e|génération}} :
+
+;Châtaigneraies de la Petite Castagniccia
+La Porta fait partie des 43 communes concernées par la zone qui couvre une superficie totale de {{unité|10559|Ha}}. Cette zone s'étend sur le territoire appelé localement « la petite Castagniccia », dont 60 % sont couverts par les châtaigneraies. Elle fait l'objet de la fiche ZNIEFF 940004146 - Châtaigneraies de la Petite Castagniccia, {{2e|génération}}<ref>{{ZNIEFF|type=2|no=940004146 |nom=Châtaigneraies de la Petite Castagniccia}}.</ref>.
+
+;Hêtraies du massif du San Petrone
+La forêt de San Pietro d'Accia est divisée en deux massifs, l'un au nord, concernant La Porta, qui s'étend du col de Prato ({{unité|985|mètres}}) jusqu'au sommet du [[Monte San Petrone|San Petrone]] ({{unité|1767|mètres}}), point culminant de la Castagniccia, et l'autre au sud qui comprend les crêtes et les versants boisés entre le Monte Calleruccio ({{unité|1484|mètres}}) et la Punta di Caldane ({{unité|1724|mètres}}). Cette forêt communale, soumise au régime forestier, est exploitée localement pour le bois de chauffage.
+La zone fait l'objet de la fiche ZNIEFF 940004200 - Hêtraies du massif du San Petrone, {{2e|génération}}<ref>{{ZNIEFF|type=2|no=940004200 |nom=Hêtraies du massif du San Petrone}}.</ref>.
+
+=== Personnalités liées à la commune ===
+<!-- Classement par ordre alphabétique -->
+* [[Henri Conneau]] ([[Milan]],1803 - La Porta,1877) : dans ''Le Prince Impérial 1856-1879'' d'[[Augustin Filon]] page 68, son ami Louis Conneau lui racontait comment en Corse dans la montagne il avait organisé en une petite armée les enfants du pittoresque village de La Porta. Il s'était fait photographier à cheval à la tête de ses troupes et je ne sais s'il n'entrait pas une vague d'envie dans la sérieuse attention critique avec laquelle le Jeune Prince considerait "l'armée" de son ami.
+* [[Louis Doazan]] (1925-2018) : prêtre et ethnographe, résidant à La Porta et y fonde un musée ethnographique dont le fonds alimentera plus tard le Musée de la Corse.
+* [[Joseph Giordani]] (1815-1897), peintre appartenant à l'école de la peinture en Corse au XIX<sup>è</sup> siècle, dit "Joseph Giordani de La Porta", résidant à La Porta de 1836 à 1897 (maison Giordani<ref>Base Palissy, notice IM2B001660</ref>).
+* [[Domparsio Nicolaï]] (1814-1887), militaire né à La Porta  
+* [[Xavier Paoli]], (1833-1923), commissaire de police et mémorialiste de l'Europe couronnée d'avant 1914.
+* [[Jean Pompei]] (1909-1972), préfet d'Oran en {{date-|janvier 1944}}, y a son berceau familial.
+* [[Horace Sébastiani|Horace François Bastien, comte Sébastiani]] della Porta (1772-1851), maréchal de France et ministre, [[grand-croix de la Légion d'honneur]], y est né.
+<!-- Classement par ordre alphabétique -->
+
+== Voir aussi ==
+* [[Liste des communes de la Haute-Corse]]
+
+=== Bibliographie ===
+{{...}}
+
+=== Liens externes ===
+{{Autres projets|commons=Category:La Porta}}
+* [http://wikiwix.com/cache/?url=http://www.ign.fr/affiche_rubrique.asp?rbr_id=1087%26CommuneId=31264] La Porta sur le site de l'Institut géographique national
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note|colonnes=2}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références|colonnes=2}}
+
+{{Portail|Corse|communes de France}}
+
+{{DEFAULTSORT:Porta, La}}
+[[Catégorie:Commune en Haute-Corse|Porta]]
+[[Catégorie:Chef-lieu de canton en Corse|Porta]]
+[[Catégorie:Ancien chef-lieu de district|Porta]]
+[[Catégorie:Villes et villages fleuris de Corse]]
+[[Catégorie:Aire d'attraction de Bastia]]

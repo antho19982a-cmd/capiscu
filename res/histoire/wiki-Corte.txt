@@ -1,0 +1,888 @@
+{{Voir homonymes|Corte (homonymie)|Corti}}
+{{Infobox Commune de France
+ | nom                      = Corte
+ | image                    = Corti.JPG
+ | légende                  = Vue du quartier Est autour de la [[citadelle de Corte|citadelle]].
+ | blason                   = Blason ville fr Corte (Haute-Corse) 2.svg
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  = 
+ | légende drapeau          = 
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Haute-Corse]] <br><small>([[sous-préfecture]])</small>
+ | arrondissement           = [[Arrondissement de Corte|Corte]] <br><small>([[chef-lieu]])</small>
+ | canton                   = [[Canton de Corte]]<br><small>([[bureau centralisateur]])</small>
+ | insee                    = 2B096
+ | cp                       = 20250
+ | maire                    = Xavier Poli ([[Divers droite|DVD]])
+ | mandat maire             = [[Élections municipales de 2020 en Haute-Corse|2026]]-2032
+ | intercomm                = [[Communauté de communes du Centre Corse]]<br/><small>([[siège social|siège]])</small>
+ | longitude                = 9.15139
+ | latitude                 = 42.30639
+ | alt mini                 = 299
+ | alt maxi                 = 2622
+ | superficie               = 149.27
+ | gentilé                  = Cortenais
+ | type                        = Petite ville
+ | unité urbaine               = Corte <br><small>(ville isolée)</small>
+ | aire d'attraction           = [[Aire d'attraction de Corte|Corte]] <br><small>(commune-centre)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | géoloc-département       = Corse
+ | siteweb                  = [http://www.mairie-corte.fr mairie-corte.fr]
+}}
+
+'''Corte''' {{API|[kɔʁte]}}<ref>[[Prononciation du français|Prononciation]] en [[français de France]] [[Français standard|standardisé]] [[Transcription phonétique|retranscrite]] phonémiquement selon la norme [[Alphabet phonétique international|API]].</ref> ({{en langue|co|Corti}} {{MSAPI|[ˈkɔrti]}}) est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. La ville appartient à la [[piève (circonscription)|piève]] de [[Talcini]] dont elle est historiquement le chef-lieu et donne son nom à la microrégion du [[Cortenais]].
+
+Occupant une position centrale dans l'île, Corte est la capitale historique et culturelle de la Corse. La « cité paoline » fut en effet choisie par [[Pascal Paoli]] comme capitale de la [[République corse|Corse indépendante]] (entre [[1755]] et [[1769]]). Sa citadelle abrite depuis [[1997]] le musée de la Corse. La ville est également le siège de l'[[université de Corse-Pascal-Paoli]], (1765/1769) et sera rouverte en [[1981]], qui accueille environ {{nombre|3800|étudiants}}.
+
+== Géographie ==
+{{Image panoramique|Corte panorama.jpg|600|Vue panoramique d'un quartier de Corte au soleil levant.}}
+
+=== Localisation ===
+[[Fichier:Corte la cuvette et les aiguilles de Popolasca.jpg|vignette|La cuvette cortenaise vue de Poggio-di-Venaco. En arrière-plan, les [[aiguilles de Popolasca]].]]
+[[Fichier:Corte citadelle sous la neige.jpg|vignette|Vue du quartier vers l'Est autour de la [[Citadelle de Corte|citadelle]] en l'hiver.]]
+Corte est située au centre de la [[Corse]], à {{unité|68|kilomètres}} de [[Bastia]] et {{unité|80|kilomètres}} d'[[Ajaccio]], métropoles auxquelles elle est reliée par la RT 20, ancienne [[route nationale 193]] et par la voie ferrée Bastia-Ajaccio ([[gare de Corte]] du réseau des [[chemins de fer de la Corse]]). C'est la principale agglomération de l'intérieur de l'île et notamment du pays du [[Cortenais]] auquel elle a donnée son nom.
+
+{{citation bloc|Talcini est le nom d'un pays, et non celui d'un village. C'est dans ce pays que se trouve Corte, que beaucoup de gens regardent comme la plus belle ville de la Corse. Située au centre de l'île, elle a une forteresse assez solide, bâtie dans la ville sur le rocher culminant, et, à quelques distances hors de la ville, un couvent des Frères Mineurs, dans un très beau site.|[[Agostino Giustiniani]] in ''Description de la Corse'', traduction de [[Lucien Auguste Letteron]] in ''Histoire de la Corse'', Bulletin de la Société des sciences historiques & naturelles de la Corse – Tome I - 1888. {{p.|36}}}}
+
+=== Communes limitrophes ===
+{{Carte communes limitrophes|intro=oui|zoom=11|largeur=500|hauteur=400}}
+{{Localisation ville
+ | ville     = Corte
+ | nord-ouest  = [[Calacuccia]], [[Corscia]]
+ | nord        = [[Soveria]]
+ | nord-est    = [[Tralonca]]
+ | ouest       = [[Casamaccioli]]
+ | est         = [[Santa-Lucia-di-Mercurio]]
+ | sud-ouest   = [[Letia]], [[Soccia]], [[Orto]], [[Guagno]]
+ | sud         = [[Casanova (Haute-Corse)|Casanova]],<br>[[Santo-Pietro-di-Venaco]],<br>[[Venaco]]
+ | sud-est     = [[Poggio-di-Venaco]]
+ | description = 
+}}
+
+=== Géologie et relief ===
+[[Fichier:Corte les échelles sur le sentier du lac de Melu.jpg|vignette|La Restonica au sortir du lac de Melo.|alt=]]
+
+==== Géologie ====
+Corte se trouve dans le « Deçà des Monts »<ref group="Note">Le « Deçà des Monts » (en corse ''Cismonte'') est opposé au « Delà des Monts » (''Pumonti''), moitié de l'île située au sud-ouest des hautes montagnes corses qui s'identifie quasiment avec la [[Corse-du-Sud]]</ref>, moitié de la Corse située au nord-est des massifs de haute montagne qui la coupent en deux. La commune se trouve dans la « Corse granitique » occidentale ancienne, constituée pour l'essentiel de roches granitiques, comme ordinairement distinguée par les géologues au sud-ouest de l'île, opposée à la « Corse schisteuse » au nord-est.
+La commune située dans le [[massif du Monte Rotondo|massif granitique]] du [[Monte Rotondo]], s'étend depuis une haute ligne de crête au sud-ouest, en direction du nord-est où se situe la ville. Elle se compose :
+* d'un grand secteur occidental, de la Corse [[Hercynien]]ne ancienne (ou occidentale), composée de granites monzonitiques porphyroïdes ;
+* d'un secteur oriental plus modeste, de la Corse orientale Alpine composée de terrains divers, issus d’un océan disparu appelé liguro-piémontais (océan Thétys dont l’âge est compris entre -170 à -60 Ma) et de ses marges continentales ;
+* d'un secteur central, partie de la dépression centrale de l'île, séparant les deux premiers, présentant une couverture sédimentaire autochtone de la Corse ancienne, nappe océanique de marge continentale (Permien à Eocène). Le [[Cortenais]] est composé d’écailles charriées au front des schistes lustrés sur la couverture autochtone<ref>[http://cgo.asso.free.fr/telechargement/LaCorse2010.doc] Découverte géologique de l'île de Beauté, Centre de géologie de l’Oisans, {{p.|7}}.</ref>.
+
+Les sédiments charriés de la région orientale de la Corse comprennent deux [[Nappe de charriage|nappes]] : à la base est une première nappe dite des « schistes lustrés » ou des sédiments métamorphiques, -les schistes lustrés ont pour substratum la protogine, et, reposant sur elle, il y a une seconde nappe ou des sédiments non métamorphiques allant du Houiller au [[nummulitique]] inclusivement<ref>D. Hollande in ''Géologie de la Corse'', Bulletin de la Société des Sciences historiques et naturelles de la Corse - Éditeur Veuve Ollagnier Bastia, janvier 1917 - {{p.|53}}.</ref>.
+
+;Le secteur occidental
+En Corse, les schistes lustrés ont pour substratum la [[protogine]] dont les éléments essentiels sont : [[feldspath]], [[Quartz (minéral)|quartz]] et [[mica]]. La protogine est extrêmement développée le long de la bordure orientale du massif cristallin de la Corse. C'est elle qui forme le [[Monte Rotondo]] ({{unité|2625|m}}), le [[Monte d'Oro]] ({{unité|2454|m}}), et l'on constate sur ces sommets qu'elle est recoupée par des filons de [[Porphyre (roche)|porphyrites]] et de [[diabase]]s.
+Cette roche débute à l'Ouest de [[Castirla]] et va jusque sous la [[#Chapelle Saint-Pancrace|chapelle San Pancrazio]], au nord de Corte, ce qui lui donne, dans cette région, une épaisseur d'environ {{unité|6|kilomètres}}. Sur ce parcours elle est traversée par des filons de porphyrites et de diabases. On trouve la [[protogine]] à l'Ouest du col d'Ominanda. Elle a été fortement incisée par le [[Tavignano]] et la [[Restonica]] sur une longueur d'environ {{unité|10|kilomètres}}.
+En remontant la Restonica, on relève une série régulière des sédiments des schistes lustrés jusqu'à leur contact avec la protogine, roche que l'on peut suivre ensuite jusqu'au sommet du Monte Rotondo.
+Par le sentier muletier de la rive gauche du Tavignano pour se rendre dans le [[Niolo]], on traverse à nouveau la série des schistes lustrés jusqu'au contact de la protogine.
+
+;Le secteur central
+Il démarre au nord de la bocca d'Ominanda ({{unité|654|m}}), « à cheval » sur [[Soveria]] et Corte, et se termine au Sud-est communal à un sommet (altitude {{unité|592|m}}) à l’ouest de la Punta di Tisani. Il comporte au centre le « Rocher de Corte ».
+
+Aux environs de Corte, les dépôts sédimentaires de la première nappe comprennent :
+1° Des schistes et des calcaires métamorphiques dits : « schistes lustrés »<ref group="Note">Sous l'expression de « schistes lustrés », on comprend des roches appelées [[calcschiste]]s, c'est-à-dire des roches calcaires qui renferment de la [[séricite]], de la [[Groupe des chlorites|chlorite]], de la [[calcite]], du [[Quartz (minéral)|quartz]], des substances argileuses et même charbonneuses. On y trouve encore des [[amphibolite]]s, des schistes à [[glaucophane]], des [[Schiste vert#Classification|chloritoschistes]], des séritoschistes, des [[Schiste vert#Classification|talcschistes]], des [[micaschiste]]s, de faux [[gneiss]], le tout avec nombreux éléments accessoires. Il y a aussi des variétés de [[cipolin]]s, soit des calcaires cristallins rubanés et plissotés ; des schistes amphiboliques également rubanés et plissotés. En réalité, les schistes lustrés comprennent un amalgame de roches pas toujours facile à définir nettement. Il y a cependant une donnée assez caractéristique à citer : c'est la présence de roches vertes dites [[Roche plutonique|intrusives]] qui leur ont fait donner le nom de « ''Pietre verdi'' ». En [[Corse]], les sédiments appelés schistes lustrés, bien que correspondant à la série trias-jurassique, ne sont pas situés dans un géosynclinal représentant celui du Piémont.|D. Hollande in ''Géologie de la Corse'', {{p.|51}}.</ref> ;
+2° Des sédiments non métamorphiques allant du Houiller au [[Jurassique inférieur|Lias]] ;
+3° Des calcaires avec nérinées, rudistes, etc., appartenant au [[Crétacé]] ;
+4° Des [[poudingue]]s, des conglomérats, des calcaires, des schistes et des grès appartenant au [[Nummulitique]] ;
+5° Des [[molasse]]s, des sables, des cailloutis, des poudingues appartenant au [[Néogène]] ;
+6° Des [[Marne (géologie)|marnes]], des conglomérats, des alluvions appartenant au [[Quaternaire]].
+
+Au nord de la ville, par la route menant à la bocca d'Ominanda, on peut étudier les schistes lustrés bouleversés de ce côté par des masses importantes de [[gabbro]]s et de [[Serpentine (minéral)|serpentines]] ; puis, vers le Pinzalacchio (altitude {{unité|811|m}}) à l’ouest du col, on peut étudier un lambeau de la deuxième nappe.
+
+En direction du [[col de San Quilico]], les sédiments des schistes lustrés dominent. Sont présents en bancs inclinés au Nord-est, des filons de gabbro-serpentine entre lesquels sont des schistes luisants, gréseux, durs et fortement plissés et plissotés, et d'un amas de calcaires d'un gris bleuté à la surface, d'un gris noir à l'intérieur avec filets ou amas d'un jaune ocreux et par place avec placages d'une roche à petits grains de quartz et de calcaires. Ces bancs sont ici à la base de la deuxième nappe.
+On trouve des masses plus ou moins importantes de schistes terreux, avec calcaires souvent cristallins, d'un gris cendré ou foncé, rubanés et plissotés ; le tout représentant la partie supérieure des schistes lustrés avec d'importants amas de roches vertes intrusives de structure variée.
+En se rendant vers [[Santo-Pietro-di-Venaco]] au sud, l'ancienne [[Route territoriale 20|route nationale 193]] coupe le rocher de la citadelle. Au pont de la Restonica {{Citation bloc|on trouve des calcaires gris, cristallins, en gros bancs, prolongement de ceux de la citadelle et que l'on peut suivre à l'Ouest de l'ancien séminaire jusqu'à une carrière abandonnée. Ces calcaires reposent sur d'autres plus foncés, même noirs et bien lités. Vers le calvaire, situé sur la route nationale, il y a des schistes à mica blanc. La route reste ensuite sur ces schistes accompagnés quelquefois de petits filons de gabbro-serpentine.|D. Hollande in ''Géologie de la Corse'', {{p.|76}}.}}
+Plus loin, le faciès des sédiments change : {{citation|Les roches ([[schiste]]s, [[calcschiste]]s et [[calcaire]]s cristallins) des schistes lustrés sont fortement plissotées et broyées, et l'on constate qu'ici la [[mylonite]] de la deuxième nappe est représentée par une roche cristalline d'un gris blanc et coupée par de petits filets de quartz, le tout recouvert par une [[Brèche (roche)|brèche]] grossière formée de grains de quartz liés par une substance verte, des fragments de [[protogine]], une roche schisteuse à structure gréseuse, des schistes verdâtres, enfin d'autres à reflets argentés.}} À l'Est de la route, se trouve la brèche ; à l'Ouest cette route est taillée dans la protogine qui s'élève vers l'Ouest, recouverte par une masse de schistes et de calcaires cristallins. Enfin, plus à l'ouest encore, apparaît de nouveau la protogine<ref>D. Hollande in ''Géologie de la Corse'', Bulletin de la Société des Sciences historiques et naturelles de la Corse - Éditeur Veuve Ollagnier Bastia, janvier 1917 - {{p.|77}}.</ref>.
+
+De ses observations, D. Hollande constate qu'une bande de schistes lustrés, bien développée sur la rive droite de la Restonica et reposant sur la protogine, s'avance vers le sud par la carrière de l'ancien séminaire, le calvaire situé à côté de la RN 193, puis le long de cette route où finalement, quelque deux cents mètres plus loin, apparaît la protogine sur laquelle elle repose également ; mais de ce côté il constate que la protogine ou les « schistes lustrés » sont recouverts par des sédiments de la deuxième nappe.
+
+;Le secteur oriental
+La nappe de schistes lustrés est ici couverte par une seconde nappe de sédiments non métamorphiques qui sont dans un état de broyage extrême, surtout pour ceux du [[Rhétien]] et du [[Jurassique inférieur|Lias]] ; ceux du nummulitique qui les surmontent, le sont moins ; néanmoins, leur plissotement est intense. L'ensemble de ces sédiments dont la caractéristique est la granulite rose, descend de la Punta Auli ({{unité|744|m}}) à l'est du [[col de San Quilico]], jusqu'au Tavignano. Par la route menant au [[Bozio]], on peut étudier les schistes lustrés, les alluvions anciennes, les sédiments de cette deuxième nappe.
+
+==== Relief ====
+À l'ouest, le vaste secteur du territoire communal englobe la totalité de la vallée de la [[Restonica]] et partage la haute vallée du [[Tavignano]] avec [[Casamaccioli]]. Entre ces vallées, se situe un chaînon secondaire qui s'épaule à la Pointe des Sept Lacs ({{unité|2266|m}}) sur la chaîne principale de l'île. Cette arête montagneuse qui se termine à Punta di Zurmulu ({{unité|862|m}}) au sud-ouest de la ville, comporte des sommets remarquables, tels les Capitello ({{unité|2245|m}}), Lombarduccio ({{unité|2261|m}}), Capu à Chiostru ({{unité|2295|m}}), Cima San Gavino ({{unité|2222|m}}), Punta di Castelli ({{unité|2180|m}}), Forcelle ({{unité|1765|m}}) et encore Punta a u Finellu ({{unité|1565|m}}). Ce secteur est délimité au nord, à l'ouest et au sud comme ci-dessous :
+
+* au nord, la démarcation démarre à la bocca a Reta ({{unité|1883|m}}) et rejoint le lac de Nino ({{unité|1743|m}}) tout proche. Elle suit alors le lit du Tavignano jusqu'à un point situé à {{unité|1191|m}} d'altitude, à environ {{unité|500|m}} « à vol d'oiseau » au sud du [[refuge de la Sega]] du [[Parc naturel régional de Corse|P.N.R.C.]]. De là, la démarcation orientée au N-NE, se dirige sur le Capo Aleri ({{unité|1634|m}}), puis sur un point situé à {{unité|1430|m}} d'altitude, « à cheval » sur [[Calacuccia]], [[Corscia]] et Corte, dans la forêt territoriale de Melo, rejoint un point à l'altitude de {{unité|1589|m}} un peu au nord de la Funtana d'Argento, passant par le Capo Nero ({{unité|1790|m}}) puis la Punta Finosa ({{unité|1855|m}}), déclinant ensuite sur Bocca d'Ominanda ({{unité|654|m}}) à l'est ;
+* au sud, la démarcation s'oriente vers l'ouest, suivant d'abord une ligne de crête collinaire, s'élevant ensuite graduellement jusqu'à la Punta Cisterna ({{unité|1019|m}}). À partir de là, la ligne rejoint la Punta di a Gianfena ({{unité|1408|m}}), se dirige au sud pour grimper au Monte Pianu ({{unité|1719|m}}), passer au Monte Corbaia ({{unité|1871|m}}), suivre la haute ligne de crête comportant la [[Punta Lattiniccia]] ({{unité|2413|m}}), le [[Monte Cardo]] ({{unité|2453|m}}), la Punta da i Ciotti ({{unité|2379|m}}), la Punta Felicina ({{unité|2437|m}}), Petra Niella ({{unité|2345|m}}), le [[Monte Rotondo]] ({{unité|2622|m}}) culmen communal, la Punta Mufrena ({{unité|2590|m}}), A Maniccia ({{unité|2496|m}}), et décliner sur la Punta Muzzella ({{unité|2342|m}}) via le col de la Haute Route ({{unité|2206|m}}), jusqu'à la bocca a Soglia ({{unité|2052|m}}) ;
+* à l'ouest, de la bocca a Soglia au sud, la démarcation s'oriente au nord-ouest suivant une ligne de crête passant par la Punta alle Porte ({{unité|2313|m}}), la Pointe des Sept Lacs ({{unité|2266|m}}), le Capu a i Sorbi ({{unité|2267|m}}), la bocca d'Acque Ciarnente ({{unité|1568|m}}), puis remonte le cours du ruisseau de Valle presque jusqu'à sa source, et reprendre une autre ligne de crête passant par Cimatella ({{unité|2098|m}}), le Capu a e Furcelle ({{unité|2062|m}}) et la bocca a Reta.
+
+Il compte de nombreux sommets d'importance comme le [[Monte Rotondo]] ({{unité|2622|m}}), le [[Monte Cardo]] ({{unité|2453|m}}), la Punta Felicina ({{unité|2440|m}}) et la Punta alle Porte. Dans ce secteur en altitude, sont présents plusieurs lacs d'origine glaciaire : [[lac de Melo]], [[lac de Capitello]], [[lac de Goria]], [[lac de Nino]], [[lac de l'Oriente]], [[lac de Cavacciole]], etc.
+
+Le secteur oriental est de [[basse montagne]], incluant la cuvette dépressionnaire de Corte qu'il domine. Il est délimité par une ligne orientée vers le midi, qui approche le Monte Cecu ({{unité|754|m}}) avant de descendre jusqu'au lit du ruisseau de Bistuglio<ref name="Bistuglio"/> ({{unité|798|m}}) au lieu-dit « Pecorellu », puis de remonter sur la Bocca di Civenti ({{unité|777|m}}). Cette ligne prend alors une orientation nord-sud pour gagner à hauteur de l'aérodrome de Corte le lit du Tavignano et suivre son cours jusqu'à un point situé à {{unité|331|m}} d'altitude.
+
+=== Hydrographie ===
+{{article détaillé|Tavignano}}
+[[Fichier:2B096-Corte-Hydro.jpeg|vignette|redresse=1.4|Réseau hydrographique de Corte.]]
+[[Fichier:Corte pozzini et lac de Nino.jpg|vignette|Le lac de Nino et les pozzines.]]
+Corte se trouve au confluent du [[Tavignano]] et de la [[Restonica]], les deux principaux cours d'eau de la commune alimentés par de nombreux ruisseaux à l'ouest de la ville. Le Tavignano, deuxième fleuve de l'île, prend sa source sur la commune sous la Bocca a Reta ({{unité|1883|m}}) -col « à cheval » sur [[Letia]], [[Albertacce]] et Corte, avant de traverser le [[lac de Nino]] situé à {{unité|700|m}} distance [[Orthodromie|orthodromique]], puis creuse une large vallée dominée par les villages des pièves de [[Venaco (piève)|Venaco]] et de [[Rogna (piève)|Rogna]], avant de se jeter dans la [[mer Méditerranée]] à [[Aléria]]. La Restonica prend sa source au [[lac de Melo]], également sur la commune, après avoir creusé une vallée montagnarde encaissée réputée pour ses vasques et ses nombreux lacs en haute vallée (entre autres [[lac de Capitello|Capitello]], [[lac de l'Oriente|Oriente]] et [[lac de Cavacciole|Cavacciole]]).
+
+À l'est du territoire coulent plusieurs ruisseaux, tous affluents du Tavignano :
+* le ruisseau d'Orta (rg)<ref>{{Sandre|Y9010520|Ruisseau d'Orta|consulté le=29 février 2016}}.</ref> ;
+* le ruisseau de Bistuglio (rg)<ref name="Bistuglio">{{Sandre|Y7021180|Ruisseau de Bistuglio|consulté le=29 février 2016}}.</ref> ;
+* le ruisseau de Crivia (rg)<ref>{{Sandre|Y9011140|Ruisseau de Crivia|consulté le=29 février 2016}}.</ref> ;
+* le ruisseau d'Alzeda (rd)<ref>{{Sandre|Y9011220|Ruisseau d'Alzeda|consulté le=29 février 2016}}.</ref> ;
+* le ruisseau de l'Olmo (rg)<ref>{{Sandre|Y9011240|Ruisseau de l'Olmo|consulté le=29 février 2016}}.</ref> dont le cours sépare Corte de [[Santa-Lucia-di-Mercurio]].
+
+=== Climat et végétation ===
+Corte possède un [[climat méditerranéen]] avec des nuances [[climat montagnard|de montagne]]. La température moyenne annuelle s'élève à {{tmp|13|°C}} et on y compte environ 56 jours de gel par an. Les records de température enregistrés sont de {{tmp|41.1|°C}} et de {{tmp|-8.7|°C}}, le record de précipitations en un jour étant de {{unité|145|mm}}.
+
+La [[Station météorologique automatique|station météorologique]] de [[Météo-France]] installée sur la commune et en service de 1990 à 2015 permet de connaître en continu l'évolution des indicateurs météorologiques<ref>{{Lien web |titre=Fiche du Poste 20096005 |url=https://donneespubliques.meteofrance.fr/metadonnees_publiques/fiches/fiche_20096005.pdf |format=pdf |date=2021-12-10 |site=donneespubliques.meteofrance.fr |consulté le=2022-01-23}}.</ref>. Le tableau détaillé pour la période 1981-2010 est présenté ci-après.
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 20096008.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station CORTE (20)       {{abréviation discrète|- alt|- altitude}} : {{Unité|350|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=42.288333_N_9.193056_E_scale:300000 lat : 42°17'18"N, lon : 9°11'35"E]</span><br><small>Records établis sur la période du {{date|01-10-2015}} au {{date|20-09-2026}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_20096008.pdf|titre=Fiche 20096008|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=0.4
+|tmin-fev=0.4
+|tmin-mar=2.7
+|tmin-avr=5
+|tmin-mai=8.6
+|tmin-jui=12.2
+|tmin-jul=14.6
+|tmin-aou=14.9
+|tmin-sep=11.8
+|tmin-oct=8.8
+|tmin-nov=4.7
+|tmin-dec=1.5
+|tmin-ann=7.1
+|tmoy-jan=6.3
+|tmoy-fev=6.7
+|tmoy-mar=9.3
+|tmoy-avr=11.8
+|tmoy-mai=15.9
+|tmoy-jui=20
+|tmoy-jul=22.9
+|tmoy-aou=23.2
+|tmoy-sep=19.1
+|tmoy-oct=15.2
+|tmoy-nov=10.4
+|tmoy-dec=7.1
+|tmoy-ann=14
+|tmax-jan=12.2
+|tmax-fev=13
+|tmax-mar=15.8
+|tmax-avr=18.6
+|tmax-mai=23.2
+|tmax-jui=27.8
+|tmax-jul=31.2
+|tmax-aou=31.5
+|tmax-sep=26.4
+|tmax-oct=21.6
+|tmax-nov=16.1
+|tmax-dec=12.7
+|tmax-ann=20.8
+|prec-jan=71.3
+|prec-fev=64.6
+|prec-mar=65.6
+|prec-avr=71.6
+|prec-mai=59.2
+|prec-jui=32.4
+|prec-jul=36.1
+|prec-aou=26.3
+|prec-sep=51
+|prec-oct=99
+|prec-nov=138.5
+|prec-dec=108.4
+|prec-ann=824
+|tmax-record-jan=21.4 | tmax-record-date-jan=<small>3.1.2024</small>
+|tmax-record-fev=23.1 | tmax-record-date-fev=<small>3.2.2020</small>
+|tmax-record-mar=24.8 | tmax-record-date-mar=<small>31.3.2021</small>
+|tmax-record-avr=28.2 | tmax-record-date-avr=<small>13.4.2024</small>
+|tmax-record-mai=31.5 | tmax-record-date-mai=<small>27.5.2026</small>
+|tmax-record-jui=37.5 | tmax-record-date-jui=<small>15.6.2025</small>
+|tmax-record-jul=38.8 | tmax-record-date-jul=<small>31.7.2020</small>
+|tmax-record-aou=39.6 | tmax-record-date-aou=<small>27.8.2026</small>
+|tmax-record-sep=35.5 | tmax-record-date-sep=<small>7.9.2026</small>
+|tmax-record-oct=31 | tmax-record-date-oct=<small>22.10.2022</small>
+|tmax-record-nov=27 | tmax-record-date-nov=<small>14.11.2023</small>
+|tmax-record-dec=22.8 | tmax-record-date-dec=<small>11.12.2023</small>
+|tmax-record-ann=39.6 | tmax-record-date-ann=<small>2026</small>
+|tmin-record-jan=-8.5 | tmin-record-date-jan=<small>7.1.2017</small>
+|tmin-record-fev=-7.3 | tmin-record-date-fev=<small>11.2.2023</small>
+|tmin-record-mar=-6.5 | tmin-record-date-mar=<small>2.3.2022</small>
+|tmin-record-avr=-5.3 | tmin-record-date-avr=<small>8.4.2021</small>
+|tmin-record-mai=-0.7 | tmin-record-date-mai=<small>7.5.2019</small>
+|tmin-record-jui=5.4 | tmin-record-date-jui=<small>1.6.2024</small>
+|tmin-record-jul=7.5 | tmin-record-date-jul=<small>17.7.2016</small>
+|tmin-record-aou=7 | tmin-record-date-aou=<small>8.8.2023</small>
+|tmin-record-sep=1.7 | tmin-record-date-sep=<small>27.9.2018</small>
+|tmin-record-oct=0.2 | tmin-record-date-oct=<small>15.10.2021</small>
+|tmin-record-nov=-5 | tmin-record-date-nov=<small>26.11.2023</small>
+|tmin-record-dec=-5.9 | tmin-record-date-dec=<small>30.12.2019</small>
+|tmin-record-ann=-8.5 | tmin-record-date-ann=<small>2017</small>
+|pluie-record-jan=71 | pluie-record-date-jan=<small>18.1.2026</small>
+|pluie-record-fev=79.6 | pluie-record-date-fev=<small>8.2.2017</small>
+|pluie-record-mar=36.4 | pluie-record-date-mar=<small>13.3.2022</small>
+|pluie-record-avr=82.1 | pluie-record-date-avr=<small>16.4.2025</small>
+|pluie-record-mai=42.5 | pluie-record-date-mai=<small>18.5.2020</small>
+|pluie-record-jui=28.1 | pluie-record-date-jui=<small>12.6.2023</small>
+|pluie-record-jul=97.1 | pluie-record-date-jul=<small>27.7.2018</small>
+|pluie-record-aou=45.6 | pluie-record-date-aou=<small>7.8.2022</small>
+|pluie-record-sep=23.7 | pluie-record-date-sep=<small>4.9.2024</small>
+|pluie-record-oct=104.8 | pluie-record-date-oct=<small>1.10.2015</small>
+|pluie-record-nov=84.8 | pluie-record-date-nov=<small>10.11.2021</small>
+|pluie-record-dec=123 | pluie-record-date-dec=<small>22.12.2025</small>
+|pluie-record-ann=123 | pluie-record-date-ann=<small>2025</small>
+|pluie-jour+1mm-jan=7.6
+|pluie-jour+1mm-fev=6.8
+|pluie-jour+1mm-mar=7.3
+|pluie-jour+1mm-avr=8.6
+|pluie-jour+1mm-mai=6.8
+|pluie-jour+1mm-jui=4.3
+|pluie-jour+1mm-jul=3.4
+|pluie-jour+1mm-aou=3.2
+|pluie-jour+1mm-sep=6.2
+|pluie-jour+1mm-oct=7.7
+|pluie-jour+1mm-nov=10.4
+|pluie-jour+1mm-dec=9.1
+|pluie-jour+1mm-ann=81.5
+|pluie-jour+5mm-jan=3.5
+|pluie-jour+5mm-fev=3.7
+|pluie-jour+5mm-mar=3.6
+|pluie-jour+5mm-avr=4.4
+|pluie-jour+5mm-mai=3.2
+|pluie-jour+5mm-jui=1.8
+|pluie-jour+5mm-jul=1.8
+|pluie-jour+5mm-aou=1.7
+|pluie-jour+5mm-sep=3.2
+|pluie-jour+5mm-oct=4.5
+|pluie-jour+5mm-nov=6.0
+|pluie-jour+5mm-dec=5.0
+|pluie-jour+5mm-ann=42.5
+|pluie-jour+10mm-jan=2.1
+|pluie-jour+10mm-fev=1.8
+|pluie-jour+10mm-mar=1.9
+|pluie-jour+10mm-avr=2.4
+|pluie-jour+10mm-mai=1.9
+|pluie-jour+10mm-jui=1.1
+|pluie-jour+10mm-jul=1.1
+|pluie-jour+10mm-aou=0.9
+|pluie-jour+10mm-sep=1.6
+|pluie-jour+10mm-oct=2.7
+|pluie-jour+10mm-nov=4.1
+|pluie-jour+10mm-dec=3.2
+|pluie-jour+10mm-ann=24.8
+}}
+
+[[Fichier:Corte lac de Melu et Lombarduccio.jpg|vignette|Le lac de Melo dominé par le Lombarduccio ({{unité|2261|m}}).]]
+Son territoire s'étend de {{unité/2|299|et=2622|mètres}} d'altitude. Elle comprend une partie « haute montagne » au-dessus de {{unité|1100|m}}<ref group="Note">telle que définie pour la Corse au Journal officiel de la République française, 1977</ref> laissant paraître des paysages rocailleux, souvent partiellement dénuées de végétation.
+
+Cette végétation est diversifiée en fonction de l’étagement altitudinal. Dans la plaine sa partie la plus basse où s'écoule le Tavignano, le maquis couvre les parcelles autrefois travaillées, partagées par des murs de galets granitiques. Les collines sont revêtues d'un haut maquis, dense, fait essentiellement d'arbousiers, de bruyères, avec des bosquets de chênes verts et pins maritimes. Au-dessus, la limite inférieure de l’étage montagnard, caractérisé par les séries du [[Pin laricio de Corse|pin laricio]] et du [[Hêtre commun|hêtre]], commence vers {{nombre|1100}} - {{unité|1200|mètres}}. L’étage montagnard atteint {{nombre|1750}} - {{unité|1800|mètres}}, la limite supérieure des forêts en Corse. Au-dessus, l’étage subalpin s’étend jusqu'à {{nombre|2000}} - {{unité|2100|mètres}} en moyenne ; il est caractérisé par le développement d’aulne odorant (espèce endémique corse ''[[Alnus viridis]] ssp. suaveolens''), de genévriers, des fougères et de landes, sans véritables arbres. L’étage alpin situé au-delà de la limite supérieure des brousses et des landes à arbustes nains et pelouses composées de [[Nardus stricta|nard]] et de [[carex]], est caractérisé par la durée de l’enneigement, la rigueur de l’hiver, les fortes amplitudes thermiques et une relative sécheresse estivale<ref>Sandra Rome (Université de Grenoble) et Jean-Paul Giorgetti (Météo-France à Bastia-Poretta) in ''La Montagne corse et ses caractéristiques climatiques'' - La Météorologie -{{n°}} 59 - novembre 2007 {{p.|39-40}}.</ref>.
+
+Les nombreux lacs en montagne sont gelés une bonne partie de l'année. Le lac de Melo, le plus bas à {{unité|1711|m}} d'altitude, est gelé 5 à 6 mois par an.
+
+À l'étage montagnard, se situent la forêt territoriale du Tavignano au nord, et la forêt communale de Corte-Restonica au sud, des forêts composées essentiellement de résineux ([[Pin laricio de Corse|pin laricio]]). Celles-ci sont séparées par le chaînon secondaire matérialisé entre les vallées du Tavignano et de la Restonica.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+[[Fichier:Corte depuis le rond-point de la gare.jpg|vignette|La RT 20 ex-[[route nationale 193|N 193]] au rond-point face à la gare de Corte|alt=]]
+Corte est accessible :
+* par la [[Route territoriale 20|RT 20]], ex-RN 193 mise en service en 1827, après achèvement de la construction du pont sur le [[Vecchio]]. Dès lors, un transport par diligences a commencé à fonctionner sur {{unité|154|km}}, entre [[Ajaccio]] et [[Bastia]] en passant par [[Bocognano]], [[Vivario|Gatti]], [[Venaco|Serraggio]], Corte, [[Ponte-Leccia]] et Casamozza ; la voie franchit le [[col de Vizzavona]] à {{unité|1163|mètres}}.
+** depuis le nord de l'île par la RT 20 (ex-RN 193), route reliant la ville à [[Bastia]] et à la [[Balagne]] via [[Ponte-Leccia]].
+** depuis le sud de l'île, par la RT 20 (ex-RN 193), route reliant la ville à [[Ajaccio]] via le [[col de Vizzavona]] et à [[Sartène]] via les cols de Sorba, Verde et Vaccia par l'[[route nationale 194#Itinéraire de l'ancienne RN 194|ancienne RN 194]], actuelle D69.
+* par la [[Route territoriale 50|RT 50]] (ex-RN 200), depuis l'est de l'île ; la route relie la ville à [[Cateraggio]] Aléria sur la plaine orientale, et plus loin à [[Porto-Vecchio]] puis [[Bonifacio]].
+:La construction de la RT 50 a été réalisée en 1860-1861. Elle est classée dans la voirie nationale par décret. Elle enjambe plusieurs rivières qui se jettent dans le [[Tavignano]], et ne dessert aucune commune agglomérée.
+* par la D 18 puis la D 84 ([[route nationale 195|ancienne RN 195]] de Sagone à la forêt d'Aïtone, qui se prolonge par l'ancienne route forestière {{n°|9}} de Porto à Francardo<ref group="Note">La route forestière {{n°|9}} de Porto à Francardo partait de la tour à Porto, croisait la RN 199 d'Ajaccio-Saint Florent et traversait Évisa, Aïtone, le col du Vergio ({{unité|1464|mètres}}), Calacuccia, la [[Scala di Santa Regina]], le pont de Castirla sur le Golo et arrivait à Francardo sur la RN 193 Ajaccio-Bastia.</ref> passant par le [[col de Vergio]]), depuis l'ouest de l'île ; la route relie la ville à [[Vico (Corse-du-Sud)|Vico]] via [[Castirla]] et le [[Niolo]].
+* depuis le [[Bozio]] par la D 39.
+
+La D 623 dessert en cul-de-sac la vallée de la [[Restonica]] jusqu'aux bergeries de Grottelle.
+
+La ville est distante, par route<ref>{{Lien web |titre=Itinéraires |url=http://www.viamichelin.fr/web/Itineraires? |site=viamichelin.fr |brisé le=21 novembre 2026 |archive-url=https://web.archive.org/web/20100102145858/http://www.viamichelin.fr:80/web/Itineraires |archive-date=2 janvier 2010}}.</ref>, de :
+{{colonnes|nombre=3|
+* {{unité|12|km}} de [[Serraggio]] ;
+* {{unité|13|km}} d'[[Omessa]] ;
+* {{unité|17|km}} de [[Sermano]] ;
+* {{unité|19|km}} de [[Prato-di-Giovellina]] ;
+* {{unité|20|km}} de [[Vivario]] ;
+* {{unité|30|km}} de [[Piedicorte-di-Gaggio]] ;
+* {{unité|31|km}} de [[San-Lorenzo (Haute-Corse)|San-Lorenzo]] ;
+* {{unité|34|km}} de [[Calacuccia]] ;
+* {{unité|40|km}} de [[Ghisoni]] ;
+* {{unité|47|km}} d'[[Aléria]] ;
+* {{unité|62|km}} de [[L'Île-Rousse]] ;
+* {{unité|69|km}} de [[Bastia]] ;
+* {{unité|75|km}} de [[Saint-Florent (Haute-Corse)|Saint-Florent]] ;
+* {{unité|76|km}} de [[Cervione]] ;
+* {{unité|80|km}} d'[[Ajaccio]] ;
+* {{unité|85|km}} de [[Calvi]] ;
+* {{unité|87|km}} de [[Vico (Corse-du-Sud)|Vico]] ;
+* {{unité|106|km}} de [[Guagno]] ;
+* {{unité|109|km}} de [[Rogliano]] ;
+* {{unité|118|km}} de [[Porto-Vecchio]] ;
+* {{unité|137|km}} de [[Sartène]] ;
+* {{unité|140|km}} de [[Propriano]] ;
+* {{unité|145|km}} de [[Bonifacio]].
+}}
+
+==== Transports ====
+===== Routiers =====
+La ligne d'autocar Ajaccio-Corte-Bastia du transporteur Corsica Bus, ne circule plus depuis le {{date|20 mars 2015}}. Elle est remplacée par celle d'Eurocorse Voyages qui assure cette liaison tous les [[Jour ouvrable|jours ouvrables]] de la semaine, deux fois par jour<ref>[http://www.bastia-tourisme.com/userfiles/files/HORAIRES%20DE%20BUS%20ajaccio.pdf] Horaires Ajaccio-Corte-Bastia de Eurocorse Voyages</ref>.<br>2017 : plus aucun transporteur n'assure cette ligne.
+
+===== Ferroviaires =====
+{{article détaillé|Gare de Corte}}
+La [[gare de Corte]], appartenant aux [[Chemins de fer de Corse]], permet des liaisons régulières vers [[Ajaccio]], [[Bastia]] et [[Calvi]].
+
+===== Aériens =====
+Corte ne dispose pas d'aéroport, hormis un [[Aérodrome de Corte|aérodrome de tourisme]] pour petits aéronefs situé le long de la [[Route territoriale 50|RT 50]] (ex-RN 200). L'aéroport le plus proche est celui international de [[aéroport de Bastia Poretta|Bastia-Poretta]], situé à {{unité|52|km}} au nord-est de la ville.
+
+===== Maritimes =====
+Corte est distant de {{unité|64|km}} du [[port de commerce]] de [[L'Île-Rousse]] le plus proche, de {{unité|71|km}} du port de commerce de [[Bastia]], et de {{unité|80|km}} de celui d'[[Ajaccio]].
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Corte est catégorisée petite ville, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle appartient à l'[[unité urbaine]] de Corte<ref group=Note>Une unité urbaine est, en France, une commune ou un ensemble de communes présentant une zone de bâti continu (pas de coupure de plus de {{nobr|200 mètres}} entre deux constructions) et comptant au moins {{Unité|2000|habitants}}. Une commune doit avoir plus de la moitié de sa population dans cette zone bâtie.</ref>, une unité urbaine monocommunale constituant une ville isolée<ref>{{Lien web |titre=Unité urbaine 2020 de Corte |url=https://www.insee.fr/fr/metadonnees/geographie/unite-urbaine-2020/2B202-corte |site=insee.fr |consulté le=27 juin 2024}}.</ref>{{,}}<ref name=meta-insee>{{Métadonnées Commune|2B096|corte|Corte}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Corte]], dont elle est la commune-centre<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|34|communes}}, est catégorisée dans les aires de moins de {{Unité|50000|habitants}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Corte |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/414-corte |site=insee.fr |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+=== Morphologie urbaine ===
+[[Fichier:Corte rampe Sainte-Croix.jpg|vignette|La rampe Sainte-Croix.|alt=]]
+Corte est située au pied du [[massif du Monte Rotondo]], deuxième plus haut massif de l'île. La ville s'étend entre {{nombre|400}} et {{unité|500|mètres}} d'altitude. Elle est implantée au confluent du [[Tavignano]] et de la [[Restonica]], à {{unité|450|mètres}} d'altitude, au pied d'une citadelle perchée sur un piton rocheux.
+
+Autour de la vieille ville construite aux pieds de la citadelle, soit le [[centre historique]], se trouvent les anciens quartiers de Panate au nord, de Scarafaglie et de Porette au sud. Par la suite, la ville s'est développé au nord de Panate et plus récemment au sud-est, avec une [[Zone d'activité (France)|zone d'activité artisanale]] le long de la [[Route territoriale 50|route T 50]], jusqu'à la Minoterie où se trouve la caserne de l'[[Unité d'instruction et d'intervention de la sécurité civile#UIISC 5|Unité d'instruction et d'intervention de la sécurité civile 5]].
+
+De par la présence de l'[[Université de Corse Pascal-Paoli|université]] à Porette, la construction de grands ensembles immobiliers a été rendue nécessaire pour satisfaire les besoins en locaux et logements toujours croissants.
+
+Les quartiers Grossetti, avec le seul [[supermarché]] de la ville, à l'[[Enseigne (nom commercial)|enseigne]] Auchan et de la gare avec, notamment, une superette à l'enseigne ''[[Système U|U express]]'', un boulanger, un bar restaurant, et un magasin Hi-Fi, sont devenus les points forts de l'activité commerciale cortenaise.
+
+=== Occupation des sols ===
+[[Fichier:2B096-Corte-Sols.png|vignette|redresse=1.4|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (95,6 % en 2018), une proportion sensiblement équivalente à celle de 1990 (94,7 %). La répartition détaillée en 2018 est la suivante : 
+espaces ouverts, sans ou avec peu de végétation (37,2 %), milieux à végétation arbustive et/ou herbacée (35,9 %), forêts (22,5 %), zones agricoles hétérogènes (2,1 %), zones urbanisées (2 %), zones industrielles ou commerciales et réseaux de communication (0,2 %), zones humides intérieures (0,1 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.15139&y=42.30639&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+
+== Toponymie ==
+Le nom [[Corse (langue)|corse]] de la commune est ''{{langue|co|Corti}}'' {{API|/ˈkɔrti/}}.
+
+Selon la légende qui a pour origine une [[chanson de geste]], [[Giovanni della Grossa]] a écrit : {{citation|Aiazzo (je continue l'histoire) régna quatorze ans et eut pour successeur son fils Corto ; celui-ci bâtit au milieu de l'île, en lui donnant son nom, la ville de Corte, afin de pouvoir surveiller de plus près les seigneurs particuliers et maintenir son autorité sur eux.}}
+
+Vers la fin du [[Moyen Âge]], Truffetta de Covasina, descendant de [[Mayence|Mayençais]] venus libérer l'île du joug [[Sarrasins|sarrasin]], prit aux Amondaschi Corte qu'il fortifia. Il ne put conserver de toutes ses conquêtes que la terre de Corte qu'il donna à son neveu Aldobrando, lequel fut la souche des gentilshommes ''Cortinesi''. Ses [[gentilé|habitants sont appelés]] aujourd'hui ''{{langue|co|Curtinesi}}''.
+
+== Histoire ==
+[[Fichier:Corti 01.JPG|vignette|Vue de la [[citadelle de Corte|citadelle]].]]
+Corte fut au {{s-|XVIII}}, le centre politique de l'île. Elle a été l'ancienne capitale de la [[Corse]] quand celle-ci était une [[République corse]] indépendante. Siège du ''Palazzu Naziunale'' sous [[Pascal Paoli]], à l'époque déjà elle abritait une université, encore en activité aujourd'hui.
+
+=== Antiquité ===
+[[Giovanni della Grossa]] qui a puisé les renseignements historiques sur les premiers temps de la Corse, de chansons de geste ou romans, raconte qu'un chevalier troyen appelé Corso, fils du duc Neupor, lequel était lui-même fils de Caro de Troie, roi des Troyens, partagea l'île entière entre les quatre fils qu'il eut de Sica, et son neveu ; il fit de son fils aîné Aiazzo roi d'Ajaccio et de l'île entière.
+{{Citation|Aiazzo régna quatorze ans et eut pour successeur son fils Corto ; celui-ci bâtit au milieu de l'île, en lui donnant son nom, la ville de Corte, afin de pouvoir surveiller de plus près les seigneurs particuliers et maintenir son autorité sur eux.}}
+
+Pendant la paix qui suivit la [[deuxième guerre punique]], la République romaine et celle de Carthage qui étaient dans toute leur gloire, prétendaient toutes deux à la possession de la Corse. Quatre cents cavaliers et six cents fantassins de chaque côté, s'affrontèrent à Corte où se trouvait Brunoro le dernier roi de Corse, avec d'autres seigneurs et un grand nombre d'habitants de l'île. Marcus Vivolus se battit vaillamment et vainquit Corses et Carthaginois<ref name="Grossa">[[Giovanni della Grossa]] in ''''Histoire de la Corse, Chronique'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] - Tome I, {{p.|105}}.</ref>.
+
+=== Moyen Âge ===
+La Corse fut possédée par les Romains jusqu'en l'an de grâce 600, d'abord sous la République, puis sous l'Empire et enfin sous l'autorité de l'Église<ref name="Grossa"/>. C'est à cette époque qu'un disciple de [[Mahomet]] nommé Hali, passa en Corse, en compagnie de Lancia Incisa, homme d'une force prodigieuse, qui était espagnol de nation. Ces deux hommes, l'un avec la prédication, et l'autre avec les armes, firent tant qu'à la fin ils chassèrent les Romains, se rendirent maîtres de l'île, et la convertirent à la foi mahométane. Lancia Incisa se fit roi. Les Maures occupèrent la Corse pendant cent soixante-six ans sous cinq rois qui se succédèrent dans l'ordre suivant : Lanza Incisa, Musi, Ferrandino, Scalabro et enfin Hugolone qui vécut au temps de [[Charlemagne]].
+Hugolone était à Corte lorsqu'il apprit que le comte [[Ugo Colonna]] avait débarqué à [[Aléria]] et s'en était rendu maître par la force des armes. Un combat sous forme de défi entre trois jeunes Maures et trois jeunes Romains tourna à l'avantage de ces derniers. Resserré dans [[Aléria]], Ugo fit une sortie avec son armée rangée en bataille. Il vainquit Hugolone, lui tua plus de quatre cents hommes et le poursuivit jusqu'à Corte où Hugolone s'enferma. Le comte Ugo établit son camp dans la piève de [[Venaco (pieve)|Venaco]], à l'endroit appelé la [[Église San Giovanni Battista de Corte|''Pieve vecchia'']]. Hugolone finit par quitter Corte qu'il laissa à Candabor, son neveu.
+Ugo assiégea la ville de Corte depuis le mois de juillet jusqu'au mois de février suivant. Durant l'hiver, il neigea beaucoup ; les assiégés sortirent afin de prendre des mouflons que la neige obligeait de descendre dans les parties basses. Ugo, voyant la ville presque sans habitants, fit partir tout à coup Bianco, son fils, qui entra à Corte et tua Candabor. Ugo s'empara ainsi de la ville, la mit à sac, chassa la garnison, ruina le château, et réduisit la population en servitude. Il construisit ensuite un palais, à l'endroit appelé ''il Poggio'' ([[Poggio-di-Venaco]]), pour en faire sa résidence.
+
+{{Citation|Après une bataille, pendant laquelle Ugo Colonna a fait preuve de beaucoup malice par rapport aux combattants de Nugulone qui sont présentés comme courageux et sans vices, les armées “ Maures ” se réfugient à Corte qui résiste héroïquement à Ugo Colonna. De véritables sarrasins auraient sans doute pris la mer pour fuir ; ils n’auraient pas rejoint les montagnes ! Les Chevaliers prennent Corte, massacrent la population, rasent les maisons et entreprennent la construction du Palazzo de Poggio de Venaco}}<ref>{{Lien web |titre=Accademia Corsa di Nizza in ''Essai sur l'Histoire de la Corse au temps des Sarrasins'' |url=http://accademiacorsa.org/?page_id=223 |site=accademiacorsa.org}}.</ref>.
+
+Ugo donna à Amondo Nasica qui l'avait accompagné sur l'île avec Guido Savelli, Avoglino (ou [[Giovellina]]) avec tout le bassin du [[Golo]] ; c'est cet Amondo qui a donné son nom aux ''Amondaschi''.
+Truffetta de [[Coasina|Covasina]] alla attaquer à Talcini les ''Amondaschi''. Avec l'aide d'autres familles, il s'empara de Corte qu'il fortifia. Mais à la fin il ne put conserver de toutes ses conquêtes que la susdite terre de Corte qu'il donna à son neveu Aldobrando, lequel fut la souche des gentilshommes ''Cortinesi''.
+
+{{citation bloc|''E passando [Troffetta di Covasina] per Tavigani, vette un poggio che era una ogliastriccia e se vuoli dire luogo dove erano alberi di olive salvagie in quello dove è ora Corti e che prima si chiamava Cortti, e fecielo fortificare.''|[[Giovanni della Grossa]] in ''Cronica'' - Bulletin de la Société des sciences historiques et naturelles de la Corse, {{313e}} à {{324e|fascicules}} 1907, {{p.|93}}.}}
+
+Au {{s-|XIII}}, la Castagniccia, les pièves de [[Venaco (pieve)|Venaco]] et de [[Talcini]] sont sous le contrôle des ''[[Famille Cortinco|Cortinchi]]''. [[Famille Cortinco|Guglielmo Cortinco]] eut à combattre des familles de gentilshommes qui étaient devenues fortes et puissantes, dont celle de [[Tralonca]] à [[Talcini]].
+
+D'après les chroniqueurs, ces territoires ont été conquis sur les ''Amondaschi''. Le réseau de fortifications « Cuota - Riventosa - Tusani - Reio - Corte » constitue une ligne nord-sud régulière qui coupe le territoire en son milieu. Chaque château est distant de l'autre de {{nombre|2.5}} à {{unité|3.5|km}} environ. En 1289 trois d'entre eux, Reio, Riventosa et Tusani, sont détruits en tout ou en partie par l'armée de Luchetto Doria, lequel avait été envoyé dans l'île avec le titre de vicaire général de la Commune et avec pour mission, de soumettre les seigneurs insulaires<ref>[[Daniel Istria]] : ''Pouvoirs et fortifications dans le nord de la Corse : du {{s-|XI}} au {{s-|XIV}}'', Éditions Alain Piazzola, Ajaccio 2005</ref>.
+* 1325-1326 ? - Gênes intervient en Corse qui passe sous son autorité. Des gouverneurs sont envoyés sur l'île. Galeazzo di Campo-Fregoso possédait les forteresses de San Firenzo, de Biguglia, de Bastia et de Corte.
+* 1359 - Le territoire compris entre [[Brando (Haute-Corse)|Brando]] et Aléria, Corte et la mer, qui s'est libéré du joug féodal, s'allie à la [[République de Gênes|commune de Gênes]].
+* 1418 - Les évêques et autres adversaires des Génois eurent à peine appris l'arrivée du comte [[Vincentello d'Istria]] qu'ils reprirent les armes et se retirèrent à Corte. De là, ils envoyèrent demander du secours au comte ; les nouveaux événements leur avaient fait oublier leurs anciens griefs. Le comte chargea Giovanni de continuer le siège de [[Cinarca (château)|Cinarca]], et se rendit à Corte. Dès qu'il fut arrivé, il fit construire le château qui est encore debout, et en confia la garde à Bonristoro de Carpaggiuolo, qui était de sa famille. Pendant que le comte était à Corte, le Génois Piero Squarciafico passa de ce côté avec des forces considérables pour l'assiéger dans cette ville. Se reposant à [[Tralonca]], il y fut attaqué par le comte qui devint maître de tout l'[[En-Deçà-des-Monts]].
+* 1420 - Vincentello poursuit le gouverneur en [[Balagne]] où il est battu. Il retourne à Corte qui est assiégé par le gouverneur.
+* 1426 - Un [[synode]] provincial se tient à Corte. Y participent tous les évêques de l'île, suffragants, vicaires, chanoines, piévans, enfin le clergé presque tout entier. De plus, par ordre du comte Vincentello, alors seigneur de la Corse, tous les seigneurs, les gentilshommes, les caporaux et les autres principaux habitants de l'île y assistèrent de leur côté. Par ordre du pape, Vincentello était le protecteur du synode pour ce qui regardait les décisions.
+* 1436 - Paolo della Rocca est proclamé comte de Corse. À peine proclamé, Paolo passa d'abord à Corte qu'il occupa. Puis, se voyant tout d'un coup abandonné de ses partisans, Paolo entra en accord avec ses adversaires ; il leur remit Corte pour deux cents écus et retourna dans sa seigneurie.
+* 1437 - Deux frères génois, Giovanni et Nicolò, fils du gouverneur Raffaello de Montalto, s'emparèrent de [[Bastia]], de [[Biguglia]] et de Corte.
+* 1438 - Tommasino de Campofregoso (?), doge de Gênes, envoya dans l'île comme gouverneur Janus, son neveu. À peine arrivé, Janus se fit donner, sans rencontrer de résistance, Bastia, Biguglia et Corte. Janus cherchait à se faire des amis puissants ; il s'était rapproché de Vincentello d'Istria, et afin de pouvoir compter davantage sur sa fidélité, il lui donna le château de Corte.
+* 1444 - Lorsque le commissaire Monaldo de Terrani se fut rendu maître du pays, il reçut la soumission de Vincentello et de Francesco d'Istria, qui lui livrèrent Corte.
+* 1445 - Après que les caporaux l'eurent reconnu pour leur seigneur et leur chef, Rinuccio de Leca franchit les Monts avec de nombreux partisans, arriva à Corte où il s'unit aux caporaux et occupa le château.
+* 1456 à 1474 - Édification du couvent San Francesco de Corte par les [[Ordre des frères mineurs|Franciscains]], ordre mendiant qui avait abordé l'île une première fois au {{s-|XIII}} quasi simultanément par le sud à [[Bonifacio]] (1215) et par le nord à [[Nonza]] (1236).
+
+=== Temps modernes ===
+Après les guerres menées sur l'île par Giovan Paolo della Rocca (castello de Leca), Rinuccio de Leca (castello de [[Cinarca (château)|Cinarca]]) et [[Rinuccio Della Rocca]], la Corse semble se recueillir avant de recommencer avec l'appui des Français<ref group="Note">La Chronique de [[Marc' Antonio Ceccaldi]] va de l'an 1525 à l'an 1559</ref>, et plus tard sous la conduite de [[Sampiero Corso|Sampiero]]<ref group="Note">La Chronique d'[[Anton Pietro Filippini]] va de 1559 à 1594</ref>, cette lutte au bout de laquelle elle devait succomber encore une fois sanglante, épuisée.
+* 1511- Toute l'île passe sous le contrôle direct de Gênes.
+
+==== Durant la première guerre, celle que les Français et les Corses firent aux Génois ====
+* 1553 - Corte est prise par les Français. monseigneur [[Paul de La Barthe de Thermes|Paul de Thermes]], lieutenant général du [[Henri II de France|roi en Italie]], fit marcher en même temps sur Corte, avec ses compagnies [[Gascons|gasconnes]], le capitaine Vallerone, auquel il adjoignit [[Sampiero Corso|Sampiero de Bastelica]] au service du roi de France, [[François Ier (roi de France)|François {{Ier}}]] ; il voulait s'emparer de ce château qu'il savait défendu par une garnison insuffisante et mal approvisionnée, et soumettre le pays, afin de déjouer les projets que pourraient former les commissaires génois. Sampiero et Vallerone prirent Corte sans coup férir ; {{citation|ils étaient encore à plusieurs milles de Corte, lorsque les Commissaires s'étant enfuis, on leur envoya les clefs du château}}<ref name="Ceccaldi">[[Marc' Antonio Ceccaldi]] in ''''Histoire de la Corse, Chronique'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] - Tome II, {{p.|49-50}}.</ref>. Mais peu de temps après, Thermes peu confiant et prudent, retira de [[Bonifacio]] la garnison italienne, et de Corte la garnison corse, et mit dans ces deux places des Gascons.
+* 1554 - Les Génois partent à la reconquête pour la possession et la souveraineté de la Corse. Toutes les places fortes du [[En-Deçà-des-Monts|Deçà des Monts]] retombent aux mains des Génois, à l'exception du château de Corte que défendait une forte garnison de Gascons. Corte est reprise par les troupes génoises du prince [[Andrea Doria|D'Oria]], comprenant Orazio Brancadoro avec cinq compagnies italiennes, le comte Girolamo di Sanguine de Naples, avec sept compagnies de bannis napolitains ainsi que quelques autres compagnies également italiennes en garnison à [[Calvi]] et à [[Brando (Haute-Corse)|Brando]]. Le Génois Visconte Cicala, capitaine marin au service de l'empereur, fut choisi pour commander l'expédition. {{citation|Celui-ci, pour battre le château, fit prendre sur les galères deux demi-pièces qu'il débarqua sur la [[Palasca|plage d'Ostricone]] et qu'il fit garder par deux compagnies. Il ordonna aux paysans des environs de mettre d'abord les chemins en bon état et de conduire peu à peu avec leurs bœufs ces deux canons du côté de Corte.}}<ref name="Ceccaldi"/>. À leur arrivée, les canons sont positionnés au-dessous du château, dans le cimetière de l'église Saint-Marcel ; ils eurent à peine tiré quelques coups que le capitaine gascon qui commandait la garnison se laissa effrayer et se rendit.
+:Après avoir occupé le château, Cicala l'approvisionna pour quatre mois, y laissa une garnison de quarante Italiens et pour commissaire le citoyen génois Pagano de' Ferrari. Accompagnés, les Gascons sortirent du château et purent partir sans qu'aucun mal ne leur soit fait. Agostino Spinola lieutenant général de l'île, envoya à Corte des hommes sur lesquels il pouvait compter. Ainsi partirent de [[Bastia]] le commissaire Polo Casanova et Brancadoro avec huit compagnies parmi lesquelles étaient celle de Giordano de Pino, et de Calvi, Alessandro Spolverino de Vérone, avec six compagnies, quatre italiennes et deux corses, celle d'Anton Paolo de St-Antonino et celle de Michel Agnolo de Calvi. C'était Brancadoro qui devait commander toutes ces forces<ref name="Ceccaldi"/>.
+
+:Le {{date|3 octobre}}, Francesco Sornacone de Bastelica, à la solde des Génois, qui était investi dans le château de Corte, et avait attendu de longs jours des secours, apprit qu'ils avaient été battus ; il se rendit. [[Paul de La Barthe de Thermes|Thermes]] venait de reconquérir le château de Corte ; il y mit une forte garnison, avec des provisions suffisantes, et en fortifia les points les plus faibles.
+:En novembre, Thermes envoya dans le [[En-Deçà-des-Monts|Deçà des Monts]] un « Auditeur » nommé Giovan Batista Azzale, de la [[Romagne toscane|Romagne]]. Celui-ci rendit la justice aux populations jusqu'au mois de janvier suivant, tenant son tribunal une partie du temps à Corte, une autre à [[Tallone]] et enfin à [[Campoloro]].
+:Le roi de France rappelle Thermes et y envoie Giordano Orsino qui pouvait reprendre les armes. Giordano Orsino, était un jeune officier qui avait été nommé par Thermes son lieutenant général et gouverneur de la forteresse de [[Saint-Florent (Haute-Corse)|Saint-Florent]]. Il envoya à Corte un juge nommé Giovan Michele Pertuso de Raconisi, en Piémont, pour administrer la justice à toutes les populations.
+* 1556 - Avant son départ, Giordano Orsino voulut encore tenir à Corte une assemblée générale. L'assemblée renvoyée à plusieurs reprises, se réunit enfin vers le milieu de septembre. Presque tous les principaux de l'île y assistèrent, surtout ceux qui avaient fait la guerre au service des Français. Chaque pieve était représentée par deux procureurs. Deux procureurs sont élus au nom de l'île entière : Giacomo de la Casabianca et Leonardo de Corte.
+
+==== Durant la seconde guerre, celle de Sampiero contre les Génois ====
+* 1564 - Le {{date|12 juin}}, [[Sampiero Corso|Sampiero de Bastelica]] débarque dans le golfe de Valinco avec une petite troupe et marche sur Corte. Lorsqu'il arrive, Giovan Battista Spinola, voyant qu'il n'avait plus de secours à attendre, se rend à lui le deuxième jour après avoir obtenu la vie sauve. Sampiero, maître du château, y laissa une garnison de trente arquebusiers<ref name="Filippini">[[Anton Pietro Filippini]] in ''''Histoire de la Corse, Chronique'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] - Tome II, {{p.|174}}.</ref>.
+* 1565 - le {{date|18 août}}, Sampiero passa à Corte et confia la garde du château à Piero de Piè d'Albertino, et à Vincentello de Pastoreccia di Rostino, avec une compagnie de trente-deux hommes.
+:le {{date|25 août}} les Génois poursuivirent leur marche et arrivèrent le soir à Corte. Le lendemain, ils commencèrent à battre le château et continuèrent à le battre sans relâche jusqu'au troisième jour, à l'heure des vêpres. Après avoir ouvert une brèche, Stefano D'Oria commanda un assaut vigoureux. Cinquante Génois environ pénétrèrent dans le château, mais les assiégés les repoussèrent vaillamment à deux reprises. À la nuit, les assiégés, voyant qu'ils ne pouvaient se défendre, abandonnèrent le château et s'échappèrent en fuyant du côté de la rivière.
+* 1568 - [[Alphonse d'Ornano|Alfonso]] le fils aîné de Sampiero, auquel son père a laissé tout son pouvoir, fit restaurer en partie le fort de Corte et y mit comme garnison tous les Gascons qu'il avait avec lui.
+
+==== Durant la grande révolte des Corses contre Gênes ====
+
+==== La Corse française ====
+* 1768 - Le {{date|15 mai}} est signé le [[traité de Versailles]] par [[Étienne François de Choiseul|Choiseul]] et Agostini Paolo Domenico Sorba, plénipotentiaire, au nom de la République : la République cède provisoirement, à la France, ses droits sur la Corse ; elle se réserve d'en réclamer la restitution le jour où elle sera en état de solder les dépenses occasionnées par l'expédition française ; le roi garantit les possessions continentales de la République et s'engage à lui restituer l'[[Île de Capraia]] ; en un article séparé et secret, le roi offre une somme de {{nombre|200000}} livres pendant 10 ans.
+* 1769 - [[Noël de Jourda|De Vaux]] est nommé commandant en chef des troupes françaises en Corse. Débarqué le {{date|9 avril}} à Saint-Florent, il pénètre dans Corte le {{date|22 mai}}.
+
+==== Durant la Révolution française ====
+* 1789 - Fin avril-début mai, les onze juridictions royales de l'île : ''Aiacciu, Aleria, Bastia, Bonifaziu, Calvi et Balagna, Capicorsu, Corti, A Porta d’Ampugnani, Nebbiu, Sartè et Vicu'', tiennent des assemblées pour rédiger les cahiers de doléances et élire leurs représentants à l’assemblée générale de l’île.
+:Le {{date|5 juin}}, Francescu Gafforj, de Corte, fils de [[Jean-Pierre Gaffory|Ghjuvan Petru Gafforj]], chef de la nation corse assassiné en 1753, est suppléant du député élu par la noblesse de Corse, le comte Matteu Buttafocu, du Vescovato, maréchal des camps des armées du roi.
+:{{date|18 août}} à Corte, une assemblée révolutionnaire décide de changer tous les officiers municipaux.
+* 1790 - Le {{date|26 février}}, un décret de l’[[Assemblée nationale (France)|Assemblée nationale]] fixe le nom, l’étendue, les limites et les districts des 83 départements. Corte devient l'un des neuf [[district#France|district]]s du département de la Corse. Le district est partagé en cantons (avant on disait [[Pieve (Corse)|pievi]]), le canton en communes.
+:{{date|18 mai}}, double élection des officiers municipaux à Corte où s’affrontent Gafforistes et Paolistes.
+:Le {{date|14 juillet}} éclate une émeute à Corte, des morts et des blessés, une maison incendiée, sans que les autorités (Bartulumeu Arrighi, l'un des deux maires, et Francescu Gafforj, commandant du régiment provincial) n'interviennent. Le 17, le Comité supérieur décide du principe d’une marche générale sur Corte. Mais l’envoi de la troupe, dans un premier temps envisagé, sera annulé, la population de Corte ayant envoyé une députation à Paoli lui déclarant vouloir se soumettre aux lois et à la Constitution.
+:Le {{date|26 juillet}}, le Comité supérieur assigne Francescu Gafforj à résidence dans sa maison.
+:Le {{date|21 août}}, Corte devient le siège d'un tribunal de district du département par décret de la [[Assemblée constituante|Constituante]].
+* 1791 - Le {{date|14 juin}} à Corte, session extraordinaire du Conseil général d’administration du département qui décide que le siège du Directoire du département est provisoirement transféré à Corte, Bastia perdant ses prérogatives de capitale.
+:Le {{date|18 juin}}, la séance de la Constituante est consacrée aux affaires de Corse, l’Assemblée approuve les décisions du [[Conseil départemental|Conseil général du département]] et décrète notamment que le Directoire du département et l’évêché restent provisoirement à Corte.
+:Le {{date|28 juin}}, l’Assemblée nationale confirme la décision du Directoire du département concernant le transfert du gouvernement de l’île à Corte et fixe le siège provisoire de l’évêché à Ajaccio.
+:Du 13 au {{date|30 novembre}} à Corte, deuxième assemblée électorale depuis la Révolution française. Pascal Paoli est élu président. Du 17 au 22, sont élus les députés pour représenter la Corse à l’Assemblée législative. Parmi eux, Don Petru Ghjuvan Tumasgiu Boerio, de Corte. Le 29, en vertu du décret de la Constitution du {{date|18 juin}}, l’assemblée fixe le chef-lieu du département à Corte et le siège de l’évêché à Ajaccio.
+* 1792 - Fin janvier ou début février, [[Volney|Constantin-François de Chassebœuf]], comte de Volney, arrive en Corse comme directeur général du commerce et de l’agriculture de l’île. Il rencontre à Corte le lieutenant Bonaparte et se rend à Ajaccio avec lui.
+:Le {{date|15 mars}}, Paoli au comte [[Pierre-Paul Colonna de Cesari Rocca|Petru Paulu Colonna Cesari Rocca]], de [[Quenza]], député nommé colonel de la gendarmerie en Corse le {{date|8 décembre 1791}}<ref group="Note">Le comte Petru Paulu Colonna Cesari Rocca, de Quenza, colonel de la gendarmerie en Corse, est mis à la retraite le 14 avril 1792</ref> : « [[Christophe Saliceti|Saliceti]] désire ma présence à Corte pour que, dit-il, le Directoire soit plus uni et efficace. Si l’on désire mon avis, je peux aussi bien le faire connaître par écrit ».
+:[[Joseph Bonaparte|''Ghjiseppu'' Bonaparte]], frère de [[Napoléon Ier|Napoléon Bonaparte]], siège au Directoire du département à Corte.
+:Le {{date|7 juin}}, [[Pascal Paoli|Pasquale Paoli]] abandonne sa retraite de [[Monticello]] pour se rendre à Corte et se mettre à la tête de l’administration du département. Courant novembre, Pasquale Paoli est immobilisé à Corte par une crise de sciatique et de cystite.
+:Du 12 au {{date|23 novembre}}, se tient une troisième assemblée électorale au cours de laquelle Pasquale Paoli est élu président à l’unanimité ; mais malade, il ne prend aucune part aux délibérations. Saliceti, élu vice-président, le remplace.
+* 1792 - Le {{date|19 septembre}}, le Conseil exécutif de l’Assemblée nationale ordonne une expédition en Sardaigne à partir de la Corse (le 16, il avait décidé une attaque générale des possessions du roi de Sardaigne). Pasquale Paoli sera chargé de l’opération et Mariu Peraldi envoyé en Corse pour la préparer.
+:Début novembre, le contre-amiral [[Laurent Truguet|Truguet]] qui, avec le général Anselme, avait le commandement de l'opération, écrit à Paoli pour lui demander de rassembler à Ajaccio les troupes que la Corse peut fournir pour l’expédition de Sardaigne. À aucun moment, Paoli, qui avait pourtant le commandement militaire de l’île, n’avait été consulté.
+:Le {{date|21 septembre}}, en première séance publique, la [[Convention nationale]] décrète que la royauté est abolie en France, laissant place à la République française.
+* 1793 - Le {{date|2 janvier}}, Paoli, qui vient de confier à Colonna Cesari l’attaque de diversion à l’île de [[la Maddalena]], au nord de la [[Sardaigne]], demande au ministre de la Guerre qu’il lui soit donné le grade de maréchal de camp.
+:Le {{date|14 février}}, Truguet débarque le corps expéditionnaire pour prendre la ville de [[Cagliari]]. C’est un échec ; les troupes rembarquent.
+:Le {{date|18 avril}}, des manifestations non violentes ont lieu à Corte, où la cocarde nationale est arrachée, contre le décret de l’Assemblée du {{date|2 avril}} accusant Pascal Paoli de traîtrise, et la dissolution du [[Gardes suisses (France)|régiment suisse]] à la solde de la France dont il dispose « pour exercer son despotisme ».
+:Le {{date|27 avril}}, dans une lettre adressée à ses collègues parisiens, Saliceti écrivait : « C’est à la prière de Paoli que le rassemblement de Corti s’est dissout ; c’est d’après son opposition que quelques paysans ont cessé de forcer les citoyens à quitter la cocarde nationale ».
+:En mai, des hommes sont envoyés de Corte pour arrêter les [[Famille Bonaparte|Bonaparte]], dont la maison est saccagée. Avertis, ils avaient réussi à leur échapper.
+:Du 26 au {{date|29 mai}} à Corte, se tient une consulte sous la présidence provisoire du doyen d’âge Anton Francescu Grimaldi, avant que cette présidence soit donnée à Paoli. La Consulte vote sa confiance à Paoli qui exprime ses sentiments de fidélité à la République française. Les Bonaparte sont déclarés traîtres à la patrie. La résistance armée est organisée.
+:Le {{date|11 août}}, la Convention décide que les départements de l’île de Corse s’appelleront Golo (chef-lieu : Bastia, districts : Bastia, Calvi et Corte) et Liamone (chef-lieu : ''Aiacciu'', districts : ''Aiacciu, Vicu'' et ''Sartè'').
+:Le {{date|25 août}} depuis Corte, Paoli écrit au vice-amiral lord [[Samuel Hood (1er vicomte Hood)|Samuel Hood]], commandant de la flotte britannique en [[Mer Méditerranée|Méditerranée]] pour demander la protection de [[George III du Royaume-Uni|Sa Majesté britannique]] pour assurer « l’existence politique » des Corses et donc l’intervention de la flotte.
+* 1794 - Le {{date|3 janvier}} à Corte, proclamation du Conseil général pour demander au peuple corse, au nom de ses ancêtres, de défendre sa liberté et sa religion contre un pouvoir sanguinaire et tyrannique.
+:Le {{date|7 janvier}} ont lieu à Corte les obsèques de Clemente Paoli, frère de Pascal Paoli, qui avait été élu président permanent du Comité supérieur, chargé notamment de veiller à l’exécution des décrets de l’Assemblée nationale.
+:Du 10 au {{date|21 juin}} à Corte, consulte générale du peuple corse. Le {{date|14 juin}}, Paoli est élu président. {{citation|Il demande de se prononcer sur une rupture possible avec la France, déjà confirmée par les faits, et, dans ce cas, de passer sous la protection de la Grande-Bretagne avec une constitution qui assurera la liberté au peuple. - Le 15, l’assemblée approuve l’action de Paoli depuis la consulte de mai 93 et vote le décret qui sépare la Corse de la France. - Le 19, l’assemblée vote une Constitution qui fait de la Corse une nation indépendante sous la protection de l’Angleterre... - Antoine Dominique Monti in ''La Révolution française et la Corse (22 mars 1789-21 juin 1794)'' - Chronologie ADECEC Cervioni 1989.}}. Le {{date|21 juin}}, la Grande-Bretagne valide la fondation de l'éphémère [[Royaume anglo-corse]], dont Corte est la capitale du {{date|21 juin}} au {{date|4 octobre 1794}}, date à laquelle la capitale est transférée à [[Bastia]] jusqu'à la dissolution du royaume en 1796.
+
+=== Époque contemporaine ===
+[[Fichier:Pierre Ucciani (tabl) Corse, Corte (huile sur bois) signé à droite (h14xl2,5) Collection Ucciani.jpeg|vignette|Corte (vers 1880), tableau de [[Pierre Ucciani]], Collection Ucciani.|alt=]]
+Durant la [[Seconde Guerre mondiale]] et l'occupation italienne, les premiers membres de la [[mission secrète Pearl Harbour]] (Toussaint et [[Pierre Griffi]], [[Laurent Preziosi]] et [[Roger de Saule]]) sont venus coordonner le {{2e|réseau}} de [[Résistance dans l'Europe occupée par les nazis|résistance]] de la région après avoir créé le premier dans la région de [[Piana]]/[[Cargèse]]. Ils débarquèrent clandestinement du sous-marin [[Casabianca (Q183)|Casabianca]] dans la baie de Topiti le {{date|14 décembre 1942}}.
+
+La maison de la famille Letchi, située au 10 rue des Deux-Villas, abrita un poste émetteur clandestin à la même époque et contribua à l'organisation des réseaux de résistance. Une plaque posée sur la façade de la maison rappelle ce lieu.
+
+Rouverte en [[1981]], l'[[université de Corse Pascal-Paoli]] accueillait en 2007 {{nombre|4900}} étudiants, ce qui en fait la plus petite ville de France ayant le siège d'une université. Des administrations régionales sont également implantées dans la ville, qui bénéficie outre son passé historique d'une position centrale au sein de l'île.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs<ref>{{Lien web |langue= fr |titre= Liste des maires de Corte depuis 1816 |url= https://mairie-corte.fr/catalog_repository/uploads/1/Liste_des_maires_de_Corte_depuis_1816.pdf?PHPSESSID=e5ac5287360d8190872ff92a8af2c2fd&PHPSESSID=bb1ed6d5b02f9c00a3617c8b2da42d5a |site= mairie-corte.fr |format= pdf}}.</ref>}}
+<!-- {{Élu |Début=  |Fin=  |Identité=  |Parti=  |Qualité= }} -->
+|-
+|colspan="5" align="center" bgcolor="#f3fff3"| 
+{{boîte déroulante
+|titre= Liste des maires avant 1944
+|contenu=
+{{ÉluDébut |Titre=  |Charte= commune}}
+{{ÉluDonnées}}
+{{Élu |Début= 1816 |Fin= 1819 |Identité= Mathieu Arrighi |Parti=  |Qualité= Avocat}}
+{{Élu |Début= 1819 |Fin= 1822 |Identité= Jacques-François Siméon de Buochberg |Parti=  |Qualité= }}
+{{Élu |Début= 1822 |Fin= 1823 |Identité= Vincent Louis Adriani |Parti=  |Qualité= Propriétaire, rentier}}
+{{Élu |Début= 1823 |Fin= 1828 |Identité= Balthazar Arrighi |Parti=  |Qualité= }}
+{{Élu |Début= 1828 |Fin= 1830 |Identité= Hyacinthe Mariani |Parti=  |Qualité= }}
+{{Élu |Début= 1830 |Fin= 1837 |Identité= François Benedetti |Parti=  |Qualité= }}
+{{Élu |Début= 1837 |Fin= 1841 |Identité= François-Louis Guelfucci |Parti=  |Qualité= }}
+{{Élu |Début= 1841 |Fin= 1848 |Identité= Vincent Louis Adriani  |Parti=  |Qualité= Propriétaire, rentier<br>[[Canton de Corte|Conseiller général de Corte]] <small>(1842 → 1848)</small>}}
+{{Élu |Début= 1848 |Fin= 1855 |Identité= Balthazar Arrighi |Parti=  |Qualité= }}
+{{Élu |Début= 1855 |Fin= 1855 |Identité= Vincent Louis Adriani |Parti=  |Qualité= Propriétaire, rentier}}
+{{Élu |Début= 1855 |Fin= 1861 |Identité= Balthazar Arrighi |Parti=  |Qualité= }}
+{{Élu |Début= 1861 |Fin= 1865 |Identité= François-Napoléon Siméon de Buochberg |Parti=  |Qualité= }}
+{{Élu |Début= 1865 |Fin= 1870 |Identité= Louis Palazzi |Parti=  |Qualité= }}
+{{Élu |Début= 1870 |Fin= 1871 |Identité= Ange-Michel Filippini|Parti=  |Qualité= Avocat, ''maire provisoire''}}
+{{Élu |Début= 1871 |Fin= 1877 |Identité= François Benedetti |Parti=  |Qualité= <small>Révoqué</small>}}
+{{Élu |Début= 1877 |Fin= 1877 |Identité= Louis de Montera |Parti=  |Qualité= }}
+{{Élu |Début= 1878 |Fin= 1882 |Identité= Dominique-François Ordioni |Parti=  |Qualité= }}
+{{Élu |Début= 1882 |Fin= 1888 |Identité= Barthélémy Mignucci  |Parti= [[République|Républicain]]<br>[[Emmanuel Arène|aréniste]] |Qualité= [[Canton de Corte|Conseiller général de Corte]] <small>(1886 → 1892)</small>}}
+{{Élu |Début= 1888 |Fin= 1892 |Identité= Charles-Xavier Palazzi |Parti= [[Bonapartisme|Bonapartiste]] |Qualité= [[Canton de Corte|Ancien conseiller général de Corte]] <small>(1874 → 1879)</small>}}
+{{Élu |Début= 1892 |Fin= 1896 |Identité= Antoine-Ambroise Guelfucci |Parti=  |Qualité= }}
+{{Élu |Début= 1896 |Fin= 1900 |Identité= Dominique Bozzi |Parti=  |Qualité= }}
+{{Élu |Début= 1900 |Fin= 1908 |Identité= Antoine Pieraggi |Parti= [[Droite (politique)|Droite<br>républicaine]] |Qualité= Propriétaire<br>[[Canton de Corte|Ancien conseiller général de Corte]] <small>(1892 → 1901)</small><br>Conseiller d'arrondissement <small>(1889 → 1895)</small>}}
+{{Élu |Début= 1908 |Fin= 1914 |Identité= Jean-Baptiste Grimaldi |Parti=  |Qualité= Avocat}}
+{{Élu |Début= 1914 |Fin= 1922 |Identité= Xavier Monlaü |Parti=  |Qualité= }}
+{{Élu |Début= 1922 |Fin= 1935 |Identité= Louis-Antoine Siméon de Buochberg |Parti=  |Qualité= }}
+{{Élu |Début= 1936 |Fin= 1941 |Identité= Xavier Luciani |Parti=  |Qualité= }}
+{{Élu |Début= 1941 |Fin= 1944 |Identité= André Allegrini |Parti=  |Qualité= }}
+{{ÉluFin}}
+|align=left
+|alignT=center
+|alignB=center
+|label=
+|largeur=100%
+|couleurFondT=#f9f9f9
+|couleurFondB=#ddffdd
+}}
+{{Élu |Début= 1945 |Fin= 1955 |Identité= Jean-Baptiste Sandreschi<br><small>(1891-1960)</small> |Parti= [[Section française de l'Internationale ouvrière|SFIO]] |Qualité=Ancien ingénieur des travaux publics en [[Indochine]] }}
+{{Élu |Début= 1955 |Fin= 1963 |Identité= Toussaint Pierucci |Parti=[[Divers droite|Mod.]]  |Qualité= Avocat, ancien magistrat<br>Suppléant du sénateur [[Jean-Paul de Rocca Serra]] <small>(1959)</small>}}
+{{Élu |Début= 1963 |Fin= septembre 1967 |Identité= Michel Pierucci |Parti= [[Divers droite|Mod.]] |Qualité= Avocat<br>[[Canton de Corte|Conseiller général de Corte]] <small>(1963 → 1967)</small>}}
+{{Élu |Début= septembre 1967 |Fin= février 1970 |Identité= Étienne Grimaldi |Parti= [[Sans étiquette|Act. loc.]] |Qualité= Substitut du procureur de la République à [[Nice]]}}
+{{Élu |Début= février 1970 |Fin= mars 1971 |Identité= François Albertini |Parti=  |Qualité= }}
+{{Élu |Début= mars 1971 |Fin= mars 1983 |Identité= Michel Pierucci |Parti= [[Centre démocrate (France)|CD]] <small>puis</small><br>[[Union pour la démocratie française|UDF]] |Qualité= Avocat<br>[[Canton de Corte|Ancien conseiller général de Corte]] <small>(1963 → 1967)</small>}}
+{{Élu |Début= mars 1983 |Fin= mars 2001 |Identité= Jean-Charles Colonna |Parti= [[Rassemblement pour la République|RPR]] |Qualité= Médecin<br>[[Canton de Corte|Conseiller général de Corte]] <small>(1967 → 1985)</small>}}
+{{Élu |Début= mars 2001 |Fin= mai 2020 |Identité= Antoine Sindali |Parti= [[Divers droite|DVD]] <small>puis</small><br> [[Union pour un mouvement populaire|UMP]]-[[Les Républicains|LR]] |Qualité= Proviseur de lycée retraité<br>[[Liste des conseillers exécutifs de Corse|Conseiller exécutif de Corse]] <small>(2004 → 2010)</small><br>[[Assemblée de Corse|Conseiller à l'Assemblée de Corse]] <small>(1999 → 2004 et 2010 → 2015)</small><br>[[Canton de Corte|Conseiller général de Corte]] <small>(1992 → 2001)</small><br>Vice-président du [[Conseil général de la Haute-Corse|conseil général]] <small>(1992 → 2001)</small>}}
+{{Élu actuel |Début= mai 2020 |Fin=  |Identité= Xavier Poli |Parti= [[Divers droite|DVD]] |Qualité= Médecin généraliste, ancien premier adjoint<br>Président de la [[Communauté de communes du Centre Corse|CC du Centre Corse]] <small>(2005 → 2020)</small><br><small>Réélu pour le mandat 2026-2032</small> |Date à jour= 31 août 2026}}
+{{ÉluFin}}
+
+=== Budget et fiscalité 2019 ===
+En 2018, le budget de la commune était constitué ainsi<ref>{{Lien web |titre=Les comptes de la commune |url=https://www.impots.gouv.fr/cll/zf1/communegfp/cll/zf1/accueil/flux.ex?_flowId=accueilcclloc-flow |site=impots.gouv.fr}}.</ref> :
+* total des produits de fonctionnement : {{unité|8467000|€}}, soit {{unité|1135|€}} par habitant ;
+* total des charges de fonctionnement : {{unité|7187000|€}}, soit {{unité|963|€}} par habitant ;
+* total des ressources d'investissement : {{unité|2875000|€}}, soit {{unité|385|€}} par habitant ;
+* total des emplois d'investissement : {{unité|2461000|€}}, soit {{unité|330|€}} par habitant ;
+* endettement : {{unité|1960000|€}}, soit {{unité|263|€}} par habitant.
+
+Avec les taux de fiscalité suivants :
+* taxe d'habitation : 31,91 % ;
+* taxe foncière sur les propriétés bâties : 19,82 % ;
+* taxe foncière sur les propriétés non bâties : 69,03 % ;
+* taxe additionnelle à la taxe foncière sur les propriétés non bâties : 37,15 % ;
+* cotisation foncière des entreprises : 20,66 %.
+
+=== Politique de développement durable ===
+La commune a engagé dans une politique de [[développement durable]] en lançant une démarche d'[[Agenda 21]] en 2008<ref>[http://www.agenda21france.org/agenda-21-de-territoire/fiche.html?r_id=287&list FICHE | Agenda 21 de Territoires- Corte], consultée le 26 octobre</ref>.
+
+=== Jumelages ===
+* {{jumelage|Nuoro|Italie}}
+* {{jumelage|Bergame|Italie}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+Corte avec plus de {{unité|7000|habitants}}, est la ville corse la plus peuplée de l'intérieur. Ses habitants [[gentilé|sont appelés]] les Cortenais (''{{langue|co|Curtinesi}}'').
+
+=== Enseignement ===
+{{article détaillé|Université de Corse Pascal-Paoli}}
+Corte est le siège de l'[[université de Corse Pascal-Paoli]] qui enseigne le droit, l'économie, la gestion, les lettres, les sciences humaines, les sciences et techniques, la formation continue. Elle a aussi une [[école d'ingénieurs]] [[Paoli Tech]]. Elle est également le siège du [[Fonds régional d'art contemporain]] de la région corse.
+
+L'université de Corse Pascal-Paoli propose également une PACES (Première Année Commune aux Études de Santé).
+
+On recense à Corte :
+- 3 écoles maternelles publiques (dont une école bilingue, français et corse)
+- 3 écoles primaires (dont une école bilingue.
+- le Collège public Pascal Poli (384 élèves)
+- le Lycée public Pascal Paoli (294 élèves), avec enseignement en corse et en français.
+
+=== Manifestations culturelles et festivités ===
+[[Fichier:Aregno foire Ochiu a Ochju 2013.jpg|vignette|''Ochju a Ochju'' en représentation à la foire de l'Amandier d'Aregno.]]
+Corte a été le siège de la maintenance des confréries de pénitents du 18 au {{date|20 mai 2007}} ({{nombre|500}} confrères présents). Une grande procession a eu lieu dans la ville depuis l'église de l'Annonciation.
+
+Corte est la ville où se trouve ''U museu di a Corsica'' (le musée de la Corse), en contrebas de la citadelle.
+
+L'association ''Ochju a Ochju'' de Corte (secteur d'activité Arts du spectacle vivant) a créé les costumes traditionnels qui étaient portés dans les microrégions corses aux {{s2-|XVII|XVIII}}. Elle participe aux spectacles de musique et de danses ainsi qu'à l'animation de foires traditionnelles sur l'île.
+
+=== Santé ===
+Des cabinets de médecins libéraux tous secteurs sont dispersés dans la ville, avec la présence de trois pharmacies.
+
+==== Centre hospitalier intercommunal Corte-Tattone ====
+La ville est dotée d'un petit hôpital régional qui est jumelé avec celui de [[Tattone]]. Il compte trois sites différents, d'une capacité totale de 171 lits et places :
+* Site Santos Manfredi (75 places) à Corte ;
+* EHPAD (60 places) 
+* MAS - Maison d'accueil spécialisée de 36 places à Tattone (Vivario).
+
+=== Sports ===
+La ville de Corte possède plusieurs clubs à l'échelon national.
+
+* Football, l'USCC est en 2008 en CFA2 et cela depuis deux années, le club compte un match contre Rennes en {{32e}} de finales de la coupe de France en 2005/2006.
+* Handball, le HB Corte s'est maintenu en National 2 lors de la saison 2006/2007.
+* Volley-ball, les filles de l'Inter Cortenais sont parvenues à monter en National 3 pour la seconde fois dans l'histoire du club.
+* Football, l'équipe de l'université a réussi plusieurs exploits au championnat universitaire les années précédentes.
+* Rugby, un nouveau club a vu le jour en 2021 et existence d'une équipe universitaire féminine et masculin.
+* Cyclisme, passage de la [[2e étape du Tour de France 2013|{{2e|étape}} du Tour de France 2013]]
+
+Elle compte également avec le ''stade Santos-Manfredi'' (en {{lang-co|''Stadiu Santos Manfredi''}}) un [[Stade multifonction|stade omnisports]] [[France|français]], servant principalement pour le [[football]] et l'[[athlétisme]]<ref>[https://www.abc-france.com/sport/corte/55252/stade-d’athletisme.php Piste D'Athlétisme (Stade Santos Manfredi) à Corte] — www.abc-france.com</ref>, situé dans le quartier de Porette
+
+Le stade, doté de {{formatnum:2000}} places et inauguré en [[1921 en football|1921]], sert d'enceinte à domicile à l'équipe de football de l'[[Union sportive des clubs du Cortenais]]. Il porte le nom de [[Santos Manfredi|Toussaint « Santos » Manfredi]], homme d'affaires local ayant fait fortune en [[Amérique latine]]<ref>[https://www.footamateur.fr/a-corte-santos-manfredi-un-bienfaiteur-un-peu-oublie/ A Corte, Santos Manfredi un bienfaiteur un peu oublié] — www.footamateur.fr</ref>.
+
+=== Médias ===
+Films tournés à Corte :
+* [[1997]] : ''[[Les Randonneurs]]'' de [[Philippe Harel]] avec [[Benoît Poelvoorde]] et [[Vincent Elbaz]]
+* [[2005]] : ''[[Mission insulaire]]'' de [[Thierry Lorenzi]]
+
+=== Cultes ===
+* Le culte pratiqué est le catholicisme. La paroisse<ref>{{Lien web |titre=Paroisse de Corte |url=https://www.corse.catholique.fr/le-diocese/les-paroisses-de-corse/ensemble-interparoissial-de-corte-niolu-francardo-giovellina/ |site=catholique.fr |brisé le=21 novembre 2026 |archive-url=https://web.archive.org/web/20201029063434/https://www.corse.catholique.fr/le-diocese/les-paroisses-de-corse/ensemble-interparoissial-de-corte-niolu-francardo-giovellina/ |archive-date=29 octobre 2020}}.</ref> ([[#Église Notre-Dame de l'Annonciade|Notre-Dame de l'Annonciade]]) relève du [[diocèse d'Ajaccio]].
+* Centre Confession Bouddhiste<ref>[http://www.jutier.net/contenu/adrprov.htm Groupe d'Études Shambhala de Corte], école : lignée de Chögyam Trungpa (affilié à Shambhala Paris)</ref>.
+* Mosquée, lieu de culte musulman<ref>{{Lien web |titre=Mosquée |url=https://www.trouvetamosquee.fr/mosquee-de-corte-corte/ |site=Trouve Ta Mosquée |date=17 mars 2014}}.</ref>.
+
+== Économie ==
+=== Entreprises et commerces ===
+==== Agriculture ====
+* I.N.R.A.Elevage.
+* Élevages de bovins.
+
+==== Tourisme ====
+* Hôtels<ref>{{Lien brisé |titre=Hôtels |url=http://www.corte-tourisme.com/hotel-centre-corse-18-fr.html |brisé le=21 novembre 2026}}.</ref>.
+* Restaurants<ref>{{Lien brisé |titre=Restaurants |url=http://www.corte-tourisme.com/restaurants-centre-corse-81-fr.html |brisé le=21 novembre 2026}}.</ref>.
+* Gîtes et chambres d'hôtes<ref>[https://www.gites-de-france.com/fr/location-vacances-corte Gîtes et chambres d'hôtes]</ref>.
+* Campings<ref>{{Lien web |titre=Campings |url=https://www.campingfrance.com/recherchez-votre-camping/corse/haute-corse/corte |site=CampingFrance.com}}.</ref>.
+
+==== Commerces ====
+* Commerces de proximité.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+==== Citadelle de Corte ====
+[[Fichier:Corte citadelle.jpg|vignette|[[Citadelle de Corte]].]]
+{{article détaillé|Citadelle de Corte}}
+La [[citadelle de Corte]] peut se voir d'un promontoire appelé « belvédère ». Sa construction remonte aux {{s-|XV}}-{{s-|XVIII}}.
+
+Elle est classée [[Monument historique (France)|Monument historique]]<ref>{{Base Mérimée|PA00099192}}.</ref>.
+
+==== Maison dite Palais National ====
+[[Fichier:Corte Palais National.jpg|vignette|Le Palais National.|alt=]]
+Le ''Palazzu Naziunale'' construit au {{s-|XVI}} - {{1re|moitié}} {{s-|XVII}}, est le siège des institutions de l'éphémère état corse de 1755 à 1768. Ce bâtiment chargé de symboles (s'y réunissait le gouvernement), trône au cœur de la citadelle de Corte. Il a été une école (ancien collège Paoli) qui fermera ses portes en 1921. Abandonné, il devient un centre mobilisateur jusqu'en 1940, puis centre militaire d'habillement et de cordonnerie de 1944 à 1945. Les locaux seront ensuite occupés par la société de musique « la Cortenaise » de 1952 à 1954, la bibliothèque municipale et enfin le musée ''d'histoire Corse'' inauguré le {{date|27 avril 1952}}. C'est à cette date qu'y furent exposés quarante huit des cinquante (?) tableaux, [[legs]] du [[cardinal Fesch]] à la ville de Corte<ref group="Note">Le 19 novembre 1842, le Conseil municipal accepte le legs de cinquante tableaux que fait le [[Cardinal Fesch]], plus précisément du don de [[Joseph Bonaparte]] fait à partir de la succession de son oncle</ref> ainsi que divers documents relatifs à l'histoire de la Corse.
+
+Vingt œuvres classées [[Monument historique (France)|MH]] (dix-huit tableaux et deux dessus-de-porte ''Angelots''<ref>{{Base Palissy|PM2B000340}}.</ref>) provenant du legs Fesch, propriété de la commune, sont présents au tribunal de Corte<ref>{{Base Palissy|PM2B000689}}.</ref>.
+
+Le ''Palazzu'' est inscrit [[Monument historique (France)|Monument historique]]<ref>{{Base Mérimée|PA00099195}}.</ref>.
+
+==== Maison Arrighi de Casanova ====
+[[Fichier:Corte maison Arrighi de Casanova.jpg|vignette|Maison Arrighi de Casanova.]]
+La maison Arrighi de Casanova, reconstruite en 1760 après un incendie, se situe au 1, place du Poilu, en dessous des remparts de la citadelle, à proximité de la porte d'entrée principale. Elle fut habitée par les parents de [[Napoléon Ier]] en 1768. Cette année-là, le {{date|7 janvier}}, naquit [[Joseph Bonaparte]]. Celui-ci fut baptisé le lendemain de sa naissance dans l'église de l'Annonciation par l'abbé François Antoine Gafforj, en présence de Giovan Tomaso Arrighi de Casanova et de sa femme Maria Biadelli, choisis pour parrain et marraine. Dix ans plus tard, le {{Date|8|mars|1778}}, y naquit [[Jean-Thomas Arrighi de Casanova]], duc de Padoue. Une plaque apposée au-dessus de la porte d'entrée commémore cet événement.
+
+La maison est inscrite aux Monuments historiques<ref>{{Base Mérimée|PA00099265}}.</ref>.
+
+==== Immeuble 11, rue du Colonel-Feracci ====
+La façade principale de l'immeuble situé 11, rue du Colonel-Feracci, ainsi que la cage d'escalier et la toiture, sont inscrits Monuments historiques<ref>{{Base Mérimée|PA00135325}}.</ref>.
+
+==== Immeuble 1, cours Paoli ====
+Façades et toiture de l'immeuble situé 1, cours Paoli sont inscrits Monuments historiques<ref>{{Base Mérimée|PA00135323}}.</ref>.
+
+==== Église Notre-Dame de l'Annonciade ====
+{{Article détaillé|Église de l'Annonciation de Corte}}
+[[Fichier:Corte maisons autour du campanile.jpg|vignette|[[Église de l'Annonciation de Corte]].]]
+L'[[église de l'Annonciation de Corte]], située dans la vieille ville, est datée des {{s-|XV}}-{{s-|XVII}}. Elle a été construite en 1459 par monseigneur Ambroise Arrighi d'[[Omessa]], évêque d'[[Ancien diocèse d'Aléria|Aléria]]. Elle est connue pour y être conservée un morceau d'étoffe de l'une des robes du [[bienheureux]] [[Jean-Paul II]], offert le {{date|1 mai 2011}} par un paroissien qui conservait une relique de l'ancien pape.
+L'édifice religieux devint l'église paroissiale de Corte sous le généralat de [[Pascal Paoli]].
+
+L'église est inscrite aux [[Monument historique (France)|Monuments historiques]]<ref>{{Base Mérimée|PA00099193}}.</ref>.
+
+L'église recèle quatre œuvres classées MH :
+* un orgue de tribune du milieu {{s-|XVIII}}<ref>{{Base Mérimée|PM2B000809}}.</ref> ;
+* la partie instrumentale de l'orgue du milieu {{s-|XVIII}}, restaurée par Bartolomeo Formentelli en 1991<ref>{{Base Mérimée|PM2B000321}}.</ref> ;
+* un tableau ''Saint Théophile de Corte intercédant pour ses compatriotes auprès du Duc de Wurtenberg'', datant de 1930, légué à la Corse par le pape [[Pie XI]]. Initialement placé dans la cathédrale d'Ajaccio, il fut donné par la ville d'Ajaccio en 1974<ref>{{Base Mérimée|PM2B000584}}.</ref> ;
+* un tableau ''La Sainte Famille'' de la fin {{s-|XVII}}<ref>{{Base Mérimée|PM2B000583}}.</ref>.
+
+==== Ensemble religieux de San Giovanni ====
+[[Fichier:Corte Église San Giovanni Battista et le baptistère.jpg|vignette|Église piévane San Giovanni Battista.]]
+{{article détaillé|Église San Giovanni Battista de Corte}}
+L’église San Giovanni Battista {{s-|X}}-{{s-|XIII}} était l’église-mère de la [[Piève (circonscription)|pieve]] de [[Venaco (pieve)|Venaco]]. Un baptistère s'y trouve à côté. Il n'en subsiste que des vestiges. Le site est situé à {{unité|430|m}} d'altitude, lieu-dit "San Giovanni" au sud-est de la ville.
+
+L'ensemble est classé [[Monument historique (France)|Monument historique]]<ref>{{Base Mérimée|PA00099194}}.</ref>.
+
+==== Église Santa Mariona di Talcini ====
+{{Article détaillé|Pieve Santa Mariona di Talcini}}
+L'église Santa Mariona, construite au {{s-|XI}}, était l'église-mère de la piève de [[Talcini (pieve)|Talcini]]. Située au nord de la ville, isolée sur le flanc méridional de la Serra Avena, elle est en état de ruines.
+
+==== Chapelle Sainte-Croix ====
+[[Fichier:Corte chapelle Sainte-Croix.jpg|vignette|Chapelle Sainte-Croix.|alt=]]
+[[Fichier:Corte orgue et sa tribune chapelle Sainte-Croix.jpg|vignette|L'orgue et sa tribune dans la chapelle Sainte-Croix.]]
+Ancienne chapelle de confrérie, datée de 1634, la chapelle se situe sous la citadelle, à l'angle de la rue du Colonel-Feracci et de la rampe Sainte-Croix, en haut des escaliers partant du cours Paoli, depuis la fontaine de la rampe Sainte-Croix dite encore « fontaine du cours ».
+L'édifice religieux est inscrit depuis le {{Date|6|septembre|1985}} [[Monument historique (France)|Monument historique]]<ref>{{Base Mérimée|PA00099191}}.</ref> pour ses décors extérieur et intérieur.
+
+La chapelle recèle deux œuvres inscrites [[Monument historique (France)|MH]] : un orgue de tribune<ref>{{Base Palissy|PM2B000845}}.</ref> et la tribune d'orgue, du {{s-|XIX}}<ref>{{Base Palissy|PM2B000846}}.</ref>.
+
+==== Chapelle Saint-Antoine de Padoue ====
+[[Fichier:Corte chapelle Saint-Antoine de Padoue.jpg|vignette|Chapelle Saint-Antoine<ref>[http://www.corsicatheque.com/layout/set/print/Histoire-patrimoine/Sites-historiques/Chapelle-Saint-Antoine-de-Corte Chapelle Saint-Antoine de Corte]</ref> de Padoue.|alt=]]
+Cette petite chapelle [[Antoine de Padoue|Saint-Antoine de Padoue]], se situe au-dessus de l'avenue du Neuf-Septembre au faubourg Saint-Antoine, à proximité du pont neuf sur la [[Restonica]]. Des offices y sont toujours célébrés, à des dates prévues par la paroisse.
+L'édifice porte à sa base, une plaque de marbre blanc sur laquelle est gravé : « La paroisse de Corte ''Christus vincit Christus recnat Christus imperat'' 1930 ».
+
+==== Chapelle Saint-Pancrace ====
+[[Fichier:Corte chapelle Saint-Pancrace façade principale.jpg|vignette|Façade principale de la chapelle San Pancrazio.|alt=]]
+La petite chapelle Saint-Pancrace (''San Pancrazio'') se trouve au nord-est de la ville. Autrefois isolée comme la plupart des chapelles rurales au Moyen Âge, elle se retrouve aujourd'hui au milieu d'habitations, bordée par la place Saint-Pancrace et le chemin du même nom. Elle est datée du {{s-|X}} ou du {{s-|XII}}. C'est un petit édifice de plan allongé, à chevet semi-circulaire orienté à l'est, vers Rome, formé d'une nef unique couverte en lauze ; l'abside en cul-de-four présente en son milieu une petite fenêtre meurtrière. Les angles des murs, en pierre de taille grise, sont bien appareillés. L'entrée se trouve sur sa façade occidentale ; elle est surmontée d'un portrait de Saint Pancrace offert par T. Baldacci le {{date|12 mai 1966}}; comme gravé dans la plaque de marbre apposée à côté. Une porte latérale orne la façade septentrionale. Le faîte est sommé d'une croix ajourée en fer forgé.
+
+==== Chapelle Saint-Théophile ====
+[[Fichier:Saint Théophile chapelle.jpg|vignette|Oratoire Saint-Théophile.|alt=]]
+La chapelle (ou oratoire) a été construite dans les années 1970, à l'emplacement de la maison natale de [[Théophile de Corte|saint Théophile de Corte]]<ref>[http://cortideri.fr/?tag=religion Confréries de Pénitents]</ref>, quartier de Purette<ref>[https://www.corsematin.com/article/corte/une-seconde-jeunesse-pour-leglise-saint-theophile Corse-matin] Une seconde jeunesse pour l'église Saint-Théophile</ref>.
+
+==== Ancien couvent Saint-François ====
+L'ancien couvent Saint-François des observantins a été fondé en 1474. Il était le plus grand et le plus somptueux après celui de Bastia. En ruine, il ne reste plus que le clocher triangulaire de l'église conventuelle. Confisqué par deux fois, il aura diverses affectations : armée, éducation nationale, université de Corse.
+
+==== Couvent des Capucins ====
+Le couvent des Capucins de Corte fut bâti en 1620. Dédié à saint Joseph, le couvent se situe aujourd'hui en face du jardin de la Mairie, de l'autre côté de la rue. Il a maintes fois été remanié. Le couvent possédait un grand enclos avec un jardin, un vivier à truites, une vigne et un terrain.
+
+Étant un bien de l'Église, il fut confisqué par l'État à la Révolution française. Il abrita des écoles. Tombé en ruine, il fut vendu au duc de Padoue le {{date|28 février 1845}}. Désaffecté, il servira d'écurie, d'infirmerie militaire, puis enfin sera aménagé en salle de cinéma "l'Aiglon" pendant longtemps. C'est aujourd'hui une propriété privée.
+
+==== Autres lieux ====
+* La fontaine de la rampe Sainte-Croix. Elle se situe en bas de la [[escalier|rampe]] menant à la chapelle Sainte-Croix, depuis le cours Paoli.
+* L'hôtel de ville.
+* Le square à la mémoire de [[Pierre Griffi]], héros de la Résistance.
+
+=== Équipements culturels ===
+Corte dispose dans l'enceinte de sa citadelle, de musées, centre et pôle culturels :
+
+==== Musée de la Corse ====
+Le musée de la Corse - Jean-Charles Colonna, musée régional d'anthropologie (''U museu di a Corsica''), se trouve en contrebas de la [[citadelle de Corte]].
+
+S'y trouve un tableau ''Héraklès et Antée dans le jardin des Héspérides'' de la fin du {{s-|XVII}} classé [[Monument historique (France)|Monument historique]]<ref>{{Base Palissy|PM2B000582}}.</ref>.
+
+==== FRAC Corse ====
+Le fonds régional d'art contemporain de Corse (FRACORSE), de la Collectivité Territoriale de Corse, possède la deuxième collection publique d'art en Corse, après celle du Palais Fesch - Musée des Beaux-arts.
+
+==== Centre Permanent d'Initiatives pour l'Environnement (CPIE) - A Rinascita ====
+[[A Rinascita]] est une association fondée à Corte le {{date|15 mai 1975}}, agréée au titre des associations de protection de l’environnement et labellisée depuis 2007 « [[Centre permanent d'initiatives pour l'environnement|Centre Permanent d’Initiatives pour l’Environnement]]. » C’est une structure fortement ancrée sur son territoire et qui se positionne sur l’entrée environnementale du développement durable à travers trois modes d’actions : chercher, développer et transmettre. L’un des objectifs de l’association est de sensibiliser tous les publics à leur environnement proche afin que chacun puisse s’engager dans une démarche éco-citoyenne garante du patrimoine naturel et culturel de la Corse. L'association est structurée en cinq pôles d'activités distincts et respectivement destinés à l'éducation à l'environnement, à l'accompagnement des territoires, à l'animation sociale du Centre-Corse, à la diffusion de la culture scientifique et à la rénovation énergétique de l'habitat.
+
+==== Office de tourisme de Corte - Office de pôle touristique centru di Corsica ====
+Le pôle touristique ''Centru di Corsica'' se trouve à la citadelle.
+
+=== Patrimoine culturel ===
+Plusieurs monuments et sites de Corte sont repris à l'[[inventaire général du patrimoine culturel]] :
+
+==== Monument commémoratif de Pascal Paoli ====
+La statue de Pascal Paoli prône sur la place Paoli, en haut du cours éponyme, l'artère principale de la ville. Cette sculpture en bronze sur socle de pierre date de 1852<ref>{{Base Mérimée|IA2B001774}}.</ref>.
+
+==== Monument commémoratif du Général Jean-Pierre Gafforj ====
+[[Fichier:Corte statue de Gaffori.jpg|vignette|Place Gafforj, avec la statue du général devant sa maison.]]
+La statue du général Jean-Pierre Gafforj est érigée sur la place Gafforj dans la vieille ville, au pied des remparts. Cette sculpture en bronze sur socle de marbre est l'œuvre de Jean-Pierre-Victor Huguenin et date de 1900<ref>{{Base Mérimée|IA2B001773}}.</ref>.
+
+==== Monument commémoratif du Général Jean-Thomas Arrighi de Casanova, duc de Padoue ====
+La statue du Général Jean-Thomas Arrighi de Casanova, duc de Padoue, date de 1866. Cette sculpture en bronze sur socle de granite, a été érigée sur la place éponyme ; elle a été inaugurée le {{date|17 mai 1868}}<ref>{{Base Mérimée|IA2B001768}}.</ref>.
+
+==== Jardin de l'hôtel de ville ====
+Le jardin de l'hôtel de ville situé 2, cours Paoli date du {{s-|XIX}}<ref>{{Base Mérimée|IA2B001289}}.</ref>.
+
+==== Carrière de cipolin dite carrière de marbre de la Restonica ====
+L'exploitation de ce site dans la Restonica, aux lieux-dits Agnatelle et Poggio Bianco, a démarré en 1844 - 1856. {{citation|Les produits seront primés à l'Exposition Universelle de Paris en 1855}}. La carrière sera exploitée jusqu'en 1975<ref>{{Base Mérimée|IA2B000940}}.</ref>.
+
+=== Patrimoine naturel ===
+==== Réserve biologique intégrale du Tavignano ====
+Corte et [[Casamaccioli]] sont concernées par cet espace protégé et géré, d'une superficie de {{unité|1015|ha}}, objet de la fiche FR2400060 - Tavignano<ref>[https://inpn.mnhn.fr/espace/protege/FR2400060] FR2400060 - Tavignano sur le site de l'INPN</ref>.
+
+==== Massif du Monte Rotondo ====
+Le massif du Monte Rotondo a été classé en [[Réserve naturelle en Corse|réserve naturelle]] le {{date|20 septembre 2017}}.
+{{Article détaillé|Réserve naturelle du massif du Monte Rotondo}}
+
+==== Parc naturel régional ====
+{{Article détaillé|Parc naturel régional de Corse}}
+[[Fichier:Corte maison du Parc.jpg|vignette|La Maison du Parc dans la Restonica.|alt=]]
+Corte est une commune adhérente au [[parc naturel régional de Corse]], dans son « territoire de vie » appelé [[Centre Corse]]<ref>[http://inpn.mnhn.fr/espace/protege/FR8000012 Le Parc naturel régional de Corse sur le site de l'INPN]</ref>.
+
+==== ZNIEFF ====
+Corte est concernée par neuf [[Zone naturelle d'intérêt écologique, faunistique et floristique|Zones Naturelles d'Intérêt Ecologique Faunistique et Floristique]] (ZNIEFF) :
+
+;Sommet du monte Cardo
+Avec les communes de Venaco et Santo-Pietro-di-Venaco, Corte partage la [[ZNIEFF]] nommée « Sommet du [[monte Cardo]] » d'une superficie de {{unité|306|ha}}. La zone concernée est localisée sur la crête orientale du Massif du Rotondo, entre 5 et {{unité|6|kilomètres}} au nord-est de ce sommet. Elle comprend les hauts versants à partir de {{unité|1800|mètres}} d'altitude jusqu'aux sommets de la Punta Lattiniccia ({{unité|2413|mètres}}) et du Monte Cardo ({{unité|2453|mètres}}), point culminant qui domine la vallée du Verghelu et la région du Venacais. Sur Corte, à l'ouest de la crête, les pentes sont moins accidentées et plus régulières. La zone fait l'objet de la fiche ZNIEFF 940004177 - Sommet du monte Cardo<ref>{{ZNIEFF|type=2|no=940004177|nom=Sommet du monte Cardo}}.</ref>.
+
+;Cirques et lacs glaciaires du monte Rotondo
+D'une superficie de {{unité|1870|ha}}, la zone concerne [[Guagno]], Corte et [[Venaco]], et réunit l'ensemble de lacs montagnards permanents le plus important de l'île. Tous ces lacs ont une origine glaciaire et sont donc l'héritage de la dernière glaciation, il y a {{nombre|4000}} ans.
+C'est dans ce secteur que l'on trouve le plus grand lac d'altitude de Corse (lac du Rotondo : {{unité|7.4|hectares}}), le plus profond (Capitello : {{unité|42|mètres}}) et le plus haut (lac de Gardiola : {{unité|2442|mètres}}). D'intérêts patrimoniaux et complémentaires très variés, la zone fait l'objet de la fiche ZNIEFF 940004181 - Cirques et lacs glaciaires du monte Rotondo<ref>{{ZNIEFF|type=2|no=940004181|nom=Cirques et lacs glaciaires du monte Rotondo}}.</ref>.
+
+;Crêtes et hauts versants asylvatiques du monte Rotondo
+Venaco fait partie des vingt-cinq communes situées dans la [[Zone naturelle d'intérêt écologique, faunistique et floristique|ZNIEFF]] appelée « Crêtes et hauts versants asylvatiques du [[monte Rotondo]] ».
+Comprise entre {{nombre|800}} et {{unité|2622|mètres}} d’altitude, la zone est située au cœur de la chaîne montagnarde de la Corse. Constituée par les crêtes et les hauts versants du Massif du Rotondo, elle s’étend sur {{unité|34945|ha}}. Elle fait l'objet de la fiche ZNIEFF 940004246 - Crêtes et hauts versants asylvatiques du monte Rotondo<ref>{{ZNIEFF|type=2|no=940004246|nom=Crêtes et hauts versants asylvatiques du monte Rotondo}}.</ref>.
+
+;Cuvette lacustre et pozzine du Nino
+La zone d'une superficie de {{unité|276|hectares}}, se partage entre [[Casamaccioli]] et Corte. Second de Corse par sa superficie ({{unité|6.5|hectares}}), le [[lac de Nino]] se trouve au sud-ouest de la [[Punta Artica]], à une altitude de {{unité|1743|mètres}}. Long de {{unité|400|mètres}} et large de {{unité|225|mètres}}, sa profondeur maximale est de {{unité|11|mètres}}. Situé dans une ancienne vallée glaciaire, il est souvent considéré comme la source du [[Tavignano]] ; mais en fait, ce cours d'eau le traverse et prend sa source sur les pentes de la Bocca a Reta. Elle fait l'objet de la fiche ZNIEFF 940004180 - Crêtes et hauts versants asylvatiques du monte Rotondo<ref>{{ZNIEFF|type=2|no=940004180|nom=Cuvette lacustre et pozzine du Nino}}.</ref>.
+
+;Hêtraie de Campotille
+La zone d'une superficie de {{unité|294|hectares}}, est localisée dans la haute vallée du Tavignano, au nord du Pianu di Campotile. Morcelée, la hétraie s'étend entre {{unité|700|mètres}} et {{unité|1550|mètres}}. Elle fait l'objet de la fiche ZNIEFF 940004211 - Crêtes et hauts versants asylvatiques du monte Rotondo<ref>{{ZNIEFF|type=2|no=940004211|nom=Hêtraie de Campotille}}.</ref>.
+
+;Gorges et forêt de la Restonica
+D'une superficie de {{unité|2270|hectares}}, la zone concerne la [[Restonica]] affluent du [[Tavignano]] au cours parallèle. La rivière a sa source au lac de Melo à {{unité|1711|mètres}} d'altitude, dans le [[massif du Monte Rotondo]]. Elle a d'abord un parcours accidenté, à travers des gorges encaissées, puis rejoint le Tavignano à {{unité|400|mètres}} d'altitude, à la hauteur de la ville. La forêt étagée entre {{nombre|600}} et {{unité|1500|mètres}} d'altitude, est constituée dans la partie basse principalement par des résineux : un quart de la surface boisée est occupée par le pin maritime en versant sud jusqu'à {{unité|1000|mètres}} d'altitude. Le pin laricio se trouve en partie haute, couvrant plus de la moitié de la forêt sur le versant nord, les bords des rivières et les zones boisées les plus élevées<ref>{{ZNIEFF|type=2|no=940004244|nom=Gorges et forêt de la Restonica}}.</ref>.
+
+;Ancienne carrière RD14, bord Tavignano
+La zone est une petite lentille calcaire proche du centre-ville, qui était autrefois exploitée en carrière. S'y trouvent de nombreux ossements de [[Prolagus]]. Elle abrite quinze espèces de mollusques dont {{citation|deux espèces de mollusques endémiques et protégés, une troisième espèce endémique rare et l’unique station corse et française de Vitrea etrusca, mollusque connu d’ Italie centrale}}<ref>{{ZNIEFF|type=2|no=940030371|nom=Ancienne carrière RD14, bord Tavignano}}.</ref>.
+
+;Botro/Lavatori
+C'est une zone calcaire de {{unité|3|hectares}} éloignée de la ville, qui abrite douze espèces de mollusques dont plusieurs endémiques, dont une protégée, une troisième espèce endémique rare et l’unique station corse de Clausalia cruciata<ref>{{ZNIEFF|type=2|no=940030389|nom=Botro/Lavatori}}.</ref>.
+
+==== Natura 2000 ====
+Corte est concernée par un site d'intérêt communautaire (Dir. Habitat) et deux zones de protection spéciale (Dir. Oiseaux) :
+;Sites d'Intérêt Communautaire (Dir. Habitat)
+;;Massif du Rotondo
+:Ce [[Site d'intérêt communautaire|SIC]] [[Réseau Natura 2000|Natura 2000]] de la directive "Habitats, faune, flore", d'une superficie de {{unité|770|ha}}, est inscrit à l'[[Inventaire national du patrimoine naturel|INPN]] sous la fiche FR9400578 - Massif du Rotondo<ref>{{Natura 2000 | FR9400578 | nom=Massif du Rotondo| texte=oui | consulté le=29 février 2016 }}.</ref>.
+
+;Zones de Protection Spéciale (Dir. Oiseaux)
+;;Vallée de la Restonica
+:La [[Zone de protection spéciale|ZPS]] « Vallée de la Restonica », site de la directive "Oiseaux" [[Réseau Natura 2000|Natura 2000]], couvre une superficie de {{unité|6430|ha}}, entre 550 et {{nombre|2622 mètres}} d'altitude. Site majeur pour la conservation de la bio-diversité, Son importance réside dans le fait qu'elle abrite dans les pinèdes d'altitude, un nombre très important des effectifs de [[Sittelle corse|Sittelles corse]], oiseau endémique stricte de Corse. Elle est aussi fréquentée par un couple de [[Gypaète barbu|Gypaètes barbus]] et d'Aigles royaux. L'[[Autour des palombes]] cyrno-sarde est également présent. La zone est inscrite à l'[[Inventaire national du patrimoine naturel|INPN]] sous la fiche FR9412006-Vallée de la Restonica<ref>{{Natura 2000 | FR9412006 | nom=Vallée de la Restonica | texte=oui | consulté le=29 février 2016 }}.</ref>.
+
+;;Forêts territoriales de Corse
+:Cette zone d'une superficie de {{unité|13223|ha}} a été créée par l'arrêté du {{date|26 octobre 2004}} portant désignation du site Natura 2000 Forêts Territoriales de Corse (zone de protection spéciale). Concernant 9 communes de [[Corse-du-Sud]], soit 26%, et 17 communes de [[Haute-Corse]], soit 74%, la ZPS est représentée par un ensemble de forêts territoriales de la chaîne montagneuse centrale de la Corse qui se répartit sur une douzaine de secteurs, peuplés essentiellement de [[Pin laricio de Corse|pins laricio]], un biotope de prédilection de la [[Sittelle corse]]. On y observe aussi l'[[Autour des palombes]] cyrno-sarde, sous-espèce endémique, ainsi que quelques couples d'[[Aigle royal|Aigles royaux]]<ref>{{Natura 2000 | FR9410113| nom=Forêts territoriales de Corse | texte=oui | consulté le=29 février 2016 }}.</ref>.
+
+=== Gastronomie locale ===
+[[Fichier:Corte brocciu Antonetti.jpg|vignette|Brocciu ORMA Antonetti.]]
+* [[Falculelle]]
+* [[Brocciu]]
+
+=== Personnalités liées à la commune ===
+[[Fichier:Joseph-Bonaparte.jpg|redresse|vignette|[[Joseph Bonaparte]].]]
+* [[Jean-Pierre Gaffory]] (1704-1753) : général, chef des patriotes.
+* [[Pascal Paoli]] ou Pasquale de Paoli (1725-1807) : [[homme politique]], [[philosophe]] et [[amiral]] [[corse]].
+* [[Hyacinthe Arrighi de Casanova]] (Corte, {{date|3|mars|1748}} - Corte, {{date|24|février|1819}}<ref>À [[Ajaccio]] selon {{DicoParlement|id=15884|article=Arrighi (Hyacinthe)}}.</ref>), [[magistrat]], [[Haute fonction publique française|haut fonctionnaire]] et [[Personnalité politique|homme politique]] français d'origine [[corse]].
+* [[Jean-Marie Arrighi]] (Corte, 1751 - Paris, 1842), député de la Corse à la [[Convention nationale]], membre du [[Conseil des Cinq-Cents]].
+* [[Jean-Thomas Arrighi de Casanova]] (Corte, {{date|8|mars|1778}} - Paris, {{date|22|mars|1853}}), fils du précédent, [[général]] du [[Premier Empire]], [[duc de Padoue]].
+* [[Antoine-Louis Arrighi de Casanova]] ([[1755]]-[[1809]]), frère de Hyacinthe, [[Clergé|homme d'église]], [[évêque]] [[France|français]] de l'[[Église catholique romaine en France|Église catholique]] des {{s2|XVIII|e|XIX|e}}.
+* [[Joseph Bonaparte]] (1768-1844) : frère de l'empereur {{Napoléon Ier}}, [[Royaume de Naples|roi de Naples]] et [[Espagne|roi d'Espagne]].
+* [[Pierre Ucciani]] (Ajaccio, 1851 - Neuilly-sur-Seine; 1939), peintre corse, vient peindre à Corte vers 1880.
+* [[Théophile de Corte]], (1676-1740) saint corse ,
+* [[Paschal Grousset]] (1844-1909) dit Philippe Daryl, dit André Laurie : romancier, écrivain, communard, exilé.
+* [[Louis Adriani]] (1862-1942), homme politique né et décédé à Corte, député de Corse de 1910 à 1914.
+* [[Pierre Longhi]] (1909-1942) : maire adjoint et conseiller général de [[Montreuil (Seine-Saint-Denis)|Montreuil-sous-Bois]], mort en déportation
+* [[Pierre Griffi]], (1914-1943) : grand héros de la résistance, [[mission secrète Pearl Harbour]]
+* [[Sauveur Casanova]] (1918-1998) : évêque de Corse (1987-1995).
+* [[Antoine Mariani]] (1776-1845), [[Haute fonction publique française|haut fonctionnaire]] du [[Premier Empire]].
+* [[Alexandre Ordioni]] (1758-1822), général des armées de la République et de l'Empire, né à Corte, décédé à [[Milan]].
+* [[Louis-Thomas Mariani]] (1815-1890), militaire et homme politique né à Corte, député de la Corse au [[Corps législatif (Second Empire)|Corps législatif]] (1857-1863).
+* [[Alfons Paoli Schwartz]] (1886-1945), espion.
+* [[Dominique Colonna]] (1928-2023) : footballeur, ancien gardien de but international.
+* [[Edmond Simeoni]] (1934-2018) : homme politique, médecin, se réclamant du [[nationalisme corse]].
+* [[Xavière Tiberi]] (née Xavière Casanova) : femme de l'homme politique [[Jean Tiberi]].
+* [[Pascal Berenguer]] (1981-) : [[football]]eur professionnel à l'[[Association sportive Nancy-Lorraine|AS Nancy Lorraine]]
+
+=== Héraldique, logotype et devise ===
+{{Article connexe|Armorial des communes de la Haute-Corse}}
+[[Fichier:Blason ville fr Corte (Haute-Corse) 2.svg|left|100px|Blason]] Le blason traditionnel de la ville<ref>{{lien web | url = https://www.corsicatheque.com/Histoire-patrimoine/Blasons-armoiries-ecussons-et-devises/Blason-de-la-ville-de-Corte | titre = Blason de la ville de Corte | site = corsicatheque.com | consulté le = 30-4-2024}}.</ref>, observable sur les anciens bâtiments et fontaines de la ville, arbore une tête de Maure ainsi que deux clefs, issues des armoiries de la famille [[Pascal Paoli|Paoli]], très influente dans la région de Corte au {{s|XVIII}} : ''De gueules à la tour d'argent maçonnée de sable et terrassée de sinople, au chef cousu d'azur chargé d'une tête de Maure de sable tortillée d'argent et accostée de deux clefs adossées du même''.
+{{Clr|left}}
+[[Fichier:COA fr Corte.svg|left|100px|Blason]] Un blason alternatif, plus récent, est aujourd'hui largement répandu : ''Écartelé au {{1er}} et au {{4e}} d'azur à une fleur de lys d'or, au {{2e}} et au {{3e}} de [[gueules]] à une étoile d'argent, et une croix du même brochant sur le tout''.
+{{Clr|left}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Ouvrage | auteurs = [[Pierre-Paul Raoul Colonna de Cesari Rocca|Colonna de Cesari Rocca]] et [[Louis Villat]] | titre = Histoire de Corse | éditeur = Ancienne Librairie Furne - Boivin & Cie, Éditeurs | lieu = Paris | année = 1916 | pages totales = 279}}
+* {{Ouvrage | prénom1 = D. | nom1 = Hollande| titre = Géologie de la Corse | collection= Société des Sciences historiques et naturelles de la Corse | série = Bulletin XXXVe année | numéro dans collection= fascicule {{373e}} à {{381e}} | année= 1917 |mois= janvier | éditeur = Imprimerie Allier Frères 26, cours de Saint-André Grenoble 1918 - Editeur Veuve Ollagnier Bastia| pages totales = 486}} - {{Gallica|n=bpt6k57250157}}.
+* [[Lucien Auguste Letteron]] in ''Histoire de la Corse'' Tome I, Tome II et Tome III, Bulletin de la Société des sciences historiques & naturelles de la Corse – Imprimerie et Librairie Veuve Eugène Ollagnier - Bastia, 1888, 1889, 1890.
+* Antoine Dominique Monti in ''La Grande révolte des Corse contre Gênes 1729-1769'' - Chronologie ADECEC Cervioni 1979.
+* Antoine Dominique Monti in ''La Révolution française et la Corse (22 mars 1789-21 juin 1794)'' - Chronologie ADECEC Cervioni 1989.
+* Jean suberbielle, histoire de corte tome 1 et 2 , La marge édition, 1989 /1996.
+* {{Lien brisé |titre=Patrimoine religieux de Corte |url=https://www.patrimoine-religieux.fr/eglises_edifices/2B-Haute-Corse/978096-Corte |brisé le=21 novembre 2026 |note=HTTP 404}}
+* {{Lien web |titre=Inventaire national du patrimoine naturel de la commune |url=https://inpn.mnhn.fr/collTerr/commune/2B096/tab/especes |site=mnhn.fr |brisé le=21 novembre 2026 |archive-url=https://web.archive.org/web/20230429115230/https://inpn.mnhn.fr/collTerr/commune/2B096/tab/especes |archive-date=29 avril 2023}}
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+{{Autres projets| commons = Category:Corte| wiktionary= Corte }}
+* [[Talcini]]
+* [[Cortenais]]
+* [[Liste des communes de la Haute-Corse]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Liens}}
+* {{Lien web |titre=Le musée de la Corse |url=https://www.museudiacorsica.corsica/fr/le-musee/ |site=Musée de la Corse}}
+* [http://www.corse.fr/Le-FRAC-Corse_a3360.html Le FRAC Corse] 
+* {{Lien web |titre=CCSTI - Association A Meridiana Centre de culture scientifique, technique et industrielle de Corse, Corte |url=http://www.ccsti-corse.asso.fr/ |site=ccsti-corse.asso.fr}}
+* {{Lien web |titre=Portail officiel du tourisme en Corse |url=http://www.visit-corsica.com/infotour/officetourisme/id/35/indice/9/page/1//Office-de-tourisme-de-corte-office-de-pole-touristique-centru-di-corsica |site=visit-corsica.com |brisé le=21 novembre 2026 |archive-url=https://web.archive.org/web/20230428194938/https://www.visit-corsica.com/infotour/officetourisme/id/35/indice/9/page/1//Office-de-tourisme-de-corte-office-de-pole-touristique-centru-di-corsica |archive-date=28 avril 2023}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes de Corse}}
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Corte|*]]
+[[Catégorie:Commune en Haute-Corse]]
+[[Catégorie:Unité urbaine de Corte]]
+[[Catégorie:Chef-lieu de canton en Corse]]
+[[Catégorie:Garnison de la Légion étrangère]]
+[[Catégorie:Ancien chef-lieu de district]]
+[[Catégorie:Villes et villages fleuris de Corse]]
+[[Catégorie:Aire d'attraction de Corte]]
