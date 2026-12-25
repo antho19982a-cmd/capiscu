@@ -87,3 +87,11 @@ Lot 3 (50 villages) en ligne le 25 décembre 2026 : `src/histoire/lot3.py`. `san
 - 25 décembre, midi : lot 6 écrit, relu et testé, dans `attente/histoire/lot6.py`. EN ATTENTE du oui d’Anthony. Relu face aux fiches Palissy et à l’Inventaire, une quinzaine de phrases adoucies. Après ce lot, il reste 137 communes.
 
 - 25 décembre : `outils/veille.mjs` lit les flux RSS de 6 médias corses toutes les 30 minutes et écrit `titres.json` dans la branche `donnees` (titre, date, lien, jamais le texte). La tâche « Veille actu » s’en sert toutes les 2 heures.
+
+- Modèle de visuel flash pour Facebook, choisi par Anthony le 25 décembre (1080 × 1350, photo ou vue aérienne pleine page, dégradé sombre en bas) : date seule en petit (jamais le secteur en plus du lieu), lieu en grand blanc, ce qui s'est passé en grand rouge corail, victimes en blanc gras, un détail en dessous, sources en tout petit. Script : /home/claude/flash/pietracorbara/fb.py.
+
+- Histoire des villages, 25 décembre au soir : le lot 6 est en ligne (223 communes ont leur histoire). Le lot 7 (50 villages) est prêt dans attente/histoire/lot7.py et attend le oui d'Anthony. Copie des textes sur la branche recherche, res/histoire/attente-lot7/. Il restera 87 communes ensuite.
+
+- Lot 8, 25 décembre au soir : les 87 dernières communes sont prêtes dans attente/histoire/lot8.py (fabriqué par rech/res/histoire/attente-lot8/ecrit8.py) et attendent le oui d'Anthony, comme le lot 7. Avec les 2 lots, les 360 communes ont leur histoire. Piège à vérifier à chaque fois : une notice citée dans l'article Wikipédia d'une commune peut concerner la commune voisine. Lire la ligne « Localisation » de la notice (Serravalle est à Prato-di-Giovellina, la chapelle Saint-Jean à Altiani).
+
+- 25 décembre, 16 h 40 : oui d'Anthony, les lots 7 et 8 (137 villages) sont mis en ligne. Les 360 communes ont leur histoire.
