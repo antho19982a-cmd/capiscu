@@ -1,0 +1,339 @@
+{{Infobox Commune de France
+ | nom                      = Morosaglia
+ | image                    = Morosaglia-Eglise-3.jpg
+ | légende                  = Vue du village.
+ | blason                   = Blason ville fr Morosaglia (Haute-Corse).svg
+ | légende blason           = Morosaglia#Héraldique
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Haute-Corse]]
+ | arrondissement           = [[Arrondissement de Corte|Corte]]
+ | canton                   = [[Canton de Golo-Morosaglia|Golo-Morosaglia]]
+ | insee                    = 2B169
+ | cp                       = 20218
+ | maire                    = Maria Guidicelli
+ | mandat maire             = [[Élections municipales de 2026 en Haute-Corse|2026]]-2032
+ | intercomm                = [[Communauté de communes Pasquale Paoli]]
+ | longitude                = 9.30027777778
+ | latitude                 = 42.4361111111
+ | altitude                 = 860
+ | alt mini                 = 182
+ | alt maxi                 = 1249
+ | superficie               = 24.45
+ | type                        = Bourg rural
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | gentilé                  = Merusaglinchi
+ | géoloc-département       = Haute-Corse
+ | siteweb                  = [http://www.morosaglia.corsica/ morosaglia.corsica]
+ | drapeau                  = 
+ | légende drapeau          = 
+}}
+
+'''Morosaglia''' {{API-fr|mɔʁoza(l)ja||}}, {{en langue|co|Merusaglia}}, est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Rostino]], en [[Castagniccia]].
+
+== Géographie ==
+
+=== Situation ===
+Morosaglia est une commune de l'intérieur, située dans l'ancienne [[piève (circonscription)|piève]] de [[Rostino]], en [[Castagniccia]]. Elle est l'entrée principale, depuis l'intérieur de l'île, du territoire de vie Castagniccia du [[parc naturel régional de Corse]] limitrophe.
+
+;Communes limitrophes
+{{Localisation ville
+|nord-ouest=[[Moltifao]]
+|nord=[[Canavaggia]], [[Valle-di-Rostino]], [[Castello-di-Rostino]]
+|nord-est=[[Ortiporio]]
+|ouest=[[Piedigriggio]]
+|ville=Morosaglia
+|est= [[Giocatojo]]
+|sud-ouest=[[San-Gavino-di-Tenda]]
+|sud=[[Castineta]]
+|sud-est=[[Gavignano (Haute-Corse)|Gavignano]]
+|enclave=
+}}
+
+=== Géologie et relief ===
+[[Fichier:Morosaglia-Terchini Alpa.jpg|vignette|Maison de l'Alpa au hameau de Terchini.|alt=]]
+
+Morosaglia se situe dans le « [[En-Deçà-des-Monts|deçà des monts]] » (''Cismonte'' en [[langue corse]]) ou [[Corse]] schisteuse au nord-est de l'île<ref group="Note">par opposition à l'« au-delà des monts » (''Pumonte'') ou Corse granitique au sud-ouest</ref>, dans le prolongement de l'arête schisteuse du [[Cap Corse]] qui se poursuit avec le [[massif du Monte San Petrone]] et se termine au sud de la [[Castagniccia]]. Ce massif est un bloc de « schistes lustrés<ref group="Note">Sous l'expression de « schistes lustrés », on comprend des roches appelées [[calcschiste]]s, c'est-à-dire des roches calcaires qui renferment de la [[séricite]], de la [[Groupe des chlorites|chlorite]], de la [[calcite]], du [[Quartz (minéral)|quartz]], des substances argileuses et même charbonneuses. On y trouve encore des [[amphibolite]]s, des schistes à [[glaucophane]], des [[Schiste vert#Classification|chloritoschistes]], des séritoschistes, des [[Schiste vert#Classification|talcschistes]], des [[micaschiste]]s, de faux [[gneiss]], le tout avec nombreux éléments accessoires. Il y a aussi des variétés de [[cipolin]]s, soit des calcaires cristallins rubanés et plissotés ; des schistes amphiboliques également rubanés et plissotés. En réalité, les schistes lustrés comprennent un amalgame de roches pas toujours facile à définir nettement. Il y a cependant une donnée assez caractéristique à citer : c'est la présence de roches vertes dites [[Roche plutonique|intrusives]] qui leur ont fait donner le nom de « ''Pietre verdi'' ». En [[Corse]], les sédiments appelés schistes lustrés, bien que correspondant à la série trias-jurassique, ne sont pas situés dans un géosynclinal représentant celui du Piémont.|D. Hollande in ''Géologie de la Corse'', {{p.|51}}.</ref> » édifié au tertiaire lors de la surrection des alpes sur un socle [[Cycle varisque|hercynien]], de la fin de l'ère primaire.
+
+Commune de moyenne montagne à l'ouest de l'arête schisteuse du San Petrone, son territoire occupe une partie de la zone dépressionnaire centrale de l'île, dite « cuvette de Ponte-Leccia » ; cette zone a une couverture sédimentaire autochtone de la Corse ancienne qui est une des composantes de la Corse orientale Alpine.
+
+Ce territoire s'étend sur une longue bande de terre orientée presque latéralement depuis le flanc du [[col de Prato]] ({{unité|985|m}} - [[Quercitello]]) à l'est, jusqu'aux limites de la commune de [[Moltifao]] à l'ouest, représentées par une petite barre montagneuse d'environ {{unité|500|mètres}} d'altitude. Entre les deux coule le [[Golo]]. Il comporte un étranglement sur la partie entre Bocca di Riscamone - Bocca a Serna (altitude {{unité|696|m}}).
+
+{{Citation bloc|Entre Morosaglia, où j'ai signalé plus haut des schistes quartzeux, et [[Ponte-Leccia|Ponteleccia]], il y a un accident géologique des plus remarquables, je veux parler de la grande masse de roches [[Granulite|granulitiques]] ou encore schisteuses, quartzeuses et calcaires qui forment la partie importante de la Cima di Pedani<ref group="Note">Cima di Pedani (altitude {{unité|910|m}}) est « à cheval » sur Morosaglia et [[Castineta]]</ref>. Vers Bocca a Serna, à l'altitude de {{unité|700|mètres}}, sur les schistes gris alternant avec des lits de calcaires [[phyllite]]ux et nombreuses roches vertes, intrusives, repose une granulite rose écrasée ou [[mylonite]] de la deuxième nappe, au-dessus de laquelle on trouve successivement des schistes violacés, une roche verte, gréseuse, des schistes terreux et enfin un ensemble confus de roches calcaires représentant le [[Rhétien]] et le [[Jurassique inférieur|Lias]] calcaire. Ces derniers sédiments sont plissés en un grand [[synclinal]] accidenté de plis secondaires. [...] Au-dessous de ces terrains du [[Jurassique]], il y a de nouveau une agglomération de roches triasiques disposées en plusieurs plis secondaires, [...] finalement ces dernières reposent sur une masse importante de granulite rose, écrasée, appliquée sur le filon de gabbro-serpentine de la Serra Debbione, et cela entre les bornes 3 et 2 du kilomètre 79. À partir de là, jusqu'à Ponteleccia, on ne trouve que ce [[gabbro]] qui se prolonge jusque sur la rive gauche du [[Golo]], où il supporte de nouveau des sédiments de la deuxième nappe. Vers l'[[Asco (rivière)|Asco]], il y a quelques lambeaux de schistes lustrés que l'érosion a épargnés.|D. Hollande in ''Géologie de la Corse'', {{p.|51}}.}}
+
+Dans la dépression de Ponte-Leccia d'où elles envahissent le San Petrone et la région de [[San-Lorenzo (Haute-Corse)|Saint-Laurent]], les roches vertes abondent dans les schistes lustrés. C'est une roche spéciale dont le type ne paraît pas très répandu en dehors de l'île. Ces roches vertes appartiennent aux types des [[gabbro]]s formés de [[feldspath]] labrador et anorthite, de [[pyroxène]] et de [[péridot]] avec des éléments accessoires très nombreux, parmi lesquels : {{citation|fer titane, fer oxydulé, fer oligiste, pyrite, sphène, apatite, zircon, olivine, chlorite, épidote, zoïsite, calcite, chrysotile et antigorite associés à de l'augite, du diallage, de la bronzite, de la hornblende, de l'amphibole verte, de la glaucophane, des zéolites, des produits serpentineux divers et même aussi du quartz ; éléments qui, par leur présence plus ou moins abondante ou leur absence, les distribuent en : diabases, péridotites, norites, gabbros, etc., qui, dans les variétés à olivine, donnent les [[Serpentine (minéral)|serpentines]]}}<ref>D. Hollande in ''Géologie de la Corse'', Bulletin de la Société des Sciences historiques et naturelles de la Corse - Éditeur Veuve Ollagnier Bastia, janvier 1917 - {{p.|114 à 116}}.</ref>.
+
+;Limites territoriales
+Le territoire communal est délimité :
+* au nord, depuis le lieu-dit « Pontare », par la [[Tartagine]] jusqu'à confluence avec l'[[Asco (rivière)|Asco]], puis par l'Asco jusqu'à sa confluence avec le [[Golo]] ;
+* au nord-est, par une ligne de crête orientée au sud-est, démarrant de la confluence de l'Asco et du Golo, passant par les Cima di Tozzo ({{unité|470|m}}), Serra Debbione ({{unité|679|m}}), Cima Barbutola ({{unité|656|m}}), Bocca di Riscamone ({{unité|600|m}}), puis longeant le côté inférieur de la route D 71 jusqu'à la bocca a Serna ({{unité|696|m}}), enfin suivant une nouvelle ligne de crête jusqu'à la Cima di Campo Rotondo ({{unité|1156|m}}), pour atteindre la bocca di San Paolo ({{unité|1230|m}}) ;
+* à l'est, depuis la bocca di San Paolo jusqu'à la Punta di Chiarasgioli ({{unité|1211|m}}), par une ligne de démarcation quasi verticale passant par la bocca di Pruno ({{unité|1114|m}}) ;
+* au sud, depuis la Punta di Chiarasgioli, suivant un axe SE - NO, par une ligne qui ne suit pas les crêtes mais les flancs tantôt à l'adret, tantôt à l'ubac de divers petits vallons, atteignant toutefois le sommet Pedani ({{unité|910|m}}), avant de plonger vers le cours de la [[Casaluna]] peu avant sa confluence avec le Golo ;
+* à l'ouest, une partie du cours du Golo suivie d'une nouvelle ligne de crête jusqu'au lieu-dit « Pontare », constituent ses limites. Cette ligne passe par l'Orienda ({{unité|566|m}}), la bocca Pastoreccia ({{unité|396|m}}) et la punta di Tribbio ({{unité|436|m}}).
+
+=== Hydrographie ===
+Le Golo et ses affluents l'Asco et la Casaluna, sont les trois principaux cours d'eau traversant ou délimitant la partie occidentale de la commune, soit sa partie plaine. Ils sont alimentés par de nombreux petits cours d'eau, certains se jetant directement dans le Golo comme le ruisseau de Balliccione<ref>{{Sandre|Y7022280|Ruisseau de Balliccione|consulté le=13 mai 2012}}.</ref> (rg).
+
+La partie orientale de la commune, celle autour du village de Morosaglia, comporte un réseau hydrologique dense, les eaux des cours d'eau alimentant le ruisseau de Gavignaninco<ref>{{Sandre|Y7022140|Ruisseau de Gavignaninco|consulté le=13 mai 2016}}.</ref> affluent du ruisseau de Prunitaccio.
+Sous le village même coule le ruisseau de Conca qui prend plus bas le nom de ruisseau de Prunitaccio<ref>{{Sandre|Y7020580|Ruisseau de Prunitaccio|consulté le=13 mai 2016}}.</ref> avant de se jeter dans la [[Casaluna]].
+
+=== Climat et végétation ===
+Le climat qui y règne est le plus contrasté de l'île, c'est-à-dire très chaud en été et très froid en hiver.
+Il y est moins humide que sur le versant oriental de la chaîne du San Petrone. La couverture forestière de ce secteur est moins homogène et morcelée en différentes unités. Les peuplements forestiers sont composés de différentes essences.
+
+La végétation montre bien la rudesse du climat. Au fond de la vallée poussent de bas chênes verts et chênes blancs ; la montée vers le village présente une maigre végétation, composée d'un maquis bas, clairsemé de genévriers cade, de chênes verts et de chênes lièges qui visiblement ont résisté aux incendies, avec des boisements épars de pins maritimes et [[Pin laricio de Corse|laricio]]. Ce n'est qu'en approchant du [[col de Prato]] qu'on découvre la châtaigneraie.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+La commune est traversée par les [[route territoriale 20]] (ex-RN 193) et [[route territoriale 30]] (ex-RN 197) qui se croisent à Ponte-Leccia. Le village même de Morosaglia est desservi par la route D 71<ref group="Note">Au {{s-|XIX}}, la route nationale n° 197 de Calvi à Prunete partait de Calvi, desservaitt de nombreuses localités de la Balagne dont Lumio, Muro et Belgodère, puis, elle passait par Ponte-Leccia, Morosaglia, Piedicroce, Valle d'Alesani et Cervione ; ensuite, elle traverse la [[Route nationale 198|RN 198]] et s'arrêtait à Prunete tout en bordure de la côte orientale.</ref> qui relie Ponte-Leccia (Morosaglia) à Prunete ([[Cervione]]) via le [[col de Prato]] ({{unité|985|m}}) et bon nombre de villages de la « petite Castagniccia ».
+
+On peut arriver aussi au village de Morosaglia en venant de [[Bisinchi]] via [[Valle-di-Rostino]], par la D 15. Son intersection avec la D 71 se situe au col de ''Bocca à Serna'' ({{unité|696|m}}), près d'un oratoire, ou depuis la vallée de la [[Casaluna]] par la D 139, en passant alors par [[Gavignano (Haute-Corse)|Gavignano]] et [[Castineta]].
+
+==== Transports ====
+;Ferroviaires
+{{article détaillé|Gare de Ponte-Leccia}}
+Les deux voies des [[chemins de fer de la Corse]], qui relient [[Ajaccio]] à [[Bastia]], les deux métropoles de la Corse et [[Calvi]] - [[L'Île-Rousse]] à Bastia, se croisent à Ponte Leccia. Les bâtiments de La [[gare de Ponte-Leccia]] nouvellement rénovés, se trouvent aux abords de la [[route territoriale 30]], à la sortie de l'agglomération en direction de Calvi.
+
+;Aériens et maritimes
+Depuis Ponte-Leccia, l'aéroport le plus proche est l'[[aéroport de Bastia Poretta]] distant de {{unité|32|km}} ; le port de commerce le plus proche celui de [[Bastia]] à {{unité|48|km}}. Le port de [[L'Île-Rousse]] se trouve quant à lui distant de {{unité|42|km}} et celui de Calvi à {{unité|65|km}}.
+
+;Routiers
+Il existe à Ponte-Leccia un service de taxis - ambulance et une entreprise de transports routiers.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Morosaglia est catégorisée bourg rural, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B169|morosaglia|Morosaglia}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web |titre=Base des aires d'attraction des villes 2020. |url=https://www.insee.fr/fr/information/4803954 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (87,7 % en 2018), une proportion sensiblement équivalente à celle de 1990 (88,8 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (54,3 %), forêts (33,4 %), zones agricoles hétérogènes (7,2 %), zones urbanisées (2,7 %), cultures permanentes (2,3 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.30027777778&y=42.4361111111&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2B169-Morosaglia-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Morosaglia ===
+[[Fichier:Morosaglia-Terchini panorama.jpg|redresse=2|vignette|Vue de Terchini.|alt=]]
+
+Les principaux hameaux et quartiers de Morosaglia sont Convento, Rocca Soprana, Rocca Sottana, Stretta, Collu, Querceto, Terchini, Tabonzuli, Sevasi, la plupart accrochés à la montagne, certains édifiés sur des pitons rocheux, au bord de falaises schisteuses. L'ensemble du bâti est ancien, avec de nombreuses maisons en schiste, la pierre locale, avec couverture de lauze. Beaucoup de constructions ont été restaurées à l'identique, d'autres sont à l'état d'abandon, ruinées comme la chapelle Sant' Andria en bas du hameau de Querceto.
+
+Ce remarquable village est coiffé d'un mamelon surmonté de l'église romane [[#Église Santa Reparata|Santa Reparata]]. Il fait face au monte [[Monte San Petrone|San Petrone]] dont les pentes sont recouvertes de [[Fagus sylvatica|hêtres]] vers le sommet et de [[Castanea|châtaigniers]] à l'étage inférieur, et qui se trouve à environ cinq kilomètres « à vol d'oiseau ».
+
+Morosaglia est la patrie de [[Pascal Paoli]] né en 1725 au hameau de Stretta. Un musée a été créé dans sa maison natale. Sa statue trône à l'entrée du village, au-dessus de la D 71, face au monument aux morts. Elle a été érigée en 1953.
+
+<gallery mode="packed-hover">
+Morosaglia Convento.jpg|Convento.
+Morosaglia Terchini et Colle vers le col de Prato.jpg|Terchini et Colle.
+Morosaglia-Alpa et chapelle.jpg|Maison de l'Alpa et la chapelle.
+Morosaglia-Sevasi-1.jpg|Sevasi.
+Morosaglia-Sevasi-Taponzoli.jpg|Sevasi-Taponzoli.
+</gallery>
+
+=== Ponte-Leccia ===
+[[Fichier:Ponte-leccia.jpg|redresse=2|vignette|Ponte-Leccia vue générale.|alt=]]
+
+C'est à Ponte-Leccia (''U Ponte à a Leccia'' ou encore sans article ''Ponte a à Leccia'') que se trouve l'intersection de deux des principales routes de l'île : les [[route territoriale 20]] et [[route territoriale 30]]. De simple hameau il y a une trentaine d'années encore, Ponte-Leccia est devenu une ville. Carrefour routier et ferroviaire incontournable, la localité s'est considérablement développée ces dernières décennies. Commerces et lotissements nouveaux sont la preuve de la vitalité de cette agglomération nouvelle.
+
+== Toponymie ==
+En [[Corse (langue)|corse]] la commune se nomme ''{{langue|co|Merusaglia}}''.
+
+== Histoire ==
+=== Préhistoire ===
+Le [[site préhistorique]] de Rusumini situé au sommet de la colline du même nom ({{unité|344|m}}) sur la commune de [[Castineta]] laisse à penser que le territoire voisin de l'actuelle commune de Morosaglia était occupé à l'époque<ref>[http://www.persee.fr/web/revues/home/prescript/article/galip_0016-4127_1986_num_29_2_2256 Persée Gallia Préhistoire, Tome 29, 1986, 2, p. 337]</ref>.
+
+=== Antiquité ===
+Avec le site de Santa Maria di Riscamone, Morosaglia présente les traces indéniables de l'occupation de son territoire actuel dans l'Antiquité.
+
+Le village de '''Riscamone''' était implanté sur un ancien bourg romain. Les vestiges de Riscamone se trouve aujourd'hui sur la commune de Morosaglia alors que les ruines de Santa Maria di Rescamone sont sur la commune de [[Valle-di-Rostino]]. Des fouilles ont permis de mettre au jour les vestiges d'habitations antiques sur le site.
+
+Le col de Riscamone (''Bocca di Riscamone'') « à cheval » sur [[Valle-di-Rostino]] et Morosaglia, était traversé par une voie romaine reliant le centre de la Corse à l’est.
+
+=== Moyen Âge ===
+Au {{s-|XI}}, la piève de Rostino dépendait des [[Castello-di-Rostino#Les marquis de Massa|marquis de Massa di Corsica]] dont leur château était à ''U Pinzu'' (actuel commune de [[Castello-di-Rostino]]) dont le pouvoir s'étendait sur tout l'« en deçà-des-Monts ». En 1250, malgré leur appauvrissement lié aux luttes menées contre leurs vicomtes, anciens vassaux en révolte, il leur restait encore une grande partie des terres dont les châteaux de Rostino<ref name="Colonna de Cesari-Rocca">{{Lien web |langue=en |titre=Histoire de Corse - Colonna de Cesari-Rocca et Louis Villat PARIS Anc. Lib. FURNE - B0IVIN & Cie, ÉDITEURS 1916 |url=https://archive.org/stream/histoiredecorse00colouoft#page/n5/mode/2up |site=[[Internet Archive]] |consulté le=4 septembre 2026}}.</ref>.
+
+C'est à cette époque que sont construites des chapelles pré-romanes dont l'église Santa Reparata.
+
+=== Temps modernes ===
+Au {{s-|XVI}}, vers [[1520]], Castello-di-Rostino qui comptait environ {{nombre|3250}} habitants, faisait partie de la [[Piève (circonscription)|piève]] de [[Rostino]] dans l'ancien [[diocèse d'Accia]]. Les lieux habités étaient : ''Saliceto, Vicinato, lo Borgo, Chiamachie, Gavignani, la Petragrossa, Castineta, '''Sevasi''', '''la Terchina''', la Fogatella, la Brocca, Casa Pitti, Tarlagia, lo Collo, Grate, la Valle, Frasso, Pastorechia, le Balleciasce, Piano, Caniolo, Petralata, lo Vignale, Mileto, Bisinchi, Lesca''<ref name="Adecec">{{Lien web |titre=Éléments pour un dictionnaire des noms propres Corse A-D. Monti |url=https://web.archive.org/web/20080611134622/http://www.adecec.net:80/adecec-net/parutions/nommi2.html |site=adecec.net via [[Internet Archive]] |consulté le=4 septembre 2026}}.</ref>.
+
+La piève de Rostino relevait religieusement de l'évêché de [[Diocèse de Mariana|Mariana]] qui était établi à [[Bastia]] depuis 1570, à cause de la permanente menace [[barbaresque]]. La communauté de Riscamone depuis longtemps disparue, était le centre de la [[piève (circonscription)|piévanie]] (''il titolare di tutta la pieve di Rostino''). [[#Église Santa Reparata|L'église piévane Santa Reparata]] de Morosaglia a été l'église paroissiale jusqu’aux environs de 1935. Civilement, la piève de Rostino relevait de la juridiction de [[Bastia]].
+
+Au début du {{s-|XVIII}}, dans un rapport demandé par [[République de Gênes|Gênes]], [[Francesco Maria Accinelli]] a écrit<ref name="Accinelli">[http://www.adecec.net/adecec-net/parutions/storiavercorsica.htm] Francesco-Maria Accinelli in ''L’histoire de la Corse vue par un Génois du {{s-|XVIII}}'' - Transcription d’un manuscrit de Gênes - ADECEC Cervioni et l’Association FRANCISCORSA Bastia 1974</ref> : ''Pieve di Rostino : Pastorecchia con 6 ville, 326. Savinaccie con 5, 360. Castineta con 2, 250. Valle, Grati, Casapiti, Ferlaggia e Rischiamone 315. Saliceto e Vicinato 172. Bisinchi con 4 ville 334. Sevasi, Brocca, e Casanova {{nombre|1757}}. '''Morosaglia''' 399''.
+
+La pieve joua un grand rôle dans la révolte des Corses contre l'occupant génois (1729-1769).
+Morosaglia garde des traces de l'occupation [[République de Gênes|génoise]] : tour dans le village, pont génois à Ponte-Leccia.
+
+[[Pascal Paoli|Pasquale Paoli]] fils de [[Hyacinthe Paoli]] général en chef de la nation corse, y naquit le {{date|6 avril 1725}} au hameau de Stretta.
+
+En 1789, la Corse fait partie du royaume de France. Avec la [[Révolution française]], est créé en 1790 le département de Corse, puis en 1793, celui du Golo (l'actuelle Haute-Corse). La commune portait le nom de Morosaglia (An II). En 1801 on retrouve le même nom au Bulletin des lois.
+
+La piève de [[Rostino]] devient en 1790 le canton de Rostino. En 1828, ce dernier devient canton de Morosaglia avant de devenir en 1973, le [[canton de Castifao-Morosaglia]]<ref name="Cassini"/>.
+
+=== Époque contemporaine ===
+* 1954 : le canton de Morosaglia est composé avec les communes de [[Bisinchi]], [[Castello-di-Rostino]], [[Castineta]], [[Gavignano (Haute-Corse)|Gavignano]], Morosaglia, [[Saliceto (Haute-Corse)|Saliceto]] et [[Valle-di-Rostino]]. Cette année, la commune comptait {{nombre|1131}} habitants.
+* 1971 - 1973 : le [[canton de Castifao-Morosaglia]] est créé avec la fusion imposée des anciens cantons de Castifao et Morosaglia.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu|Début=avant 1988|Fin=?|Identité=Pancrace Francisci|Parti=|Qualité=}}
+{{Élu |Début= mars 2001 |Fin=2026 |Identité=Vincent Cognetti  |Parti= [[Divers gauche|DVG]]|Qualité= Retraité}}
+{{Elu actuel|Début=2026<ref>{{Lien web |auteur1=Camille Parsi |titre=Municipales 2026 à Morosaglia  : Maria Guidicelli succède à Vincent Cognetti après 25 ans de mandat |url=https://www.ici.fr/corse/haute-corse-2b/morosaglia/municipales-2026-a-morosaglia-maria-guidicelli-succede-a-vincent-cognetti-apres-25-ans-de-mandat-5347285 |site=ici.fr |date=16-03-2026 |consulté le=4 septembre 2026}}.</ref>|Fin=|Identité=Maria Guidicelli|Parti=[[Divers gauche|DVG]] puis [[Parti communiste français|PCF]]|Qualité=Présidente de la [[Communauté de communes Pasquale Paoli]] depuis 2026, ancienne conseillère exécutive de [[Paul Giacobbi]]}}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+La commune est dôtée de deux écoles primaires : la Scola Paoli, l'école primaire publique Pascal Paoli au village, et un groupe scolaire à Ponte-Leccia. Le collège le plus proche est à [[Moltifao]].
+
+=== Santé ===
+Deux médecins ont leur cabinet à Ponte-Leccia. Du village, les plus proches hôpitaux sont :
+* le Centre hospitalier intercommunal Corte-Tattone à {{unité|35|km}},
+* le Centre hospitalier de [[Bastia]] à {{unité|50|km}}.
+
+=== Manifestations culturelles et festivités ===
+{{...}}
+
+=== Sports ===
+{{...}}
+
+=== Cultes ===
+Il y a deux lieux de culte catholique relèvant du [[diocèse d'Ajaccio]] :
+* au village de Morosaglia, l'église paroissiale [[#Église paroissiale Saint-François d'Assise|''San Francescu'']] ;
+* à Ponte-Leccia, l'église du Sacré-Cœur.
+
+== Économie ==
+{{...}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+* Monument aux morts, à l'entrée ouest du village, face et en contrebas de la statue de Pascal Paoli.
+* Statue de Pascal Paoli, érigée en 1953 à l'entrée ouest du village
+* Ensemble du bâti ancien des hameaux Sevasi, Taponzoli et Terchini avec les remarquables ''Case Romane''.
+
+==== Pont sur le Golo à Ponte-Leccia ====
+[[Fichier:Ponte-Leccia pont génois.jpg|vignette|Ponte à Golu.]]
+
+''Ponte à Golu'', [[pont génois]] à dos-d'âne à cinq arches sur le [[Golo]] au hameau Ponte-Leccia, date des {{s2-|XVII|XVIII}}. Il a remplacé un pont construit au [[Moyen Âge]]. Il est inscrit [[Monument historique (France)|Monument historique]] par arrêté du {{date-|18 juin 1928}}<ref>{{Base Mérimée|PA00099216}}.</ref>.
+
+En raison de la circulation importante de la [[Route nationale 193|RN 193]], le pont a été élargi en [[encorbellement]] avec des petites arches en consoles sur les côtés, (visibles sur la photo), mais celui-ci a gardé son style.
+
+==== Maison natale de Pascal Paoli ====
+{{article détaillé|Musée Pascal-Paoli}}
+C'est une grosse bâtisse de plan carré à deux étages et combles, recouverte de lauzes, située au hameau de Stretta. Le rez-de-chaussée est en partie occupé par le tombeau du général, la chapelle mortuaire du ''Babbu''. Elle abrite aujourd'hui le [[Musée Pascal-Paoli]].
+
+Le bâtiment est inscrit [[Monument historique (France)|Monument historique]] par arrêté du {{date-|28 avril 1975}}<ref>{{Base Mérimée|PA00099215 }}.</ref>.
+
+==== Église Santa Reparata ====
+{{Article détaillé|Église Santa Reparata de Morosaglia}}
+
+==== Couvent Saint-François ====
+''U Cunventu'' (à prononcer comme "coun'-bain-tou"), couvent [[franciscain]], édifice communal au hameau Cunventu. U Cunventu abrita "A Scola Paoli" (fondée par le testament de Pascal Paoli) : école primaire et un cours complémentaire qui furent célèbres, drainant des élèves de toute la Castagniccia. Aujourd'hui, le collège est à [[Moltifao]], et l'actuelle Scola Paoli est un petit bâtiment neuf bâti en face du Cunventu. ''U Cunventu di Merusaglia'' est un bel exemple d'architecture des couvents franciscains qui couvraient la Corse. Son long usage pour ''A Scola Paoli'' n'a pas altéré son état primitif et il est resté pratiquement intact, ce qui est rarissime. Le couvent est en cours de restauration. Pour raison de sécurité, il n'est pas hélas visitable actuellement.
+
+La construction du couvent de Mineurs Observantins s'échelonne de 1622 à 1699 et se termine en 1705 avec l'adjonction du clocher. Il est un lieu de mémoire en raison des séjours qu'y ont fait Pascal Paoli et son frère Clément.
+
+==== [[Église paroissiale]] Saint-François d'Assise ====
+L'église conventuelle attenante, l'église paroissiale ''San Francescu'' (Saint-[[François d'Assise]]), propriété de la commune, est inscrite [[Monument historique (France)|Monument historique]] par arrêté du {{date-|4 août 1992}}<ref>{{Base Mérimée|PA00099283}}.</ref>. Elle abrite les tombeaux de Clemente Paoli, et de Alfieru Elaminiu Pulidori. Elle renferme un tableau ''Chemin de croix'', peinture sur toile 60x80 datée du {{s-|XVIII}}, classée Monument historique<ref>{{Base Palissy|PM2B000374}}.</ref>.
+
+==== Autres patrimoines religieux ====
+* Chapelle Sant' Andria ruinée, au hameau Sevasi.
+* Chapelle de l'[[Annonciation]] dite ''l'Annunziata'' au hameau Terchini, probablement romane. Elle renferme un triptyque ''La Vierge allaitant l'Enfant entre saint [[Pierre (apôtre)|Pierre]] et sainte [[Sainte Réparate|Réparate]], [[Dieu le Père]], L'[[Annonciation]], Six saints et saintes, [[Apôtres de Jésus|Apôtres]]'', œuvre datée du {{2e|quart}} {{s-|XVI}}, classée Monument historique<ref>{{Base Palissy|PM2B000375}}.</ref>.
+* Chapelle du [[Mont Carmel|Mont-Carmel]] au hameau de Rocca Soprana.
+* Église du [[Sacré-Cœur de Jésus|Sacré-Cœur]] au cœur de l'agglomération de Ponte Leccia.
+* [[Chapelle]] Saint-[[Martin de Tours|Martin]] à Ponte Leccia.
+
+<gallery mode="packed-hover">
+Morosaglia-Sevasi Sant'Andria-5.jpg|Chapelle Sant' Andria.
+Morosaglia-Ponte-Leccia-Sacre-Coeur.jpg|Chapelle du Sacre-Cœur à Ponte Leccia.
+Morosaglia-Ponte-Leccia-Sacre_Coeur_interieur.jpg|Intérieur de la chapelle du Sacré-Cœur.
+</gallery>
+
+=== Patrimoine culturel ===
+==== Usine d'acide gallique ====
+Cet établissement industriel a été construit en 1928 au lieu-dit Cherchio à Ponte Leccia.
+Modernisée au cours des années 1930, l'usine est dotée entre autres d'atomiseurs. En 1938, l'exploitant, la "Société Anonyme des Tanins Corses" sous la direction de Guy Fardet, emploie plus de {{nombre|100}} personnes auxquelles s'ajoutent des bûcherons, des forestiers et des transporteurs et fabrique près de {{unité|3000|tonnes}} d'acide gallique exportées vers les ports de [[Londres]] et de [[Liverpool]].
+Cet établissement industriel désaffecté est repris à l'[[Inventaire général du patrimoine culturel]], dossier versé le {{date-|10 août 2006}}<ref>{{Base Mérimée|IA2B000610}}.</ref>.
+
+==== Mine de cuivre dite mine de cuivre de Ponte Leccia ====
+Les vestiges de la mine qui a été exploitée dans la deuxième moitié du {{s|XIX|e}}, sont situés en partie sur la commune de Canavaggia, sont repris à l'[[Inventaire général du patrimoine culturel]]  dossier versé le {{date-|10 août 2006}}<ref>{{Base Mérimée|IA2B000376}}.</ref>.
+
+La mine a employé jusqu'à seize personnes (12 ouvriers et 4 femmes pour le triage) en 1901.
+
+=== Patrimoine naturel ===
+==== ZNIEFF ====
+Morosaglia est concernée par quatre [[Zone naturelle d'intérêt écologique, faunistique et floristique|ZNIEFF]] de {{2e|génération}} :
+
+;Châtaigneraies et bois des versants sud du massif du San Petrone
+La zone a une superficie de {{unité|5550|ha}} et concerne 23 communes. Elle comprend les formations boisées de la [[Castagniccia]] occidentale et du [[Bozio]], composées de châtaigneraies de chênaies (chênes verts et chênes blancs), d'aulnaies cordés, et de boisements épars de résineux aux environs de Morosaglia<ref>{{ZNIEFF|type=2|no=940004202|nom=Châtaigneraies et bois des versants sud du massif du San Petrone}}.</ref>.
+
+;Grotte de Pietralbella, Tourbière Moltifao, Chênaie verte
+La ZNIEFF 940004186 d'une superficie de {{unité|1723|ha}} concerne six communes. Elle comprend la grotte de Pietralbella découverte en 1932, la tourbière de Moltifao qui se situe dans le sillon central séparant la Corse cristalline de la Corse alpine, et la chênaie verte de Piedigriggio<ref>{{ZNIEFF|type=2|no=940004186|nom=Grotte de Pietralbella, Tourbière Moltifao, Chênaie verte}}.</ref>.
+
+;Hêtraies du massif du San Petrone
+La forêt de San Pietro d'Accia est divisée en deux massifs, l'un au nord, concernant La Porta, qui s'étend du [[col de Prato]] ({{unité|985|mètres}}) jusqu'au sommet du [[Monte San Petrone|San Petrone]] ({{unité|1767|mètres}}), point culminant de la Castagniccia, et l'autre au sud qui comprend les crêtes et les versants boisés entre le Monte Calleruccio ({{unité|1484|mètres}}) et la Punta di Caldane ({{unité|1724|mètres}}). Cette forêt communale, soumise au régime forestier, est exploitée localement pour le bois de chauffage.
+La zone d'une superficie de {{unité|1887|ha}} fait l'objet de la fiche ZNIEFF 940004200 - Hêtraies du massif du San Petrone<ref>[http://inpn.mnhn.fr/zone/znieff/940004200 ZNIEFF 940004200 - Hêtraies du massif du San Petrone sur le site de l'INPN]</ref>.
+
+;Landes et pelouses sommitales du massif du San Petrone
+La zone d'une superficie de {{unité|1380|ha}} concerne 19 communes. Elle comprend trois unités distinctes, distribuées du nord au sud sur les crêtes du massif de San Petrone. [[Castello-di-Rostino]] se situe dans l'unité au nord du [[col de Prato]] où l'on trouve un ensemble de plateaux sommitaux et de croupes à faible pente qui culminent au Monte Compoli à {{nombre|1236}} mètres<ref>{{ZNIEFF|type=2|no=940004201|nom=Landes et pelouses sommitales du massif du San Petrone}}.</ref>.
+
+=== Personnalités liées à la commune ===
+[[Fichier:Morosaglia-Pascal Paoli.jpg|vignette|Pascal Paoli.|alt=]]
+* [[Hyacinthe Paoli]] (''Ghjacintu Paoli'') (''Merusaglia'' 1678 - Napuli 1763). Général en chef de la nation corse. Orateur et poète. Il avait, dès 1735, organisé la révolte contre Gênes. Le roi Théodore l’avait fait Premier Ministre et Grand Trésorier. Après que les Français commandés par Maillebois aient soumis les Corses, les chefs patriotes sont condamnés à l’exil. Ghjacintu s’en va à Naples, emmenant avec lui le second de ses enfants, Pasquale (1739). Bonfigliu Guelfucci a écrit que Ghjacintu était le plus brillant et le plus actif des défenseurs de la patrie. Qu’il ne soit pas revenu en Corse lorsque son fils fut mis à la tête de la Nation, reste un mystère.
+* [[Pascal Paoli]] (''Pasquale Filippu Antone Paoli'') (Stretta di Merusaglia {{date|5 avril 1725}} - Londres 1807). Le père du patriotisme corse. Fils de Ghjacintu et de Diunisa née Valentini. Général en chef de la Nation corse (1755-1769). Quitte la Corse pour un premier exil en Angleterre (1769-1790). Il accepte la [[Révolution française]] et la politique des assemblées Constituante et Legislative (1790-1793). Inculpé et persécuté par la [[Convention nationale|Convention]], il accepte la protection de la Grande-Bretagne (1794). Quitte la Corse pour un deuxième exil (1795-1807).
+* Clément Paoli (''Merusaglia'' 1711? - Corti 1794). Frère de Pascal. De grande foi religieuse, mais batailleur, c’était, selon l’Anglais Burnaby, un "gentleman". Élu au Conseil supérieur après l’assassinat de Gaffori (1753), il demande à Pascal de rentrer en Corse. Après la défaite de Pontenovu, il s’exile en Toscane au couvent de Valombrosa (1769-1790).
+* Pietro Della Rocca. Observantin né à ''Merusaglia''. Auteur de ''Istoria serafica della provincia osservante di Corsica''.
+* Philippe Bassoul (Morosaglia 1835 - ''Aiacciu'' 1895). Peintre décorateur.
+* Ange Tibéri
+* [[Ignace Colombani]] (1908-1988). Gouverneur de la France d’Outre-Mer. Gouverneur du Niger, de l'Oubangui et du Tchad (1951-1956, [[Liste des administrateurs coloniaux au Tchad]]). Lexicographe, journaliste à la revue « ''U Muntese'' » sous le pseudonyme ''"Petru u muntagnolu"''. Président de l’association culturelle Lingua Corsa. Poète (« Rime di Rustinu »). Écrivain des « Ricordi » (ed. Muntese), où il raconte ses souvenirs d’enfance à ''Merusaglia''. Il y immortalise, avec talent et tendresse, les célébrités du village, tel Prete Colonna, dit ''Pulverinu''.
+* [[Julien Giovannetti]] (1914-1966). [[Ténor]] [[baryton (voix)|baryton-basse]] à l'[[Opéra de Paris]], spécialiste de [[Wolfgang Amadeus Mozart|Mozart]], originaire du hameau de la Rocca Suprana où se trouve toujours sa maison.
+
+=== Héraldique ===
+{{Article connexe|Armorial des communes de la Haute-Corse}}
+{{Blason commune
+|commune = Morosaglia
+|image = Blason ville fr Morosaglia (Haute-Corse).svg
+|blasonnement = Un dextrochère armé brandissant une épée posée en barre<ref>{{Lien web |langue=fr |titre=20169 Morosaglia (Haute-Corse) |url=https://armorialdefrance.fr/page_blason.php?ville=19293 |site=armorialdefrance.fr |consulté le=2 juillet 2020}}.</ref>.
+|explications = {{Couleur manquante}} Armes de [[Pascal Paoli]], natif de la commune, et qui portait pour armes : ''D'azur au dextrochère armé d'argent tenant une épée du même, garnie d'or''.
+}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Ouvrage | prénom1 = D. | nom1 = Hollande| titre = Géologie de la Corse | collection= Société des Sciences historiques et naturelles de la Corse | série = Bulletin XXXVe année | numéro dans collection= fascicule {{373e}} à {{381e}} | année= 1917 |mois= janvier | éditeur = Imprimerie Allier Frères 26, cours de Saint-André Grenoble 1918 - Editeur Veuve Ollagnier Bastia| pages totales = 486}} -  {{Gallica|n=bpt6k57250157}}.
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes de la Haute-Corse]]
+* Piève de [[Rostino]]
+* [[Castagniccia]]
+* [[Gare de Ponte-Leccia]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Autres projets|commons=Category:Morosaglia}}
+{{Liens}}
+* {{Lien web |titre=Site de l'office de tourisme de Ponte-Leccia Morosaglia |url=http://www.tourisme-pasqualepaoli.corsica/ |site=tourisme-pasqualepaoli.corsica |consulté le=4 septembre 2026}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes de Corse}}
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Haute-Corse]]
+[[Catégorie:Chef-lieu de canton en Corse]]

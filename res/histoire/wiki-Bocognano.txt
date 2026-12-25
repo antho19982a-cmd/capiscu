@@ -1,0 +1,376 @@
+{{Infobox Commune de France
+| nom            = Bocognano
+| image          = Bocognano_village.jpg
+| légende        = Vue d’une partie du village.
+| région         = [[Corse]]
+| collectivité     = [[Corse]]
+| circonscription  =  [[Corse-du-Sud]]
+| arrondissement = [[Arrondissement d'Ajaccio|Ajaccio]]
+| canton         = [[Canton de Gravona-Prunelli|Gravona-Prunelli]]
+| insee          = 2A040
+| cp             = 20136
+ | maire           = Achille Martinetti
+ | mandat maire             = [[Élections municipales de 2026 en Corse-du-Sud|2026]]-2032
+| intercomm      = [[Communauté de communes Celavu-Prunelli]]
+| longitude      = 9.05722222222
+| latitude       = 42.0816666667
+| altitude       = 700
+| alt mini       = 338
+| alt maxi       = 2352
+| superficie     = 71.12
+| gentilé        = Bocognanais
+ | type              = Commune rurale à habitat dispersé
+ | unité urbaine     = Hors unité urbaine
+ | aire d'attraction = [[Aire d'attraction d'Ajaccio|Ajaccio]] <br><small>(commune de la couronne)</small>
+ | population    = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+| année_pop      = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+| géoloc-département = Corse
+}}
+
+'''Bocognano''' est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l’ancienne [[piève (circonscription)|piève]] de [[Celavo]] dont elle était le chef-lieu.
+
+== Géographie ==
+[[Fichier:Bocognano panorama.jpg|vignette|centré|redresse=2.4|Panorama du village. Au fond à gauche le col de Vizzavona.]]
+
+=== Situation ===
+À mi-chemin entre [[Ajaccio]] et [[Corte]], le village de Bocognano est réputé pour sa situation privilégiée au pied du [[Monte d'Oro]], ses châtaigneraies et sa cascade du voile de la mariée à l'écart du village.
+
+Bocognano est l'une des dix communes composant le [[canton de Celavo-Mezzana]]. Elle est adhérente au [[parc naturel régional de Corse]], dans le « territoire de vie » appelé « Gravona ».
+Son patrimoine naturel, la pureté de ses sources, la qualité de son accueil en font une station climatique et estivale recherchée à proximité d'Ajaccio.
+
+{{Localisation ville
+|nord-ouest=[[Pastricciola]] 
+|nord=[[Pastricciola]]
+|nord-est=[[Vivario]] 
+|est=[[Ghisoni]]
+|ville=Bocognano
+|sud-est=[[Bastelica]]
+|sud=[[Tavera]]
+|sud-ouest=[[Tavera]] 
+|ouest=[[Tavera]] 
+|enclave=
+}}
+
+=== Géologie et relief ===
+[[Fichier:Bocognano vallée Gravona.jpg|vignette|Vallée de la Gravona.]]
+
+Bocognano est une commune de montagne située dans le « [[Au-Delà-des-Monts|delà des monts]] », la partie granitique de l'île. Elle occupe un territoire ceinturé par des chaînes de hautes montagnes du [[massif du Monte Rotondo]] au Nord et du [[massif du Monte Renoso]] au Sud, au travers duquel coule la [[Gravona]]. C'est la haute vallée de la Gravona, le cours d'eau prenant sa source au flanc du [[Monte Renoso]] à {{unité|2 110|m}} d'altitude.
+
+;Limites territoriales
+[[Fichier:Bocognano Monte d'Oru.jpg|vignette|Crête du col de Vizzavona, limite nord de Bocognano.]]
+Les limites de son territoire sont marquées :
+* au Nord, par une ligne de crête partant de Punta ai Novi ({{unité|1 451|m}}) vers l'Ouest, passant par Punta alla Giagarella ({{unité|1 465|m}}), Pointe Feniccia ({{unité|1 691|m}}), Cima di Vico ({{unité|1 879|m}}), Pointe Giareto ({{unité|1 789|m}}), Pointe Laccione ({{unité|1 882|m}}), la crête de Gialgarello qui monte jusqu'à Pointe Migliarello ({{unité|2 254|m}}) à l'Ouest ;
+* à l'Est, par une ligne de crête passant par Punta Cancellone ({{unité|2 120|m}}), Bocca di Fontanella ({{unité|1 894|m}}), Punta del Ceppo ({{unité| 1 632|m}}), Punta alla Corbajola ({{unité|1 457|m}}), le col de [[Vizzavona]] ({{unité|1 163|m}}), Punta Grado ({{unité|1 602|m}}), Punta Scarpiccia ({{unité|1 813|m}}), Punta dell'Oriente ({{unité|2 112|m}}) (la ligne formée par ces trois sommets marque la limite Sud-Ouest de la [[forêt de Vizzavona]] - [[Vivario]]), Pinzi Corbini, jusqu'à Punta Baccinello ({{unité|2 247|m}}), atteignant le Monte Renoso ({{unité|2 352|m}}) « à cheval » sur [[Ghisoni]], [[Bastelica]] et Bocognano ;
+* au Sud, par une ligne de crête passant par [[Punta alla Vetta]] ({{unité|2 255|m}}), Punta Capannella ({{unité|2 250|m}}), Monte di Pozzolo ({{unité|2 029|m}}) à l'extrême Sud de la commune. De là, la ligne suit le cours du ruisseau de Pozzolo pour reprendre une autre ligne de crête passant par Punta Farajello ({{unité|1 634|m}}), Filo di Mela, traverse le cours du ruisseau de Spelonche, franchit le flanc méridional de Punta Ruggiaccio ({{unité|1 263|m}}), suit le cours du ruisseau de Frasseto qui se prolonge par le ruisseau de Piana, et atteint la Gravona. De là, la ligne suit la Gravona, tantôt sur sa rive droite, tantôt sur sa rive gauche, jusqu'à la confluence du ruisseau d'Erbajolo.
+* à l'Ouest, la limite se matérialise par le cours du ruisseau d'Erbajolo qui prend en amont le nom de ruisseau d'Agnarona, jusqu'à Muratello, puis se dirige sur Punta ai Novi en passant par bocca Muratello ({{unité|1 214|m}}).
+
+=== Hydrographie ===
+[[Fichier:Bocognano ruisseau de Trotto.jpg|vignette|Ruisseau de Trotto.]]
+
+{{article détaillé|Gravona{{!}}La Gravona}}
+
+Le réseau hydrographique est dense. La rivière [[Gravona]] est alimentée par de nombreux ruisseaux dont seuls sont nommés sur les cartes : 
+* rive droite : le ruisseau de Foce<ref>{{Sandre|Y8300500|Ruisseau de Foce|consulté le=19 novembre 2014}}.</ref>, le ruisseau de Leccia Rossa<ref>{{Sandre|Y8301020|Ruisseau de Leccia Rossa|consulté le=19 novembre 2014}}.</ref>, la Ricchiusa<ref>{{Sandre|Y8300520|la Ricchiusa|consulté le=19 novembre 2014}}.</ref>, le ruisseau de Pruniccia<ref>{{Sandre|Y8300560|Ruisseau de Pruniccia|consulté le=19 novembre 2014}}.</ref>, le ruisseau de Casella<ref>{{Sandre|Y8301120|Ruisseau de Casella|consulté le=19 novembre 2014}}.</ref>, le ruisseau de Pentica<ref>{{Sandre|Y8300600|Ruisseau de Pentica|consulté le=19 novembre 2014}}.</ref>, le ruisseau d'Erbajolo<ref>{{Sandre|Y8301380|Ruisseau d'Erbajolo|consulté le=19 novembre 2014}}.</ref> ;
+* rive gauche : le ruisseau de Landagliaccio<ref>{{Sandre|Y8301060|Ruisseau de Landagliaccio|consulté le=19 novembre 2014}}.</ref>, le ruisseau de Bronco<ref>{{Sandre|Y8300540|Ruisseau de Bronco|consulté le=19 novembre 2014}}.</ref>, le ruisseau de Piana<ref>{{Sandre|Y8300580|Ruisseau de Piana|consulté le=19 novembre 2014}}.</ref>.
+
+Au nord-est de Busso, se trouve une mini-centrale hydroélectrique sur la Gravona.
+
+De nombreuses sources jaillissent sur son territoire et forment des fontaines naturelles.
+
+À moins de {{unité|300|m}} à vol d'oiseau du pont de Salicio sur la route D27, se trouve [[#La cascade du Voile de la mariée|la cascade du Voile de la mariée]], créée par la chute du ruisseau de Trotto<ref>{{Sandre|Y8301300|Ruisseau de Trotto|consulté le=30 octobre 2015}}.</ref>, affluent du ruisseau de Piana.
+
+=== Climat et végétation ===
+Le territoire a une végétation étagée. Sous les crêtes rocheuses, nues, apparaissent des [[aulne]]s odorants (''u bassu'' en corse), denses, impénétrables, puis les hêtraies, de part et d'autre du haut de la vallée. À l'étage inférieur, le manteau végétal est boisé, composé majoritairement de [[Quercus ilex|chênes verts]] et de pins maritimes, sans véritable forêt, puis la [[Castanea sativa|châtaigneraie]] située dans une zone comprise entre {{nombre|600}} et {{unité|800|mètres}}. Les châtaigniers plantés le long de la route au Nord du village attirent de nombreux ramasseurs et cueilleurs au moment de l'éclosion des [[Bogue (botanique)|bogues]] à l'automne.
+
+Trois forêts communales<ref>{{Lien web |titre=Observatoire de l'environnement de Corse Données territoriales microrégion Ajaccio |url=http://observatoire.oec.fr/modules.php?name=Sections&sop=printpage&artid=3001 |site=oec.fr |brisé le=26 octobre 2026 |archive-url=https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fobservatoire.oec.fr%2Fmodules.php%3Fname%3DSections%26sop%3Dprintpage%26artid%3D3001 |archive-date=11 décembre 2011}}.</ref> couvrent une grande partie de la commune :
+* Bocognano/Pastricciola/Tavera ({{unité|1451|ha}}) ;
+* Bastelica/Bocognano ({{unité|3957|ha}}) ;
+* Azzana/Bocognano/Pastricciola/Rezza/Tavera ({{unité|1045|ha}}).
+
+=== Voies de communication et transports ===
+[[Fichier:Vue de Bocognano.JPG|vignette|Vue de Bocognano du haut du viaduc ferroviaire.]]
+==== Accès routiers ====
+Bocognano est accessible par la route ([[Route nationale 193|RN 193]]) devenue (RT 20), depuis [[Ajaccio]] distant de {{unité|36|km}}, et [[Corte]] distant de {{unité|41|km}}. Pour venir de Corte, il faut franchir le col de Vizzavona (altitude {{unité|1163|m}}). En période hivernale, il est prudent de se munir de chaînes où d'équipements.
+
+La {{nobr|D 27}} est une route départementale qui relie la [[Route nationale 193|RN 193]] (RT 20) depuis Bocognano à la [[Route nationale 196|RN 196]] jusqu'à [[Cauro]]. Cette petite route permet de rejoindre le village voisin de Bastelica après un parcours sinueux de {{unité|22|km}} en franchissant le col de la Scalella ({{unité|1193|m}}). A savoir que celui-ci est quelquefois fermé en période hivernale.
+
+Bocognano se trouve sur la « Route des Sens Authentiques ''Strada di i Sensi'' » dans la microrégion ''I Trè Vaddi'' (''Prunelli, Gravona, Cruzini'') du CREPAC (Comité régional d'expansion et de promotion agricole de la Corse).
+
+===== La déviation de Bocognano de la RT 20 =====
+[[Fichier:Bocognano Travaux déviations RN193.jpg|vignette|Travaux de terrassement du contournement du village par déviation de la RN 193.]]
+Grâce notamment au programme exceptionnel d'investissements, l'année 2005 a été marquée par le démarrage d'un grand chantier :
+
+La déviation de Bocognano s'inscrit dans le cadre du programme de modernisation de la [[Route nationale 193|RN 193]] (axe Ajaccio-[[Bastia]]) de la RT 20, au sein du schéma directeur des routes nationales de Corse.
+Il s'agit de construire et d'aménager la déviation de la RN 193 afin d'éviter la traversée du vieux village, depuis le virage d'Ambaraccia au Sud, jusqu'au pont de Sellola au Nord.
+
+Cette nouvelle route de {{unité|4.5|km}} permet de dévier environ {{unité|6|km}} de routes sinueuses, ainsi que la difficile traversée du village à la période estivale.
+
+Un [[Tunnel de Bocognano|tunnel nommé ''Aria piana'']], long de {{unité|445|m}}, a dû être percé sur son tracé à forte pente, qui part du rond-point à la jonction des RN 193 (RT 20) et D 27 - {{unité|624|m}} jusqu'au pont de Sellola {{unité|876|m}}. Le tunnel est complété par le [[viaduc de Bocognano]] ({{unité|274|m}}).
+
+L'opération a été globalement cofinancée par l'Europe à hauteur de 32 %, l'État à hauteur de 29 % et la [[Collectivité territoriale de Corse]] à hauteur de 39 %.
+
+Quelques chiffres : 
+* 47 M€ HT au départ (revu à la hausse : 70M€ HT fin 2007) pour un nouveau tracé de {{unité|5.5|km}} au lieu des 7 actuels ;
+* lancement des appels d’offres : {{date|janvier 2004}} ;
+* attribution du premier appel d'offres : {{date|octobre 2005}} ;
+* nouvelle attribution du marché : {{date|février 2006}} ;
+* démarrage des premiers travaux : {{date|novembre 2005}} ;
+* mise en service : printemps 2010.
+
+==== Transports ====
+;Transport ferroviaires
+{{article détaillé|Gare de Bocognano}}
+[[Fichier:Viaduc Bocognano.JPG|vignette|Viaduc de la ligne ferroviaire au-dessus de la commune.]]
+Bocognano est desservie par la ligne des [[Chemins de fer de Corse]]. Elle est dotée d'une [[Gare de Bocognano|gare]].
+{{article détaillé|Gare de Bocognano}}
+
+Bocognano est distant de {{unité|38|km}} de l'[[Aéroport d'Ajaccio-Napoléon-Bonaparte]], l'aéroport le plus proche, et de {{unité|42|km}} du port de commerce d'Ajaccio.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Bocognano est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2A040|bocognano|Bocognano}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction d'Ajaccio]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|79|communes}}, est catégorisée dans les aires de {{formatnum:50000}} à moins de {{Unité|200000|habitants}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction d'Ajaccio |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/098-ajaccio |site=insee.fr |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (98,8 % en 2018), une proportion sensiblement équivalente à celle de 1990 (98,1 %). La répartition détaillée en 2018 est la suivante : 
+forêts (50,3 %), espaces ouverts, sans ou avec peu de végétation (28,1 %), milieux à végétation arbustive et/ou herbacée (20,4 %), zones urbanisées (0,9 %), zones agricoles hétérogènes (0,3 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.05722222222&y=42.0816666667&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2A040-Bocognano-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+== Urbanisation ==
+Bocognano est un gros bourg de montagne, s'étalant à une altitude moyenne de {{unité|650|mètres}}. Il est composé de onze hameaux : Celli, Busso, Poggiola, Moraschi et Corsacci étant les plus importants, Pietrajolo, Quercioli, la Gare, Colleta, Villanova et Erbajo.
+
+Les habitants étaient autrefois des bergers nomades qui pratiquaient la [[transhumance]] ; ils passaient les estives en montagne (''a muntagnera'') et l'hiver sur le littoral (''l'impiaghjera''), particulièrement dans la plaine d'[[Afa]]. L'abbé [[Francesco Maria Accinelli|Accinelli]] en rapportait : {{Citation bloc|''Gli abitanti di Bognano uno de luoghi più alpestri della Pieve di Celavo per lo più sogliono andare ad abitare nella Spiaggia di Affa distante 5 miglia da Aiaccio, ovè una chiesuola di S. Anto Abbate, ove si celebra la Messa per loro Commodo''.|[[Francesco Maria Accinelli]] in ''L’histoire de la Corse vue par un Génois du {{s|XVIII}}''}}
+
+Les maisons à deux ou à trois étages et aux toits de tuiles rouges, présentent des façades austères, crépies. Quelques petits commerces sont ouverts à Corsacci (bar, boulangerie, boucherie, restaurant, etc.).
+
+Bocognano dispose d'un bureau de Poste, de l'Office de Tourisme de la Haute-Gravona à Corsacci ouvert à la saison, d'une école élémentaire, d'un centre de {{1re|intervention}} de Sapeurs-Pompiers et d'une brigade de Gendarmerie Nationale.
+
+Jadis, existait au-dessus du hameau de Busso, le château du comte de Busso. Une légende dit qu'on peut apercevoir certains soirs, à la nuit tombée, des flammes près du château. Elles viendraient des âmes damnés du comte et de ceux qui ne peuvent trouver le repos.
+
+Il existe de nombreuses bergeries en altitude, beaucoup n'étant plus occupées pour les estives.
+
+== Toponymie ==
+En [[Corse (langue)|corse]] la commune se nomme ''{{langue|co|Bucugnà}}'' (prononcé [{{MAPI|b|u|k|u|ˈ|ɲ|a}}]).
+
+== Histoire ==
+=== Antiquité ===
+Le site était déjà occupé dans l'Antiquité.<br /> 
+[[Sénèque]] admet qu'une partie des habitants de la Corse et qu'une partie de la langue parlée dans l'île au {{s-|I}} de notre ère soient d'origine ligure.
+[[Henri d'Arbois de Jubainville|M. d'Arbois de Jubainville]] considère les noms de lieu formés au moyen du suffixe - asco, - asca, comme étant d'origine ligure<ref>[https://archive.org/stream/lacorsedanslant00poligoog/lacorsedanslant00poligoog_djvu.txt ''La Corse dans l'Antiquité et le Haut Moyen Âge'' Lib. A. Fontemoing Paris 1907 {{p.|30}}]</ref>.
+
+Selon les études de l'historien [[Xavier Poli]], certains lieux mentionnés par [[Ptolémée]] semblent correspondre à des lieux aujourd'hui existants : la [[Civitas|civitates]] de Mora dans la vallée de la [[Gravona]] (l'une des trente-trois civitates que comptait la Corse) correspondrait à Moraschi, un hameau de Bocognano<ref>[https://archive.org/stream/lacorsedanslant00poligoog/lacorsedanslant00poligoog_djvu.txt La Corse dans l'Antiquité et le Haut Moyen Âge - {{p.|62}}]</ref>.
+Ses recherches des noms de lieu mentionnés par Ptolémée sur les cartes topographiques, révèlent le pic Mora, entre Afa et Alata, le pic Muraffia, au sud de Tavera, et Moraschi, près de Bocognano, confirmant ainsi son analyse.
+
+La vallée de la Gravona était habitée par le peuple des Cervini (ou Cruzzini ?).
+D'après Ptolémée, les Cervini occupaient la partie occidentale, au-dessous du Mons Aureus ([[monte d'Oro]]), dont la situation est ainsi déterminée dans les manuscrits : 30°45' de longitude et 40°45' de latitude et pour l'[[oppidum]] de Mora, 30° 30' 40°<ref>[https://archive.org/stream/lacorsedanslant00poligoog/lacorsedanslant00poligoog_djvu.txt La Corse dans l'Antiquité et le Haut Moyen Âge - {{p.|110}}]</ref>.
+
+=== Moyen Âge ===
+Au {{s|XV}}, la [[Office de Saint Georges|banque de Saint-Georges]], par acte du {{date|12 juillet 1463}}, abandonnait la Corse au duc de Milan moyennant une rente de deux mille livres. En 1467 tous les habitants de la Corse étaient appelés à [[Biguglia]], pour y prêter, entre ses mains, serment de fidélité au nouveau possédant. Les feudataires de l'[[Au-Delà-des-Monts]] étaient disposés à rendre hommage à son mandataire ; mais une querelle qui dégénéra en rixe entre les habitants du [[Nebbio]] et les hommes d'armes de la suite des [[Cinarca (château)#Les Cinarchesi|''Cinarchesi'']], coupa court à ces bonnes dispositions. S'ensuivit une longue guerre. L'[[Office de Saint Georges|Office de San Giorgio]], moyennant deux mille écus d'or, récupère les droits sur la Corse. [[Giovan Paolo di Leca]] et [[Rinuccio Della Rocca]] furent les deux derniers feudataires en lutte contre les Génois. Avant d'être complètement défaits le {{date|29 mars 1489}}, ils battront à Bocognano les hommes envoyés par la Banque<ref>[[Pierre-Paul Raoul Colonna de Cesari Rocca|Colonna de Cesari Rocca]] [https://archive.org/stream/histoiredecorse00colouoft#page/n5/mode/2up Louis Villat in ''Histoire de Corse'' - Ancienne Librairie Furne Boivin & Cie Éd. 1916]</ref>.
+
+Vers 1520, ''lo Pè di Bocogani'' était un des lieux habités de la pieve de Carceri ou [[Celavo]] qui comptait alors environ {{nombre|1000}} habitants. Les lieux habités de la pieve s'appelaient ''li Peri, lo Poggio, l’Ulmo, la Salasca, Cortiggiato, Cottoli, Carbuggia, Aogiani, lo Taxo, la Marinchia, Cavalli, Sant’Antonio, lo Poggio di Canivagia, lo Busso, lo Canavagia, Tavera, lo Canipalde, li Muraschi, li Corsachi, li Quercioli, lo Pè di Bocogani, Villanova, le Celle, Tavaco, Vero''<ref name="ADECEC">{{Lien web |titre=Éléments pour un dictionnaire des noms propres Corse A-D. Monti |url=http://www.adecec.net/adecec-net/parutions/nommi2.html |site=adecec.net |brisé le=26 octobre 2026 |archive-url=https://web.archive.org/web/20080611134622/http://www.adecec.net:80/adecec-net/parutions/nommi2.html |archive-date=11 juin 2008}}.</ref>.
+
+=== Temps modernes ===
+==== La Grande révolte des Corses contre les Génois (1729 - 1769) ====
+Après les premiers soulèvements des habitants du [[Bozio]] et du [[Rostino]] en 1729, le gouverneur génois Pinelli envoie des troupes pour mater la rébellion.
+Dans sa Chronologie des évènements, Antoine-Dominique Monti rapporte les faits suivants relatifs à la participation des habitants de la [[piève (circonscription)|piève]] de [[Celavo]] contre l'occupant [[République de Gênes|génois]]<ref>{{Lien web |titre=La Grande révolte des Corses contre les Génois 1729-1769 A-D Monti ADECEC 1979 |url=http://www.adecec.net/adecec-net/parutions/granderevoltecorse2.html |site=adecec.net |brisé le=26 octobre 2026 |archive-url=https://web.archive.org/web/20090123174316/http://adecec.net:80/adecec-net/parutions/granderevoltecorse2.html |archive-date=23 janvier 2009}}.</ref> :
+* 1730 - Mars. {{Citation|Les populations de la [[Cinarca]] ([[Sari-d'Orcino]]) encerclent [[Ajaccio]] mais se retirent rapidement. (Toute l'année des actions militaires sans coordination sont entreprises par les Corses : [[Algajola|Algaiola]] est assiégée pendant quelques jours ; les populations d'[[Aullène]] et [[Zérubia]] cherchent querelle à [[Bonifacio]] ; celles de [[Vico (Corse-du-Sud)|Vico]] dévastent les terres des Grecs de [[Paomia]] ; Aiacciu est harcelé par les habitants de l'Ornanu, ([[Santa-Maria-Siché]]), du Tavalu ([[Zicavo]]), de la Rocca ([[Sartène]]), d'Istria ([[Olmeto]]), du Celavu (Bucugnanu) et de la Cinarca. Les Génois ne peuvent se permettre la riposte par les armes, si ce n'est de brèves actions comme celles qui aboutissent aux incendies de Vicu et de [[Furiani]]}}.
+* 1734 - Mars. Les Nationaux encerclent Corte. Mouvements concertés des troupes génoises pour débloquer la ville. Des troupes convergent de [[Casinca]] (Paoli les repousse à [[Venzolasca]]), d'[[Aléria]] (elles sont contraintes de se réfugier à San Pellegrinu), d'Aiacciu, Cattaneo envoie {{nombre|200}} hommes par Bucugnanu et [[Vivario]] (attaqués, ils font demi-tour par Bastelica), et du [[Niolo]] ({{nombre|300}}hommes, des Grecs pour la plupart, s'étant embarqués à Aiacciu pour [[Sagone]]). Attaqués par Castineta à Camputile (Niolo), ils se replient sur [[Vico (Corse-du-Sud)|Vico]]. Le {{date|12 avril 1734}}, le capitaine Cleter, commandant la citadelle de Corti, capitule et se rend.
+* 1739 - le {{date|27 juillet}}, le marquis de [[Jean-Baptiste Desmarets|Maillebois]] arrive à Bucugnanu qui était déjà désarmé depuis le 21.
+* 1749 - 15 et {{date|16 février}}. À Aiacciu, Cursay réunit les commissaires des pièves du Delà pour décider de l'administration de la justice, de la réparation des routes et de la perception de l'impôt. Des troupes françaises s'installent à Sartè, Istria, Ornanu, Bucugnanu et Vicu.
+En {{date|septembre 1753}}, don Ignaziu Malgrani était curé de Bucugnanu.
+* 1769 - {{date|2 juin}}. Défait, [[Pascal Paoli]] quitte Vivario pour Bucugnanu, puis [[Bastelica]], la Rocca et [[Porto-Vecchio]].
+
+==== La Révolution française et la Corse ====
+* 1790, après la [[Révolution française|Révolution]], la piève de [[Celavo]] devient le canton de Celavo, puis en 1793 le canton de Bocognano.
+* 1793 : halte à Bocognano du lieutenant colonel [[Bonaparte]] qui revenait d'une consulte à Corte. Il y avait rencontré Pascal Paoli de retour en Corse après vingt années d'exil. Les deux hommes sont en conflit, Bonaparte refusant que la Corse se sépare de la France. Le général Paoli demande l'aide de la puissante famille Moretti pour ne pas laisser repartir Bonaparte. Le futur Napoléon {{Ier}} ne devra la vie qu'avec l'aide de Jean Vizzavona, un de ses parents, de Ange Toussaint Bonelli "Anghjulu Santu" dit Santu Ricci son guide et de l'intervention fortuite de la femme du clan Moretti.
+Vizzavona et Bonelli figurent dans le testament de Napoléon, il leur légua une somme d'argent en signe de reconnaissance. Voir le lien ci-dessous ''[[Une page d'histoire inédite]]'' de [[Guy de Maupassant]].
+----
+* 1851 - Bocognano et [[Valle-di-Mezzana]] cèderont partie de leur territoire pour la création de la nouvelle commune d'[[Afa]].
+{{article détaillé|Afa#Histoire{{!}}Création de la commune d'Afa}}
+* 1869 - le poète vagabond [[Albert Glatigny]] est emprisonné plusieurs jours à Bocognano ; un gendarme l'avait pris à tort pour le tueur Charles Jud<ref>{{Lien web |auteur1=Jacques Simon Timotei |titre=Personnages célèbres : Joseph-Albert-Alexandre Glatigny (1839-1873) |url=http://www.corsicamea.fr/personnages/18_glatigny.htm |site=corsicamea.fr |date=2007 |brisé le=26 octobre 2026 |archive-url=https://web.archive.org/web/20190630080845/https://www.corsicamea.fr/personnages/18_glatigny.htm |archive-date=30 juin 2019}}.</ref>.
+
+=== Époque contemporaine ===
+* 1954 - Bocognano, qui comptait 646 habitants, est le chef-lieu du canton de Bocognano composé des communes de Bocognano, [[Carbuccia]], [[Tavera]], [[Ucciani]] et [[Vero]].
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu|Début=maire en 1897|Fin=?|Identité=Martin Muraccioli|Parti=|Qualité=}}
+{{Élu |Début= 1965 |Fin= 1983|Identité= Pierre Muraccioli|Parti= |Qualité= }}
+{{Élu |Début= 1983 |Fin= 2014|Identité= Martin Muraccioli |Parti= [[Union pour la démocratie française|UDF]] puis [[Union pour un mouvement populaire|UMP]] |Qualité= }}
+{{Élu actuel |Début= 2014 |Fin=   |Identité= Achille Martinetti |Parti= [[Sans étiquette|SE]] |Qualité= }}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+{{...}}
+
+=== Manifestations culturelles et festivités ===
+==== Festimonti ====
+Festimonti est le festival annuel de la montagne. Il est organisé depuis 2001, par l'association ''U Liamu Gravunincu'' en collaboration avec la commune de Bocognano. Sa vocation est d'animer, promouvoir et valoriser la microrégion de la vallée de la Gravona.
+
+La manifestation a lieu le dernier week-end de septembre ou le {{1er}}  du mois d'octobre.
+
+==== Fiera di a Castagna ====
+[[Fichier:Bocognano stand foire Castagna.jpg|vignette|left|Un des stands « Châtaignes » de la foire Castagna]]
+[[Fichier:Vivario châtaignes.jpg|vignette| Gogue de Châtaignes à maturité]]
+la Foire de la [[châtaigne]] est certainement la plus célèbre des foires agricoles en Corse, l'une des plus anciennes, régulières et dont le succès ne se dément pas d'année en année... Depuis 1982, ''a Fiera di a Castagna'' a lieu le premier week-end de décembre. Organisée par le Foyer Rural ''U castagnu'', cette foire est l'événement roi de la fin d'année : elle attire des milliers de visiteurs venus des quatre coins de l'île et plus de 150 exposants.
+
+Ses principes : {{citation|Elle a toujours été l'affirmation de la volonté de maîtriser le développement de la ruralité à partir des ressources naturelles du territoire, des savoir-faire productifs et de l'aptitude à l'ouverture et au partage de toute une communauté}}<ref>Achille Martinetti dans son Édito in ''Fiera di a Castagna {{XXIXe}} edizioni 9, {{10e}} 11 di dicembre 2011 Bucugnà''</ref>.
+
+Sous une structure de {{unité|3000|m|2}}, les meilleures productions agroalimentaires et artisanales de l’île sont représentées. Si la châtaigne, et en particulier la farine, est la reine de la manifestation, on y trouve également les produits certifiés tels que le miel, le [[brocciu]], la noisette, le vin, l'huile d'olive… mais pas la charcuterie<ref group=Note>On peut se restaurer et déguster les premiers [[figatelli]] en sandwiches dans des stands de restauration installés à l'extérieur</ref>. Les confiseries et chocolats, la pâtisserie, la bière et les fromages sont aussi à l'honneur.
+
+L’artisanat d’art est aussi très bien représenté à travers la poterie, la coutellerie, le travail du bois… La manifestation s’est fondée sur une charte stricte de qualité des produits.
+
+Des stands exposent la littérature corse dans tous ses domaines, d'autres permettent de retrouver les vieilles chansons et mélodies sur [[CD-ROM]].
+
+L'animation est assurée par la radio locale [[France Bleu Corse Frequenza Mora]].
+
+À noter que le [[Pays basque]] est revenu en 2011, pour la troisième fois, faire découvrir et redécouvrir ce que ce riche terroir a à offrir.
+
+=== Santé ===
+{{...}}
+
+=== Cultes ===
+Le seul lieu de culte est catholique. L'église paroissiale [[#Église Sainte-Lucie|''Santa Lucia'']] relève du [[diocèse d'Ajaccio]].
+
+=== Vie locale ===
+{{...}}
+
+=== Sports ===
+==== Randonnées ====
+* Le GR 20 qui arrive du Nord par Punta de Pinzi Corbini ({{unité|2021|m}}) et Punta Muratello ({{unité|2141|m}}), évite le territoire de Bocognano pour suivre le cours de l'Agnone ([[Vivario]]) sur le versant oriental de la crête menant au col de Vizzavona.
+* Le refuge di l'Onda du [[Parc naturel régional de Corse|PNRC]] ({{unité|1431|m}}), se situe à {{unité|2.5|km}} « à vol d'oiseau » de la Pointe Migliarello qui marque l'extrémité nord de la commune.
+* Le sentier de Bocognano à Tavera de gare à gare, {{unité|8|km}} / 4 h.
+
+==== Football ====
+Le Sporting Club Bocognano est le club de football du village.
+Il a été créé en 1986 sous l'impulsion de jeunes du village. Il évolue aujourd'hui en Division d'honneur et compte 180 licenciés. Outre son équipe première, le club compte 6 catégories de jeunes, des débutants au U19.
+Le club évolue au stade municipal situé au Sud du village. Le stade a été rénové en 2009 et est doté d'une pelouse synthétique.
+
+Les présidents depuis sa création : Michel Galea - François Mancini - Francis Padovani - François Casasoprana - Franck Risterucci (depuis 2001).
+
+Le club dispose d'un site internet<ref>{{Lien web |titre=Le S.C.Bocognano sur le net |url=http://www.scboco.com |site=scboco.com}}.</ref> et évolue en Regional 1.
+{{clr}}
+
+== Économie ==
+{{...}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+* Monument aux morts
+* Calvaire situé route de la gare avec également une inscription : « ''DON DE Mr CESAR MUFRAGG en reconnaissance A St LUCIE'' ».
+* [[Tunnel de Vizzavona|Tunnel ferroviaire de Vizzavona]] d'une longueur {{unité|3950|m}}. L'entrée Sud du tunnel est située sur le territoire de la commune.
+* Viaduc ferroviaire en maçonnerie sur le ruisseau de Sant'Andria.
+* Viaduc de chemin de fer en maçonnerie à sept arches de Granatu.
+
+==== Église Sainte-Lucie ====
+[[Fichier:Bocognano Sainte-Lucie.jpg|vignette|Église Sainte-Lucie avec son clocher décentré]]
+L'[[église paroissiale]] Sainte-[[Lucie de Syracuse|Lucie]], ancienne chapelle romane, est devenue église au {{s-|XVIII}}. Édifiée par les Génois, elle a été restaurée au {{s-|XIX}}. Une niche est située au-dessus de la porte, garnie d'une statue de la [[Vierge Marie]] avec une inscription: « ''MONSTRA TE ESSE MUTREM'' ». Le clocher décentré est construit devant l'église, {{unité|25|mètres}} en avant, et porte l'inscription « ''1768 F.F.F.F.F'' ».
+
+L'église renferme un tableau, ''sainte Lucie'', de la fin {{s-|XVII}}, peinture à huile sur toile offerte par le capitaine Jean Vizzavona et propriété de la commune. L'œuvre est classée [[Monument historique (France)|Monument historique]] par arrêté du {{date|20 février 1978}}<ref>{{Base Palissy|PM2A000062}}.</ref>. Un cimetière est implanté tout autour de l'édifice (un autre existe au-dessus de la jonction de la [[Route territoriale 20|T20]] et de la D27).
+
+==== Funtanone ====
+[[Fichier:Fontaine du village de Bocognano.jpg|vignette|''Funtanone'' - fontaine au coeur du village]] 
+Il s'agit d'une fontaine monumentale située sur la place du village, au bord de la route à côté de la mairie. Elle est constituée de deux poteaux en pierre de taille avec un remplissage de galets et un toit en pierres taillées, construite en 1883 et appelée ''Funtanone''.
+
+=== Patrimoine culturel ===
+==== U Palazzu di Bucugnà ====
+[[Fichier:Ecomusée U Palazzu.jpg|alt=Ecomusée U Palazzu|vignette|Ecomusée ''U Palazzu'']]
+''U Palazzu'' a été construit entre la fin du {{s-|XVIII}} et le début du {{s-|XIX}} à la demande de [[Napoléon Ier|Napoléon Bonaparte]]<ref>[https://www.corsematin.com/article/article/u-palazzu-di-bucugna-lhistoire-de-la-gravona-a-travers-les-siecles] ''U Palazzu di Bucugnà'', Corse-matin du 13 août 2016</ref>, qui souhaitait disposer d'une résidence d'été à Bocognano, village de ses aïeux. Située au cœur du village, cette bâtisse au caractère intime est en partie aménagée en écomusée. Il présente quelques aspects significatifs du mode de vie traditionnel de ce territoire. Les collections rassemblent plusieurs dizaines d'objets : meubles, vêtements, outils, photographies...
+
+L'Office de Tourisme de la Haute Vallée de la Gravona est situé au rez-de-chaussée du bâtiment.
+
+=== Patrimoine naturel ===
+==== Parc naturel régional ====
+{{article détaillé|Parc naturel régional de Corse}}
+Bocognano est une commune adhérente au [[Parc naturel régional de Corse]]<ref>{{Lien web |titre=Le Parc naturel régional de Corse sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR8000012 |site=mnhn.fr |brisé le=26 octobre 2026 |archive-url=https://web.archive.org/web/20230405001030/https://inpn.mnhn.fr/espace/protege/FR8000012 |archive-date=5 avril 2023}}.</ref>, dans son « territoire de vie » appelé "Gravona".
+
+==== ZNIEFF ====
+Bocognano est concernée par six [[Zone naturelle d'intérêt écologique, faunistique et floristique|ZNIEFF]] de {{2e|génération}} :
+
+;Cirques et lacs glaciaires du Monte Renoso
+La zone couvre une superficie de {{unité|1762|ha}} des communes de Bocognano, [[Ghisoni]] et [[Bastelica]]<ref>{{ZNIEFF|type=2|no=940004171 |nom=Cirques et lacs glaciaires du Monte Renoso}}.</ref> ;
+
+;Crêtes et hauts versants asylvatiques du Monte Renoso
+Le massif du Renoso qui s'étend du [[col de Vizzavona]], au Nord, jusqu'au [[col de Verde]], au Sud, est prolongé au Sud-Ouest par deux chaînes de montagnes moins hautes qui délimitent les hautes vallées du Prunelli et de l'Ese. C'est un véritable château d'eau d'une partie de la Corse du Sud ; il donne naissance aux fleuves Gravona, Prunelli, Taravo et Fiumorbo. La zone couvre une superficie de {{unité|5 111|ha}}<ref>{{ZNIEFF|type=2|no=940004214 |nom=Crêtes et hauts versants asylvatiques du Monte Renoso}}.</ref> ;
+
+;Crêtes et hauts versants asylvatiques du Monte Rotondo
+La zone d'une superficie de {{unité|34 310|ha}}, est constituée par les crêtes et les hauts versants du Massif du [[Monte Rotondo|Rotondo]]<ref>{{ZNIEFF|type=2|no=940004246 |nom=Crêtes et hauts versants asylvatiques du Monte Rotondo}}.</ref> ;
+
+;Hêtraie de Selolla
+La zone couvre une superficie de {{unité|360|ha}} de la seule commune de Bocognano<ref>{{ZNIEFF|type=2|no=940004215 |nom=Hêtraie de Selolla}}.</ref> ;
+
+;Hêtraie du col de Vizzavona
+[[Fichier:Vizzavona chemin forestier.jpg|vignette|Hêtraie du [[col de Vizzavona]]]]
+La zone couvre une superficie de {{unité|870|ha}} des communes de Bocognano, [[Ghisoni]] et [[Vivario]]. Elle occupe le versant Nord de la Punta dell'Oriente entre {{unité|850|mètres}} d'altitude, un peu en aval de la gare de Vizzavona, et {{unité|1 600|mètres}}<ref>{{ZNIEFF|type=2|no=940004212 |nom=Hêtraie du col de Vizzavona}}.</ref> ;
+
+;Sommets du Monte d'Oro et de la Punta Migliarello
+La zone couvre une superficie de {{unité|611|ha}} des communes de Bocognano, [[Pastricciola]] et Vivario. Troisième massif montagneux de [[Haute-Corse]], le [[Monte d'Oro]] constitue un ensemble bien individualisé, matérialisé par deux sommets principaux, le Monte d'Oro qui culmine au Sud-Ouest et atteint {{unité|2 389|mètres}} et la Punta Migliarello {{unité|2 254|mètres}}<ref>{{ZNIEFF|type=2|no=940004179 |nom=Sommets du Monte d'Oro et de la Punta Migliarello}}.</ref>.
+
+==== Natura 2000 ====
+Le site Natura 2000 du Monte d’Oro/Vizzavona (référence FR 9400579), ensemble divisé en deux zones disjointes d'une superficie de {{unité|2 544|hectares}}, s’étend sur les territoires communaux de [[Vivario]] et de Bocognano.
+
+{{unité|1 254|ha}} des terrains, répartis en {{unité|489|ha}} de forêt territoriale ([[Forêt de Vizzavona|Vizzavona]]) et {{unité|765|ha}} de forêt communale (Vivario, Bocognano), bénéficient du régime forestier. La forêt communale de Bocognano n'est pas aménagée forestièrement.
+
+==== La cascade du Voile de la mariée ====
+[[Fichier:Voile de la mariée, près de Bocognano.JPG|vignette|la Cascade du voile de la mariée]]
+La remarquable cascade se trouve à environ {{unité|300|m}} en amont du pont Salicio de la route D27, sur le ruisseau de Trotto.
+
+=== Personnalités liées à la commune ===
+[[Fichier:Ucciani.Pierre (tabl) Corse, Antoine Bellacoscia, bandit d'honneur de Bocognano, (huile sur toile) 41x33, Coll. Ucciani.jpeg|vignette|<center>''[[Antoine Bonelli]] dit [[Bellacoscia]]''</center><br><center>bandit d'honneur de Bocognano</center><br><center>du peintre corse [[Pierre Ucciani]].</center>]]
+
+* [[Ange-Mathieu Bonelli]] (1728-1796), dit ''Zampaglinu'', originaire de Bocognano. Avec une bande armée dite des ''Granfioni'', il organise la résistance à l’occupation française. Il rejoint [[Pascal Paoli]] à Londres (1778). Après la [[Révolution française|Révolution]] de [[1789]], il revient en Corse, devient le protecteur du jeune [[Napoléon Ier|Napoléon]] et se déclare opposé au royaume anglo-corse. Il meurt assassiné à [[Vizzavona]] en 1796. Il est père de deux fils : François (1758-1843) et Ange-Toussaint (1774-1866)<ref name="ADECEC"/>.
+* [[Antoine Bonelli]] (1827-1907), dit Antoine [["Bellacoscia"]], bandit d'honneur, dit le roi des bandits corses.
+* Jacques Bonelli (1832-1896), dit Jacques [["Bellacoscia"]], frère cadet d'Antoine Bonelli.
+* [[François Morelli]] (1833-1892), homme politique né à Bocognano, sénateur de la Corse de 1889 à 1892.
+*[[Henri-Nicolas Frey]] (1847-1932), général du [[Second Empire]], né au village.
+* [[Pierre Ucciani]] (Ajaccio 1851-Paris 1939), peintre corse, vient peindre à Bocognano vers 1890<ref>"Pays d'Auge", septembre/octobre 2012, {{62e|année}}, {{n°}}5 {{ISSN|1149-3305}}.</ref>{{,}}<ref>"Programme des expositions 2014 - Le Villare - Villers sur mer - Pierre Ucciani"</ref>{{,}}<ref name="Corse">''Encyclopédie des peintres actifs en Corse'', {{ISBN|978-2-915410-93-8}} Michel-Édouard Nigaglioni</ref>
+* Jean-Baptiste Marcaggi (''Bucugnà'' 1866 - ''Aiacciu'' 1933), bibliothécaire de la ville d’[[Ajaccio]], journaliste, historien et romancier. Il est l'auteur de ''La Genèse de Napoléon'' (1895) et ''Bandits corses d’hier et d’aujourd’hui''<ref name="ADECEC"/>.
+* [[François Antoine Vizzavona]] (1876-1961), photographe.
+* [[Paul Silvani]] (1928-2013) journaliste et historien corse, natif du village ; il a publié de nombreux ouvrages documentés sur l'histoire de la Corse.
+* [[Pierre Cangioni]], né en 1939, journaliste sportif, ses parents natifs de la Corse, il a passé toute son enfance à Bocognano.
+
+== Voir aussi ==
+=== Bibliographie ===
+* [[Francesco Maria Accinelli]] in ''L’Histoire de la Corse vue par un Génois du {{s|XVIII}}'' - Transcription d’un manuscrit de Gênes - ADECEC Cervioni et l’Association FRANCISCORSA Bastia 1974.
+
+=== Articles connexes ===
+* [[Liste des communes de la Corse-du-Sud]]
+* La [[Gravona]]
+* La [[gare de Bocognano]]
+* [[Celavo]]
+* [[Forêts de Corse]]
+
+=== Liens externes ===
+{{commons-inline|Category:Bocognano}}{{GeoGroup}}
+{{Autres projets |wiktionary = Bocognano}}
+* {{Site officiel|url=http://www.bocognano.com}}
+* {{Lien web |titre=Une Page d'Histoire Inédite |url=http://athena.unige.ch/athena/selva/maupassant/textes/page.html |site=unige.ch |consulté le=2018-08-02 |brisé le=oui |archive-url=https://web.archive.org/web/20180820104016/http://athena.unige.ch:80/athena/selva/maupassant/textes/page.html |archive-date=20 août 2018}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Portail|Corse|mer Méditerranée|communes de France}}
+
+[[Catégorie:Commune en Corse-du-Sud]]
+[[Catégorie:Chef-lieu de canton en Corse]]
+[[Catégorie:Aire d'attraction d'Ajaccio]]

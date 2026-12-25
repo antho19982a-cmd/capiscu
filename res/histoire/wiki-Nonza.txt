@@ -1,0 +1,352 @@
+{{Voir homonymes|Nonza (homonymie)}}
+{{Infobox Commune de France
+| nom                = Nonza
+| image              = Nonza-pano-cut.jpg
+| légende            = Vue de Nonza
+| blason             = Blason ville fr Nonza (Haute Corse).svg
+| légende blason     = #Héraldique
+| région             = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Haute-Corse]]
+| arrondissement     = [[Arrondissement de Bastia|Bastia]]
+| canton             = [[Canton du Cap Corse|Cap Corse]]
+| insee              = 2B178
+| cp                 = 20217
+ | maire              = Jean-Marie Dominici
+ | mandat maire       = [[Élections municipales de 2020 en Haute-Corse|2020]]-2026
+| intercomm          = [[Communauté de communes du Cap Corse]]
+| longitude          = 9.345
+| latitude           = 42.7852777778
+| altitude           = 120
+| alt mini           = 0
+| alt maxi           = 841
+| superficie         = 8.04
+ | type                        = Commune rurale à habitat très dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = [[Aire d'attraction de Bastia|Bastia]] <br><small>(commune de la couronne)</small>
+ | population         = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+| année_pop          = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+| gentilé            = Nonzais
+| géoloc-département = Corse
+}}
+
+'''Nonza''' {{API-fr|nɔ̃ts(a)||}} est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Nonza (piève)|Nonza]] dont elle était le chef-lieu, dans le [[cap Corse]].
+
+== Géographie ==
+=== Situation ===
+Nonza est une petite commune de {{unité|8|km|²}} sur la côte occidentale du [[cap Corse]], l'une des dix-huit communes regroupées dans la [[communauté de communes du Cap Corse]]. Nonza est entourée d'[[Ogliastro]] au nord, d'[[Olcani]] à l'est et d'[[Olmeta-di-Capocorso|Olmeta-du-Cap]] au sud.
+
+=== Communes limitrophes ===
+[[Fichier:Nonza-plage.jpg|vignette|<center>Ruines de la Marine</center><br/><center>et la plage de Nonza</center>]]
+
+{{Localisation ville
+|nord-ouest=Mer [[Méditerranée]] 
+|nord=[[Ogliastro]]
+|nord-est=[[Olcani]] 
+|ouest=Mer [[Méditerranée]]  
+|ville=Nonza
+|est=[[Olcani]]
+|sud-ouest=[[Golfe de Saint-Florent]]  
+|sud=[[Olmeta-di-Capocorso]]
+|sud-est=[[Olmeta-di-Capocorso]] 
+|enclave=
+}}
+
+=== Géologie et relief ===
+Nonza occupe un « alvéole » de la péninsule du cap Corse, celui du bassin versant du ruisseau de Violu.
+La commune se présente sur le flanc occidental du [[Monte Stello]], sommet de la Serra, chaîne dorsale de la péninsule ; mais son territoire s'arrête à mi-chemin, près de la cime di Muzzicone ([[Olmeta-di-Capocorso]]), le culmen de la commune ({{unité|841|m}}). Ses limites méridionales sont définies, depuis le sud de son littoral, par une ligne de crête passant par la punta di Negru ({{unité|344|m}}), le col de Negru ({{unité|251|m}}), la grotta della Susini, le monte Stavu ({{unité|764|m}}), la cima de Macchiella, puis remontant par Cimone ({{unité|808|m}} - [[Olcani]]), la bocca di Violu ({{unité|433|m}}), le rocher de Lecci Santa ({{unité|456|m}}), la punta di Selolla ({{unité|435|m}}), pour redescendre vers la côte à l'ouest.
+
+Le sol est composé majoritairement de [[schistes]] friables et d'[[ophiolite]]s très résistants. Le village est perché sur une vertigineuse falaise verticale de plus de {{unité|100|mètres}} de haut, faite de schistes gris [[amphibole|amphiboliques]] et [[pyroxène|pyroxéniques]] englobant de vertes [[Serpentine (minéral)|serpentines]]. Quant à la remarquable [[#Tour paoline (Torra paolina)|Tour de Nonza]], elle est édifiée à {{unité|167|mètres}} sur la falaise nord schisteuse nommée ''Monte''.
+
+;La façade maritime
+[[Fichier:Nonza-Plage mine de Canari.jpg|vignette|<center>Plage de Nonza</center><br/><center>et carrière d'amiante de Canari</center>]]
+
+À l'ouest, la commune possède une façade maritime délimitée au sud par la tour de Negru ([[Olmeta-di-Capocorso]]) et au nord par l'église San Michele ruinée ([[Ogliastro]]). Toute la côte au nord du village de Nonza est constituée d'une immense plage de sable et de galets noirs issus des rejets d'exploitation de l'ancienne carrière d'amiante de [[Canari (Haute-Corse)|Canari-Abro]] qui a été fermée en 1965. La commune s'était agrandie de {{unité|26|hectares}}. En conséquence, la [[#Marina di Nonza|Marina di Nonza]] d'où partaient les barques pour l'[[Désert des Agriates|''Agriate'']], a disparu, colmatée par les rejets. Depuis, la mer reprend petit à petit ses droits sur cette plage qui avait, au milieu du {{s|XX}} encore, une largeur double de celle d'aujourd'hui.
+
+=== Hydrographie ===
+Le principal cours d'eau est :
+* le ruisseau de Violu<ref>{{Sandre|Y7431160|Ruisseau de Violu|consulté le=30 août 2014}}.</ref> long de {{unité|2.2|km}}, qui prend sa source à {{unité|370|m}} d'altitude sous la bocca di Violu et se jette dans la [[mer Méditerranée]] sous le nom de ''Fiume Casalini'' au nord de la plage, au lieu-dit ''Porticciolo'' ;
+* le ruisseau de Viacava et le ruisseau de Guadoni (''Fiume Guadoni'') (ce dernier ayant sa source à la fontaine de Campoluti, sous la cima di Mucchiella à {{unité|699|m}} d'altitude) se jettent en mer au milieu de la plage de Nonza.
+
+Quant au village de Nonza, il est traversé par un minuscule cours d'eau nommé ''Fiume Lavatoggiu'' (ruisseau de Lavatoggio).
+
+Enfin, au sud de la commune, coule le ruisseau du Couvent<ref>{{Sandre|Y7431180|Ruisseau du Couvent|consulté le=30 août 2014}}.</ref> long de {{unité|1.9|km}}, qui arrive à la mer au sud de l'ancien couvent des Franciscains.
+
+=== Climat et végétation ===
+Comme partout dans le cap Corse, la commune de Nonza bénéficie d'un climat méditerranéen maritime aux écarts thermiques modérés, l'hiver y étant plus chaud et l'été plus tempéré que dans les autres villages corses.
+
+Nonza est une commune verte et boisée, mais dont le tapis végétal a souffert des incendies à plusieurs reprises. Les crêtes ont un caractère asylvatique<ref name="ZNIEFF">{{ZNIEFF|type=2|no=940004076|nom=Crêtes asylvatiques du Cap Corse|noR=00120000}}.</ref>.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+La commune est traversée par la [[Route du bord de mer corse#Le Cap Corse|D80]] (ancienne [[route nationale 198]] de Saint-Florent à Bonifacio comme encore portée sur les cartes cadastrales de [[Géoportail (France)|Géoportail]]), qui fait le tour du [[Cap Corse]]. Elle passe par le centre du village, le quartier Piazza, devant le perron de l'église Santa Giulia. Les deux marines d'Albo ([[Ogliastro]]) au nord, et de Negru au sud, sont distantes respectivement de {{unité|5|km}} et {{unité|4|km}}.
+ 
+Au nord de la Pointe de Negru, se situe une intersection avec la route D433 (ou ancien chemin départemental {{n°}}433 de la route nationale 198 à Olmeta-du-Cap comme portée sur les cartes cadastrales), qui permet de gagner le village d'[[Olmeta-di-Capocorso]].
+
+==== Transports ====
+Aucun transport en commun de voyageurs ne dessert Nonza. Le plus proche transporteur routier se trouve à [[Olmeta-di-Capocorso]], à {{unité|6.5|km}}.
+Le village de Nonza est distant par route, de {{unité|34|km}} du port de commerce de [[Bastia]], de {{unité|33|km}} de la gare des [[Chemins de fer de la Corse|CFC]] de [[Gare de Bastia|Bastia]] et de {{unité|47|km}} de l'[[aéroport de Bastia Poretta]], qui sont les plus proches.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Nonza est catégorisée commune rurale à habitat très dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B178|nonza|Nonza}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction de Bastia]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|93|communes}}, est catégorisée dans les aires de {{formatnum:50000}} à moins de {{Unité|200000|habitants}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction de Bastia |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/104-bastia |site=insee.fr |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+La commune, bordée par la [[mer Méditerranée]], est également une commune littorale au sens de la loi du {{date-|3 janvier 1986}}, dite [[loi littoral]]<ref>{{Lien web |titre=Les communes soumises à la loi littoral. |url=https://www.observatoire-des-territoires.gouv.fr/kiosque/zonage-les-communes-soumises-la-loi-littoral |site=observatoire-des-territoires.gouv.fr |date=2021 |consulté le=27 juin 2024}}.</ref>. Des dispositions spécifiques d’urbanisme s’y appliquent dès lors afin de préserver les espaces naturels, les sites, les paysages et l’[[écologie|équilibre écologique]] du [[littoral]], tel le principe d'inconstructibilité, en dehors des espaces urbanisés, sur la bande littorale des {{nb|100|mètres}}, ou plus si le [[plan local d’urbanisme]] le prévoit<ref>{{Lien web |titre=Loi relative à l’aménagement, la protection et la mise en valeur du littoral. |url=https://www.cohesion-territoires.gouv.fr/loi-relative-lamenagement-la-protection-et-la-mise-en-valeur-du-littoral |site=cohesion-territoires.gouv.fr |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (98,5 % en 2018), une proportion sensiblement équivalente à celle de 1990 (99,9 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (61,4 %), forêts (31,7 %), espaces ouverts, sans ou avec peu de végétation (5,4 %), eaux maritimes (1,6 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.345&y=42.7852777778&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2B178-Nonza-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Nonza ===
+[[Fichier:Nonza-village-1.jpg|vignette|<center>Le village</center>]]
+
+Contrairement aux autres communes du Cap, Nonza ne présente qu'un seul groupe d'habitations. Le village médiéval de Nonza se perche en nid d'aigle sur une falaise verticale de cent mètres de haut surplombant la [[mer Méditerranée]], autour de l'église [[Julie de Corse|''Santa Ghjulia'']]. Les maisons à l'architecture sombre et homogène se fondent dans le site et vont jusqu'à se souder en bordure de la falaise. Du fait de sa position, le village ne présente qu'une faible ouverture sur la mer. Bien au contraire, la ''tour paoline'', construite au {{s|XVIII|e}} sur les restes du château des Avogari, domine la mer du sommet d'une falaise de {{unité|167|m}} nommée le ''Monte''. Sa vue imprenable sur le [[golfe de Saint-Florent]] en fit d'ailleurs un poste stratégique pour [[Pascal Paoli]].
+
+Le seul accès à la mer qu'offre Nonza est sa plage de galets noirs, constituée artificiellement à partir du rejet en mer des rebuts de la carrière d'[[amiante]] exploitée autrefois au sud de la commune de [[Canari (Haute-Corse)|Canari]], au nord de la marine d'Albu ([[Ogliastro]]). La violence des [[lame (vague)|lames]], phénomène répandu sur la côte ouest du Cap et accentué par le caractère abrupt de la grève artificielle, rend la baignade dangereuse lorsque la mer est agitée.
+
+;Les quartiers
+* Piazza, du nom de la petite place centrale, est le quartier central du village. S'y trouvent l'église paroissiale Sainte-Julie avec, à sa droite, la chapelle de [[confrérie]] Santa Croce.
+:Autour de l'église, chaque groupe de maisons est un quartier auquel on accède le plus souvent à pied.
+* Monte d'Eramu, d'où part le raidillon permettant de rejoindre la Torra di Nonza, est situé à l'ouest du village.
+* Casa-Guadra et Funtanicchiula, les quartiers qui se trouvent au nord, présentent leurs vertigineuses maisons accolées à pic au bord de la falaise, à plus de cent mètres de haut.
+* Cavalaraccia, Casale où est la mairie, et Funtanella, sous le château d'eau, sont les quartiers à l'est du village.
+* Corsu, où se trouve le bureau de poste, et Bocca Buona à l'entrée du village, sont situés au sud du village.
+* Carrugiu di Mezzu, au sud de la tour, est un vieux quartier aux maisons médiévales recouvertes de robustes toits de lauzes.
+* Enfin, plus à l'ouest encore, il y a les quartiers de Poggiulellu, de Fossu, de Borguvecchju et de Capizzolu. Borguvecchju était autrefois entouré de remparts ; ils ont été démolis en 1487 par [[République de Gênes|Gênes]].
+
+=== Marina di Nonza ===
+À la fin du {{s|XVIII|e}}, la Marine di Nonza disposait de sept gondoles et de quelques magazini, [[entrepôt]]s pour les produits destinés à l'[[exportation]] et qui témoignent de la prospérité de la province du Cap Corse à cette époque<ref>Fascinant Cap Corse de Alerius Tardy 1994</ref>. Colmatée par les déchets de [[Canari (Haute-Corse)#Usine d'amiante de Canari|l'usine d'amiante de Canari]] lors de son exploitation au siècle dernier, la marine présente des vestiges encore visibles au sud de la plage.
+
+== Toponymie ==
+Nonza tire son nom de ''Castrum Nuntiae'', ancien [[camp romain]] qui en [[latin]] signifie « annonciateur ».
+
+== Histoire ==
+{{article détaillé|Nonza (piève){{!}}Le fief de Nonza}}
+
+=== Préhistoire ===
+Le site du village fut occupé dès la [[Préhistoire]]. Des [[peinture rupestre|peintures rupestres]], datées du II{{e}} millénaire av. J.-C., ont été découvertes dans une grotte nommée ''Grotta Scritta''.
+
+=== Antiquité ===
+Nonza est situé à l'emplacement de ''[[Camp romain|Castrum]] Nuntiae'', un ancien [[camp romain]]. Étymologiquement, le nom [[latin]] du lieu  signifie ''annonciateur'', car le belvédère sur lequel fut construite la forteresse semblait propre à annoncer toute tentative d'incursion dans les [[Agriates]] à la colonie de [[Mariana (cité romaine)|Mariana]], située sur la côte orientale. À la fin de l'époque [[Rome antique|romaine]], [[Julie de Corse|sainte Julie]], la [[Religion|patronne]] de la [[Corse]], y aurait été martyrisée. Le premier lieu de culte et de [[pèlerinage]] à sainte Julie fut bâti à Nonza à la suite de cet évènement, puis le sanctuaire détruit par les [[Barbaresques]] en [[734]].
+
+=== Moyen Âge ===
+L'existence du village n'est confirmée qu'au [[Moyen Âge]], avec les premiers statuts datés de [[1109]]. Avant cette date, le fief Nonza-Olmeta était celui des seigneurs Avogari<ref group="Note">Avogari est un mot lombard signifiant ''avoués''</ref>, cousins des Peverelli seigneurs d'Olcani à [[Rogliano#La Chiappella|La Chiappella]].
+
+* 1109 : soutenus par Pise, les Avogari enlèvent aux Peverelli les pièves de Brando, Olcani, Pietracorbara et Sisco.
+* 1167 : Pise ravage le fief des Peverelli et aide les Avogari à annexer Canari et Ogliastro.
+* 1168 : les Avogari possèdent le tiers central du Cap Corse.
+* 1198 : les Avogari qui étaient entrés dans l'« albergo »<ref group="Note">Albergo provient du francique ''heberiga''</ref> Gentile et devenus Avogari-Gentile en 1197, s'emparent du fief des Peverelli (lesquels ne conservent plus que [[Île de Capraia|Capraia]]), du fief des Delle Suere (Cagnano) et imposent leur tutelle aux Da Campo di Luri.
+* 1246 : Agostino Peverelli vend ses droits sur le Cap Corse à [[Ansaldo Da Mare]]. L'amiral génois reprend en 1248 le nord-ouest du Cap (Ersa-Giottani) aux Avogari, annexe en 1249 Cagnano et achète les droits d'Aldovrando seigneur de Campo di Luri ainsi que les droits des Avogari sur La Chiappella.
+* 1250 : le sud du Cap (Nonza, Canari et Brando) est aux Avogari et le nord (San Colombano, Motti, Minerbio et Oveglia) à Ansaldo Da Mare.
+* 1336 : Décès de Jean Avogari, fils d'Oberto. Son fief est partagé entre ses fils : Piero hérite de Brando, Lucchino de Nonza et André de Canari.
+* 1347 : [[République de Gênes|Gênes]] usurpe officiellement la Corse, cédée par le [[Saint-Siège]] à l'[[Royaume d'Aragon|Aragon]] en accord avec [[République de Pise|Pise]] en 1325.
+* 1358 : [[Sambucucciu d'Alandu]] dirige une révolte populaire qui chasse de leurs fiefs les seigneurs remplacés par des ''caporali''. Tous les châteaux sont détruits sauf 6 dont Nonza et San Colombano protégeant le commerce maritime du Cap.
+* 1372 : L'Aragon réalisant ses droits sur la Corse, soutien [[Arrigo della Rocca]], descendant de Giudice, comte de Corse. Arrigo occupe Nonza mais il est repoussé par Colombano Da Mare, fils de Babiano. Lucchino Gentile retrouve son fief de Nonza et peu après se voit confier le château de [[Farinole]].
+* 1420 : Soutenu par l'Aragon, [[Vincentello d'Istria]], neveu d'Arrigo della Rocca, se fait proclamer comte de Corse en 1410, puis vice-roi par le peuple en 1418 à Biguglia. Il prend Bastia grâce à Manfred de Gentile, seigneur de Nonza.
+* 1455 : les villages côtiers commencent à être abandonnés car après la prise de Constantinople par les Turcs en 1453, les Barbaresques comment à razzier les côtes. Ils le feront durant près de trois siècles. C'est à cette époque que Gênes, pour rassurer les populations, impose la construction de [[Tour génoise|tours littorales]] aux frais des pièves et communautés.
+* 1483 : les 6 fiefs du Cap Corse font promesse de vassalité à l'[[Office de Saint Georges]].
+Nonza s'organise autour du château des Peverelli, seigneurs locaux, château qui fut détruit en [[1489]] par les Génois. À partir de [[1336]], Nonza fut au centre du fief des Avogari et De Gentile. Ces seigneurs cap corsins d'origine [[Gênes|génoise]] étendaient leur domaine sur [[Brando (Haute-Corse)|Brando]], [[Olcani]], [[Olmeta-di-Capocorso|Olmeta]] et une partie d'[[Ogliastro]]. Ce territoire correspond approximativement à la [[pieve (paroisse)|pieve]] religieuse. Le seigneur Vincentello II ([[1523]]-[[1625]]) exerçait des droits féodaux dans les [[Agriates]] et l'[[Ostriconi]], au-delà du [[golfe de Saint-Florent]]. Ceci permettait de subvenir aux besoins du village. Faute d'un banc agricole suffisant, les deux tiers des céréales étaient cultivés sur ces terres : la majorité des agriculteurs cap corsins s'exilait donc en été dans les Agriates, au moyen de barques à partir de sa marine. Le troc offrait de nombreux produits [[méditerranée]]ns ([[huile]] d'[[olive]], [[vin]], [[raisin]]) en provenance de [[Sardaigne]], de [[Toscane]] ou de [[Ligurie]].
+
+À propos de [[pirate]]s qui menaçaient les navigateurs et les villages côtiers<ref group="Note">Au cours des {{s2-|XV|e|XVI|e}} les côtes de l'île subirent de fréquentes invasions [[barbaresques]] ainsi que des ravages causés par les Turcs de 1555 à 1571</ref>, une vieille légende circulait à Nonza : ''Lors d'une attaque de Nonza par les barbaresques, le commandant de la place s'étant trouvé seul pour défendre le village, les femmes sont venues à la rescousse. Le commandant avait placé les canons en divers endroits. Allant de l'un à l'autre il tirait avec l'aide des femmes. Et sur la Teddia, il hurlait des ordres à ses troupes fictives. Tant et si bien que les barbaresques croyant avoir affaire à un grand nombre d'ennemis bien armés prirent la fuite''<ref>{{Lien brisé |titre=Site officiel de la commune |url=http://perso.orange.fr/nonza/pages/histoire3pag.html |brisé le=28 septembre 2026}}.</ref>.
+
+=== Temps modernes ===
+[[Fichier:Nonza-tour-2.jpg|vignette|<center>La tour paoline</center>]]
+
+* 1511 : pour soumettre la Rocca, l'amiral génois [[Andrea Doria]] ruine le pays et fait assassiner le comte [[Rinuccio Della Rocca]]. Les fiefs corses ne jouent plus aucun rôle politique.
+* 1554 : les [[Famille Da Mare (Gênes)|Da Mare]] et les [[Noblesse corse#Familles féodales corses|De Gentile]] combattent encore Gênes.
+* 1579 : Nonza est sévèrement touché par l'épidémie de peste qui sévit à Gênes et en Corse.
+* 1583 à 1590 : c'est la famine et la misère en Corse. Les Barbaresques razzient toutes les côtes. À Cocollo, {{nombre|60}} personnes sont enlevées
+* Vers 1600, Nonza était une « communauté » de la seigneurie Gentile ; elle comptait environ {{nombre|350}} habitants. Les lieux habités étaient Olmeta, Viola, lo Poggio, le Celle, lo Vignale, la Grillasca, Nonza, la Tega, Olcani, Cocollo, Cocollino. On y exploitait du minerai de fer<ref name="Monti">{{Lien web |titre=CORSE : Éléments pour un dictionnaire des noms propres |url=http://www.adecec.net/adecec-net/parutions/nommi2.html |site=adecec.net |consulté le= |brisé le=28 septembre 2026 |archive-url=https://web.archive.org/web/20080611134622/http://www.adecec.net:80/adecec-net/parutions/nommi2.html |archive-date=11 juin 2008}}.</ref>.
+* 1624 : Ogliastro et Cocollo sont ravagés par les Barbaresques.
+* [[1625]] : la [[république de Gênes]] met fin aux seigneuries locales (les fiefs de Nonza et de Brando n'existaient plus que de nom) en imposant une domination directe du [[gouverneur]]. Lors de la révolte des Corses contre Gênes, au {{s-|XVIII|e}}, Nonza subira de nombreux remous dus à son lien économique à la « terre ferme ».
+* 1748 : la France occupe tout le [[Cap Corse]] sauf Nonza, avec le [[Nebbio]], aux mains des Austro-sardes qui quittent rapidement l'île par le [[Traité d'Aix-la-Chapelle (1748)|traité d'Aix-la-Chapelle]].
+* [[1757]] : Nonza se rallie à [[Pascal Paoli]].
+* 1764 : le 22 août, 3 généraux et {{nombre|1200}} soldats français quittent Bastia et Saint-Florent. Le 24, ils opèrent une jonction à Nonza et, le 29, occupent tout le Cap Corse défendu par 300 patriotes. Les soldats français firent rapidement prisonniers les troupes corses, au nord du village. La tradition raconte que le commandant corse Jacques Casella fut l'auteur d'un haut-fait à cette occasion : ce soldat blessé resta seul dans la ''tour paoline'' ; en criant des ordres dans la tour et grâce à un ingénieux système de ficelles qui lui permettait de faire tirer plusieurs armes en même temps aux meurtrières, il fit croire à une forte résistance et n'accepta de reddition qu'avec les honneurs militaires et le droit d'emporter les armes. La légende veut qu'en voyant Casella sortir de la tour sur des béquilles, Grandmaison demanda où était le reste de la troupe et que le vieux soldat aurait répondu : « La voilà, c'est moi ! » Il fut reconduit dans le [[Nebbio]], auprès de [[Pascal Paoli|Paoli]].
+:Lors de la conquête française, Nonza était considéré comme un point stratégique d'implantation militaire dans le [[Cap Corse]]. Le village fut pilonné de la mer pendant toute la journée du {{date|24 août 1764}} pour assurer la marche de trois colonnes d'[[infanterie]] du capitaine de [[Thomas Auguste Le Roy de Grandmaison|Grandmaison]]<ref group="Note">Il terminera sa carrière militaire comme [[Lieutenant général|lieutenant-général]] (équivalent de général de Division).</ref>.
+* 1789 : la Révolution supprime la province du Capo Corso et la divise en 4 cantons. Le département de Corse est créé, avec Bastia pour préfecture. La pieve de Santa Giulia devient le canton de Nonza.
+* Au {{s|XIX|e}}, malgré un important exode rural débuté un siècle plus tôt, la popularisation des [[dessert]]s en [[Europe]] ouvrit au [[Cap Corse]] la production et la commercialisation du [[cédrat]]. La culture de cet [[agrume]] commence en Corse vers 1830. Les bandes de relief s'élevant à moins de {{unité|300|m}} d'altitude furent réaménagées avec des haies pour protéger les cédratiers du gel et du vent et des sociétés d'irrigation furent montées pour abreuver ces arbres capricieux.
+:Les fruits étaient centralisés par les propriétaires depuis différentes ''marines''. À Nonza, ils étaient triés, conditionnés (entiers par caisses, ou en tranches barriques d'eau de mer et entreposés dans les magasins (''magazini'') de la Marine. Ceux-ci recevaient des commandes de grossistes de [[Livourne]], [[Marseille]] ou [[Nice]], qui livraient [[confiseur]]s ou [[parfumerie|parfumeurs]] à travers toute l'Europe occidentale. Le transport était assuré par [[Brick (bateau)|brick]] ou [[goélette]], depuis [[Saint-Florent (Haute-Corse)|Saint-Florent]] ou l'anse de Fornali, avec des équipages locaux. Les navigateurs assuraient en retour le transit des [[farine]]s et divers matériaux de construction. Le cédrat est toujours produit à Nonza mais la construction, sous le [[Second Empire]], de la route D80, qui ceinture le Cap Corse, a centralisé les opérations de commercialisation sur [[Bastia]] et son port.
+
+Au cours du {{s|XIX|e}} de nombreux habitants de Nonza s’expatrièrent pour fuir les conditions de vie difficiles au village, le chômage et le déclin agricole. Certains émigrèrent vers le continent, à [[Marseille]] en particulier, mais beaucoup également vers l'[[Amérique]], à [[Porto Rico]] et à [[Saint-Domingue (histoire)|Saint-Domingue]] pour la plupart.
+* 1829 : ouverture des routes Bastia - [[Macinaggio]].
+* À partir de 1830, les cantons ne portent plus les noms des anciennes pièves mais ceux des chefs-lieux.
+* 1865 à 1880 : ouverture des routes [[Luri#Santa Severa|Santa-Severa]] - [[Pino]], et Macinaggio  - [[Ersa#Botticella|Botticella]] - Nonza - [[Saint-Florent (Haute-Corse)|Saint-Florent]].
+
+=== Époque contemporaine ===
+* 1954 : le canton de Nonza est composé avec les communes de [[Canari (Haute-Corse)|Canari]], Nonza, [[Ogliastro]], [[Olcani]] et [[Olmeta-di-Capocorso]].
+* 1973 : réforme cantonale : les cantons de Nonza et de Brando sont fusionnés sous le nom de Sagro-di-Santa-Giulia, avec pour chef-lieu [[Brando (Haute-Corse)|Brando]].
+* 1975 : la Corse est à nouveau partagée en deux départements. Nonza se trouve dans celui de Haute-Corse.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse|Élections municipales de 2020 en Haute-Corse}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{ÉluDonnées}}
+{{Elu|Début=1982|Fin=2001|Identité=[[Pierre Chaubon]]|Parti=[[Divers gauche|DVG]]|Qualité=}}
+{{Élu |Début= mars 2001 |Fin= 2008|Identité=Karl Burini |Parti= |Qualité=}}
+{{Élu |Début= mars 2008 |Fin= 2014|Identité=Jean-Marie Dominici|Parti= |Qualité=}}
+{{Élu |Début= mars 2014 |Fin=2020 <br>(décès<ref>https://corsematin.com/articles/disparition-brutale-de-pierre-chaubon-109211</ref>)|Identité=Pierre Chaubon|Parti=[[Divers gauche|DVG]] <br />(apparenté [[Parti radical de gauche|PRG]]) |Qualité=Maître des requêtes au [[Conseil d’État (France)|Conseil d'État]]<br />Membre de l'[[Assemblée de Corse]]<br>Président de la [[Communauté de communes du Cap Corse]] (2014-2020)}}
+{{Élu actuel |Début= 2020 |Fin= |Identité= Jean-Marie Dominici|Parti= |Qualité=}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+L'école primaire publique la plus proche se situe à Santa Maria ([[Patrimonio]]), distant de {{unité|15|km}}. Collèges et lycées les plus proches sont situés à [[Bastia]] Montesoro, distant de {{unité|41|km}} via le [[col de Teghime]].
+
+=== Santé ===
+Les cabinets de médecins les plus proches sont situés à [[Saint-Florent (Haute-Corse)|Saint-Florent]] et à Bastia, villes respectivement distantes de {{unité|19|km}} et {{unité|30|km}}. Le Centre hospitalier général de Bastia est distant de {{unité|30|km}}. Plusieurs cliniques se trouvent aussi à Bastia. Deux pharmacies sont à Saint-Florent. Des infirmiers sont installés à Patrimonio ; des masseurs-kinésithérapeutes se trouvent à Saint-Florent.
+
+=== Cultes ===
+L'église paroissiale [[#Église Santa Ghjulia|''Santa Ghjulia'']] relève du [[diocèse d'Ajaccio]].
+
+=== Manifestations culturelles et festivités ===
+
+* Le 22 mai constitue la fête patronale du village. Au cours de cette fête, dédiée à sainte Julie, ont lieu une [[foire (économie)|foire]] et un [[pèlerinage]].
+* La période estivale est marquée de nombreuses manifestations culturelles et sportives qui attirent de nombreux touristes et visiteurs.
+
+== Économie ==
+Jadis, la population vivait de l'agriculture et de l'élevage. En 1770, Nonza comptait 30 hectares de vignes, 20 hectares d'oliviers, 14 hectares de forêt, 182 chèvres, 42 bovins, 13 chevaux et deux moulins. Au {{s-|XIX|e}}, chômage et déclin agricole font s'expatrier beaucoup d'habitants. Les cultures qui faisaient la prospérité de la province ont disparu. Subsistent de nos jours quelques ressources et productions locales comme l'[[olivier (arbre)|olivier]] et des cultures en terrasses pour la consommation familiale.
+
+Le village compte un bureau de [[Poste]], une boulangerie et deux restaurants. Plusieurs autres établissements et commerces ouvrent en période estivale en raison d'un passage touristique important.
+
+Le cimetière est situé à 1&nbsp;km au nord du village, en bordure de la D80, au lieu-dit ''Novachielli''.
+
+La commune a également servi de lieu de tournage récurrent de la série [[Mafiosa]].
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+==== Tour paoline (''Torra paolina'') ====
+[[Fichier:Nonza-tour-5.jpg|vignette|<center>Tour paolina</center>]]
+{{Article détaillé|Tour de Nonza}}
+Le ''Monte'', sommet de la falaise dominant la mer, représente une position stratégique et fut donc choisi par les seigneurs Avogari pour y bâtir leur château au {{s-|XII|e}}. Cette forteresse médiévale fut détruite par les [[république de Gênes|Génois]] en 1489.
+
+En 1760, [[Pascal Paoli]] ordonna la construction d'une tour de guet au sommet du ''Monte'', afin de surveiller le [[golfe de Saint-Florent]]. Cette tour de [[schiste]] gris vert, carrée, se situe à l'emplacement de l'ancien château, soit à {{unité|167|m}} d'altitude. Elle est bâtie sur le modèle des [[tours et ponts génois|tours génoises]] : trois étages, une ''guardiola'', une terrasse crénelée pourvue de trois échauguettes. Propriété de la Collectivité de Corse, la tour a été inscrite aux [[Monument historique (France)|Monuments historiques]] le 5 juillet 1926<ref>{{Base Mérimée|PA00099219}}.</ref>.
+
+==== Ruines de la ''Sassa'' ====
+[[Fichier:Nonza-coucher 31-08-2008.jpg|vignette|<center>Ruines de la Sassa</center>]]
+
+La ''Sassa'' était la dernière demeure des seigneurs locaux où vécut entre 1523 et 1624 la famille des Avogari de Gentile. Vincentellu II était le dernier souverain de la région. Le château bâti au {{s|XI|e}} par ses aïeux, avait été détruit au {{s|XV|e}} par [[République de Gênes|Gênes]]. L'édifice est depuis ruiné.
+
+==== Fontaine Santa Ghjulia ====
+Lors du martyre de [[Julie de Corse|Sainte Julie]], la légende raconte que ses seins coupés furent jetés contre un rocher, d'où aurait jailli une source miraculeuse. Cette source, appelée parfois ''fontaine aux mamelles'', est située sous la route à l'entrée nord de Nonza. On y accède par un chemin en escalier de 54 marches. Les eaux de la fontaine Sainte Julie sont supposées miraculeuses et sont le but d'un pèlerinage. Près de la fontaine se trouve la chapelle Santa Ghjulia.
+
+Un monumental escalier de {{nombre|150}} marches descend de la chapelle vers la ''marine''. Cet ancien port, aujourd'hui ruiné, disposait de quelques entrepôts (''magazini'') et de sept [[gondole]]s au {{s-|XVIII|e}}.
+
+==== Église Sainte-Julie (Santa Ghjulia) ====
+[[Fichier:Nonza-Église Santa-Giulia.jpg|vignette|<center>Sainte Julie (Santa Giulia)</center>]]
+
+L'église Sainte-[[Julie de Corse|Julie]] est située au centre du village, quartier de Piazza. D'architecture classique, cette ancienne ''[[pieve (paroisse)|piévane]]'' a été édifiée au {{s|XIV|e}} en remplacement d'un édifice du {{s-|IX|e}} élevé sur les bases d'un sanctuaire du {{s-|IV|e}} ruiné en 734 par les [[Sarrasins]]. En 303 [[Julie de Corse|sainte Julie]] était la patronne de la [[Corse]] et de [[Livourne]].
+
+Après le [[Concile de Trente]], vers 1575, l'église Santa Ghjulia fut reconstruite dans le [[classicisme|style classique]], sur un [[sanctuaire]] [[art préroman|préroman]]. Elle contient un [[Autel (religion)|autel]] en [[marbre]] [[polychrome]] datant de 1694 provenant du couvent Saint-François, une toile du {{XVIe siècle}} représentant Sainte Julie crucifiée, ainsi que des statues anciennes. L'église fut transformée quasi entièrement en 1854 et 1872, et en 1893, il lui fut adossé un clocher au sommet ogival.
+
+Aujourd'hui, les murs de cette église paroissiale sont peints d'un badigeon rose, elle est couverte de ''teghjie'' (de [[Lauze (pierre)|lauzes]]), et présente une façade tripartite décrite comme suit : deux [[pilastre]]s jaunes la soulignent et soutiennent un [[entablement]] surmonté d'un fronton. Propriété de la commune, l'église ''Santa Ghjulia'' est inscrite aux [[Monument historique (France)|Monuments Historiques]] par arrêté du 6 décembre 1984<ref>{{Base Mérimée|PA00099218}}.</ref>.
+
+Elle renferme les œuvres classées<ref>[http://www.culture.gouv.fr/public/mistral/palissy_fr?ACTION=CHERCHER&FIELD_1=INSEE&VALUE_1=2B178 Base Palissy]</ref> ci-après :
+:* partie instrumentale de l'orgue du facteur d'orgues Saladini Pietro ({{2e|quart}} {{s-|XIX|e}}), MH en 1992 ;
+:maître-autel du {{s-|XVIII|e}}, MH en 1992 ;
+:* tableau d'autel ''[[Notre-Dame du Rosaire]], saint [[Jean le Baptiste|Jean-Baptiste]] et saint [[Antoine abbé]] avec saint [[Dominique de Guzmán|Dominique]] et sainte [[Catherine d'Alexandrie]]'', et son cadre ({{1er|quart}} {{s-|XVII|e}}), MH en 2004
+:* tableau d'autel ''Le Miracle de saint [[Alexandre Sauli]]'' et son cadre ({{s-|XVIII|e}}), MH en 2004 ;
+:* tableau d'autel ''Saint [[François d'Assise|François]] et sainte Julie de Nonza intercédant auprès de la Vierge et de l'Enfant Jésus pour les âmes du Purgatoire'' et son cadre, œuvre du peintre Badaracco Giuseppe (?), du milieu {{s-|XVII|e}}, MH en 2004 ;
+:meuble de sacristie ({{3e|quart}} {{s-|XVIII|e}}), MH en 2004.
+
+<gallery>
+Nonza-Ste-Julie-interieur..jpg|<center>Intérieur de l'église</center>
+Nonza-orgue Sta-Giulia.jpg|<center>L'orgue</center>
+Nonza-maitre-autel-Sta-Giulia.jpg|<center>Le maître-autel</center>
+Nonza-Ste-Julie-plafond choeur..jpg|<center>Plafond du chœur</center>
+</gallery>
+
+==== Couvent San Francescu di Nonza ====
+[[Fichier:Nonza - ruins 5.JPG|vignette|<center>Clocher du couvent San Francescu</center>]]
+
+Quelques années après la fondation du [[couvent]] de [[Bonifacio]] par [[Saint François d'Assise]], le [[père Parenti]], son successeur, fonda le couvent de Nonza en 1236. Ce couvent de l'[[ordre franciscain]] appartenait à l'observance mineure de la Corse. [[Leonor Fini]] s'éprit du lieu en 1956, s'y installa et revint ensuite y peindre chaque été<ref>Lina Mistretta, « Leonor Fini - Bastia », ''[[L'Œil]]'', 25 juin 1914.</ref>.
+
+Les restes du couvent en cours de restauration (travaux de mise en sauvegarde) sont situés en bordure de mer, sous le hameau de Capezzolu, à un kilomètre environ au sud du village de Nonza et font face au [[golfe de Saint-Florent]].
+
+Au sud du couvent, se trouve l'embouchure du ruisseau du Couvent (''fiume di Conventu'').
+
+==== Autres patrimoines religieux ====
+* Chapelle de confrérie Sainte-Croix, située à proximité au sud de l'église paroissiale ;
+* Chapelle Santa Maria Natività dite Notre-Dame-de-Lavasina, au quartier de Borguvecchju ;
+* Chapelle rurale Santa Maria, à 1700 m à l'est du village dans le vallon de Bolanu, à proximité des ruines du hameau de Cavicchioni.
+
+<gallery>
+Fichier:Nonza-tour-3.jpg|<center>Nonza et sa tour</center>
+Fichier:Northern-corsica-houses.jpg|<center>Maisons à Nonza</center>
+Fichier:Nonza-piazza.jpg|<center>Santa Giulia et le quartier Piazza</center>
+Fichier:Nonza-falaise.jpg|<center>Ruines de la ''Sassa'' sur la falaise</center>
+Fichier:La source de Sainte Julie.jpg|<center>Chapelle Sainte-Julie et la source miraculeuse</center>
+Fichier:Nonza couvent St-François.jpg|<center>Couvent Saint-François ruiné</center>
+</gallery>
+
+=== Patrimoine naturel ===
+==== ZNIEFF ====
+Nonza est concernée par une [[zone naturelle d'intérêt écologique, faunistique et floristique]] de {{2e|génération}} :
+
+;Crêtes asylvatiques du Cap Corse 
+La zone d'une superficie de {{unité|6387|ha}}, englobe la quasi-totalité de la crête centrale du Cap Corse. La limite sud de la ZNIEFF est identifiée par le [[col de Teghime]] (commune de [[Barbaggio]]). Son intérêt réside en sa fonction d’habitat pour les populations animales et végétales. Elle comporte une faune et une flore classée comme déterminantes avec {{nombre|25}} espèces végétales, dont une colonie de reproduction de petit rhinolophe (''[[Rhinolophus hipposideros]]''), deux couples d’aigle royal (''[[Aquila chrysaetos]]''), et du lézard de Fitzinger (''[[Algyroides fitzingeri]]'')<ref name="ZNIEFF"/>.
+
+=== Personnalités liées à la commune ===
+* [[Julie de Corse|Sainte Julie]] : (420 - 450), la sainte patronne de la [[Corse]] aurait été martyrisée par des [[Paganisme|païens]] à Nonza.
+* Famille [[Peverelli]] : cette famille génoise fut le foyer des premiers seigneurs capcorsins.
+* Famille [[Avogari de Gentile]] : cette dynastie de seigneurs du [[Cap corse]], originaire de Gênes, dont le fief s'étendait d'une côte à l'autre au sud du cap, était en partie originaire de Nonza.
+* [[Mathieu de Angelis]] (né à Nonza - décédé à Bastia 1761). Évêque d’Aléria (1750-1759). Il a écrit au pape pour dénoncer ''l’empio de Paoli'' et lui dire qu’en Corse il n’y a plus l’ombre de la religion.
+* [[Antoine Gentili]] (''San Fiurenzu'' 1743 - 1798). Partisan de [[Pascal Paoli|Paoli]], il passe au service de la France à l’époque du royaume anglo-corse. Général de division sous les ordres de Bonaparte, il organise l’expédition de Corse chargée de chasser les Anglais. Le père était Francescu Antone Bonavita mais le nom de Gentili avait été adopté en famille à la suite d’un mariage avec les Gentili de Nonza.
+* [[Vincent Jacques-Etienne Avogari de Gentile]] (Nonza 1760 - [[Eclassan]] 1825), Évêque d’Aléria (1750-1759), inspecteur général de la gendarmerie du royaume de Naples.
+* [[Pierre Ucciani]] (Ajaccio 1851 - Paris 1939), peintre corse, vient peindre à Nonza vers 1890<ref>"Pays d'Auge", Septembre/Octobre 2012, {{62e|année}}, n°5 {{ISSN|1149-3305}}.</ref>{{,}}<ref>"Programme des expositions 2014 - Le Villare - Villers sur mer - Pierre Ucciani"</ref>{{,}}<ref name="Corse">''Encyclopédie des peintres actifs en Corse'', {{ISBN|978-2-915410-93-8}} Michel-Édouard Nigaglioni</ref>.
+* [[Pierre Benigni]], (1878 - 1956), spécialiste d'uniformologie, sa famille était originaire de Nonza.
+* [[Leonor Fini]], (1908 - 1996), peintre, passait villégiature dans le couvent San Francescu dans les années [http://archives.tsr.ch/player/personnalite-fini 1960] et 1970.
+* [[Francis Linel]], (Marseille 1928 - Nonza 2022), acteur, chanteur de variété, danseur et meneur de revues<ref>{{Lien web |auteur1=Léna Saint Jalmes |titre=Francis Linel, star des années 1950, est décédé |url=https://www.lefigaro.fr/cinema/francis-linel-star-des-annees-1950-est-decede-20220817 |site=[[Le Figaro|lefigaro.fr]] |date=17-08-2022 |consulté le=}}.</ref>.
+* [[Alain Damasio]], (Lyon 1969 - ), écrivain de science-fiction, a écrit son roman [[La Horde du Contrevent]] à Nonza.
+
+=== Héraldique ===
+{{Article connexe|Armorial des communes de la Haute-Corse}}
+{{Blason commune
+|commune      = Nonza
+| image       = Blason ville fr Nonza (Haute Corse).svg
+|blasonnement = Parti : au {{1er}} mi-parti d'un tranché abaissé d’azur et d’argent au citronnier arraché de tenné en redorte, feuillé de sinople et fruité d’or, au {{2e}} d’argent au navire sans voile contourné de sable sur une champagne ondée d’azur chargée en chef d’une tierce ondée d’argent.
+}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* [[Francesco Domenico Guerrazzi]] (Livorno 1804 - Fitto-di-Cecina, Pisa 1873). Avocat. Républicain italien réfugié en Corse (1853-1856). Romancier, il publie ''La torre di Nonza'' (1857), ''Pasquale Paoli ossia la rotta di Pontenovo'' (1860), S''toria di un moscone'' (1868) [https://gallica.bnf.fr/ark:/12148/bpt6k65581790/f5.item.texteImage].
+
+=== Articles connexes ===
+* [[Liste des communes de la Haute-Corse]]
+* Fief de [[Nonza (piève)|Nonza]]
+* [[Cap Corse]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{commons-inline|Category:Nonza}}{{GeoGroup}}
+{{Autres projets |wiktionary = Nonza}}
+
+* {{fr}} [http://www.cedrat-corse.fr/ Nonza et le cédrat]
+* {{fr}} [http://www.pierreseche.com/caniveau_suspendu_pischina.htm Dispositifs d'irrigation à Nonza]
+* {{fr}} [http://www.culture.gouv.fr/culture/inventai/patrimoine/ Bases Mérimée, Palissy, Mémoire] sur le site officiel du [[Ministère de la Culture (France)|ministère français de la Culture]]
+* {{fr}} [http://www.culture.gouv.fr/public/mistral/memoire_fr?ACTION=CHERCHER&FIELD_1=INSEE&VALUE_1=2B178 Patrimoine de la commune] sur le site du [[Ministère de la Culture (France)|ministère français de la Culture]] (base architecture et patrimoine), Ministère de la Culture (France), Médiathèque de l'architecture et du patrimoine (archives photographiques) diffusion RMN, et service de l'inventaire général de la Région Corse ({{fr}} [http://www.corse.fr/culture/patrimoine/inventaire.php?id=6&id2=40&id3=35 Service de l’inventaire] transféré à la Collectivité territoriale Corse par la loi du 22 janvier 2002)
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note|colonnes=2}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références|colonnes=2}}
+
+{{Portail|communes de France|Corse}}
+
+[[Catégorie:Commune en Haute-Corse]]
+[[Catégorie:Ancien chef-lieu de canton en Corse]]
+[[Catégorie:Aire d'attraction de Bastia]]

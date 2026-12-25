@@ -1,0 +1,629 @@
+{{Voir homonymes|Rogliano (homonymie)}}
+{{Infobox Commune de France
+ | nom                      = Rogliano
+ | image                    = Rogliano Bettolacce 2.jpg
+ | légende                  = Hameau de Bettolacce, centre de la commune.
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Haute-Corse]]
+ | arrondissement           = [[Arrondissement de Bastia|Bastia]]
+ | canton                   = [[Canton du Cap Corse|Cap Corse]]
+ | insee                    = 2B261
+ | cp                       = 20247 et 20248
+ | maire                    = Patrice Quilici
+ | mandat maire             = [[Élections municipales de 2020 en Haute-Corse|2020]]-2026
+ | intercomm                = [[Communauté de communes du Cap Corse]]
+ | longitude                = 9.41888888889
+ | latitude                 = 42.9569444444
+ | altitude                 = 200
+ | alt mini                 = 0
+ | alt maxi                 = 602
+ | superficie               = 26.7
+ | gentilé                  = Roglianais
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | géoloc-département       = Haute-Corse
+ | blason                   = 
+ | légende blason           = 
+ | drapeau                  = 
+ | légende drapeau          = 
+ | siteweb                  = 
+}}
+
+'''Rogliano''' ({{API-fr|ʁɔljano||}}, en ''{{lang-co|Ruglianu}}'') est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Rogliano (piève)|Ruglianu]] et est historiquement le chef-lieu du [[Cap Corse]].
+
+== Géographie ==
+=== Localisation ===
+Ruglianu est une commune située à la pointe nord-est de la péninsule du [[Cap Corse]], le cap ''Sacrum'' de [[Ptolémée]]. Ruglianu est né du regroupement des anciennes communautés de San Colombanu (actuelle partie méridionale) et de celle de la Chjappella (tiers septentrional). La commune est baignée au nord par la [[Mer de Ligurie|mer Ligure]] et à l'est par la [[mer Tyrrhénienne]].
+{{Communes limitrophes
+|commune=Rogliano
+|nord-ouest=[[Ersa]]
+|nord={{Surligné|#CCEAFF|''[[Mer de Ligurie|Mer Ligure]]''}}
+|nord-est={{Surligné|#CCEAFF|''[[Mer Tyrrhénienne]]''}}
+|est={{Surligné|#CCEAFF|''[[Mer Tyrrhénienne]]''}}
+|sud-est=[[Tomino]]
+|sud=[[Meria]]
+|sud-ouest=[[Morsiglia]]
+|ouest=[[Ersa]], [[Centuri]]
+|enclave=
+}}
+
+=== Géologie et relief ===
+Géologiquement, le [[Cap Corse]] est un bloc de [[schiste]]s lustrés édifié au [[Tertiaire (géologie)|tertiaire]] lors de la surrection des [[Alpes]] sur un socle [[hercynien]]. Au nord-est du Cap, ce sont des schistes sériciteux à l'aspect soyeux et ridé, des schistes chloriteux, des schistes calcaires ou calschistes et des [[marbre cipolin|cipolin]]s qui dominent. Grisâtres, légèrement calcifères, ces roches, formées durant l'[[Mésozoïque|ère secondaire]] dans l'ancien océan liguro-piémontais, doivent leur aspect lustré à la [[Mica|séricite]] ([[mica]] aux reflets cendrés) et au [[Groupe des chlorites|chlorite]] ([[silicate]] feuilleté verdâtre avec clivage). Ces schistes renferment des bancs de cipolins (marbres blancs ou gris). Autour de Macinaggio apparaissent des roches sédimentaires : calcaires liassiques du secondaire, souvent [[Calcaires dolomitisés|dolomitisés]], appauvris en calcium par action de l'eau, riches en fossiles, [[flysch]]s calcaro-gréseux de la fin du secondaire, et [[molasse]] (grès calcifères) du début du [[quaternaire]]<ref name="Tardy_1994">Alerius Tardy ''Fascinant Cap Corse'' Bastia-Toga 1994</ref>.
+
+Historiquement, Rugliano se présente en deux parties : La Chjappella, la fraction nord de l'actuelle commune, et l'ex San Colombanu d'Augliani, la fraction au sud.
+[[Fichier:Rogliano Bettolacce panorama.jpg|vignette|redresse=2.4|Panorama de Bettolacce.]]
+
+==== La Chjappella ====
+La Chjappella occupe le tiers nord de Ruglianu. C'est une ancienne communauté sans agglomération, qui a été habitée de l'époque romaine au {{s-|XVI}} (débris de tuiles romaines et rejets d'olivier découverts). S'y dresse encore un des anciens phares religieux de la Corse : la [[Piève (église)|Pieve]] [[#Église Santa Maria Assunta della Chiappella|Santa Maria Assunta della Chiappella]] du {{s-|XI}}, église principale ruinée par les [[Maures]] vers 1568, reconstruite peu après mais sur l'emplacement d'un sanctuaire paléochrétien<ref name="Tardy_1994"/>.
+
+;Le territoire
+La Chjappella comporte des basses collines alignées du nord au sud, depuis la pointe d'Agnellu jusqu'au Stanti ({{unité|296|m}}), formant une ligne de crête avec la Cima di a Campana ({{unité|187|m}}), A Turetta ({{unité|241|m}}), Mandriula ({{unité|246|m}}), et Puritondu ({{unité|240|m}}). À l'ouest de cette ligne, se situent les lieux-dits Padule et Cala, site fréquenté par les oiseaux en période de migration. De Stanti, une ligne de crête part en direction de la baie de Tamarone, suivant la crête d'''A Montana'' ({{unité|233|m}}) puis la crête de Lischisoghji ({{unité|140|m}}).
+Une cuvette est ainsi formée entre la pointe d'Agnellu, la baie de Tamarone et la mer. Ce territoire, occupé par les vallons des ruisseaux Fiume Piane Morase, Fiume di Terre di Mezzu, Fiume Cugliolu, et Fiume Barolasco, est couvert de quelques bois et de [[Maquis (botanique)|maquis]], avec de grandes parcelles démaquisées, cultivées de plantes fourragères.
+
+Au pied de la colline ''a Turetta'' (cima di a Campana - {{unité|247|m}}), on peut voir les ruines de Santa Lumbiana, église très ancienne qui s'appelait peut-être autrefois ''San Culumbanu''. Un sentier (à emprunter à hauteur de la [[#Tour Santa Maria di a Chjappella|tour Santa Maria]]), long de deux kilomètres, permet d'y accéder.
+
+;La façade littorale
+[[Fichier:Rogliano-plage de Cala et tour d'Agnello.jpg|vignette|La pointe d'Agnello avec sa tour.]]
+
+Au fond de la baie éponyme, Tamarone est une grande plage au milieu de laquelle le ruisseau de Barolasco a son embouchure. Au nord de la baie existaient autrefois la marine de Tamarone ainsi qu'un petit castel. Ils furent détruits au {{s-|XVI}} par les [[Barbaresque]]s. Il ne reste plus rien du ''castellucciu'' qui protégeait la marine. La chapelle Santa Restituta située à moins d'un kilomètre à l'ouest fut également ruinée. Elle aurait remplacé un sanctuaire très ancien car le site de Tamarone était habité à l'époque romaine et couvert de vignes<ref name="Tardy_1994" />.
+
+À {{unité|500|m}} au nord de Santa Maria Assunta, se dressent dans la mer les ruines de la tour della Chiappella du {{s-|XVI}} qui fut éventrée en 1796 par des bombardements anglais.
+
+À {{unité|400|m}} au nord-est de la tour, se situe la plage de Cala Genovese, et {{unité|400|m}} plus loin, séparée par Punta Vecchia, est la plage de Cala Francese. S'y trouvait autrefois un port romain comblé par le fiume di Terra di Mezu. {{citation|S'agirait-il de l'antique agglomération de « ''Sacrum Premontorium'' » de Ptolémée ? où culte était rendu à Artémis au {{s-|VI}} avant notre ère}}<ref name="Tardy_1994" />.
+
+Au nord-ouest du monte Bughiu (obscur en français) ({{unité|33|m}}) voisin, les ruines d'un oppidum du {{-s|II}} ont fait l'objet de fouilles archéologiques. Le site a livré tessons d'amphores, céramiques, débris de tuiles, etc<ref>[http://www.persee.fr/web/revues/home/prescript/article/galia_0016-4119_1974_num_32_2_2679 Jehasse Jean. Circonscription de Corse. In Gallia. Tome 32 fascicule 2, 1974. {{p.|529-533}}]</ref>.
+
+Plus au nord-ouest, à {{unité|800|m}} du Bughiu, est la baie de Capandola. Au sud de cette baie, dans l'anse de Piane Morese où se jette à la mer le fiume éponyme, les [[Barbaresque]]s faisaient [[aiguade]] (approvisionnement en eau douce pour les navires). [[République de Gênes|Gênes]] mit fin à ce privilège en 1571.
+
+Au nord de Capandola, se dresse la tour d'Agnello, bien conservée. Peu au large, entre la [[Giraglia]] et Barcaggio ([[Ersa]]), ont été repêchés de multiples fragments d'[[amphores]], de [[dolium|dolia]], de structures et de matériels d'armement du navire, qui ont été déposés au musée de la Corse à [[Bastia]].
+
+La plage de Cala se situe à l'extrême nord-ouest de la commune. Ses dunes sont colonisées par des buissons de [[genévrier de Phénicie]] aux baies rouge.
+
+La Chjappella ne renferme plus aucun village. La plus grande partie est protégée, classée en [[réserve naturelle]] sous le nom « [[#Site du Conservatoire du littoral|Pointe du Cap Corse]] ». Elle comprend également les [[Îles de Finocchiarola]].
+
+;Les limites terrestres
+À l'ouest, le ruisseau l'[[Acqua Tignese]] sépare [[Ersa]] de Ruglianu, depuis son embouchure dans la mer Ligure, jusqu'au sud de La Chjappella, soit à l'altitude {{unité|76|m}} de son cours. Cette limite est celle septentrionale de l'actuelle commune.
+
+Au sud, la colline dominant ''a Montana'' et la crête de Lischisoio qui descend jusqu'à la mer au sud de la plage de Tamarone, délimitent la Chiappella et l'ex San Colombano.
+
+===== Les îles Finocchiarola =====
+[[Fichier:Rogliano Macinaggio-Finocchiarola.jpg|vignette|Îles Finocchiarola.]]
+{{article détaillé|Îles de Finocchiarola}}
+
+''A Terra'', ''Mezzana'' et ''Finocchiarola'', les trois [[Îles Finocchiarola|îles de Finocchiarola]], à la limite septentrionale de la baie de Tamarone, juste avant le port de Santa-Maria, constituent une réserve naturelle de {{unité|3|ha}}, riche en oiseaux et marquée par un micro-climat d'[[asphodèle]]s, de [[poireau]]x et de [[fenouil]]s sauvages. Leur nom est d'ailleurs tiré du corse ''finochju'' (ou ''finocchiu'', ''finogiu''), fenouil. Elles sont interdites d'accès du {{1er}} mars au 31 août afin de protéger le [[goéland d'Audouin]] qui vient s'y reproduire.
+
+Une épave [[Histoire de Marseille de sa fondation au Ve siècle|massaliète]] a été découverte par {{unité|54|m}} de profondeur, près de la tour Finocchiarola. Selon l'étude menée sur une amphore prélevée, l'épave daterait de la fin du {{-s|IV}}<ref>[http://1.static.e-corpus.org/download/notice_file/521965/Etudes%20Massalietes%203%20-%20pp.189-198.pdf Marseille grecque et la Gaule Collection Eludes Massalièles, 3 (1992), {{p.|189-198}}]</ref>.
+
+==== L'ex San Colombano d'Augliani ====
+[[Fichier:Rogliano Bettolacce pano.jpg|vignette|Panorama de Bettolacce et d'Olivo.|redresse=2.4]]
+
+;Le territoire
+L'ancienne communauté de San Colombano qui occupe la partie méridionale de l'actuelle commune, comporte :
+* au sud, le bassin versant du ruisseau de Gioielli. Ce fiume qui est le plus important de Rogliano, naît sous le Monte di e Castelle ({{unité|602|m}}) au sud-ouest de la commune et a son embouchure au sud du port de Macinaggio, là même où existait le port romain de Tamina ruiné par les [[Lombards]] au {{s-|VIII}}. C'est sur les hauteurs du versant à l'adret de la vallée qu'ont été bâtis l'ancien village de Bettolacce et ses hameaux. Au {{s-|XVIII}}, Macinaggio est devenu un port actif ; son développement urbain est récent.
+* au nord, le bassin versant du ruisseau de Molinello qui naît au sud de la colline u Carubellu et se jette à la mer au sud de la plage de Macinaggio. Hormis le bord de mer, ce vallon est désert.
+* à l'ouest, soit une grande partie du bassin versant de l'Acqua Tignese, celle située à l'ubac du vallon est totalement déserte.
+Un chaînon montagneux sépare la vallée du ruisseau de Gioielli de la haute vallée de l'Acqua Tignese. Orienté SO-NE, il comporte la serra de Pietraggine ({{unité|476m}}) au sud, Monte di u Poggio ({{unité|529|m}}) au centre et u Pinzalone ({{unité|420|m}}) au nord. Un parc d'éoliennes a été installé sur les crêtes à la fin de 2000 (7 sur Rogliano et 13 sur Ersa).
+
+;La façade littorale
+[[Fichier:Rogliano Macinaggio.jpg|vignette|Le vallon de Molinello et Macinaggio.]]
+De Tamarone au nord à l'embouchure du Fiume de Gioielli au sud où se situe le port de Macinaggio, ce sont environ trois kilomètres de côte, comportant la baie de Tamarone et la baie de Macinaggio. Entre les deux plages, la côte est déchiquetée, avec la Punta di a Coscia. Deux ruisseaux se jettent à la mer dans la baie de Macinaggio : le ruisseau de Molinello qui termine sa course sous le nom de Fiume di Vallinco et le Fiume di Stagnoli, au nord de la plage.
+
+Le littoral a été très peu habité de façon permanente jusqu'au {{s-|XVIII}} en raison des incessantes invasions barbaresques. Macinaggio fut un port très actif du temps de la marine à voile, soit jusqu'à la fin du {{s-|XIX}}. Mais d'importants facteurs ont précipité le déclin de sa prospérité : en [[1859]] Macinaggio est relié à [[Bastia]] par la route, et Bastia relié à la [[Provence]] par des bateaux à vapeur. De plus la loi de [[1818]] taxant les exportations corses précipita la fin des échanges Corse-Italie.
+
+De Macinaggio démarre le sentier des douaniers qui suit toute la côte, de Rogliano à [[Centuri]].
+
+;Les limites terrestres
+Les limites territoriales de San Colombano, qui sont au sud les mêmes que celles de l'actuelle commune, sont définies :
+* à l'ouest, par une ligne qui démarre du ruisseau Acqua Tignese pour rejoindre le Rocher de Serella, « à cheval » sur les communes d'[[Ersa]], de [[Centuri]] et de Rogliano, en une ligne droite passant par la Pointe de Suali ({{unité|207|m}}) et le Monte di San Sisto ({{unité|263|m}}). Du Rocher de Serella, la démarcation prend la direction Sud, contourne à l'ouest Monte di e Castelle ({{unité|602|m}}), pour atteindre Punta di Razzeta ({{unité|452|m}}) ;
+* au sud, par une ligne de crête allant vers l'est depuis Punta di Razzeta jusqu'à Punta di a Funa ({{unité|444|m}}), « à cheval » sur les communes de Rogliano, [[Tomino]] et [[Meria]] ;
+* au sud-est, la démarcation descend une ligne de crête jusqu'au lit du ruisseau de Gioielli, à hauteur du grand bassin d'alimentation en eau de la marine de Macinaggio. De là, elle suit jusqu'à la mer la rive sud du ruisseau de Gioielli.
+
+=== Hydrographie ===
+Le cloisonnement du relief forme plusieurs petits bassins fluviaux de capricieux torrents desséchés en août dans la partie inférieure de leurs cours, mais très volumineux l'hiver et au printemps. Aucun d'entre eux ne figure dans la base [[Service d'administration nationale des données et référentiels sur l'eau|SANDRE]]. Les plus importants sont :
+* l'[[Acqua Tignese]],
+* le fiume de Gioielli,
+* le ruisseau de Mulinellu qui naît au sud de la colline u Carubellu et termine sa course sous le nom de fiume di Vallinco,
+* le fiume di Stagnoli, au nord de la plage.
+
+Pour ses besoins en eau, la commune dispose de trois réservoirs : un sur le flanc du rocher de Serella, un au nord de Vignale et un à San Giorgio. Un grand bassin alimenté par le ruisseau de Gioielli a été créé pour satisfaire aux besoins en eau de la marine de Macinaggio en période estivale.
+
+=== Climat et végétation ===
+Le Cap Corse bénéficie d'un climat méditerranéen maritime aux écarts thermiques modérés, avec des hivers plus chauds et des étés plus tempérés que partout ailleurs dans l'île. L'hiver il ne gèle que rarement. L'été le pouvoir rafraîchissant de la montagne est faible car les sommets sont peu élevés ; mais l'exposition est importante : à l'''umbria'' (ubac), l'été est moins brûlant qu'à la ''sulana'' (adret).
+
+Le vent dominant est le [[libeccio]], sec, violent, soufflant de l'ouest environ 130 jours l'an, et souvent mêlé au ''punente'', autre vent d'ouest. Des rafales supérieures à {{unité|200|km}} sont parfois relevées à l’extrémité du Cap.
+
+Les précipitations sont moins fortes au nord du Cap et sur le littoral qu'au sud et en montagne.
+
+Le tapis végétal ne présente pas de forêts, seulement quelques bosquets de chênes verts et d’oliviers, mélangés au [[maquis (botanique)|maquis]] méditerranéen. Il a subi de fréquents incendies en fin d'été, qui ont ravagé en grande partie tout le littoral de la façade orientale du Cap. Aussi, les collines sont dénudées.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Rogliano est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=insee,fr|date=28 mai 2024 |consulté le= 27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B261|rogliano|Rogliano}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/information/4803954|titre=Base des aires d'attraction des villes 2020.|date=21 octobre 2020|site=insee.fr |consulté le= 27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=insee.fr |consulté le= 27 juin 2024}}.</ref>.
+
+La commune, bordée par la [[mer Méditerranée]], est également une commune littorale au sens de la loi du {{date-|3 janvier 1986}}, dite [[loi littoral]]<ref>{{Lien web |url= https://www.observatoire-des-territoires.gouv.fr/kiosque/zonage-les-communes-soumises-la-loi-littoral|titre= Les communes soumises à la loi littoral.|site=observatoire-des-territoires.gouv.fr |date=2021|consulté le= 27 juin 2024}}.</ref>. Des dispositions spécifiques d’urbanisme s’y appliquent dès lors afin de préserver les espaces naturels, les sites, les paysages et l’[[écologie|équilibre écologique]] du [[littoral]], tel le principe d'inconstructibilité, en dehors des espaces urbanisés, sur la bande littorale des {{nb|100|mètres}}, ou plus si le [[plan local d’urbanisme]] le prévoit<ref>{{Lien web |url=https://www.cohesion-territoires.gouv.fr/loi-relative-lamenagement-la-protection-et-la-mise-en-valeur-du-littoral|titre= Loi relative à l’aménagement, la protection et la mise en valeur du littoral.|site=cohesion-territoires.gouv.fr | consulté le= 27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (85 % en 2018), néanmoins en diminution par rapport à 1990 (87,1 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (65,4 %), espaces ouverts, sans ou avec peu de végétation (10,8 %), prairies (8,8 %), forêts (8,8 %), zones urbanisées (3,4 %), eaux maritimes (1,6 %), cultures permanentes (0,9 %), zones agricoles hétérogènes (0,4 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |url= https://remonterletemps.ign.fr/comparer/basic?x=9.41888888889&y=42.9569444444&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap|titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes|auteur=IGN |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2B261-Rogliano-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+==== Bettolacce ====
+[[Fichier:Rogliano Bettolacce 1.jpg|vignette|redresse=2.4|Vue de Bettolacce.]]
+Bettolacce (''Bettulacce'' en [[Corse (langue)|corse]]) est un gros village formé des quartiers de Casale, Torino, Bettula et Lecce. Son nom vient d'ailleurs de la fusion de ''Bettula'' et ''Lecce'', autrefois villages, qui signifient « taverne » et « chêne vert ».
+
+Chef-lieu communal, Bettolacce présente de nos jours encore d'imposants édifices reflets de sa grandeur passée. Le village est dominé par la tour génoise ronde della Parocchia, un remarquable édifice fortifié du {{s-|XV}}, en bon état, classé au titre des [[Monument historique (France)|Monuments historiques]]. À l'ouest, sur une terrasse au-dessus, se dresse la grande église Sant'Agnellu datant du {{s-|XVI}} qui recèle de nombreuses œuvres classées. Au nord, près du cimetière dominant le village, l'ancienne chapelle de confrérie Santa Croce, classée elle aussi, présente sa grande façade surmontée d'un fronton. Elle constitue l'actuelle Maison des jeunes. Il s'y trouve aussi la chapelle Saint-Jean (''San Giovanni'').
+
+Le village est traversé par le « Chemin de l'impératrice », la route D 53 ainsi nommée en souvenir de la visite d'[[Eugénie de Montijo]], l'impératrice Eugénie, à son retour de l'inauguration du [[canal de Suez]], le {{date|2 décembre 1869}}, qui en finança la réalisation. En remerciement de l'accueil enthousiaste que lui avait réservé la population, l'impératrice Eugénie fit ouvrir l'actuelle route de Rogliano à Macinaggio et offrit aussi la balustrade du [[Chœur (architecture)|chœur]] de l'église Sant'Agnellu<ref name="Tardy_1994"/>.
+
+==== Campianu ====
+Au nord de Bettolacce, en descendant le "Chemin de l'impératrice" qui mène à la plaine, se trouve le hameau de ''Campiano'' (''Campianu'' en [[Corse (langue)|corse]]) avec la chapelle Sant'Andrea, et plus bas, isolée, la chapelle San-Guglielmu.
+Plus bas encore à l'est, à {{unité|3|km}} de Macinaggio, à la jonction des routes D 80 et D 53, se trouve la chapelle Sant'Anna. Entre ces deux dernières chapelles, au nord de la D 53, les ruines d'un moulin à vent se dressent au sommet de la colline San Bernardinu ({{unité|209|m}}).
+
+À {{unité|800|m}} au nord-est de la chapelle Sant'Anna, on retrouve en plein maquis les ruines de la chapelle San Giorgio qui avait été bâtie sur un sanctuaire roman. Son abside est toujours couverte de lauzes. Saint-Georges appartenait au village disparu de Casersa (ou Casera) au nord duquel se trouvait l'antique bourgade romaine de Vicus Aurelianus, nommé par la suite Aureglianu, L'Origlia, Auria, qui fut saccagé en 457 par les [[Vandales]]. Une route romaine reliait Auria à [[Centuri]].
+<br />Au nord d'Auria est l'ancien domaine de Montana qui couvre les lieux-dits Montana, Montanacciu et Teja-Montana. Ce vaste domaine, jadis propriété des [[Ordre de Saint-Benoît|Bénédictins]] de la [[Île de Gorgone|Gorgone]], a été affermé en 1277. Il sera ruiné par les [[Barbaresque]]s au {{s-|XVI}}<ref name="Tardy_1994"/>.
+
+À l'ouest du domaine, à {{unité|175|m}} d'altitude entre le mont Stanti et ''u Carubellu'', deux sommets de serpentine lamellaire (ou [[antigorite]]), se situe la chapelle Sant'Erasmo ruinée. Celle-ci d'origine [[Art préroman|préromane]] remplaçait un ancien sanctuaire du {{s-|X}}, proche du site de ''Vighjetu''. Viagettu est un village qui avait été fondé deux siècles avant notre ère et qui, vraisemblablement, a été ruiné au {{s-|XVI}} par les [[Barbaresque]]s.
+
+À {{unité|800|m}} au nord de Campianu, entre les routes [[Route du bord de mer corse#Le Cap Corse|D 80]] et D 53, demeurent les ruines de la chapelle Sainte-Catherine.
+
+==== Quercioli ====
+[[Fichier:Rogliano hameau de Quercioli.jpg|vignette|Quercioli.]]
+''Quercioli'' est situé au nord-ouest de Bettolacce. il est traversé par la route D 53. Le village, dominé par une tour carrée ruinée, possède une tour génoise ronde en bon état ainsi qu'une chapelle San Roccu du {{s-|XVII}}.
+
+==== Olivo ====
+[[Fichier:Rogliano panorama a.jpg|vignette|redresse=2.4|Vue d'ensemble du village. À gauche, le Monte di e Castelle.]]
+''Olivo'' (''Olivu'' en [[Corse (langue)|corse]]) (qui signifie [[Olivier européen|olivier]]), est un village pourvu de deux tours carrées, l'une est en ruine et l'autre reste habitée. Il se situe à l'ouest de Bettolacce.
+
+Il est prolongé à l'ouest par le quartier de Vignalello (qui signifie « petit vignoble ») qui se trouvent au pied de la tour du Cap. Un lavoir municipal se trouve à la sortie sud.
+
+==== Vignale ====
+''Vignale'' signifie vignoble. Ce hameau se situe à environ {{unité|400|m}} au sud-ouest de Bettolacce, proche de {{unité|150|m}} du ''Castellacciu San Colombano'' construit au {{s-|XIII}} par [[Ansaldo da Mare]], amiral de la flotte de [[Frédéric II de Hohenstaufen|Frédéric II]], démantelé en [[1554]] par les Génois, et qui constitue aujourd'hui une vaste ruine.
+
+À proximité, sur le site des anciennes écuries du Castellacciu, au pied des ruines du château fort, le seigneur Pierre-Jean de Negroni, premier époux de Barbara Da Mare, édifie en [[1556]] le ''[[#San Colombano de Rogliano|Castello San Colombano]]'', le château des Negroni (descendants des Da Mare). Ses trois étages et douze chambres furent occupés en permanence de [[1556]] à [[1947]]. En 1829 y naquit le général Pascal De Negroni. En 1870, alors qu'il était colonel à la tête du [[5e régiment de cuirassiers (France)|{{5e|régiment}} de cuirassiers]], il avait mené à [[Bataille de Frœschwiller-Wœrth|Reichshoffen]] une des célèbres chevauchées de cuirassiers. Le castello brûla en 1947 dans un feu de broussailles qui ravagea tout le secteur.
+<br />La chapelle Sainte-Lucie se dresse dans le village.
+
+Au nord-ouest du Castellacciu, sont visibles les anciennes terrasses de culture (''lenze'') couvrant jadis les pieds de la Serra di Pietraggine en dures [[serpentinite]]s. La serra porte ce nom en souvenir d'un antique oratoire à [[Janus (mythologie)|Janus]].
+
+Au pied du Castellacciu existait Borgo, un important village moyenâgeux disparu, où de 1359 à 1378, s'étaient retirés les seigneurs [[Da Mare]] dépossédés par la révolte populaire de [[Sambucucciu d'Alandu]].
+
+À {{unité|500|m}} au nord de Vignale, se dresse à {{unité|330|m}} d'altitude la « tour du Cap », nom donné à la tour de Barbara Da Mare, fille de Giacomo Santo II. Cette tour carrée du {{s-|XVI}} est dite encore Torre San Colombanu. Elle fut de 1592 à 1761, la résidence des gouverneurs génois et le centre de la ''Pruvincia di Capu Corsu''. Elle appartient aujourd'hui à l'écrivain [[François de Negroni]], descendant des Da Mare.
+
+À {{unité|50|m}} au nord de la tour du Cap, tout à l'ouest de Bettolacce, se trouve l'ancien couvent San Francesco construit en 1520. Restauré en 1711, il est désaffecté depuis 1789. Au {{s-|XVIII}} il était occupé par 15 [[Ordre des Frères mineurs|observantins]]. L'église, au clocher délabré, abrite de nos jours des tombeaux.
+
+Monte di San Sisto ({{unité|263|m}}), en limite occidentale de la commune avec [[Ersa]], dominait jadis un village du nom de Tugno, village disparu depuis longtemps. Tugno possédait une église San Sisto (ou Xysto) et un petit ''castellucciu''. Il existait déjà deux siècles avant notre ère.
+
+==== Magna Suprana ====
+Le hameau de ''Magna Suprana'' (''Magna Suprana'' en [[Corse (langue)|corse]]), au nord-ouest de Magna Sottana, se trouve sur le site romain de ''Vicus Aurelianus''. Il a été fondé dit-on 6 siècles avant notre ère. Il possède la chapelle Santu Pietru. Le hameau est dominé au nord-ouest par la crête portant les ruines du Castellacciu San Colombano. La chapelle de la Madona delle Grazie se trouve au lieu-dit Stanziasca, sur le chemin dit de Strenna menant à Vignale.
+
+==== Magna Suttana ====
+''Magna Suttana'' (''Magna Suttana'' en [[Corse (langue)|corse]]) se trouve au sud de Bettolacce. À l'entrée du hameau se dresse l'église Santa Chiara. Au nord du hameau, sur l'emplacement d'un sanctuaire préroman ({{s-|IX}}) proche d'un bourg antique, se trouve la chapelle ruinée San Cosmo e San Damiano (Saints-Côme-et-Damien), datée du {{s-|XVI}}, avec son campanile isolé, haut de {{unité|8|m}} et sans cloche. Incendiée, l'église présente un clocheton du {{s-|XVI}} érigé sur le fronton ouest de la façade.
+
+==== Macinaghju ====
+{{article détaillé|Macinaggio}}
+[[Fichier:Macinaggio Panorama.jpg|vignette|redresse=2.4|Panorama de la marine de Macinaggio.|alt=]]
+''Macinaghju'' (''Macinaghju'' en [[Corse (langue)|corse]]) est la marine de Rogliano. Elle est le premier port de plaisance du Cap Corse et le deuxième port de pêche après Centuri. On y trouve la chapelle Saint-Marc.
+
+Macinaggio perpétue sa tradition maritime avec son port de plaisance de {{unité|585|anneaux}}. Il est bâti sur l’ancien port de pêche et de commerce, qui fut l'un des ports de Corse les plus actifs au {{s-|XIX}}. Ce fut aussi le lieu de nombreux débarquements historiques. À la Maison du Port qui abrite l'[[office de tourisme]], sont déposés les trouvailles des sites archéologiques.
+
+La commune est dotée :
+* d'un port de pêche et de plaisance de {{unité|585|postes à quai}}, avec capitainerie, à Macinaggio ;
+* d'infrastructures hydrographiques :
+** un grand bassin dans la vallée du ruisseau de Gioielli ;
+** trois réservoirs d'eau, sur le flanc du rocher de Serella à l'ouest de Bettolacce, à Vignale et San Giorgio ;
+** une station d'épuration à Bettolacce ;
+** une station de pompage à Macinaggio ;
+* d'un parc de sept éoliennes sur la crête de la serra di Pietraggine.
+
+La déchetterie la plus proche est située à Ersa, ouverte depuis le {{1er}} janvier 2009.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+La commune est traversée par la route [[Route du bord de mer corse#Le Cap Corse|D 80]] qui mène à [[Tomino]] et à [[Meria]], communes limitrophes au sud, et grimpe vers [[Ersa]] à l'ouest. Les hameaux de piémont sont également desservis par la RD&nbsp;353 et des chemins communaux.
+
+Rogliano est distant, par route, de :
+{{début de colonnes|nombre=3}}
+* {{unité|4|km}} de [[Macinaggio]],
+* {{unité|8|km}} d'[[Ersa]],
+* {{unité|12|km}} de [[Centuri]],
+* {{unité|20|km}} de [[Luri]],
+* {{unité|34|km}} de [[Brando (Haute-Corse)|Brando]],
+* {{unité|39|km}} de [[Canari (Haute-Corse)|Canari]],
+* {{unité|40|km}} de [[Bastia]],
+* {{unité|49|km}} de [[Nonza]],
+* {{unité|68|km}} de [[Saint-Florent (Haute-Corse)|Saint-Florent]],
+* {{unité|89|km}} de [[Cervione]],
+* {{unité|108|km}} de [[Corte]],
+* {{unité|112|km}} d'[[Aléria]],
+* {{unité|113|km}} de [[L'Île-Rousse]],
+* {{unité|137|km}} de [[Calvi]],
+* {{unité|169|km}} de [[Vico (Corse-du-Sud)|Vico]],
+* {{unité|183|km}} de [[Porto-Vecchio]],
+* {{unité|187|km}} d'[[Ajaccio]],
+* {{unité|211|km}} de [[Bonifacio]],
+* {{unité|218|km}} de [[Sartène]],
+* {{unité|221|km}} de [[Propriano]].
+{{fin de colonnes}}
+
+Au {{s-|XIX}}, la [[route nationale 198]] s'étendait sur {{unité|255|km}}, de Bonifacio à Saint-Florent, après le tour du Cap Corse. Elle traversait Porto-Vecchio, Solenzara, Ghisonaccia, Aléria, Folelli, Casamozza, Bastia, Erbalunga, Santa-Severa, Macinaggio, Pino et Nonza. Au-delà de Bastia et jusqu'à Macinaggio, la route départementale 2 existante (classement du 29 septembre 1835), a été reclassée en 1855 comme partie intégrante de la route impériale 198. Les travaux de construction se sont déroulés de 1827 à 1859. Avec la mise en service de la RN 198 (Bonifacio - Saint-Florent par le Cap), la D 2 a été absorbée par la voie nationale<ref>Ciccolini Félix - Le réseau routier de la Corse au {{s-|XIX}} in ''Atlas ethno-historique de la Corse - la cartographie comme moyen d'expression de la variation culturelle - Rapport final à la mission du patrimoine ethnologique''</ref>. La portion faisant le tour du Cap depuis Bastia à Patrimonio, est devenue la D 80.
+
+==== Transports ====
+Jusqu'au {{s-|XIX}}, Macinaggio était un port de pêche et de commerce qui fut l'un des ports de Corse les plus actifs du temps de la marine à voile. Aujourd'hui Macinaggio, qui est la marine de Rogliano, est un port de pêche et de plaisance important car le plus proche du continent italien.
+
+Il n'existe pas de moyens de transports de voyageurs. Par la RD 80, Macinaggio est distant de {{unité|35|km}} de [[Bastia]], ville dotée d'un port de commerce, d'une gare des [[Chemins de fer de Corse|CFC]] et de l'[[aéroport de Bastia Poretta]].
+
+== Toponymie ==
+Le nom [[Corse (langue)|corse]] de la commune est ''{{langue|co|Ruglianu}}'' {{MSAPI|[ruˈʎaːnu]}}.
+
+L'origine étymologique de Rogliano vient de l'antique bourgade romaine ''Vicus Aurelianus'' nommé par la suite Aureglianu, L'Origlia. Au {{s-|V}} Rogliano se nommait ''Auria'' (du latin ''aurum'' "or", symbole d'une grande valeur). Au {{s-|IX}}, le nom devient Augliani<ref name="Tardy_1994" />.
+
+Ses habitants sont les Roglianais, en corse ''Ruglianacci''.
+
+== Histoire ==
+=== Préhistoire ===
+La grotte di a Coscia, située à l'extrême nord de Rogliano, a livré lors de fouilles archéologiques conduites depuis 1994, une riche faune de mammifères et des traces d'occupation humaine, datées du [[Paléolithique moyen]]. La séquence moyenne de la grotte ({{nombre|150000}} à {{nombre|125000}} ans), contient des foyers construits, un tumulus sous grotte et quelques pièces lithiques probablement taillées et attribuées à l'[[homme de Néandertal]]<ref name="Coscia">{{Base Mérimée|PA2B000010}}.</ref>.
+
+=== Antiquité ===
+Le site fut occupé depuis l'[[antiquité]]. Tout le territoire de Roglianu connut la présence romaine. Le village occupe d'ailleurs l'emplacement de la localité romaine de ''Vicus Aurelianus'', origine étymologique du toponyme. Le village romain fut détruit par les [[Vandales]] en [[457]]. On retrouve un gisement d'amphores sur les [[îles Finocchiarola]] ainsi que des ruines romaines au nord, près de la chapelle Santa Maria.
+
+Au {{s-|V}} Rogliano se nommait ''Auria'' (du latin ''aurum'' "or", symbole d'une grande valeur).
+
+=== Moyen Âge ===
+==== Le territoire religieux ====
+Au [[Moyen Âge central|Moyen Âge]], tout le nord du [[Cap Corse]] formait la piève de [[Luri (pieve)|Luri]] avec une enclave, la piève de Santa Maria della Cappella (ou della Chiappella), détenue par l'abbé de la [[Île de Gorgone|Gorgone]]. Ces pièves relevaient de l'évêché de [[Diocèse de Mariana|Mariana]].
+
+{{citation bloc|En 1176, les évêques de Sagone et de Nebbio sont chargés par le pape [[Alexandre III (pape)|Alexandre III]] de régler la controverse qui oppose l'abbé de la Gorgone, détenteur de la piève de Santa Maria della Cappella (ou della Chiappella), et le piévan de [[Luri]] à propos des limites de ces deux circonscriptions, de la perception des dîmes et de l'administration du baptême. Il se dégage de la lecture de cet acte que certaines vallées sont disputées entre les deux hommes et que la limite définitive est fixée par les deux parties à la Serra de Pero. Par conséquent, les territoires d'[[Ersa]], de Rogliano, de [[Tomino]] et de [[Meria]] reviennent à l'abbé et ceux de Luri, [[Centuri]], [[Morsiglia]], [[Pino]] et probablement [[Cagnano]] au piévan de Luri.|[[Daniel Istria]] - ''Pouvoirs et fortifications dans le nord de la Corse : du {{s-|XI}} au {{s-|XIV}}'', {{p.|104}}.}}
+
+L'existence de cette piève de la Chiappella fait l'objet de débats au sein des chercheurs. Geneviève Moracchini-Mazel<ref name=":0" /> s'appuie sur un acte du Moyen-Âge qui fait porter le titre de 'piève à cette église appartenant à la Gorgone depuis qu'elle avait été donnée à ce monastère par l'évêque de Mariana en 1133 : {{citaetr|langue=la|...plebem quae dicitur Sancta Maria ad Capellam... plebem Sancte Marie del Capo...}}.
+
+Une bulle pontificale du pape Paul III en 1538 indique que l'église avait été détruite par la suite des incursions barbaresques ; ce qui laisse entendre que toute la piève avait dû être abandonnée et désertée par ses habitants.
+
+L'église piévane, ou "pieve", de Chjappella était l'église Santa Maria Assunta, située non loin du rivage, près de la tour génoise. Elle a été remaniée vers le XVIIIe s. Elle possède néanmoins des parties anciennes, comme ses absides jumelles "attribuables au XIe s."<ref name=":0">{{Ouvrage|langue=français|auteur1=Geneviève Moracchini-Mazel|titre=Les Eglises Romanes de Corse|passage=193|lieu=Paris|éditeur=Klincksieck-CNRS|date=1967|pages totales=449|isbn=|lire en ligne=}}.</ref>
+
+==== San Colombano de Rogliano ====
+De la fin du {{s-|IX}} à 1249, San Colombano d'Augliani appartenait au fief des seigneurs De Campo di Luri qui céderont en [[1249]], le nord du Cap Corse à l'amiral génois [[Ansaldo da Mare]].
+
+Ansaldo da Mare, amiral de la flotte de l'empereur [[Frédéric II du Saint-Empire|Frédéric II]], acquiert en deux fois, pour quatre mille livres génoises, les fortifications de la moitié nord du Cap. La première vente porte sur les châteaux de San Colombano de Rogliano, Filetto et Feniculu qui appartenaient aux Avogari et aux Camilla. La deuxième concerne les fortifications de Motti, Oveglia et Minerbio appartenant à Sozo Pevere qui les a lui-même acquises après un partage avec les Avogari. Trois ans plus tard, en 1249, Sozo Pevere se défait également de ses terres de l'extrême nord<ref name="Istria">[[Daniel Istria]] - ''Pouvoirs et fortifications dans le nord de la Corse : du {{s-|XI}} au {{s-|XIV}}''</ref>.
+
+De 1249 à 1592, même si sa primauté n'apparaît pas dans les actes de vente de 1246 rédigés à Pise<ref name="Istria"/>, le château de San Colombano de Rogliano (ou San Colombano d'Augliani) est le centre de toute la seigneurie des da Mare. San Colombano devient le fief génois le plus important du Cap Corse.
+
+Bâti sur un éperon rocheux à {{unité|357|m}} d'altitude, dans une volonté de contrôle, mais aussi de dominer l'espace et les hommes, la forteresse surplombait un habitat composé de sept hameaux dans un rayon de moins d'un kilomètre. Sa position lui permettait d'être vu de très loin et de tout voir. Même s'il est relativement éloigné de la côte, Castello San Colombano de Rogliano commandait la petite marine où a été construit depuis le port de [[Macinaggio]]<ref group="Note">Au nord du port de Macinaggio existait le port romain de Tamina, à l'embouchure du fiume di Jioielli (ou de Gioielli)</ref>, la mer étant la principale voie de communication.
+
+Castello San Colombano de Rogliano apparaît dans la documentation écrite au milieu du {{s-|XIII}}<ref>Not. cart. N° 373, f° 196r.-197r., 1246. BCB, B. Poch, ''Miscellanee di storie liguri'', IV, {{p.|53}}.</ref> alors que certains hameaux, qui comptent rarement plus de dix feux, sont mentionnés dès le début du {{s-|XII}}.
+
+L'édifice était constitué de trois ou quatre pièces et d'une tour quadrangulaire à usage défensif. Le plan de sa tour ne dépasse pas {{unité|5|m|2}}. Une citerne d'une capacité variant entre 5 et {{unité|10|m³}} occupait le rez-de-chaussée de la tour et était surmontée d'une voûte. Dans la courtine sud du château sont disposés des conduits d'évacuation, situés à 4 ou {{unité|5|m}} du sol extérieur. La section de la canalisation du mur d'enceinte sud mesure 32 x {{unité|36|cm}} et celle située à proximité de l'entrée, dans le mur ouest, mesure 28 x {{unité|30|cm}}.
+{{Citation bloc|Pour la construction du château de San Colombano de Rogliano on a, par exemple, utilisé du sable provenant de la plage de Macinaggio, probablement même d'un secteur proche de la Punta di a Coscia. C'est-à-dire que l'on a dû transporter ce matériau sur un peu plus de {{unité|4|km}}.|[[Daniel Istria]] - ''Pouvoirs et fortifications dans le nord de la Corse : du {{s-|XI}} au {{s-|XIV}}'', {{p.|104}}}}.
+
+Lors des révolutions populaires du {{s-|XIV}}, le château de San Colombano de Rogliano ainsi que celui de Nonza, échappèrent à la destruction par le peuple, ''[…] afin de tirer parti de leurs marines''<ref>L. A. Letteron in ''Bulletin de la Société des sciences naturelles et historiques de la Corse'', 1888, {{p.|221}}.</ref>.
+
+Dans un acte du 29 janvier 1348, les hommes de Rogliano et Meria jurent collectivement fidélité à leur seigneur Babilano da Mare. Ils promettent ''fidelitatem, homagium et vassalagium…'' et le versement annuel des impôts ''affictus'' et ''redditus'' en blé, orge, vin, deniers et épis d'orge en gerbe. Babilano leur assure, à son tour, une protection totale<ref>Biblioteca Civica Berio - Gênes, B. Poch ''Miscellanee di storie liguri'', IV, p. 11-12,29 janvier 1348. Cervoni et al. 1996, {{p.|117-118}}.</ref>.
+
+En [[1524]], le fief est partagé entre les enfants de Giacomo-Santo {{Ier}}. Georgette, mariée au marquis génois François de Negroni, reçoit le tiers des vassaux ainsi que les tours des Motti ([[Centuri]] ?), de [[Luri|Santa Severa]], [[Meria]] et Macinaggio, le reste revenant à son frère Simon III. Le Cap Corse avait sa propre monnaie<ref name="Tardy_1994" />.
+
+Quant à La Chiappella, de la fin du {{s-|IX}} à 1197, elle fut aux Peverelli, puis de 1198 à 1249 aux Avogari qui l'ont vendu à Ansaldo da Mare. Mais les fréquentes invasions barbaresques des {{s2-|XV|XVI}} ainsi que les ravages causés par les Turcs de 1555 à 1571 ont poussé les populations encore en place à se réfugier à Rogliano et à [[Tomino]].
+
+=== Temps modernes ===
+En [[1555]] le corsaire [[Empire ottoman|turc]] Acarèse allié de la France base ses [[Galiote (navire)|galiote]]s dans l'anse de Cala Francese, d'Agnellu et occupe plusieurs années durant le pays voisin d'Ersa.
+
+En [[1592]], profitant du désaccord des héritiers de Barbara da Mare, décédée en [[1582]], le gouverneur génois Augustin [[Famille Doria|Doria]] s'empare du fief et place le [[Cap Corse]] sous tutelle directe de l'administration [[Gênes|génoise]]. Le fief de San Colombano comprenait toute la partie septentrionale du Cap Corse, devient la ''provincia di CapoCorso''. Dans chaque commune des podestats remplacent les [[gonfalonnier]]s seigneuriaux. Barbara da Mare, fille unique de Giacomo-Santo II, a eu deux maris et deux filles : Madeleine Doria et Lydia Negroni, toutes deux mariées à un De Gentile de Brando. Lydia, l'ainée, recueille les deux tiers du fief pour son fils Paul de Gentile qui, en 1636, vend ses droits à Gênes<ref name="Tardy_1994" />.
+
+Vers 1600, la "communauté" Rogliano de la seigneurie Da Mare comptait environ {{nombre|800}} habitants. Sur le plan religieux, Rogliano dépendait de l'évêque de [[Diocèse de Mariana|Mariana]], établi à [[Bastia]] depuis 1570 à cause de la permanente menace barbaresque.
+
+Au {{s-|XVII}}, Rogliano était le centre de la pieve civile du CapoCorso où habitait le lieutenant génois ({{Citation|''Li luoghi del Capo Corso, dalla parte del levante sono Ersa, S.Colombano, Rolliani, ove risiede il Giusdicente, con 5 ville et un convento di Francescani, e la torre Publica''}} - [[Francesco Maria Accinelli]]), et étendait sa juridiction sur tout le nord du Cap Corse, excluant le fief de Canari.<br />
+Sur le plan judiciaire, Rogliano relevait de la pieve de Tomino à la tête de laquelle était un « auditeur » dont le rôle est celui d'un juge de première instance.
+
+La pieve religieuse de Rogliano relevait de l'autorité du piévan de Tomino qui était nommé par les Chartreux de Pise. Celui-ci était également responsable des pievi d'[[Ersa|Arsia]], Barcaggio, la Chiappella et Tomino.
+
+Au {{s-|XVIII}}, Rogliano dépend du [[piève (circonscription)|piévan]] de [[Luri (pieve)|Luri]], une pieve qui, vers 1730, étendait son autorité sur l'ancienne seigneurie San Colombano des [[Famille Da Mare (Gênes)|Da Mare]], devenue en 1592 la province génoise du CapoCorso, mais qui ne comprenait que les lieux habités suivants : ''Piazze, Poggio, Castiglioni, Castello, Fieno, Castagneto, Spergame, S.Nicolao''<ref>Francesco-Maria ACCINELLI ''L’histoire de la Corse vue par un Génois du {{s-|XVIII}}'' - Transcription d’un manuscrit de Gênes - ADECEC Cervioni et l’Association FRANCISCORSA Bastia 1974</ref>.
+
+==== Rogliano durant la grande révolte contre Gênes ====
+Les années 1729-1769 sont extraites de la Chronologie écrite par Antoine-Dominique Monti, président de l'ADECEC, publiée par celle-ci en 1979<ref>[http://www.adecec.net/adecec-net/parutions/granderevoltecorse2.html La Grande révolte des Corses contre les Génois 1729-1769 A-D Monti ADECEC 1979]</ref> :
+* [[1754]], 16 février. La commission itinérante (désignée par le Conseil Supérieur, chargée de consolider l'union des Corses contre Gênes) qui avait décidé une marche dans le Capicorsu pour chasser de Roglianu une garnison génoise qui venait de s'y établir, accède au désir de cette province en renonçant à aller au-delà d'Oletta.
+* [[1757]], [[Pascal Paoli]] libère en grande partie le [[Cap Corse]] de la tutelle génoise. La tour du Cap, dominant Rogliano, ne sera enlevée qu'en 1761.
+* [[1758]]
+** 30 octobre. Paoli ordonne aux capitaines et aux habitants des pieve du Capicorsu de s'opposer par les armes aux incursions génoises faites à partir de Bastia ou de Roglianu.
+** 4 novembre. Pietrasanta, toujours « lieutenant » à Roglianu, interdit la publication des ordres de Paoli.
+* [[1761]], début août. Paoli visite le Capicorsu et y séjourne pendant près de deux mois pendant lesquels il organise le siège de Macinaghju, le seul port resté aux mains des Génois. Paoli pensait établir un port près de la tour Santa Maria.
+* [[1762]]
+** Avril. Les Génois fortifient San Pelegrinu, qu'ils ont de nouveau occupé, résistent à Macinaghju et conservent l'Algaiola, pendant que les partisans de Matra sont encore dans le fort d'Aléria.
+** 9 mai. Informé des succès des rebelles, Paoli quitte précipitamment le Capicorsu où il faisait le blocus de Macinaghju et surveillait la construction de navires.
+* [[1767]], 6 février. Informé que Ghjiseppu Barbaggi, Acchille Murati (commandant d'Erbalonga) et Ghjambattista Ristori (commandant de Furiani) dirigent des troupes vers Macinaghju, A. Speroni dépêche une felouque au commissaire génois de Capraia pour l'informer d'un débarquement possible et lui envoie de la farine et de l'argent.
+* [[1767]], 3 juin. Dumenicu Arrighi, président de séance, annonce à la consulte la capitulation de Capraia. Un courrier, arrivé la veille de Macinaghju, avait apporté la nouvelle à Paoli.
+* [[1768]], Rogliano devint la capitale de la nouvelle province française du Cap Corse et le chef-lieu de la pieve de [[Capo Bianco]].
+
+==== Rogliano durant la Révolution française ====
+* [[1789]] - La [[Révolution française|Révolution]] crée 83 départements dont celui de Corse, subdivisé en juridictions (ou arrondissements) dont celle du Cap Corse avec pour chef-lieu Rogliano, sous-préfecture du département. En 1790, la pieve de Capo Bianco devient le canton de Capo Bianco avec pour chef-lieu Rogliano. De 1797 à nos jours, Rogliano est le chef-lieu du canton de Rogliano avant que celui-ci ne reprenne en 1973 le nom de [[canton de Capobianco]].
+* [[1790]] - La juridiction du Cap Corse est rattachée à [[Bastia]] par mesure d'économie. Rogliano perd alors son tribunal et ses fonctions sous-préfectorales. Le 14 juillet, Pascal Paoli débarque à ''[[#Tour Santa Maria di a Chjappella|Santa Maria di a Chjappella]]'', au nord de ''Macinaghju''.
+* [[1793]], le 3 juin - Devenu indésirable à Ajaccio, [[Napoléon Bonaparte]] part pour Bastia. À [[Corte]], il rebrousse chemin. Le 4 il est à [[Bocognano]] où, le lendemain, il est arrêté par les Paolistes. Il réussit à s’enfuir et, le 6, à la nuit tombante, il est à Ajaccio où il se réfugie chez son parent Ghjuvan Ghjilormu Levie. Le 8, la maison de Levie est visitée sans succès. Dans la nuit du 9, Napoléon quitte Ajaccio par la mer. Le 10, il arrive à ''Macinaghju''. Le 11, il est à Bastia, loge chez Galleazzini et y reste jusqu’au 23.
+:Une escadre anglaise commandée par l'amiral [[Horatio Nelson|Nelson]] bombarde la [[#Tour Santa Maria di a Chjappella|tour Santa Maria]]. Le 3 octobre, les Corses, aidés par l’artillerie du navire anglais « le Courageux », désarment et font prisonnière la garnison française de Macinaggio.
+
+:Du 15 au 22 novembre, Lacombe-Saint-Michel<ref group="Note">Lacombe-Saint-Michel (capitaine en 89) est fait général de brigade le 17 novembre 1793</ref> se met à la tête des troupes pour soumettre le Capocorso. Le 15 il incendie ''[[Farinole|Ferringule]]'', le 19 il est à [[Nonza]], le 20 à [[Centuri]], le 22 à Rogliano.
+----
+
+En 1859 Macinaggio est relié à [[Bastia]] par la route et Bastia est alors relié à la Provence par [[Bateau à vapeur|navires à vapeur]].
+
+=== Époque contemporaine ===
+[[Fichier:Rogliano.jpg|vignette|Rogliano au début du {{s-|XX}}.]]
+* [[1954]] : le canton de Rogliano était composé des communes de [[Centuri]], [[Ersa]], [[Morsiglia]], Rogliano et [[Tomino]]. Rogliano comptait alors {{nombre|513}} habitants.
+* 1971 - 1973 : de nouveaux cantons sont créés dont le [[canton de Capobianco]], par la fusion imposée des anciens cantons de Rogliano et [[Luri]].
+* [[1975]] est né le projet de créer un complexe touristique de {{unité|15000|lits}} à Capandula. Ce projet n'aura pas de suite en raison de problème pour son alimentation en eau.
+Les problèmes énergétiques étant importants, une ferme d'éoliennes a été autorisée à s'installer sur les hauteurs de la commune.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2020 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut|Titre=Liste des maires successifs}}
+
+| align=center| vers [[1885]]|| ||align="center"| Charles Blasini ||||
+|-
+|align=center|avant [[1988]]||[[1991]]||align="center"|Lucien Saladini||align="center"|-||align="center"|
+|-
+| align=center| [[1991]] || [[2001]] ||align="center"| Antoine Breschi ||align="center"| - ||align="center"| - 
+|-
+| align=center| [[2001]] || [[2008]] ||align="center"| Pierrette Tomasi  ||align="center"| [[Divers gauche|DVG]]|| 
+|-
+| align=center| [[2008]] ||''en cours'' ||align="center"| Patrice Quilici ||align="center"| [[Les Républicains (parti français)|LR]] ||align="center"| Agriculteur
+
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Manifestations culturelles et festivités ===
+{{...}}
+
+=== Culture, Enseignement ===
+Une école primaire publique existe à Macinaggio. Le collège d'enseignement général le plus proche se situe à [[Luri]], soit à {{unité|7|km}}. Quant au lycée le plus proche, il se situe à [[Bastia]] ({{unité|29|km}}).
+
+=== Santé ===
+Un médecin généraliste exerce à Macinaggio où se trouve une pharmacie. La clinique la plus proche est située à {{unité|7|km}}, à Luri.
+
+=== Sports et loisirs ===
+==== Randonnées ====
+* Le sentier des douaniers longe le littoral du Nord Cap Corse, de Rogliano à [[Centuri]].
+
+== Économie ==
+[[Fichier:Rogliano ancien moulin de San Bernardino.jpg|vignette|Ancien moulin de San Bernardino.]]
+Rogliano tire encore des ressources de son [[agriculture]] qui reste ici la plus active du [[Cap Corse]], malgré un fort déclin depuis la fin du {{s-|XVIII}} : [[vigne]], [[verger]]s, [[Olivier européen|oliviers]] et [[huile d'olive]], [[polyculture]] en terrasses, [[élevage]] [[Mouton|ovin]] et [[Caprinae|caprin]] accompagné de production de [[fromage]]s. Les moulins à vent d'autrefois sont depuis longtemps en ruine. La [[viticulture]] nourrit une cave coopérative et produit des vins blancs comme la [[malvoisie (cépage)|malvoisie]] et le [[muscat]].
+
+L'exploitation de son port de plaisance communal, le plus grand du Cap, ainsi que le parc de sept éoliennes implantées en 2000 sur les crêtes de la commune, lui rapportent des revenus substantiels.
+
+Des [[carrière (géologie)|carrières]] de [[Serpentine (minéral)|serpentine]] de Marcolinco sont encore ouvertes à Campianu. Depuis quelques décennies, le [[tourisme]] fait florès, favorisant la vente de produits artisanaux (fromages, huile d'olive, cuir et poterie d'art, etc.).
+
+=== La pêche ===
+Macinaghju est le deuxième port de [[Pêche (halieutique)|pêche]] du Cap Corse (poissons, crustacés). En 1865, il était le premier avec 150 pêcheurs, 50 voiliers et {{unité|25|tonnes}} de poissons l'an. En 1994, il n'en restait que 7 pêcheurs, 4 bateaux pour {{unité|14|tonnes}} de poissons<ref name="Tardy_1994" />. À la halle des pêcheurs, les poissons sont vendus à l'arrivée des bateaux de pêche.
+
+=== Le port de plaisance ===
+Macinaggio est le plus grand port du Cap Corse. Il a été créé en 1971. Sa gestion est communale.
+<br />Profitant d'une position géographique et stratégique favorable, à l'abri des vents d'ouest et sud-ouest dominants, dans le golfe de Gênes, le port est doté de {{unité|2000|mètres }} de quai, avec eau potable et électricité, soit {{nombre|585}} postes, et d'équipements modernes et de services : atelier de réparation, carénage, pont élévateur de {{unité|45|tonnes}}, grue, carburant pour la plaisance (détaxé pour les pêcheurs et autres bénéficiaires), etc. Le port peut accueillir des bateaux d'une longueur allant jusqu'à {{unité|50|m}}, sur ses quais équipés pour la grande plaisance<ref>[http://www.macinaggiorogliano-capcorse.fr/index.php/cotedecouverte/le-port-de-macinaggio Site de l'office de tourisme de Macinaggio-Rogliano]</ref>.
+
+=== Viticulture ===
+Rogliano a depuis l'Antiquité produit du vin. Le site de Tamarone était habité à l'époque romaine et était couvert de vignes. Le vin produit faisait l'objet d'échange comme l'attestent les amphores découvertes lors de fouilles sous-marine d'épaves. En 1790, la vigne couvrait {{unité|370|ha}}. Il n'en reste aujourd'hui qu'une quarantaine d'hectares.
+
+Toujours cultivée, la vigne produit de remarquables vins fins (Muscat, blanc, rouge, rosé et rappu). Les vins produits agréés, portent l'appellation [[Coteaux-du-cap-corse (AOC)]] et les muscats celle de [[Muscat du Cap-Corse (VDN)]]. Ils sont l'œuvre de deux domaines, situés à l'ouest de [[Macinaggio]] :
+* le Clos Nicrosi, au lieu-dit ''Pellicia'', est exploité depuis 1850 et scelle sa réputation dans le monde entier ;
+* le Clos Gioielli, au petit hameau éponyme.
+
+Les jardins des deux clos sont inscrits à l'[[Inventaire général du patrimoine culturel]]<ref name="Gioielli">{{Base Mérimée|IA2B001301}}.</ref>{{,}}<ref name="Nicrosi">{{Base Mérimée|IA2B001302}}.</ref>.
+
+==== Le domaine Gioielli ====
+Le domaine Gioielli appartenait autrefois à la [[famille Doria]] (Nicolas fut le second mari de Barbara Da Mare au {{s-|XVI}}). Au {{s-|XVII}}, le domaine appartenait à Lodovico de Gentile, seigneur de [[Brando (Haute-Corse)|Brando]] (marié à la fille de Madeleine Doria, seconde fille de Barbara). En 1648, Lodovico de Gentile donna ''a pastinera''<ref group="Note">le mot corse ''pastinera'' signifie terrain défriché et planté en vigne - INFCOR Banque de données de la langue corse</ref> ses maquis à planter de vignes dans les dix ans. Pendant cette période, les récoltes revenaient aux cultivateurs pour les trois quarts, ensuite tout était partagé par moitié.
+
+En son temps, [[Pascal Paoli]] confisqua les biens des Da Mare, biens qui seront restitués peu de temps après par la France, en 1771.
+
+'''Tournage'''
+
+La commune a également servi de lieu de tournage récurrent de la série [[Mafiosa]], notamment la plage de Tamarone.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+* Le monument aux morts de la commune, en grès porphyrique, situé au nord de Sant'Agnellu.
+
+Du fait de sa situation géographique et de son passé historique, Rogliano possède une richesse patrimoniale remarquable. Nombreux sont les sites naturels et monuments classés.
+
+==== Castello San Colombano ====
+[[Fichier:Rogliano ruines Castelacciu San Colombano.jpg|vignette|Ruines du "Castellacciu" San Colombanu.]]
+Ce château médiéval ruiné, de {{unité|32|m}} sur 23, appelée ''Castellacciu San Columbanu'', a été construit, peut-être entre la fin du {{s-|XII}} et 1246, par Ansaldo da Mare, sur l'emplacement d'un ancien ermitage du même nom créé au {{s-|VII}} par un des nombreux compagnons du moine irlandais [[Colomban de Luxeuil|Colomban]]. Il est situé à environ {{unité|150|m}} au sud-ouest du hameau de Vignale, sur une petite crête à {{unité|357|m}} d'altitude, dominant tous les environs.
+
+Castello joua un rôle important dans les relations entre l'île et [[République de Gênes|Gênes]]. En 1388, les Da Mare firent acte de foi et hommage à la commune de Gênes. Le ralliement à la France des seigneurs de San Colombano - Giacomo-Santo II Da Mare, le souverain de l'époque, soutenant le roi [[Henri II (roi de France)|Henri II]] lors du rattachement de ''l'isle de Corsègue'' au royaume de France (de 1553 à 1559), furent les guerres de [[Sampiero Corso]], entraîna le démantèlement de la forteresse par les soldats génois en 1554. Giacomo-Santo II Da Mare fut tué en été 1554 à la [[Monte Astu|Bocca di Tenda]] en poursuivant l'armée génoise en déroute, à la tête d'une centaine de cavaliers<ref name="Tardy_1994" />.
+
+Au centre du rempart se trouvent les vestiges du donjon très arasé. Donjon et enceinte sont inscrits au titre des monuments historiques par arrêté du 9 juillet 1996<ref>{{Base Mérimée|PA2B000004}}.</ref>.
+
+==== Les tours littorales ====
+[[Fichier:Cap Corse-Tours génoises.jpg|vignette|Tours de Finocchiarola, d'Agnellu et de la Giraglia.]]
+Trois [[Tour génoise|tours génoises]] littorales se trouvent sur le littoral de Rogliano, sur l'itinéraire du sentier des douaniers :
+
+{{Article détaillé|Liste des tours génoises en Corse}}
+
+===== Tour Santa Maria di a Chjappella =====
+[[Fichier:Tour Santa Maria, au loin l'Ile de Capraia (1).JPG|vignette|Tour Santa Maria di a Chjappella.]]
+;Situation :
+
+La tour della Chiappella est située au nord-ouest de la rade de Santa Maria.
+;Historique :
+En 1549, les gouverneurs ordonnent la construction de la tour Santa Maria della Chiappella. Les instructions sont données pour que l'édifice atteigne ''sessanta palmi'' jusqu'à la dernière ''troina'', plus au-dessus 8 ''palmi'' pour les ''bechatelli'' et ''piombatogii''. Le ''palmo'' étant le quart du mètre, soit {{unité|0.25|m}}, les {{nombre|68}} ''palmi'' donnent une hauteur de {{unité|17|mètres}}. On devait y faire des archères, 3 ''troine'', une forte porte de bois garnie de fer, une citerne pouvant contenir {{nombre|80}} ''meserole'' et qui serait alimentée par l'eau tombant de la dernière ''troina''<ref>M de Fréminville in ''Tours génoises du littoral de la Corse'', extrait du Bulletin archéologique. 1894</ref>.
+
+La fin de la construction de la tour date d'octobre 1549.
+<br />Dans le courant du {{s-|XVI}}, les Turcs prennent la tour. En 1573, le gouverneur génois de l'île enlève au seigneur Barbara Doria da Mare la charge de l'édifice et y installe une garnison au frais des seigneurs locaux. Un conflit éclate alors avec les seigneurs corses qui parviennent à prendre la tour.<br />
+Au {{s-|XVII}} elle devient un lieu d'échange des captifs avec les Turcs.
+En 1617, grâce à un inventaire complet des [[tours génoises]] [[Liste des tours génoises en Corse|en Corse]] on sait que cette tour est gardée par des hommes payés<ref>[http://www.torregiani.fr/histoire-corse/histoire-corse.php?page=histoire&region=1&periode=3&menu=lieu&id=1135] Santa Maria Chiappella : Présentation</ref>.
+En 1643, la tour est armée d'une [[arquebuse]].
+En 1667, un [[fauconneau]] tirant des boulets de 3 [[Livre (unité de masse)|livres]] y est installé. Elle est par la suite plusieurs fois remaniée.
+En 1710 on y recense 1 artilleur et 2 soldats pour garder l'ouvrage.
+En 1793 elle subit les assauts d'une escadre de la flotte anglaise commandée par le contre-amiral [[Horatio Nelson|Nelson]]. Elle est gravement endommagée par le bombardement anglais.<br />
+En 1796, après la reconquête de la Corse par les troupes françaises, celles-ci l'occupent.
+Dans la seconde moitié du {{s-|XIX}} la tour est considéré comme ruine. Elle présente une coupe de ses 3 étages voûtés. Une échelle mobile permettait de monter d'un étage à l'autre. Voûtes et arcature des mâchicoulis sont en calcaire de Tamarone, roche du quaternaire facile à travailler<ref name="Tardy_1994" />. Les ruines de la tour sont inscrites au titre des Monuments historiques inscription par arrêté du 8 mars 1991<ref>{{Base Mérimée|PA00099277}}.</ref>.
+
+===== Tour des Îles de Finocchiarola =====
+;Situation
+La tour des Îles de Finocchiarola, sur l'îlot de Finocchiarola le plus grand et le plus élevé ({{unité|27|m}} au niveau de la tour).
+;Historique
+Ronde, ruinée, elle avait été construite entre 1563 et 1569. Dans cette tour d'un site déclaré [[réserve naturelle]] de Corse le 29 juin 1987, habitent de nombreux petits lézards portant le nom de [[Gekkonidae|geckos]] ou tarentes, fort nombreux d'ailleurs dans le [[Cap Corse]].
+
+===== Tour d'Agnellu =====
+[[Fichier:Rogliano-plage de Cala tour d'Agnello.jpg|vignette|Tour d'Agnellu et plage de Cala.]]
+La tour d'Agnellu est une tour littorale ronde, édifiée au {{s-|XVI|e}} à l'extrémité de la pointe d'Agnello. En remarquable état, elle est la plus au nord de la commune.
+{{citation bloc|Dans quelques tours, deux soldats étaient envoyés pour deux mois et on leur adjoignait au moins deux marins d'expérience qui, eux, résidaient dix-huit mois, au salaire mensuel de 12 livres ; dans d'autres, comme dans celle de la Calla d'Agnello (territoire d'Ersa, Cap Corse), on mettait, en 1562, deux hommes ''idonci e marinari'' et un garçon de 15 ans, celui-ci à 50 livres de traitement par an, ceux-là à 100 livres. En dehors de cette solde moyenne de 10 livres par mois, ils recevaient aussi quelquefois des vivres|M. de Fréminville, traduction in ''Tours génoises du littoral de la Corse'' d'un extrait du règlement concernant la tour de la Calla d'Agnelo et celle della Finocchiarola, daté de 1562}}
+
+===== Autres tours littorales =====
+Quant à la ruine visible sur la Punta di a Coscia, au nord de la rade de Macinaggio, ce sont les vestiges d'un ancien moulin (et non pas d'une tour génoise comme beaucoup le pensent). La punta portait autrefois deux moulins (l'un d'eux est devenu relais de télévision).
+
+Il existait bien une tour génoise à Macinaggio qui, du {{s-|XVI}} au {{s-|XIX}}, protégeait le port. En [[1761]], après un an de siège, la tour sera prise par [[Pascal Paoli]]. Il n'en reste plus rien.
+
+==== Les tours intérieures ====
+===== La Tour della Parocchia =====
+[[Fichier:Rogliano tour della Parocchia.jpg|vignette|Tour della Parocchia.]]
+La tour della Parocchia, dite aussi "Torre Franceschi". Cette tour ronde, en très bon état, a été bâtie au {{s-|XV}}. Elle se dresse au centre du village, dans le quartier Parocchia. Propriété d'une personne privée, l'édifice fortifié est classé [[Monument historique (France)|Monument historique]] par arrêté du 4 novembre 1935<ref>{{Base Mérimée|PA00099240}}.</ref>.
+
+===== La Tour du Cap =====
+Située à Vignale, la « Tour du Cap » est le nom donné à la tour carrée de Barbara Da Mare. Elle est dite encore « Torre San Colombanu » car elle a servi de siège au gouvernement du fief de San Colombano que se partageaient Barbara Da Mare et Jacques de Negroni.
+
+===== Autres tours =====
+* À Olivu, deux tours carrées, l'une en ruine et l'autre habitée.
+* À Quercioli, une tour carrée ruinée et une tour génoise ronde en bon état.
+
+==== Église paroissiale Saint-Agnel ====
+L'église ''Sant'Agnellu'' est une très grande église construite au hameau de Bettolacce (lieu-dit ''a Parrochja'', la paroisse) au nord de la tour ronde della Parocchia. Elle date du {{s-|XVI}}. Remaniée au {{s-|XVIII}}, elle a été agrandie et dotée d'une belle façade classique.
+
+L'église paroissiale ''Sant'Agnellu'' renferme les œuvres classées au titre des [[Monument historique (France)|Monuments historiques]] ci-dessous :
+* partie instrumentale d'orgue de Nicodème Agati & Filippo Tronci<ref>{{Base Palissy|PM2B000823}}.</ref> [[1874]]-[[1888]], restaurée et placée dans un buffet neuf au sol dans le chœur par Jean-François Muno en [[1988]] ;
+* [[Buffet d'orgue|buffet et tribune d'orgue]] de Giuseppe Lazari<ref>{{Base Palissy|PM2B000417}}.</ref> [[1761]] ;
+* tableau ''Sainte martyre, saint [[Antoine le Grand|Antoine]], saint Guillaume, saint [[Augustin d'Hippone|Augustin]] au pied de la Vierge'' sur toile du {{s|XVIII}}<ref>{{Base Palissy|PM2B000538}}.</ref> ;
+* tableau ''L'[[Annonciation]] au donateur'' toile peinte, de 1663<ref>{{Base Palissy|PM2B000475}}.</ref> ;
+* [[retable]], tableau ''Saint [[Blaise de Sébaste|Blaise]] et sainte Appolonie'' stuc sur toile {{s-|XVIII}}<ref>{{Base Palissy|PM2B000539}}.</ref> ;
+* retable, tableau ''Le Christ, la Vierge avec saint [[Michel (archange)|Michel]] et saint Jean'' stuc sur toile 1731<ref>{{Base Palissy|PM2B000496}}.</ref> ;
+* retable de l'autel des Marins, tableau ''Notre-Dame de Bonsecours'' marbre, stuc sur toile du {{s-|XVIII}}<ref>{{Base Palissy|PM2B000495}}.</ref> ;
+* retable et tableau ''La Vierge entre saint [[Apollinaire de Ravenne|Apollinaire]] et saint Blaise'' bois peint et toile du {{s-|XVII}}<ref>{{Base Palissy|PM2B000493}}.</ref>.
+* [[Chape (catholicisme)|chape]] en soie du {{s-|XVIII}}<ref>{{Base Palissy|PM2B000415}}.</ref>.
+* [[chasuble]] en soie du {{s-|XVIII}}<ref>{{Base Palissy|PM2B000414}}.</ref>.
+* [[Autel (christianisme)|autel]] et retable de sainte Catherine en marbre du {{s-|XVIII}}<ref>{{Base Palissy|PM2B000494}}.</ref> ;
+* autel, retable, tableau : La Donation du Rosaire à saint Dominique marbre et toile du {{s-|XVII}}<ref>{{Base Palissy|PM2B000492}}.</ref> ;
+* [[reliquaire]] peint, doré ; verre bois : début {{s-|XIX}}<ref>{{Base Palissy|PM2B000483}}.</ref> ;
+* statue : saint Antoine et l'Enfant Jésus en bois peint, polychrome du {{s-|XVIII}}<ref>{{Base Palissy|PM2B000418}}.</ref>.
+
+==== Couvent Saint-François ====
+L'ancien couvent Saint-François (''San Francescu''), daté de [[1520]], fut restauré au {{s-|XVIII}}, mais son église est ruinée et abrite désormais des sépultures. Le couvent recèle une chape en soie brodée du {{s-|XVIII}}, classée<ref>{{Base Palissy|PM2B000416}}.</ref>.
+
+==== Église Santa Maria Assunta della Chiappella ====
+[[Fichier:Capella Santa Maria Cap Corse.jpg|vignette|Chapelle Santa Maria.]]
+''Santa Maria Assunta di a Chjappella'' date de la fin {{s-|XI}} - début {{s-|XII}}. L'église est citée pour la première fois en [[1113]], lors de sa donation par Ildebrandus, évêque de [[Diocèse de Mariana|Mariana]], au monastère de la [[Île de Gorgone|Gorgone]]. En [[1445]], elle passe sous la juridiction de la [[Chartreuse de Pise]]. Au {{s-|XVI}}, elle est ruinée par les [[Maures]] vers 1568. Elle perd son statut d'église [[piève (église)|piévane]] en raison du dépeuplement du littoral. L'église a été reconstruite peu après, un peu en retrait, sur l'emplacement d'un sanctuaire paléochrétien. Elle subit des aménagements au {{s-|XVIII}}.
+
+La nef unique se termine à l'est par 2 absides jumelles. Existait à l'époque un [[baptistère]]. Déjà au {{s-|IV}} le pievan administrait baptême et confirmation ; co-évêque, il possédait des armoiries.
+
+Dit communément « chapelle Santa Maria », l'édifice religieux a été rénové, doté d'une cloche en 2014. Les travaux ont été financés par le [[Conseil régional (France)|conseil régional]] de Haute-Corse et le [[Conservatoire du littoral]]<ref>[https://france3-regions.francetvinfo.fr/corse/2014/05/07/cap-corse-renaissance-de-la-chapelle-romane-de-santa-maria-472453.html] FR3 Corse ViaStella - Cap Corse : renaissance de la chapelle romane de Santa Maria</ref>.
+
+Santa Maria Assunta della Chiappella est inscrite au titre des [[Monument historique (France)|Monuments historiques]] par arrêté du 2 août 1990<ref>{{Base Mérimée|PA00099272}}.</ref>.
+
+==== Église Sainte-[[Claire d'Assise|Claire]] ====
+[[Fichier:Rogliano Magna Sottana église Santa Chiara.jpg|vignette|Église Sainte-Claire.]]
+L'église ''Santa Chjara'' se situe à l'entrée de Magna Suttana. L'édifice date probablement du {{s-|XVI}}. Il est du modèle traditionnel du baroque corse, c'est-à-dire doté d'une façade occidentale (ou principale) plate, divisée en deux étages, scandés de pilastres, séparés par des corniches et surmontée d'un fronton. Le clocher accolé à l'édifice, est surmonté d'un petit lanternon carré percé de quatre petites baies. L'horloge visible sur la façade occidentale, a dû être ajouté au {{s-|XIX}}.<br />
+En 2015 une subvention d'État a été votée pour la restauration de la toiture de cette église désaffectée depuis longtemps.
+
+==== Confrérie Santa Croce ====
+La chapelle de confrérie Santa Croce, aujourd'hui désaffectée, a été édifiée au {{s-|XVII}}. Elle a servi d'oratoire aux confrères Pénitents de la [[Sainte Croix]]. Sa façade principale, surmontée d'un fronton, présente deux niveaux séparés par une corniche et trois travées définies par des contreforts. Elle est percée d'une porte centrale avec fenêtre en tympan en demi-cercle. Sous les rampants du toit courent des modillons à glyphes. Pour son élévation et sa toiture, la chapelle a été classée [[Monument historique (France)|Monument historique]] par arrêté du 22 octobre 1976<ref>{{Base Mérimée|PA00099239}}.</ref>.
+
+==== Autres patrimoines religieux ====
+* L'église ruinée Saints-[[Côme et Damien|Côme-et-Damien]] (''San Còsimu è San Damianu'') entre Bettolacce et Magna Suttana
+* La chapelle Sainte-[[Restitude d'Afrique|Restitude]] (''Santa Ristituta''). À l'ouest de la plage de Tamarone, la chapelle fut construite sur un ancien sanctuaire.
+* La chapelle Saint-[[Roch de Montpellier|Roch]] (''San Roccu'') à Quercioli
+* La chapelle Saint-[[Marc (évangéliste)|Marc]] (''San Marcu'') à Macinaggio
+
+<gallery mode="packed-hover">
+Rogliano Sant'Agnellu.jpg|Église paroissiale Sant'Agnellu.
+Rogliano Magna Sottana Santa Chiara.jpg|Église Santa Chjara à Magna Suttana.
+Rogliano Confrérie Santa Croce.jpg|Confrérie Santa Croce.
+Rogliano chapelle San Roccu Quercioli.jpg|Chapelle San Roccu à Quercioli.
+Rogliano chapelle San Marcu à Macinaggio.jpg|Chapelle San Marcu à Macinaggio.
+</gallery>
+
+=== Patrimoine culturel ===
+* Le jardin dit Clos Nicrosi à Vignale, inscrit à l'[[Inventaire général du patrimoine culturel]] (documentation préalable) - Dossier versé le 4 mars 2003<ref name="Nicrosi"/>.
+* Le jardin dit Clos Gioielli à Bettolacce, de la {{2e|moitié}} du {{s-|XX}}, inscrit à l'Inventaire général du patrimoine culturel (documentation préalable) - Dossier versé le 4 mars 2003<ref name="Gioielli"/>.
+
+=== Patrimoine naturel ===
+==== Grotte de la Coscia ====
+{{Voir homonymes|Coscia}}
+La grotte de la Coscia est située à l'extrémité nord du Cap Corse. C'est une très vaste cavité au [[Pléistocène]] moyen, creusée lors d'anciens hauts-niveaux marins dans les calcaires et [[dolomie]]s de la série mésozoïque de Macinaggio. En partie effondrée, elle est, de nos jours, pénétrable seulement par sa partie appelée « grotte nord-ouest ». Elle est presque complètement colmatée par plus de 20 mètres de sédiments marins littoraux et continentaux dans lesquels se distinguent deux séries fossilifères : la plus ancienne datant de l'avant-dernier complexe glaciaire, la plus récente du début du [[Würm]] ancien.
+Certaines couches contiennent une très riche [[avifaune]] fossile accompagnée de [[lagomorphe]]s, rongeurs, batraciens, mollusques. D'autres niveaux livrent en très grande abondance des restes de [[Megaloceros cazioti|cerf de Caziot]]. Les niveaux du Würm ancien livrent quelques indices de présence humaine : accumulation de bois, de crânes et d'ossements de cerfs, structures de combustion (foyers) dont certaines sont entourées par des blocs et des dalles rocheuses, roches diverses parfois étrangères à l'environnement géologique immédiat du site<ref>[http://www.persee.fr/web/revues/home/prescript/article/pal_1145-3370_1998_num_10_1_1126] La Grotte de la Coscia (Rogliano, Macinaggio) Bonifay E., Bassiakos Y., Bonifay M.-F., … Paléo {{ISSN|1145-3370}} 1998, n° 10, {{p.|17-41}} - Persée</ref>.
+
+La grotte de la Coscia du [[Paléolithique]], est une propriété privée. Elle a été classée [[Monument historique (France)|Monument historique]] par arrêté n° 019 du 26 juin 2007<ref name="Coscia"/>.
+
+==== Réserve naturelle de Corse ====
+Iles Finocchiarola (FR3600085). Cette dénomination couvre les trois îlots : îlot di Terra, îlot de Mezzana et l'îlot Finocchiarola ; cette dernière est la plus étendue ({{unité|14800|m|2}}), la plus haute ({{unité|27|m}} d'altitude) et la plus éloignée ({{unité|550|m}}) de la côte. Les îlots, bancs rocheux et récifs d'une superficie totale de {{unité|3|ha}}, ont été déclarés [[réserve naturelle]] de Corse le 29 juin 1987<ref>[http://inpn.mnhn.fr/isb/servlet/ZoneServlet?action=SiteApb&typeAction=6&pageReturn=espace/apbFiche/apb_description.jsp&nm_spn=FR3600085&cd_mpro=92] Îles Finocchiarola sur l'INPN</ref>.
+
+==== Site du Conservatoire du littoral ====
+[[Fichier:Ersa Barcaggio Plage de Cala.jpg|vignette|redresse=2.4|Plage de Cala face à la Giraglia.]]
+Pointe du Cap Corse (y compris Îles Finocchiarola) (FR1100048), c'est le nom du site acquis par le [[Conservatoire du littoral]] à la pointe du [[Cap Corse]]. Les {{unité|660|ha}} qu'il couvre, sont un [[site naturel classé]] déclaré le {{1er}} janvier 1984 et protégé pour les espèces végétales et animales présentes. L'habitat est composé de plages de sable, de côtes rocheuses et falaises maritimes, d'eaux stagnantes, saumâtres et salées et de maquis silicicoles méso-méditerranéens<ref>[http://inpn.mnhn.fr/isb/servlet/ZoneServlet?action=SiteApb&typeAction=6&pageReturn=espace/apbFiche/apb_description.jsp&nm_spn=FR1100048&cd_mpro=11] Pointe du Cap Corse sur l'INPN</ref>.
+
+==== ZNIEFF ====
+La commune est concernée par une [[zone naturelle d'intérêt écologique, faunistique et floristique]] de {{2e|génération}} :
+
+;Marais et plage de Macinaggio
+La zone en propriété privée de {{unité|21|ha}} a été déclarée en ZNIEFF pour 46 espèces déterminantes (batraciens, oiseaux, reptiles et dicotylédones). Elle est située au niveau de la pointe du [[Cap Corse]]. Elle constitue un point de passage et une zone d'étape migratoire importante entre Corse et continent pour l’avifaune, procurant aux oiseaux de passage une aire de repos et de nourrissage. La zone humide du marais reste inondée une grande partie de l’année. Un très grand nombre d’espèces animales et végétales caractéristiques des zones humides peut y être rencontré, tels que [[Cistude|Emys orbicularis]], [[Natrix natrix]] corsa ou [[Bécassine double|Gallinago media]]<ref>{{ZNIEFF|type=2|no=940030275|nom=Marais et plage de Macinaggio}}.</ref>.
+
+=== Personnalités liées à la commune ===
+* [[Eugénie de Montijo]], impératrice Eugénie. Revenant des cérémonies d'ouverture du canal de Suez, elle débarqua le 2 décembre 1869 à Macinaggio. Accueillie avec enthousiasme par la population, elle œuvra pour Rogliano. La route qui relie le village à Macinaggio porte le nom de "Chemin de l'Impératrice".
+* Pasquale de Negroni (né à Rogliano en 1759, mort en 1817). Magistrat proche de Paoli. Mis en accusation par la Convention en 1792, il se prononce pour la rupture avec la France à la ''Consulta Generale di Corti'', et suit Paoli dans l'éphémère aventure du Royaume Anglo-Corse, où il occupe le poste de Conseiller d'Etat. Émigré sous le Consulat et l'Empire, il revient dans l'île en 1814 et devient membre du Gouvernement Provisoire de la Corse, avec Vidau.
+* François-Dominique Falcucci (né à Magna Suprana en 1835, mort en 1902), linguiste, philosophe italien du {{s-|XIX}}. On lui doit un vocabulaire de {{nombre|12000}} mots, plus spécialement du Cap Corse.
+* La [[Famille Da Mare (Gênes)|famille Da Mare]], puis leurs descendants, les Negroni, forma la noblesse capcorsine, dont Rogliano était la capitale.
+* [[Ansaldo da Mare]] : seigneur du Cap Corse au {{s-|XII}}, il fit bâtir le Castello de San Colombano, au-dessus du hameau de Vignale. Il fut amiral de [[Frédéric II du Saint-Empire]]. La thèse sur les origines corses de [[Christophe Colomb]] fait du découvreur l'un de ses descendants.
+* [[Famille Da Mare (Gênes)|Barbara da Mare]], née et morte à Rogliano (1531-1604). Elle est la fille unique de Giacomo Santo da Mare, lieutenant de Sampiero Corso, et mort au combat d'un trait d'arquebuse au col de Tenda, contre les Génois. Après la destruction du château féodal de San Colombano, la mise en captivité à Gênes de son cousin Giacomo de Negroni et le meurtre par les Turcs de son mari Pier Giovanni de Negroni, elle s'installe dans la tour carrée proche du Couvent qui portera désormais son nom. Elle y fera assassiner le gouverneur génois Procurante.
+* Benoît-André Doria, né en 1721 au domaine Gioielli. Nommé évêque d'Ajaccio en 1759, il en a été le dernier évêque avant la [[Révolution française|Révolution]]. Il dut émigrer.
+* Général Pascal-Olivier de Negroni (né à Rogliano en 1829, mort en 1913). Il mena le 6 août 1870 la célèbre charge de Reichschoffen.
+* Marien Martini, originaire de Magna Suprana, considéré comme l'historien du Cap Corse.
+* Francesco Domenico Falcucci (né à Rogliano en 1835, mort en Italie en 1902), écrivain et linguiste naturalisé italien. Auteur de ''Du dialecte, des mœurs et de la géographie de la Corse. Lexique comparé'', Bastia, 1888
+
+== Voir aussi ==
+=== Bibliographie ===
+* Marquis Roch de Negroni, ''Histoire de l'ancienne seigneurie de San Colombano et de Capraia,''  Laval, 1896
+* Camille Piccioni, ''Histoire du Cap Corse,'' Paris, 1923
+* Marien Martini, ''La Pieve de Rogliano,'' Bulletin de la Société des sciences historiques et naturelles de la Corse, numéros 437-440
+* [[Daniel Istria]] - ''Pouvoirs et fortifications dans le nord de la Corse : du {{s|XI}} au {{s|XIV}}''<ref>{{ISBN|2915410143|9782915410143}}.</ref>, Éditions Alain Piazzola, 1 rue Sainte-Lucie 20000 Ajaccio
+* A. Casanova et M. Giacomo-Marcellesi (éd.) - ''Chronique médiévale corse - Giovanni della Grossa'', Ajaccio, 1998
+* Antoine-Dominique Monti - ''La Grande révolte des Corses contre les Génois 1729-1769 - Chronologie'', ADECEC Cervioni 1979
+* Antoine-Dominique Monti - ''La Révolution française et la Corse (22 mars 1789-21 juin 1794) - Chronologie'', ADECEC Cervioni 1989
+* M de Fréminville, archiviste de la Loire, ancien archiviste de la Corse, ''[http://bibnum.enc.sorbonne.fr/omeka/files/original/66b4bf4514974e5abb9d64460b37f94f.pdf Tours génoises du littoral de la Corse]'', extrait du Bulletin archéologique. 1894
+* Ciccolini Félix - Le réseau routier de la Corse au {{s-|XIX}} in ''Atlas ethno-historique de la Corse - la cartographie comme moyen d'expression de la variation culturelle - Rapport final à la mission du patrimoine ethnologique''[http://www.culturecommunication.gouv.fr/Politiques-ministerielles/Patrimoine-ethnologique/Travaux-de-recherche/Rapports-de-recherche/Liste-par-mots-cles/Parente] - mars 1998 {{p.|30-40}}.
+
+=== Articles connexes ===
+* [[Liste des communes de la Haute-Corse]]
+* [[Cap Corse]]
+* [[Macinaggio]]
+* [[Liste des îlots de Corse]]
+* [[Liste des sites du Conservatoire du Littoral en Corse]]
+* [[Tours génoises]]
+* [[Liste des tours génoises en Corse]]
+* [[Espèces endémiques en Corse]]
+
+=== Liens externes ===
+{{commons-inline|Category:Rogliano}}{{GeoGroup}}
+{{Autres projets |wiktionary = Rogliano}}
+
+* [http://www.destination-cap-corse.com/ Communauté de Communes du Cap Corse]
+* [http://www.macinaggiorogliano-capcorse.fr Site de l'office de tourisme de Macinaggio-Rogliano]
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Rogliano|*]]

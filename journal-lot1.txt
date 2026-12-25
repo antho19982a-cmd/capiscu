@@ -1,0 +1,57 @@
+/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+wiki Bocognano 41530
+wiki Calacuccia 43220
+wiki Calenzana 61849
+wiki Cargèse 64338
+wiki Levie 16669
+wiki Morosaglia 39199
+wiki Nonza 43722
+wiki Ota 3188
+wiki Rogliano 79798
+ECHEC https://fr.wikipedia.org/w/api.php?action=parse&page=Sainte-Lucie-de-Tallano&prop=wikitext&format=json&redirects=1 HTTP Error 429: Too Many Requests
+ECHEC https://www.corse.developpement-durable.gouv.fr/atlas-des-paysages-de-corse-r105.html HTTP Error 404: Not Found
+https://www.corse.developpement-durable.gouv.fr/atlas-des-paysages-de-corse-r105.html 0 [] []
+ECHEC https://www.corse.developpement-durable.gouv.fr/atlas-des-paysages-r105.html HTTP Error 404: Not Found
+https://www.corse.developpement-durable.gouv.fr/atlas-des-paysages-r105.html 0 [] []
+https://www.corse.developpement-durable.gouv.fr/spip.php?page=recherche&recherche=atlas+paysages 64682 ['biodiversite-et-paysage-r24.html'] ["class='recherche-card__footer__p'>https://www.corse.developpement-durable.gouv.fr/IMG/pdf/210211_gdsol64_reponse_avis_mrae.pdf", "class='recherche-card__footer__p'>https://www.corse.developpement-durable.gouv.fr/IMG/pdf/annexe_1-_analyse_paysagere_bd.pdf", "class='recherche-card__footer__p'>https://www.corse.developpement-durable.gouv.fr/IMG/pdf/avismrae_aghione_pv_gdsol64_vvalidee.pdf", "class='recherche-card__footer__p'>https://www.corse.developpement-durable.gouv.fr/IMG/pdf/formulaire_f09418p041.pdf", "class='recherche-card__footer__p'>https://www.corse.developpement-durable.gouv.fr/IMG/pdf/guide_prise_en_compte_des_paysages.pdf", "fr-card__link'>210211_gdsol64_reponse_avis_mrae.pdf", "fr-card__link'>annexe_1-_analyse_paysagere_bd.pdf", "fr-card__link'>formulaire_f09418p041.pdf", "fr-card__link'>guide_prise_en_compte_des_paysages.pdf", "href='https://www.corse.developpement-durable.gouv.fr/IMG/pdf/210211_gdsol64_reponse_avis_mrae.pdf", "href='https://www.corse.developpement-durable.gouv.fr/IMG/pdf/annexe_1-_analyse_paysagere_bd.pdf", "href='https://www.corse.developpement-durable.gouv.fr/IMG/pdf/avismrae_aghione_pv_gdsol64_vvalidee.pdf", "href='https://www.corse.developpement-durable.gouv.fr/IMG/pdf/formulaire_f09418p041.pdf", "href='https://www.corse.developpement-durable.gouv.fr/IMG/pdf/guide_prise_en_compte_des_paysages.pdf", "title='210211_gdsol64_reponse_avis_mrae.pdf", "title='annexe_1-_analyse_paysagere_bd.pdf", "title='formulaire_f09418p041.pdf", "title='guide_prise_en_compte_des_paysages.pdf"]
+bocognano terrier
+bocognano etatmajor
+bocognano 1951
+bocognano 2024
+calacuccia terrier
+calacuccia etatmajor
+calacuccia 1951
+calacuccia 2024
+calenzana terrier
+calenzana etatmajor
+calenzana 1951
+calenzana 2024
+cargese terrier
+cargese etatmajor
+cargese 1951
+cargese 2024
+levie terrier
+levie etatmajor
+levie 1951
+levie 2024
+morosaglia terrier
+morosaglia etatmajor
+morosaglia 1951
+morosaglia 2024
+nonza terrier
+nonza etatmajor
+nonza 1951
+nonza 2024
+ota terrier
+ota etatmajor
+ota 1951
+ota 2024
+rogliano terrier
+rogliano etatmajor
+rogliano 1951
+rogliano 2024
+sainte-lucie-de-tallano terrier
+sainte-lucie-de-tallano etatmajor
+sainte-lucie-de-tallano 1951
+sainte-lucie-de-tallano 2024

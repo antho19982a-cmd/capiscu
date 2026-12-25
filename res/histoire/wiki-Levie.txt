@@ -1,0 +1,168 @@
+{{Voir homonymes|Levie (homonymie)}}
+{{Infobox Commune de France
+| nom            = Levie
+| image          = Levie, le village.jpg
+| légende        = Le village
+| région         = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Corse-du-Sud]]
+| arrondissement = [[Arrondissement de Sartène|Sartène]]
+| canton         = [[Canton du Grand Sud|Grand Sud]]
+| insee          = 2A142
+| cp             = 20170
+ | maire         = Alexandre [[Famille Lanfranchi|de Lanfranchi]]
+ | mandat maire  = 2026-2032
+| intercomm      = [[Communauté de communes de l'Alta Rocca]]
+| longitude      = 9.12361111111
+| latitude       = 41.7047222222
+| altitude       = 660
+| alt mini       = 152
+| alt maxi       = 1370
+| superficie     = 85.85
+| gentilé        = Lévianais
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+ | population     = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+| année_pop      = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+| géoloc-département = Corse
+}}
+
+'''Levie''' {{API|[levi]}}<ref>[[Prononciation du français|Prononciation]] en [[français de France]] [[Français standard|standardisé]] [[Transcription phonétique|retranscrite]] phonémiquement selon la norme [[Alphabet phonétique international|API]].</ref> ({{en langue|co|Livia}} {{MSAPI|[liˈβiːja]}}) est une [[commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Capitale de l'[[Alta Rocca]] et de la [[piève (circonscription)|piève]] de [[Carbini (piève)|Carbini]], le village abrite le musée départemental de l'Alta Rocca.
+
+== Géographie ==
+[[Fichier:Levie panorama.jpg|vignette|left|redresse=3.2|Panorama de Levie]]
+{{Clr|left}}
+=== Communes limitrophes ===
+Levie est avec [[Bastelica]] la commune corse ayant le plus de communes limitrophes, à savoir seize.
+{{Localisation ville
+ | commune     = Bastelica
+ | nord-ouest  = [[Zoza]], [[Altagène]]
+ | nord        = [[Serra-di-Scopamène]], [[Sorbollano]], [[Quenza]]
+ | nord-est    = [[Zonza]]
+ | ouest       = [[Mela (Corse-du-Sud)|Mela]],<br>[[Sainte-Lucie-de-Tallano]]
+ | est         = [[San-Gavino-di-Carbini]],<br>[[Carbini]]
+ | sud-ouest   = [[Foce]],<br>[[Sartène]]
+ | sud         = [[Pianottoli-Caldarello]], [[Figari]], [[Sotta]]
+ | sud-est     = [[Porto-Vecchio]]
+ | description = 
+}}
+=== Voies d'accès et transports ===
+==== Accès ====
+==== Transports ====
+Le village est distant, par route, de :
+* {{unité|9|km}} de [[Sainte-Lucie-de-Tallano]] ;
+* {{unité|27|km}} d'[[Aullène]] ;
+* {{unité|29|km}} de [[Sartène]] ;
+* {{unité|30|km}} de [[Propriano]] ;
+* {{unité|30|km}} du port de commerce de [[Propriano]] ;
+* {{unité|39|km}} de [[Porto-Vecchio]] ;
+* {{unité|43|km}} de l'[[aéroport de Figari Sud Corse]] ;
+* {{unité|95|km}} d'[[Ajaccio]] ;
+* {{unité|133|km}} de [[Corte]].
+=== Lieux-dits ===
+* Carpolitano (''Carpulitanu'' en [[langue corse]])
+* Pantano (''Pantanu'' en [[langue corse]])
+* Radici
+* Tirolo (''Tirolu'' en [[langue corse]])
+* Vignalella (''A Vignaledda'' en [[langue corse]])
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Levie est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2A142|levie|Levie}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web |titre=Base des aires d'attraction des villes 2020. |url=https://www.insee.fr/fr/information/4803954 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (93 % en 2018), une proportion identique à celle de 1990 (93,1 %). La répartition détaillée en 2018 est la suivante : 
+forêts (80,1 %), espaces ouverts, sans ou avec peu de végétation (9,2 %), zones agricoles hétérogènes (4 %), milieux à végétation arbustive et/ou herbacée (3,7 %), prairies (2,1 %), zones urbanisées (0,5 %), espaces verts artificialisés, non agricoles (0,2 %), eaux continentales<ref group="Note">Les eaux continentales désignent toutes les eaux de surface, en général des eaux douces issues d'eau de pluie, qui se trouvent à l'intérieur des terres.</ref> (0,1 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.12361111111&y=41.7047222222&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2A142-Levie-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+== Toponymie ==
+Le nom en [[Corse (langue)|corse]] de la commune est ''{{langue|co|Livia}}'' {{MSAPI|/liˈβia/}}, reconstruit en une forme toscanisée ''Le Vie'' (les routes) devenue Levie. Ses habitants sont les ''Livianesi''.
+
+Une autre hypothèse est celle d'une origine gallo-romaine issue de ''Laeviae'' (''villae'' ou ''terrae'') soit (les villas ou les terres) d'un nommé ''Laevius'' (nom de personne latin signifiant " le gaucher")<ref>{{Ouvrage|auteur1=A. Dauzat & Ch. Rostaing|titre=Dictionnaire étymologique des noms de lieux en France|éditeur=Larousse|année=1963}}</ref>.
+
+== Histoire ==
+{{section à sourcer|date=août 2018}}
+Contrairement à ce qu'affirme régulièrement cette page, Il n'y a jamais eu de communauté juive autour de l'an 800 dans ce village, et d'ailleurs il n'y a même pas de « village » à proprement parler pour cette période (on attend encore les documents venant confirmer de facon incontestable cette affirmation farfelue). « Lévie » n'est pas une déformation de « Levy », mais la lecture française du toscan « Le Vie » (Les voies), reconstruction du nom corse « Livia ».
+
+On y trouve un musée reconnu par l'État et bénéficiant du label « [[Musée de France]] ». L'établissement valorise les découvertes archéologiques de l'Alta Rocca, notamment [[Cucuruzzu]] et [[Castellu di Capula|Capula]].
+
+Dans les collections permanentes figure la « [[Dame de Bonifacio]] », l'une des plus anciennes habitantes de l'île, exhumée dans une sépulture à [[Araguina-Sennola]].
+
+Cette commune fut aussi l'un des centres de la Résistance de l'Alta Rocca, emmené localement par Louis Pini. Du 15 au {{date|17 septembre 1943}} se déroula la Bataille de Levie, associant des Corses et des soldats italiens récemment ralliés face aux troupes allemandes de la [[16e division SS Reichsführer SS|division SS Reichsführer]]. Ces dernières cherchent à s'emparer des cols ouvrant la route d'Ajaccio avec l'aide des [[chemises noires]]. Dès le {{date|9|septembre|1943}}, les résistants corses et les soldats italiens<ref name="digilander">{{it}} [http://digilander.libero.it/lacorsainfinita/guerra2/43/corsica1943.htm 8 SETTEMBRE 1943 - CORSICA VII CdAGen. Giovanni Magli], consulté le 22 octobre 2012.</ref> attaquent les troupes allemandes qui avaient commencé leur mouvement en direction du sud. Pendant plus de dix jours, ces derniers mènent une lutte sans merci. Malgré les contre-attaques, l'exécution de deux résistants et l'ultimatum allemand menaçant de raser le village, les résistants se maintiennent sur le terrain au prix de dix morts et plus de dix blessés avant l'arrivée des [[Armée française de la Libération|Forces françaises libres]]. Grâce aux habiles dispositions prises, au calme de ses chefs et au courage de tous, les Allemands rebroussent chemin, laissant plus de 200 morts, environ 400 blessés, 20 prisonniers, plus de 30 véhicules blindés, des armes, des munitions et des vivres<ref>{{Lien web |titre=Les Grands Combattants Volontaires |url=https://web.archive.org/web/20110919010331/http://www.fncv.com:80/biblio/grand_combattant/nicolai-paul-francoise/index.html |site=fncv.com via [[Internet Archive]] |consulté le=24 avril 2012 |archive-date=19 septembre 2011}}.</ref>. Cet acte lui vaut d'être honoré par l'attribution de la [[Croix de guerre 1939-1945 (France)|croix de guerre]] avec palme et une [[citation à l'ordre de l'armée]]<ref>{{Lien web |auteur=anacr2a Héléne Chaubin |titre=La bataille de Lévie |url=https://resistance-corse.asso.fr/2019/11/29/la-bataille-de-levie/ |site=https://resistance-corse.asso.fr/2019/11/29 |date=https://resistance-corse.asso.fr/2019/11/29}}</ref>.
+
+{|
+|[[Fichier:Cucuruzzu Capula JPG1.jpg|vignette|Ruines du château fort de Capula.]]
+|[[Fichier:Cucuruzzu JPG2.jpg|vignette|Ruines préhistoriques de Cucuruzzu.]]
+|}
+
+== Politique et administration ==
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu |Début= |Fin= |Identité=Vincent Gallucci |Parti=  |Qualité=}}
+{{Élu |Début= 1953|Fin= 1963|Identité= Jacques de Rocca Serra|Parti= [[Parti radical (France)|Rad.]]|Qualité= Inspecteur des assurances sociales<br>Conseiller général du [[canton de Levie]] (1949-1963)<br><small>Décédé en fonction</small>}}
+{{Élu|Début= 1963|Fin= 2004|Identité=[[Louis-Ferdinand de Rocca Serra]]|Parti=[[Divers droite|DVD]]-[[Union pour la démocratie française|UDF]]|Qualité=Chef d'agence de la Caisse d'Épargne<br>Sénateur (1994-2001)<br>Conseiller général du [[canton de Levie]] (1963-2001)<br><small>Fils du précédent</small> }}
+{{Élu | Début    = {{Date|14 mars 2008}} | Fin = 2021| Identité = Don Napoléon [[Famille de Peretti|de Peretti della Rocca]] | Parti = [[Sans étiquette|SE]] | Qualité = Retraité}}
+{{Élu actuel |Début= 2021 |Fin= en cours |Identité = Alexandre [[Famille Lanfranchi|de Lanfranchi]] |Parti=[[Sans étiquette|SE]] |Qualité=Retraité }}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Démographie ==
+{{Population de France/section}}
+
+== Lieux et monuments ==
+
+* [[Église (édifice)|Église]] Saint-[[Nicolas de Myre|Nicolas]] de Levie. Elle est inscrite à l'[[Inventaire général du patrimoine culturel]]<ref>{{Lien web |titre=Eglise paroissiale Saint-Nicolas |url=https://www.pop.culture.gouv.fr/notice/merimee/IA00071668 |site=pop.culture.gouv.fr |consulté le=2022-03-18}}.</ref>.
+* Église Santa-[[Assomption|Maria-Assunta]] de Pantano.
+* Église de Tirolo.
+* [[Chapelle]] Saint-[[Laurent de Rome|Laurent]] de Castellu di Capula.
+* Musée départemental de l'Alta Rocca.
+
+{|
+|[[Fichier:Levie clocher.jpg|vignette|[[Campanile]] élégant]]
+|[[Fichier:Cucuruzzu JPG1.jpg|vignette|Ruines de la forteresse préhistorique de Cucuruzzu (milieu du II{{e}} millénaire av. J.-C. – {{-s-|III|e}})]]
+|}
+
+== Personnalités liées à la commune ==
+* [[Louis Pini]], natif de Levie, depuis plusieurs générations, est mort pour la France le 17 septembre 1943 à Carbini. Il s'était fait capturer la veille, lors de la bataille de Levie, après avoir fait sauter le pont de Rajo pour le compte de la Résistance, tuant plusieurs Allemands et sauvant une famille de Sartène.
+* Le colonel [[Angelo Santo de Peretti|Angelo Santo]], seigneur de Levie, compagnon d'armes de [[Sampiero Corso]], colonel au service de la France en 1550.
+* [[Napoleone de Peretti delle Vie|Napoleone delle Vie]], seigneur de Levie, fils du précédent, premier Corse connu ayant porté le prénom de Napoléon, capitaine au service de la France. Du fait de sa bravoure, notamment celle dont il fait montre lors de la [[bataille de Renty]] le 13 août 1554, le roi de France obtient en sa faveur l'octroi de l’[[ordre de l’Éperon d’or]] par le pape [[Paul IV]]. À Saint-Germain, le 12 novembre 1558, [[Henri II de France|Henri II]] lui donne l'accolade et lui concède, ainsi qu'à ses descendants, le privilège d'ajouter à ses armoiries une fleur de lys soutenue par deux lions affrontés d'or. En 1569, Napoleone  delle Vie commande une galère au siège de La Rochelle.
+* [[Famille Lanfranchi|Lanfranco delle Vie]], capitaine, reconnu noble en 1592, père d’Orazio Lanfranchi, principali de Lévie pour la république de Gênes.
+* Le colonel [[Lelio Maria (Lelius) de Peretti della Rocca]] (Levie, 21 mai 1721 - Levie, 16 juin 1788), descendant des précédents, colonel des troupes franches au service de [[Gênes]], seigneur de [[La Testa]], à [[Figari]], époux de [[Maria Isabella Abbatucci]] (v. 1727 - Levie, 20 avril 1779), fille de Severino, colonel dans la cavalerie légère vénitienne, citoyen de [[Venise]], gouverneur de [[Brescia]] (Italie) en 1735, commissaire commandant de la [[Piève (église)|piève]] de [[Tàlavu]] en 1748 et sœur de [[Jacques Pierre Abbatucci]] le « vieux général Giacomo Abbatucci ».
+* [[Ugo Francesco de Peretti della Rocca]] (Levie, 1747 - Levie 1838), neveu du précédent, capitaine au régiment corse de [[Buttafoco]], puis lieutenant-colonel au service de la France, chevalier de Saint-Louis, poète, auteur d'[[Ottave Rusticane]], rédigées à Levie lors de sa retraite.
+* [[Fred Scamaroni]], préfet, [[compagnon de la Libération]], héros de la résistance corse.
+*Orazio [[Famille Lanfranchi|Lanfranchi]], principali de la [[république de Gênes]], orateur de l'[[Delà des Monts|Au-Delà-Des-Monts]], 1592.
+*Simon Francesco [[Famille Lanfranchi|Lanfranchi]], [[Ordre équestre du Saint-Sépulcre de Jérusalem|chevalier du Saint-Sépulcre]], obtention du brevet Jérusalem en 1630.
+*[[Ceccè Lanfranchi]], auteur, chanteur, compositeur, membre du [[Chœur de Sartène]], de ''I Pumonti'', ex-membre de [[Canta U Populu Corsu]].
+*[[François de Lanfranchi]], né en 1926, archéologue, spécialiste de la Préhistoire, docteur en histoire et civilisations, chercheur à l'Institut corse d'études préhistoriques, fondateur du Musée de Lévie, contribution majeure à la découverte du site de [[Cucuruzzu]].
+*Jean [[Famille de Peretti|de Peretti della Rocca]], journaliste, poète, écrivain, dit Jean du Maine.
+*[[Charles Antoine de Peretti della Rocca]], vicaire général du diocèse d'Aléria et député aux [[États généraux de 1789]].
+*Monseigneur L-C de Peretti della Rocca, évêque auxiliaire d'Ajaccio, (Lévie: 822 - Ajaccio1892)
+* La famille Dominati dont [[Jacques Dominati]], ancien député de [[Paris]], maire du [[3e arrondissement de Paris|{{3e|arrondissement}} de Paris]], maire-adjoint de Paris sous [[Jacques Chirac]], lorsque celui-ci était maire de Paris (1977 - 1995) et secrétaire d’État, [[Laurent Dominati]], ancien député de Paris et conseiller de Paris, actuellement ambassadeur au [[Honduras]], [[Philippe Dominati]], sénateur de Paris et conseiller municipal du [[8e arrondissement de Paris|{{8e|arrondissement}} de Paris]].
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets
+|commons=Category:Levie
+}}
+
+=== Articles connexes ===
+* [[Liste des communes de la Corse-du-Sud]]
+* [[Alta Rocca]]
+
+=== Liens externes ===
+{{Liens}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Corse-du-Sud]]
+[[Catégorie:Chef-lieu de canton en Corse]]
+[[Catégorie:Ville titulaire de la croix de guerre 1939-1945]]

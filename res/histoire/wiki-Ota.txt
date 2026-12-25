@@ -1,0 +1,74 @@
+{{voir paronyme| Otta}}
+{{homonymie}}
+
+== Toponyme ==
+{{nom de lieu|Ota|Ōta}}
+* en [[Corse]] :
+** [[Ota (Corse-du-Sud)|Ota]], commune située dans le département de la [[Corse-du-Sud]];
+* au [[Japon]] :
+** [[Ōta]], arrondissement spécial de la ville de [[Tōkyō]] ;
+** [[Ōta (Gunma)|Ōta]], ville située dans la [[préfecture de Gunma]] ;
+** [[Ōta-gawa (Hiroshima)|Ōta]], rivière coulant à [[Hiroshima]] ;
+* au [[Nigeria]] :
+** [[Ota (Nigeria)|Ota]], ville située dans l'[[État d'Ogun]] ;
+* au [[Portugal]] :
+** {{lien|langue=pt|trad=Ota (Alenquer)|fr=Ota (Portugal)|texte=Ota}}, paroisse civile de la municipalité d'[[Alenquer]], située dans le [[district de Lisbonne]] et la [[région Centre (Portugal)|région Centre]] ;
+** ''[[:pt:Canhão cársico da Ota|Canhão cársico da Ota]]'', canyon dans la localité homonyme.
+
+== Hydronyme ==
+{{Nom de rivière}}
+* [[Ota (rivière)|rio da Ota]], rivière passant par la commune homonyme appartenant au bassin versant du [[Tage]] au Portugal.
+
+== Personnalités portant ce patronyme ==
+{{nom de famille|Ota|Ōta}}
+<!--Par ordre alphabétique-->
+* [[Atsumi Ōta]] (1946-), femme politique japonaise ;
+* [[Fusae Ōta]] (1951-), femme politique japonaise ;
+* [[Gosaku Ōta]] (1948-2022), [[mangaka]] japonais ;
+* [[Keibun Ōta]] (né en 1951), peintre et illustrateur japonais ;
+* [[Masahide Ōta]] (1925-2017), homme politique et universitaire japonais ;
+* [[Shinobu Ota]] (1993-), lutteur japonais médaillé d'argent olympique ;
+* [[Tsugiyoshi Ota]] (1892-1984), [[Meijin]] {{10e}} Dan [[Iaido]] ;
+* [[Yukina Ota]] (1986-), patineuse artistique japonaise.
+
+== Prénom ==
+{{Prénom|Ota}} (Ota)
+{{Prénom|Ōta}} (Ōta)
+
+== Code ==
+{{sigle|3}}
+'''OTA''' est un code qui peut signifier :
+* [[Otago]], selon la norme [[ISO 3166-2:NZ]] [[Nouvelle-Zélande|néo-zélandaise]].
+
+== Sigle ==
+{{Autres projets
+|wikt=ota}}
+'''OTA''' peut signifier :
+
+=== Astronomie ===
+* '''OTA''' (Optical Tube Assembly) désigne le tube d'un télescope.
+
+=== Électronique ===
+* {{Lien |langue= en |trad= Operational transconductance amplifier |fr= Amplificateur opérationnel à transconductance |texte= Operational transconductance amplifier }}, un [[amplificateur opérationnel]] qui produit un courant à partir d'une tension différentielle.
+
+=== Sport ===
+
+* '''OTA''' (Organized Team Activities) décrit les séances d’entraînement préparatoires du camp d’entraînement de la [[National Football League]]
+
+=== Technologie ===
+
+* '''[[Over-the-air programming|OTA]]''' (Over The Air) signifie pour une communication qu'elle est sans fil, par les airs.
+
+=== Télécommunications ===
+* [[Orascom Telecom Algérie]], un opérateur de télécommunications algérien.
+
+=== Tourisme ===
+* [[:en:Category:Online_travel_agencies|Online Travel Agency]] (OTA), réservation en ligne<ref>{{Article|langue=en|auteur1=Ryan Brown|titre=Best Online Travel Agency 2018 - Hotel, Airfare, Vacation Package Sites|périodique=TopTenReviews|date=January 25 2018|lire en ligne=http://www.toptenreviews.com/services/home/best-online-travel-sites/|consulté le=2018-04-05|pages=}}</ref>.
+
+== Autres ==
+* Le [[nævus d'Ota]], forme d'[[hyperpigmentation]].
+== Références ==
+{{Références}}
+
+[[Catégorie:Patronyme japonais]]
+[[Catégorie:Code]]

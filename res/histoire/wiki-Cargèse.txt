@@ -1,0 +1,605 @@
+{{Infobox Commune de France
+ | nom                      = Cargèse
+ | image                    = Cargese-Église Saint-Spiridon.jpg
+ | légende                  = Église de l'Assomption.
+ | blason                   = Blason ville fr Cargèse (Corse du Sud).svg
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Corse-du-Sud]]
+ | arrondissement           = [[Arrondissement d'Ajaccio|Ajaccio]]
+ | canton                   = [[Canton de Sevi-Sorru-Cinarca|Sevi-Sorru-Cinarca]]
+ | insee                    = 2A065
+ | cp                       = 20130
+ | maire                    = Jean-Claude Donzella
+ | mandat maire             = [[Élections municipales de 2026 en Corse-du-Sud|2026]]-2032
+ | intercomm                = [[Communauté de communes Spelunca-Liamone]]
+ | longitude                = 8.59527777778
+ | latitude                 = 42.1361111111
+ | altitude                 = 60
+ | alt mini                 = 0
+ | alt maxi                 = 705
+ | superficie               = 45.99
+ | gentilé                  = Cargésiens
+ | type                     = Bourg rural
+ | unité urbaine            = Hors unité urbaine
+ | aire d'attraction        = Hors attraction des villes
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | population agglomération = 
+ | année_pop agglomération  = 
+ | siteweb                  = 
+ | géoloc-département       = Corse
+ | légende blason           = #Héraldique, logotype et devise
+ | drapeau                  = Flag of Cargèse.svg
+ | légende drapeau          = 
+}}
+
+'''Cargèse''' (en {{lang-co|'''Carghjese'''}} ; en [[grec]] cargésien '''Καρκέζα''' {{IPA|[kɐɾˈt͡ɕezɐ]|}}<ref name=":0">{{Ouvrage|auteur1=Gerard Blanken|titre=Les Grecs de Cargèse (Corse)|sous-titre=Recherches sur leur langue et sur leur histoire|lieu=Leyde|éditeur=A. W. Sijthoff's Uitgeversmaatschappij N. V.|année=1951|pages totales=322|passage=270, 271}}</ref>) est une [[commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Sevinfuori]], dans les [[Deux-Sevi]].
+
+== Géographie ==
+=== Situation ===
+'''Cargèse''' est une [[commune]] de la façade littorale occidentale de [[Corse]], située à près de {{unité|35|km}} « à vol d'oiseau » au nord d'[[Ajaccio]]. C'est l'une des neuf communes du [[canton des Deux-Sevi]] ; elle en est la plus peuplée. Son territoire actuel faisait partie de la [[piève (circonscription)|piève]] de [[Paomia]].
+
+;Communes limitrophes
+{{Localisation ville
+|nord-ouest=Mer [[Méditerranée]] 
+|nord=[[Piana]]
+|nord-est=[[Marignana]] 
+|ouest=Mer [[Méditerranée]] 
+|ville=Cargèse
+|est=[[Vico (Corse-du-Sud)|Vico]] 
+|sud-ouest=Mer [[Méditerranée]]
+|sud=[[Golfe de Sagone]]
+|sud-est=[[Vico (Corse-du-Sud)|Vico]] 
+|enclave=
+}}
+
+=== Géologie et relief ===
+Cargèse occupe une position quasi centrale dans le [[Vicolais]] et la Corse occidentale géologiquement ancienne, constituée pour l'essentiel de roches granitiques, que les géologues distinguent ordinairement de la Corse orientale où dominent les schistes et qu'un sillon central dépressionnaire étroit sépare depuis l'[[Ostriconi]] jusqu'à [[Solenzara (fleuve)|Solenzara]].
+
+Son territoire est la terminaison en mer, à la punta Cargèse, d'un chaînon secondaire articulé à la pointe de Cricche ({{unité|2053|m}} d'altitude, sommet « à cheval » sur [[Ota (Corse-du-Sud)|Ota]] et [[Albertacce]]) sur la chaîne principale de l'île, une ligne où s'élèvent les plus hauts sommets qui constituent une véritable barrière entre les deux départements actuels.
+
+Il est composé de moyennes montagnes dont le plus haut sommet est le Capu di Bagliu ({{unité|696|m}}) avec, de part et d'autre :
+* au nord, une plaine arrosée par la rivière [[Chiuni]] et le ruisseau d'Esigna,
+* au sud, une plaine arrosée par le ruisseau d'Arbitreccia et le ruisseau de Bubia.
+
+==== Façade maritime ====
+[[Fichier:Cargese-marina.jpg|vignette|La marina.]]
+[[Fichier:Cargèse-plage de Peru.jpg|vignette|La plage de Peru et hameau de Marchese.]]
+{{article détaillé|Golfe de Chiuni|golfe de Peru}}
+
+Le littoral de la commune est une côte déchiquetée, avec trois pointes rocheuses toutes surmontées de [[Tour génoise|tours génoises]] : Punta d'Orchinu, [[Pointe d'Omigna|Punta d'Omigna]] et Punta di Cargèse. Au sud du village, se trouve le port de plaisance.
+
+La côte comporte cinq plages, qui sont du nord au sud :
+* plage de Chiuni, à {{unité|7|km}} du village, lieu d'un centre de vacances « Club Méditerranée », délimitée par l'embouchure du ruisseau de Chiesaccia et l'embouchure de la [[rivière]] ou plutôt du petit [[fleuve côtier]] le [[Chiuni]], prolongement du ruisseau de Lumbertacciu dont la partie aval du cours délimite le territoire de la commune avec celui de Piana ;
+* plage du Peru au nord du village et au nord de laquelle se situe l'embouchure du ruisseau d'Esigna ;
+* plage de Stagnoli (ou la plage de la ''Confina'' (lieu d'un centre [[Union nationale des centres sportifs de plein air|UCPA]])), depuis l'embouchure du ruisseau Bubia qui marque les limites sud de la commune ;
+* plage de Menasina au sud-est du village de Cargèse ;
+* plage de Capizollu entre Porto Monaghi et Punta di Molendinu, où les Grecs qui vinrent fonder Paomia débarquèrent en 1676.
+
+=== Hydrographie ===
+Le réseau hydrographique est dense. Du nord au sud, citons les principaux :
+* Rivière [[Chiuni]]<ref>{{Sandre|Y7920540|Rivière Chiuni|consulté le=6 juin 2011}}.</ref> est le principal cours d'eau. Il porte en amont, les autres noms de ruisseau de l'Umbertacciu, ruisseau des Sulleoni et ruisseau de Riogna. Long de {{unité|15.8|km}}, il prend sa source sur [[Marignana]]. Six cours d'eau confluent avec lui, le plus important étant le ruisseau de Chesaccia<ref>{{Sandre|Y7921440|Ruisseau de Chesaccia|consulté le=11 août 2014}}.</ref>. Il est tributaire de la mer Méditerranée. Son embouchure se situe dans le [[golfe de Chiuni]], au nord de la plage au nord de la plage de Chiuni.
+* Ruisseau d'Esigna<ref>{{Sandre|Y7920600|Ruisseau d'Esigna|consulté le=6 juin 2011}}.</ref>. Long de {{unité|9|km}}, il a sa source également sur Marignana. Il est longé sur une bonne partie de son cours par les sentiers de grande randonnée Tra mare e monti et Mare a mare Nord. Son embouchure se situe dans le [[golfe de Peru]], au nord de la plage éponyme.
+* Ruisseau de Ménasina<ref>{{Sandre|Y8001420|Ruisseau de Menasina|consulté le=11 août 2014}}.</ref>. Long de {{unité|1.6|km}}, il prend source sur la commune. Son embouchure se situe dans le [[golfe de Sagone]], au milieu de la plage de Menasina.
+* Ruisseau d'Arbitreccia<ref>{{Sandre|Y8001400|Ruisseau d'Arbitreccia|consulté le=11 août 2014}}.</ref>. Long de {{unité|3.4|km}}, il prend source sur la commune. Son embouchure se situe dans le [[golfe de Sagone]], au nord de la plage de Stagnoli.
+* Ruisseau de Bubia<ref>{{Sandre|Y8000640|Ruisseau de Bubia|consulté le=11 août 2014}}.</ref>, autre nom ruisseau de Bisacciolu. Long de {{unité|11.1|km}}, il prend source sur la commune de [[Vico (Corse-du-Sud)|Vico]]. Son embouchure se situe dans le [[golfe de Sagone]], au sud de la plage de Stagnoli. La majeure partie du ruisseau de Bubia délimite Cargèse de Vico.
+
+=== Climat et végétation ===
+Commune du littoral, Cargèse bénéficie d'un climat méditerranéen maritime aux écarts thermiques modérés grâce à l'influence de la mer. En hiver, il ne gèle que rarement sur le littoral ; en hiver, la neige peut-être quelquefois abondante sur les hauteurs.
+L'été au village est chaud, le pouvoir rafraîchissant de la montagne ne se faisant pas ressentir. Bien ensoleillée, la commune est parfois soumise à de brusques variations thermiques et à des vents de sud-ouest dominant ([[libeccio|''libecciu'']]) assez fréquents. Le [[Ponant (vent)|''ponente'']], vent d'ouest, est moins actif sur la région pourtant ouverte sur l'ouest. Les automnes s'achèvent souvent par des pluies orageuses méditerranéennes.
+ 
+Le territoire communal est couvert d'une luxuriante végétation. Le couvert végétal varie en fonction de l'altitude. À l'étage méditerranéen, de 0 à {{unité|600|mètres}} d'altitude, prédominent le chêne vert, le [[Pinus pinaster|pin de Corte]] et dans certains secteurs le chêne liège. L'olivier s'est développé ici, surtout à l'époque moderne, au détriment des espèces précédentes. On trouve aussi les espèces typiquement méditerranéennes comme la bruyère blanche, l'arbousier ou le lentisque. À l'étage subméditerranéen, supérieur à {{unité|600|m}} d'altitude, soit au nord de la commune, on trouve la grande chênaie verte d'Esigna-Revinda-Menasina-Paomia d'une superficie de {{unité|803|ha}}, associée à un haut maquis à bruyères blanche et à arbousiers à Paomia, au [[Fraxinus ornus|frêne orne]] à Esigna et à l'olivier à Menasina<ref name="ZNIEFF 940004135">{{ZNIEFF|type=2|no=940004135|nom=Chênaie verte d'Esigna-Revinda-Menasina-Paomia|noR=00000082}}.</ref>.
+
+<!-- Ce tableau peut être actualisé à la main à partir de https://meteofrancetoclimat.toolforge.org avec l'identifiant 20154001.
+
+Éviter de le modifier, excepté dans le cas où la station météorologique n'est pas cohérente avec la réalité climatique de la commune (cas des zones de montagne essentiellement). Mentionner alors la modification dans la page de discussion de l'article.-->
+{{Climat
+|titre=Statistiques  1991-2020  et  records station MARIGNANA (20)       {{abréviation discrète|- alt|- altitude}} : {{Unité|515|m}}, situation : <span style="filter: brightness(0) invert(1);">[https://geohack.toolforge.org/geohack.php?pagename=Station_M%C3%A9t%C3%A9o&params=42.188611_N_8.655278_E_scale:300000 lat : 42°11'19"N, lon : 8°39'19"E]</span><br><small>Records établis sur la période du {{date|01-02-2009}} au {{date|20-09-2026}}</small>
+|source={{Lien web|url=https://meteofrance.s3.sbg.io.cloud.ovh.net/data/synchro_ftp/REF_STATION/FICHECLIM_20154001.pdf|titre=Fiche 20154001|site=meteofrance.s3.sbg.io.cloud.ovh.net/data|date=édité le : 06/10/2026 dans l'état de la base|format=pdf}}
+|Charte=commune|diagramme=oui
+|tmin-jan=6.1
+|tmin-fev=5.5
+|tmin-mar=7.4
+|tmin-avr=10.2
+|tmin-mai=13
+|tmin-jui=17.2
+|tmin-jul=19.9
+|tmin-aou=20.3
+|tmin-sep=17
+|tmin-oct=14
+|tmin-nov=10.3
+|tmin-dec=7.4
+|tmin-ann=12.4
+|tmoy-jan=8.7
+|tmoy-fev=8.5
+|tmoy-mar=10.6
+|tmoy-avr=13.7
+|tmoy-mai=16.6
+|tmoy-jui=21
+|tmoy-jul=24
+|tmoy-aou=24.4
+|tmoy-sep=20.8
+|tmoy-oct=17.3
+|tmoy-nov=13.1
+|tmoy-dec=10
+|tmoy-ann=15.7
+|tmax-jan=11.3
+|tmax-fev=11.5
+|tmax-mar=13.9
+|tmax-avr=17.2
+|tmax-mai=20.2
+|tmax-jui=24.8
+|tmax-jul=28.1
+|tmax-aou=28.5
+|tmax-sep=24.5
+|tmax-oct=20.7
+|tmax-nov=15.8
+|tmax-dec=12.6
+|tmax-ann=19.1
+|prec-jan=79.4
+|prec-fev=79.5
+|prec-mar=68.5
+|prec-avr=63.1
+|prec-mai=57.5
+|prec-jui=32.3
+|prec-jul=13.2
+|prec-aou=14.7
+|prec-sep=42.8
+|prec-oct=81.2
+|prec-nov=123.1
+|prec-dec=84.7
+|prec-ann=740
+|tmax-record-jan=19.3 | tmax-record-date-jan=<small>7.1.2018</small>
+|tmax-record-fev=21.2 | tmax-record-date-fev=<small>6.2.2021</small>
+|tmax-record-mar=25.7 | tmax-record-date-mar=<small>31.3.2016</small>
+|tmax-record-avr=29.5 | tmax-record-date-avr=<small>28.4.2012</small>
+|tmax-record-mai=33.1 | tmax-record-date-mai=<small>25.5.2009</small>
+|tmax-record-jui=37.5 | tmax-record-date-jui=<small>21.6.2023</small>
+|tmax-record-jul=38.8 | tmax-record-date-jul=<small>23.7.2009</small>
+|tmax-record-aou=39.3 | tmax-record-date-aou=<small>3.8.2017</small>
+|tmax-record-sep=33.3 | tmax-record-date-sep=<small>2.9.2011</small>
+|tmax-record-oct=31 | tmax-record-date-oct=<small>9.10.2014</small>
+|tmax-record-nov=23.8 | tmax-record-date-nov=<small>23.11.2014</small>
+|tmax-record-dec=19.6 | tmax-record-date-dec=<small>25.12.2012</small>
+|tmax-record-ann=39.3 | tmax-record-date-ann=<small>2017</small>
+|tmin-record-jan=-1.4 | tmin-record-date-jan=<small>17.1.2017</small>
+|tmin-record-fev=-3.2 | tmin-record-date-fev=<small>11.2.2012</small>
+|tmin-record-mar=-0.3 | tmin-record-date-mar=<small>11.3.2010</small>
+|tmin-record-avr=0.1 | tmin-record-date-avr=<small>2.4.2022</small>
+|tmin-record-mai=4.5 | tmin-record-date-mai=<small>15.5.2019</small>
+|tmin-record-jui=10.6 | tmin-record-date-jui=<small>2.6.2011</small>
+|tmin-record-jul=13.4 | tmin-record-date-jul=<small>1.7.2017</small>
+|tmin-record-aou=13 | tmin-record-date-aou=<small>28.8.2023</small>
+|tmin-record-sep=8.2 | tmin-record-date-sep=<small>27.9.2020</small>
+|tmin-record-oct=2.3 | tmin-record-date-oct=<small>28.10.2012</small>
+|tmin-record-nov=1.4 | tmin-record-date-nov=<small>21.11.2025</small>
+|tmin-record-dec=-1.5 | tmin-record-date-dec=<small>16.12.2010</small>
+|tmin-record-ann=-3.2 | tmin-record-date-ann=<small>2012</small>
+|pluie-record-jan=40.1 | pluie-record-date-jan=<small>31.1.2012</small>
+|pluie-record-fev=51.8 | pluie-record-date-fev=<small>2.2.2018</small>
+|pluie-record-mar=45.2 | pluie-record-date-mar=<small>3.3.2010</small>
+|pluie-record-avr=51.3 | pluie-record-date-avr=<small>16.4.2025</small>
+|pluie-record-mai=57.1 | pluie-record-date-mai=<small>20.5.2012</small>
+|pluie-record-jui=42.5 | pluie-record-date-jui=<small>18.6.2014</small>
+|pluie-record-jul=62.6 | pluie-record-date-jul=<small>27.7.2019</small>
+|pluie-record-aou=32.8 | pluie-record-date-aou=<small>28.8.2023</small>
+|pluie-record-sep=39.3 | pluie-record-date-sep=<small>14.9.2009</small>
+|pluie-record-oct=61.3 | pluie-record-date-oct=<small>1.10.2015</small>
+|pluie-record-nov=61.5 | pluie-record-date-nov=<small>4.11.2013</small>
+|pluie-record-dec=82 | pluie-record-date-dec=<small>25.12.2013</small>
+|pluie-record-ann=82 | pluie-record-date-ann=<small>2013</small>
+|pluie-jour+1mm-jan=9.3
+|pluie-jour+1mm-fev=8.6
+|pluie-jour+1mm-mar=7.3
+|pluie-jour+1mm-avr=7.6
+|pluie-jour+1mm-mai=5.8
+|pluie-jour+1mm-jui=3.2
+|pluie-jour+1mm-jul=1.6
+|pluie-jour+1mm-aou=1.8
+|pluie-jour+1mm-sep=5.1
+|pluie-jour+1mm-oct=7.2
+|pluie-jour+1mm-nov=10.3
+|pluie-jour+1mm-dec=9.2
+|pluie-jour+1mm-ann=76.8
+|pluie-jour+5mm-jan=4.6
+|pluie-jour+5mm-fev=4.7
+|pluie-jour+5mm-mar=4.4
+|pluie-jour+5mm-avr=3.9
+|pluie-jour+5mm-mai=3.3
+|pluie-jour+5mm-jui=1.6
+|pluie-jour+5mm-jul=0.6
+|pluie-jour+5mm-aou=1.1
+|pluie-jour+5mm-sep=2.4
+|pluie-jour+5mm-oct=4.3
+|pluie-jour+5mm-nov=6.2
+|pluie-jour+5mm-dec=5.2
+|pluie-jour+5mm-ann=42.3
+|pluie-jour+10mm-jan=2.6
+|pluie-jour+10mm-fev=3.0
+|pluie-jour+10mm-mar=2.9
+|pluie-jour+10mm-avr=2.1
+|pluie-jour+10mm-mai=1.8
+|pluie-jour+10mm-jui=1.2
+|pluie-jour+10mm-jul=0.2
+|pluie-jour+10mm-aou=0.6
+|pluie-jour+10mm-sep=1.2
+|pluie-jour+10mm-oct=2.9
+|pluie-jour+10mm-nov=4.0
+|pluie-jour+10mm-dec=2.5
+|pluie-jour+10mm-ann=24.9
+}}
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+Cargèse est desservie par la route [[Route du bord de mer corse#La côte ouest (partie nord)|D81]] qui relie Mezzavia ([[Ajaccio]]) à [[Calvi]]. Les villages les plus proches par cette route sont [[Piana]] au nord et [[Sagone]] au sud.
+La route D181 permet aussi de gagner le village depuis la D70 ([[Sagone]] - [[Vico (Corse-du-Sud)|Vico]]).
+
+==== Transports ====
+Les taxis sont disponibles toute l'année<ref>{{Lien web|titre = taxi cargèse - Recherche Google|url = https://www.google.fr/search?q=taxi+cargèse}}.</ref>. Une ligne de bus desservant Ajaccio est ouverte l'été, avec deux arrêts quotidiens à Cargèse<ref>{{Lien web |langue=fr+en |titre=Corsica Bus - site non-officiel des horaires bus et train en Corse - Ajaccio - Cargèse - Piana - Porto - Ota |url=http://www.corsicabus.org/busAjaccio/AJA_Cargese_Po.html |site=Corsica Bus |date=16 septembre 2014 |consulté le=18 décembre 2014}}.</ref>. La gare la plus proche se trouve à [[Sarrola-Carcopino]] et est distante par route, d'environ {{unité|45|km}}.
+Les port et aéroport les plus proches sont ceux d'Ajaccio, distants respectivement de {{unité|50|km}} et {{unité|53|km}}.
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Cargèse est catégorisée bourg rural, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2A065|cargese|Cargèse}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web |titre=Base des aires d'attraction des villes 2020. |url=https://www.insee.fr/fr/information/4803954 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+La commune, bordée par la [[mer Méditerranée]], est également une commune littorale au sens de la loi du {{date|3 janvier 1986}}, dite [[loi littoral]]<ref>{{Lien web |titre=Les communes soumises à la loi littoral. |url=https://www.observatoire-des-territoires.gouv.fr/kiosque/zonage-les-communes-soumises-la-loi-littoral |site=observatoire-des-territoires.gouv.fr |date=2021 |consulté le=27 juin 2024}}.</ref>. Des dispositions spécifiques d’urbanisme s’y appliquent dès lors afin de préserver les espaces naturels, les sites, les paysages et l’[[écologie|équilibre écologique]] du [[littoral]], tel le principe d'inconstructibilité, en dehors des espaces urbanisés, sur la bande littorale des {{nb|100|mètres}}, ou plus si le [[plan local d’urbanisme]] le prévoit<ref>{{Lien web |titre=Loi relative à l’aménagement, la protection et la mise en valeur du littoral. |url=https://www.cohesion-territoires.gouv.fr/loi-relative-lamenagement-la-protection-et-la-mise-en-valeur-du-littoral |site=cohesion-territoires.gouv.fr |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (68,1 % en 2018), néanmoins en diminution par rapport à 1990 (70,2 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (49,1 %), prairies (15,1 %), zones agricoles hétérogènes (13,8 %), forêts (13,8 %), espaces ouverts, sans ou avec peu de végétation (5,2 %), zones urbanisées (2 %), espaces verts artificialisés, non agricoles (0,5 %), eaux maritimes (0,4 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=8.59527777778&y=42.1361111111&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2A065-Cargèse-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Cargèse village ===
+Le village de Cargèse est situé sur la Punta di Cargese, à près de {{unité|100|mètres}} d'altitude sur un promontoire à l'extrémité nord du golfe de [[Sagone]] (''η Σαγόνα'' en grec), entre ce dernier et le petit golfe de Peru. Il est dominé par les clochers de ses deux remarquables églises catholiques, de rites oriental et latin.
+
+=== Marina di Cargèse ===
+Cargèse dispose d'un port de pêche et plaisance, au sud et en contrebas du village. S'y trouve une chapelle.
+
+=== Les hameaux de Cargèse ===
+Ces hameaux sont tous situés sur le littoral qui est l'attrait touristique de la commune :
+* '''Frimicaghiola''', au nord de Cargèse au sud de la plage de Peru. Proche au nord-est, se trouve U Cabanicciu
+* '''Marchese''', au nord de la plage de Peru
+* '''Ménasina''', à l'est de Cargèse, dispose d'un camp de vacances
+* '''Lozzi''' est un ancien village au nord-est de Cargèse et en retrait de la côte. S'y trouve l'église Saint-Jean-Baptiste
+* '''Chiuni''' constitué essentiellement par le village de vacances du [[Club Méditerranée]], à proximité et au sud de la plage de Chiuni
+
+=== Paomia ===
+{{article détaillé|Paomia}}
+Paomia (''η'' ''Παόμια'' en grec) était dès le {{s-|XII}} le centre de l'ancienne piève de Paomia. [[#Église Saint-Jean-Baptiste dite église piévane Saint-Jean-Baptiste de Paomia|L'église Saint-Jean-Baptiste]] en était l'église principale.
+
+Le site comportait plusieurs édifices religieux, tous détruits en 1731, notamment du fait des Corses en lutte contre les Grecs qui étaient restés fidèles à leurs bienfaiteurs génois. Seule demeure aujourd'hui en bon état, la chapelle Sainte-Marie au hameau de Rondulinu.
+
+Si l'ancien village de Paomia a été rasé depuis longtemps, puis abandonné, plusieurs de ses hameaux sont aujourd'hui habités. Ils sont '''Rondulinu''', '''Curona''', '''Pancone''' et '''U Cuventu'''. Paomia est desservie par la route D181.
+
+== Toponymie ==
+En [[Corse (langue)|corse]] la commune se nomme ''{{langue|co|Carghjese}}'' et en [[grec]] cargésien ''Καρκέζα'', les habitants se nomment ''οι Καρκεζιώτες'' pour les hommes et ''οι'' ''Καρκεζιώτισσες'' pour les femmes. Dans les cargésiens on distingue ''οι Ρωμαίοι'', les Grecs de rite grec et ''οι Φράγκοι'', qui sont soit les cargésiens d'origine corse, soit les cargésiens d'origine grecque mais de rite latin ou en général ceux qui appartiennent au rite latin. Les Corses en dehors de Cargèse sont ''οι Κόρσοι''.
+
+Le nom de Cargèse figure dans les documents sur les négociations préparatoires à l'émigration des Grecs maniotes (dans un texte de 1605 et une lettre d'avant 1660), c'est jusqu'en 1775 le nom d'un terrain dit ''Punta di Carg(h)ese'' ou ''Cariese''. Dans les manuscrits de l'église de Paomia on trouve le nom ''Καρκέζα'' ou plus rarement ''Καργέζα''<ref name=":0" />.
+
+Le nom viendrait du verbe corse ''cargà'' ("charger") et voudrait donc dire "endroit où l'on charge les bêtes de somme". Nous pouvons le comparer à d'autres noms de lieux corses comme ''Cargiaca'' (qui a le même sens) ou bien ''Cambia'', "endroit où l'on change les chevaux"<ref>{{Ouvrage|auteur1=Mgr Jean-Marcel Rodié|titre=Petit dictionnaire des noms de lieux corses|sous-titre=Noms de communes, hameaux, cantons, anciennes provinces, cours d'eau, montagnes, accidents de terrain, etc., étudiés par rapport à leur sens et leur origine.|lieu=Marseille|éditeur=Éditions Publiroc|année=1936|pages totales=64|passage=23}}</ref>.
+
+== Histoire ==
+=== Moyen Âge ===
+Au {{s-|XI}}, le comte [[Ugo Colonna]] était devenu maître de la Corse après avoir chassé les Sarrasins. Il avait deux fils, l'un appelé Bianco, et l'autre Cinarco ; il leur donna de vastes seigneuries dans le [[Au-Delà-des-Monts|Delà des Monts]]. Bianco fut seigneur de Calcosalto, où se trouve aujourd'hui Bonifacio, et établit sa résidence à Carbini ; Cinarco, seigneur de S. George, se fixa à Lecce del Loppio. Cinarco construit plus tard le [[Cinarca (château)|château de Cinarca]], auquel il donna son nom, et fut la souche des [[Cinarca (château)#Les Cinarchesi|''Cinarchesi'']]<ref>[[Giovanni della Grossa]] in ''Chronique'', traduction de [[Lucien Auguste Letteron]] in ''Histoire de la Corse'' - Tome I, {{p.|112}}.</ref>.
+
+De Cinarco était né le comte Oliviero, d'Oliviero le comte Rinaldo, de Rinaldo le comte Guglielmo, auquel succéda le comte Forte de Cinarca dont le fils Antonio épousa Bianca, une fille de Ginevra, femme du comte [[Arrigo Ier Colonna|Arrigo Bel Messere]].
+* 1250 -  Les Pisans donnèrent à [[Sinucello Della Rocca]] le titre de Comte de Corse et l'envoyèrent dans l'île comme général. À partir de ce moment, il fut appelé ''Giudice'' et non plus Sinuccello. Giudice della Rocca ou de Cinarca<ref group="Note">Depuis qu'il s'était emparé de [[Cinarca (château)|Cinarca]], Sinucello se faisait appeler Giudice della Cinarca et non plus della Rocca - [[Lucien Auguste Letteron|Abbé Letteron]]</ref> devient seigneur de toute la Corse. Il se trouva donc maître de tout le pays compris entre S. Giorgio et Bonifacio.
+* 1289 - Le {{date|24 mai}}, tous les seigneurs se soumettent à Gênes.
+
+Cargèse n'existait pas à l'époque. Son territoire actuel faisait partie du ''[[Cinarca (château)|territorio Cinarchese]]'' avant de passer dans la [[piève (circonscription)|pieve]] de [[Paomia]], dans l'ancienne juridiction ou province génoise de Vico. Paomia était le seul lieu habité car le littoral était constamment razzié par les [[barbaresques]].
+
+=== Temps modernes ===
+[[Fichier:Cargese-Notice Colonie grecque.jpg|vignette|Histoire de la colonie grecque.]]
+{{article détaillé|Exode des Grecs en Corse}}
+Au {{s-|XVI}} la pieve de [[Paomia]] n'avait qu'un seul lieu habité : Paomia qui comptait environ {{nombre|750}} habitants vers 1520<ref name="ADECEC">{{Lien web |titre=Éléments pour un dictionnaire des noms propres Corse A-D. Monti |url=http://www.adecec.net/adecec-net/parutions/nommi2.html |site=adecec.net |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20080611134622/http://www.adecec.net:80/adecec-net/parutions/nommi2.html |archive-date=11 juin 2008}}.</ref>.
+
+En janvier [[1676]], une petite colonie de six cents [[Grèce|Grecs]] issus du village de [[Ítylo|Vitylo]] (actuellement en {{lang-el|Οίτυλο}}), situé au sud du [[Péloponnèse]] dans la presqu'île du [[Magne (Grèce)|Magne]], fuyant l'occupation [[Ottomans|turque]], s'établirent dans l'arrière-pays de [[Sagone]], à Paomia, à deux kilomètres à l'est de l'actuel Cargèse, après un passage par la [[république de Gênes]] qui leur accorda ces terrains abandonnés au maquis (la Corse était alors génoise). Ils furent cependant mal accueillis par les populations locales qui voyaient en eux des alliés de la république de Gênes et des personnes venues s'enrichir sur leur terre.
+
+Au début du {{s-|XVIII}}, la communauté de Paomia était détruite par les populations corses de Vico dès 1730<ref>Antoine-Dominique Monti, ''La grande révolte des Corses contre Gênes 1729 - 1769'', ADECEC 1979.</ref>. Elle faisait partie de la pieve de '''Siasalogna''' dévastée également, mais par les incessantes razzie [[barbaresques]] et qui se trouvait dans le ressort de la juridiction de Vico. Celle-ci était composée des communautés de ''Otta'' {{unité|76|hab.}}, ''Piane'' {{unité|187|hab.}} et ''Paomia de Greci'' {{unité|626|hab.}}<ref>[http://www.adecec.net/adecec-net/parutions/storiavercorsica.htm] [[Francesco Maria Accinelli]] ''L’histoire de la Corse vue par un Génois du {{s-|XVIII}}'' - Transcription d’un manuscrit de Gênes - ADECEC Cervioni et l’Association FRANCISCORSA Bastia 1974</ref>. Dans le rapport qu'il rédigea pour les Génois, l'abbé [[Francesco Maria Accinelli]] a écrit : {{citation|''Sei Pievi, cioè Vico, Sorunzù, Sevinentro, Cruzini, e Siasalogna con {{nombre|4000}} e più abitanti formano questa Giurisditione'' (de Vico). ''Dette pievi à risalua di quella di Vico sono quasi distrutte. Li suoi villaggi sono Otta, le Piane, e Paomia de Greci, hà il suo scalo nel principio del Golfo di Sagone, avendo annesso altro piccolo vilagio con chiesa dedicata a S.Martino''}}.
+
+Sur le plan religieux, Paomia faisait partie du [[Sagone (diocèse)|diocèse de Sagone]]. Mais en raison de l'insécurité régnant sur le littoral, l'évêque résidait dans une pro-cathédrale à [[Calvi]].
+* 1732 - Les Grecs durent se réfugier dans la tour d'Omigna puis à [[Ajaccio]] face aux attaques des villageois corses.
+* 1768 - Avec la cession de la Corse par les Génois, l'île passe sous administration française.
+* 1771 - La piève de Siasalogna prend le nom de piève de [[Sevinfuori]].
+* 1773 - Les Grecs reçurent du gouverneur français de l’île, [[Charles Louis de Marbeuf|Marbeuf]], le territoire de Cargèse et y édifièrent un village de 120 maisons. Une centaine de familles grecques consentirent à s’y établir à partir du mois de {{date|mai 1775}}<ref name="ReferenceA">Documents sur l'histoire de la colonie grecque de Paomia-Cargèse en Corse par Théodora Stéphanopoli de Comnène paru en juillet 1975</ref>. Marbeuf vit le village érigé en marquisat par le roi à son bénéfice, comme marquis de Cargèse. Il fit construire un château au nord-ouest du village, dans lequel il reçut la [[Maria Letizia Ramolino|mère de Bonaparte]] pendant plusieurs étés. Certains auteurs<ref>Edmond Outin, ''Napoléon fils du comte Marbeuf'' (2006) et Hervé Le Borgne, ''Napoléon Breton ?'' (2008).</ref> y voient d'ailleurs la naissance d'une idylle et la possibilité de voir [[Charles Louis de Marbeuf|Marbeuf]] comme le père géniteur de [[Napoléon Bonaparte]]. Marbeuf meurt d'une fièvre en 1786 à Bastia ; son château sera détruit en [[1789]] par des assaillants corses. Avec les siècles, les mariages mixtes entre les descendants de colons grecs et les Corses ont mêlé les deux communautés de Cargèse.
+* 1778 - Création de la piève civile dite de Marbeuf, qui compte pour seule communauté Cargèse.
+* 1790 - Avec la [[Révolution française]] est créé le département de Corse. La piève de Cargèse devient le canton de Cargèse.
+* 1793 - An II. Les départements du Golo (l'actuelle Haute-Corse) et du Liamone sont créés. Le canton de Cargèse disparaît et est intégré dans le canton de [[Sevinfuori]], déjà composé des communes d'[[Ota (Corse-du-Sud)|Ota]] et [[Piana]].
+* 1828 - Le canton de Sevinfuori prend le nom de canton de Piana<ref name="Cassini"/>.
+
+Les deux églises (rite latin et rite grec) sont construites dans la première moitié du {{s-|XIX}}.
+
+=== Particularité religieuse ===
+[[Fichier:Plaque commémorative Itylo.JPG|vignette|Plaque à Itylo commémorant le départ de la population pour la Corse.]]
+Lorsque les Génois attribuèrent les terres de [[Paomia]] à la communauté grecque, ils firent remplir un contrat à ces derniers. Ce contrat stipulait que les Grecs pouvaient conserver leurs traditions [[Christianisme orthodoxe|orthodoxes]], mais qu'ils se soumettaient tout de même à l'autorité papale. De plus, les futurs [[archimandrite]]s de la communauté devaient suivre une formation à Rome. Ainsi, le [[rite byzantin]] grec a été totalement préservé jusqu'à nos jours. L'église est de nos jours desservie par le clergé catholique de rite grec ; l'actuel curé, installé le {{date|12 septembre 2021}}<ref>{{Lien web |auteur=Catherine S.-Voglimacci |titre=Monseigneur Forget installé pour la messe de sainte Croix à Cargèse |url=https://www.corsematin.com/articles/monseigneur-forget-installe-pour-la-messe-de-sainte-croix-a-cargese-120353 |site=corsematin.com|date=17 septembre 2021|consulté le=28 septembre 2021}}.</ref>, est l'[[archimandrite]] Antoine Forget, de [[Église grecque-melkite-catholique|l'Église grecque-catholique melkite]]. Avec le temps, la venue de Corses des villages avoisinants a permis l'implantation du [[rite latin]]. Les deux rites coexistent encore de nos jours.
+
+=== Depuis 1940 ===
+[[Fichier:Marignana Revinda plaque commémorative Pearl Harbour.jpg|vignette|Plaque commémorative à Revinda du débarquement d'agents de la mission Pearl Harbour.]]
+* 1942 - Dans la nuit du 14 au {{date|15 décembre}}<ref>{{Lien web |titre=Association AASSDN - Témoignage de Toussaint Griffi |url=http://www.aassdn.org/xldd11363.htm |site=aassdn.org}}.</ref>, le sous-marin [[Casabianca (Q 183)|''Casabianca'']]<ref>{{Lien web |titre=Les missions du sous-marin Casabianca en Corse 1942/1943 |url=http://www.netmarine.net/g/dossiers/casabianca/missions.htm |site=netmarine.net |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20120509051007/http://www.netmarine.net:80/g/dossiers/casabianca/missions.htm |archive-date=9 mai 2012}}.</ref>, parti d'[[Alger]], effectua le débarquement d'hommes et de matériels à Cargèse en baie de Chiuni (crique de « Topiti »), réalisant ainsi la première mission de soutien à la résistance corse.
+* 1954 - Le canton de Piana était composé des communes de Cargèse, [[Ota (Corse-du-Sud)|Ota]] et [[Piana]].
+* 1973 - Le canton de Piana qui comprend Cargèse, devient le [[canton des Deux-Sevi]] (chef-lieu [[Piana]]).
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Corse-du-Sud}}
+{{…}}
+
+=== Liste des maires ===
+{{clr}}
+{{ÉluDébut |Titre= Liste des maires successifs |Charte= commune}}
+<!-- {{Élu |Début=  |Fin=  |Identité=  |Parti=  |Qualité= }} -->
+{{ÉluDonnées}}
+{{Élu |Début= ca. 1835 |Fin=  |Identité= Nicholas Pappadacci-Stefanopoli |Parti=  |Qualité= }}
+{{ÉluDonnées}}
+{{Élu |Début= ca. 1911 |Fin=  |Identité= Georges Stephanopoli |Parti=  |Qualité= }}	
+{{Élu |Début= ca. 1922 |Fin=  |Identité= Jean Colonna |Parti= [[République|Républicain]] |Qualité= Ancien scrétaire général de préfecture<br>[[Canton des Deux-Sevi|Conseiller général de Piana]] <small>(1922 → 1928)</small>}} 
+{{ÉluDonnées}}	 
+{{Élu |Début= mars 1977 |Fin= mars 1983 |Identité= Jean Zanettacci |Parti= [[Divers droite|DVD]] |Qualité= }}
+{{ÉluDonnées}}
+{{Élu |Début= mars 1989 |Fin= juin 1995 |Identité= Jean Zanettacci |Parti= [[Divers droite|DVD]] |Qualité= }}
+{{Élu |Début= juin 1995 |Fin= mars 2001 |Identité= Marc Frimigacci<ref>{{Article |auteur= Catherine Soro |titre= Marc Frimigacci, ancien maire de Cargèse s'est éteint ce mardi |périodique= [[Corse-Matin]] |date= 27/08/2026 |url= https://www.corsematin.com/article/societe/211196736805114/marc-frimigacci-ancien-maire-de-cargese-sest-eteint-ce-mardi |consulté le= 17/12/2026}}.</ref> |Parti=  |Qualité= Entrepreneur de menuiserie}}
+{{Élu |Début= mars 2001 |Fin= mars 2026 |Identité= François Garidacci<ref name="ref_auto_1">[http://www.corse.pref.gouv.fr/scripts/COlisteelus.asp?searchmode=commune&commune=Cargese Site de la préfecture corse- identité du maire de la commune]</ref>{{,}}<ref>{{Article |auteur= Catherine Soro-Voglimacci et L.G. |titre= Cargèse : décès de l'ancien maire François Garidacci |périodique= [[Corse-Matin]] |date= 03/06/2026 |url= https://www.corsematin.com/article/politique/1236079227559414/cargese-deces-de-lancien-maire-francois-garidacci |consulté le= 17/12/2026}}.</ref> |Parti=  |Qualité= Restaurateur et hôtelier<br>Président de la [[Communauté de communes des Deux Sevi|CC des Deux Sevi]] <small>( → 2016)</small>}} 
+{{Élu actuel |Début= mars 2026 |Fin=  |Identité= Jean-Claude Donzella<ref name="ref_auto_1" /> |Parti=  |Qualité= Retraité}}
+{{ÉluFin}}
+
+=== Jumelages ===
+* Oïtylos ([[Grèce]]).
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+Les premières données démographiques de Cargèse datent de {{date|mai 1775}} et correspondent aux 97 premières familles volontaires représentant 259 habitants qui s'y installèrent<ref name="ReferenceA"/>.
+
+=== Enseignement ===
+Il existe un groupe scolaire (école primaire publique) à Cargèse. Le collège le plus proche se trouve à Vico et les lycées à Ajaccio.
+
+=== Institut d'études scientifiques de Cargèse ===
+L'institut est établi à Cargèse depuis les années 1960, fondé par [[Maurice Lévy (physicien)]], originellement sous le nom de « villa Menasina », [[association loi de 1901]]. L'institut est une unité [[Centre national de la recherche scientifique|CNRS]] depuis [[1996]]<ref>[https://iesc.universita.corsica/article.php?id_site=46&id_menu=0&id_rub=518&id_cat=0&id_art=1782&lang=fr] Bref historique de l'IESC, sur le site de l'institut</ref>.
+
+=== Santé ===
+Trois médecins ont leur cabinet à Cargèse qui dispose d'une pharmacie. S'y trouvent aussi infirmiers et masseurs kinésithérapeutes, un centre médico-psychologique et centre d'accueil thérapeutique à temps partiel - hôpital de jour. Le centre hospitalier le plus proche se situe à Ajaccio.
+
+=== Cultes ===
+[[Fichier:Cargèse église Latine.jpg|vignette|L'église de l'Assomption.]]
+Les lieux des cultes existant à Cargèse concernent l'[[Église catholique byzantine grecque]] :
+* [[#Église Saint-Spyridon dite « grecque »|église Saint-Spyridon]] (dite « grecque »), 
+* et l'église catholique ([[#Église de l'Assomption dite « latine »|église de l'Assomption]]). Cette dernière, paroissiale, relève du [[diocèse d'Ajaccio]].
+
+Cargèse, récente ville grecque en Corse, perpétue certains rites :
+* Le {{date|12 décembre}} est fêté saint Spyridon.
+* Le {{date|14 septembre}}, fête de la Sainte-Croix (''Santa Croce''), est béni le basilic porté en procession à travers la ville.
+* Le vendredi suivant le [[mercredi des Cendres]], c'est le jour des morts. Blé cuit ou riz sucré (appelés ''kolyva'' dans la tradition grecque) sont apportés à la messe. En fin d'office, chaque fidèle en reçoit une part.
+
+=== Sports et loisirs ===
+==== Randonnées ====
+Cargèse est le point de départ/arrivée de deux sentiers de grande randonnée '''[[Calenzana#Tra Mare e Monti|Tra Mare e Monti]] Nord''' et '''[[Mare a mare]] Nord'''. Le sentier '''Tra Mare e Monti''' est un sentier de moyenne montagne du [[Parc naturel régional de Corse|PNRC]] reliant [[Calenzana]] à Cargèse, balisé en jaune. Sur le territoire communal, le sentier passe par [[#Église Saint-Jean-Baptiste dite église piévane Saint-Jean-Baptiste de Paomia|l'église Saint-Jean-Baptiste]], la statue-menhir voisine, le village de Lozzi, le cours du ruisseau d'Esigna, les bergeries de Santa-Lucia, et quitte la commune à l'approche de Punta di Ghiniparellu ({{unité|471|m}}). Le sentier '''Mare a mare Nord''' relie Cargèse à [[San-Nicolao]], il partage jusqu'à Évisa le parcours du sentier '''Tra Mare e Monti'''.
+
+Un gîte d'étape se trouve à Cargèse.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+* Monument aux morts.
+
+==== Les tours génoises ====
+[[Fichier:Cargese-Tour d'Omigna.jpg|vignette|Tour d'Omigna.]]
+Le littoral de Cargèse comprend trois pointes remarquables, Punta d'Orchinu, Punta d'Omigna et Punta di Cargèse, qui sont chacune surmontée d'une [[Tour génoise|tour de guet génoise]]. Elles furent construites au {{s-|XVI}} par les gens de Paomia, Revinda et Salona, réfugiées à Renno, sur ordre de [[République de Gênes|Gênes]], afin de se protéger des barbaresques qui commençaient à razzier les côtes de l'île.
+
+===== Tour d'Orchinu =====
+Elle est la tour génoise la plus au nord de la commune, construite à {{unité|172|m}} sur la punta d'Orchinu. Elle est ruinée.
+
+===== Tour d'Omigna =====
+{{Article détaillé|Tour d'Omigna}}
+C'est une tour ronde de douze mètres de haut, à deux niveaux avec terrasse, construite à l'extrémité de la punta d'Omigna durant la seconde moitié du {{s-|XVI}}, afin de protéger des pirates barbaresques les terres cultivables du littoral. Elle faisait partie de la terre dite des Quatre tours et fut construite par les populations de Paomia, Revinda et Salona, réfugiées à Renno.
+
+Autrefois appelée '''tour de Paomia''', la tour d'Omigna a été le {{date|27 avril 1731}}, le dernier retranchement pour 127 Grecs attaqués par {{nombre|2500}} Corses révoltés. Après trois jours de siège, ils réussissent à se dégager et à rejoindre leur famille à Ajaccio.
+
+La tour d'Omigna est classée [[Monument historique (France)|monument historique]] par arrêté du {{date|8 mars 1991}}<ref>{{Base Mérimée|PA00099136}}.</ref>.
+
+===== Tour de Cargèse =====
+La tour de Cargèse dont il ne reste plus que la base, est située à {{unité|157|m}} d'altitude à l'ouest du village, au sommet de la colline dominant le village, entre celui-ci et la Punta di Cargèse.
+
+{{ancre|eglise Saint-Spyridon}}
+==== Église Saint-Spyridon dite « grecque » ====
+[[Fichier:Corse - Cargèse - Eglise grecque.jpg|vignette|L'église dite grecque de Cargèse.]]
+
+L'église Saint-Spyridon (''San Spiridionu'' en corse, ''Ágio Spirídon'' en grec Cargésien<ref>Lexique de grec cargésien de Jean-Christophe Eon. Édition L'Harmattan. 2015</ref>) dite grecque est une [[Église catholique byzantine grecque|église grecque-catholique]], dédiée à [[Spyridon de Trimythonte|saint Spyridon]], évêque chypriote du {{s|III}} et patron des marins. Cette église a remplacé la chapelle établie en 1775 dans l'une des maisons de la colonie grecque.
+
+Elle a été édifiée par les habitants de Cargèse de 1868 à 1874. Le sanctuaire est séparé de la [[nef]] par une [[iconostase]], cloison de bois décorée d'images saintes sur fond d'or. On peut y admirer de superbes [[Icône (Religion)|icônes]] apportées par les premiers habitants.
+
+En 1846, la colonie grecque qui comptait {{nombre|525}} personnes, exprime son souhait de pouvoir disposer d'une église pouvant accueillir tous les fidèles de rite grec. L'édifice, inspiré du style néo-gothique, a été édifié dans le dernier tiers du {{s-|XIX}}. Il comporte une façade antérieure épaulée par des contreforts et couronnée d'un clocher sur le pan. Le chevet est plat. L'intérieur se compose d'une seule nef séparée du sanctuaire par une iconostase. L'iconostase séparant la nef du sanctuaire est l'œuvre d'un atelier romain pour l'église du [[monastère Santa Maria di Grottaferrata]]. Elle a été offerte à l'église grecque de Cargèse en 1886, par {{Mgr|Siméoni}}, préfet de la Congrégation « {{Latin|Propaganda Fide}} ». Les murs sont percés de treize niches à fond plat, inscrites dans des arcs brisés. Le décor est néo-classique.
+
+Élévation, toiture et décor intérieur sont protégés et classés [[Monument historique (France)|monuments historiques]] par arrêté du {{date|30 juin 1990}}<ref>{{Base Mérimée|PA00099088}}.</ref>.
+
+Les objets mobiliers qu'elle renferme sont protégés.
+
+<gallery perrow="6">
+Cargese-Église-Saint-Spiridon.jpg| Sanctuaire et iconostase. 
+Cargese Greek Church John the Baptist.jpg| Saint Jean-Baptiste.
+Cargèse EO1e JPG.jpg|Présentation de la Vierge au temple.
+Cargese Greek Church Virgin and child.jpg| Vierge à l'Enfant.
+</gallery>
+
+==== Église de l'Assomption dite « latine » ====
+[[Fichier:Corse-Cargèse-Eglise latine.jpg|vignette|L'église latine.]]
+Appelée aussi [[Église (édifice)|église]] Sainte-Marie, l'église de l'[[Assomption]] (''Santa Marìa Assunta'') fut édifiée au {{s-|XIX}}, de 1822 à 1828, pour répondre aux besoins de la population catholique de [[Église latine|rite latin]].
+
+L'église dite « latine » est paroissiale. Elle a été construite avec les fonds recueillis par souscription lancée en 1817. En 1835, elle est gravement endommagée par un violent orage. En 1837 l'agrandissement de l'église et la construction du maître-autel sont envisagés. En 1845, les aménagements intérieurs n'étaient toujours pas réalisés. Entre 1970 et 1975, le décor peint de la nef est réalisé. Entre 1992 et 1997, l'ornementation du chœur a été réalisée par deux peintres russes, Anastassiya Sokolova et Valeri Tchernoritski. L'église comporte une façade antérieure scandée de pilastres plats et couronnée d'un fronton ondulant. Son chevet est arrondi. Elle possède deux chapelles latérales.
+L'intérieur de style [[baroque]] est décoré de peintures en [[trompe-l'œil]]. Cette église au clocher quadrangulaire est construite sur une terrasse dominant le [[golfe de Sagone]]. Elle fait face à l'église grecque.
+
+En 1847 - 1848, est construit le clocher à étages, sommé d'un [[lanternon]] à oculus. Le clocher dont les cloches ont été exécutées en 1887 par le fondeur de cloches Ferdinand Farnier, est protégé et inscrit [[Monument historique (France)|Monument historique]] par arrêté du {{date|13 février 1989}}<ref>{{Base Mérimée|PA00099089}}.</ref>.
+
+==== Autres patrimoines religieux ====
+[[Fichier:K5 3210 Paomia Chapelle Sainte Marie.jpg|vignette|Ancienne chapelle Sainte Marie ruinée.]]
+* Chapelle Sainte-Marie au hameau de Rundulinu, à Paomia, en bordure de la route D 181.
+* église Saint-Élie de Cargèse. Elle est inscrite à l'[[Inventaire général du patrimoine culturel]]<ref>{{Lien web |titre=Ancienne église Sainte-Barbe, puis église Saint-Elie |url=https://www.pop.culture.gouv.fr/notice/merimee/IA2A000105 |site=pop.culture.gouv.fr|consulté le=2022-03-17}}.</ref>.
+* Chapelle Saint-Érasme de Cargèse.
+* Chapelle Saint-Jean-Baptiste de Lozzi. Elle est inscrite à l'[[Inventaire général du patrimoine culturel]]<ref>{{Lien web |titre=Église Saint-Jean-Baptiste |url=https://www.pop.culture.gouv.fr/notice/merimee/IA2A000117 |site=pop.culture.gouv.fr |consulté le=2022-03-17}}.</ref>.
+
+=== Patrimoine culturel ===
+==== Église Saint-Spyridon dite « grecque » ====
+L'église paroissiale Saint-Spyridon dite église grecque est inscrite à l'[[Inventaire général du patrimoine culturel]] - Dossier versé le {{date|27 juillet 2007}}<ref>{{Base Mérimée|IA2A000100}}.</ref>.
+
+==== Église paroissiale de l'Assomption dite église latine ====
+L'église paroissiale de l'Assomption dite église latine est inscrite à l'[[Inventaire général du patrimoine culturel]] - Dossier versé le {{date|27 juillet 2007}}<ref>{{Base Mérimée|IA2A000102}}.</ref>.
+
+==== Couvent de la Nativité de la Vierge ====
+Ce sont des moines [[basiliens]], venus du [[Magne (Grèce)|Magne]], qui le font bâtir de 1676 à 1678, à proximité de l'ancienne chapelle romane Saint-Martin. En 1686 il est occupé par quatorze religieux. Ils font également reconstruire la chapelle Saint-Martin, dédiée à la Nativité de la Vierge, entre 1688 et 1689. Le couvent est abandonné en 1706, les moines étant morts ou ayant quitté définitivement Paomia. En 1727 il est réutilisé par un mont-de-piété ; il sera détruit en 1731, lors de l'insurrection des Corses contre [[République de Gênes|Gênes]].
+
+L'ancien monastère de Saint-Martin se situe au lieu-dit ''U Cuventu'' à Paomia. Il est visité lors de sa tournée d'inspection en Corse, par [[Prosper Mérimée]] qui en rapporte : {{citation|''Son apside est entourée d'une arcature dont les tympans sont alternativement en granit gris et en grès rouge. Au-dessous règne un bandeau, large de 0m40 qui tranche sur le granit dont se compose le reste du parement. Sous les tympans de l'arcature on voit quelques bas-reliefs frustes et très grossiers, où l'on distingue des animaux et des ornements bizarres…''}}<ref name="Prosper">[[Prosper Mérimée]] in ''Notes d'un voyage en Corse'' - Fournier Jeune, libraire Paris 1840.</ref>.
+
+Il est repris à l'[[Inventaire général du patrimoine culturel]] - Dossier versé le {{date|27 juillet 2007}}<ref>{{Base Mérimée|IA2A000133}}.</ref>.
+
+==== Église Saint-Jean-Baptiste ====
+[[Fichier:Cargèse église St-Jean-Baptiste de Lozzi.jpg|vignette|Église Saint-Jean-Baptiste.]]
+L'église Saint-Jean-Baptiste est située au lieu-dit Lozzi, au nord-est du village de Cargèse. Simple « chapelle domestique » en 1845, comme le fait apparaître la documentation, l'église, du premier quart du {{s|XIX}} (?), remaniée en 1846, a été érigée en [[Succursale (religion)|succursale]] en 1853. Elle est dotée d'une tour-clocher couronnée d'un dôme.
+ 
+Elle est à l'[[Inventaire général du patrimoine culturel]] - Dossier versé le {{date|27 juillet 2007}}<ref>{{Base Mérimée|IA2A000117}}.</ref>.
+
+==== Église Saint-Jean-Baptiste dite église piévane Saint-Jean-Baptiste de Paomia ====
+L'église paroissiale Saint-Jean-Baptiste, dite « église piévane Saint-Jean-Baptiste de Paomia », se situe comme son nom l'indique, à Paomia, à l'est - nord-est du village de Cargèse, à environ {{unité|1500|m}} par la route D 181 au sud - sud-ouest du hameau de Rundulinu.
+
+Probablement construite au {{s-|XII}}, l'église Saint-Jean-Baptiste a constitué au cours du [[Moyen Âge]] l'église principale ([[Piève (église)|Pieve]]) de la pieve de [[Paomia]]. Dévastée par les incursions répétées des [[Barbaresques]] dès la fin du {{s-|XV}}, elle est reconstruite en fin du {{s-|XVII}} par la colonie grecque de Vitylo (actuellement Oytilo, en grec moderne Οίτυλο). À nouveau endommagée en [[1731]], lors de l'insurrection des Corses contre l'autorité génoise, elle est définitivement abandonnée. En [[1839]], en tournée en Corse, [[Prosper Mérimée]] observe des traces de peintures murales ornant le chœur et la présence d'un bas-relief énigmatique. Des pierres de cet édifice ont été réutilisées pour la construction de l'église Saint-Spyridon de Cargèse.
+
+De cet édifice ruiné, Prosper Mérimée en décrit : {{citation|''À l'intérieur de l'église, en ruines aujourd'hui, on voit au milieu de l'appareil du mur nord de la nef, un bras humain sculpté sur le granit, légèrement fléchi, et les doigts ouverts dirigés à 45°. Ce bras d'ailleurs très grossièrement travaillé n'a pu appartenir à un bas-relief plus considérable dont un fragment aurait été employé comme un simple moellon, car il occupe le milieu d'une dalle et est parfaitement isolé. Aucune autre sculpture ne se voit ni à l'intérieur ni à l'extérieur de l'église. Autrefois l'[[abside]] a été peinte à fresque, mais les peintures sont devenues absolument méconnaissables.''}}<ref name="Prosper"/>.
+
+Elle est inscrite à l'[[Inventaire général du patrimoine culturel]] - Dossier versé le {{date|27 juillet 2007}}<ref>{{Base Mérimée|IA2A000104}}.</ref>.
+
+==== Ancienne église Sainte-Barbe, puis église Saint-Élie ====
+[[Fichier:Paomia St-Élie.jpg|vignette|Ancienne église Saint-Élie.]]
+D'abord chapelle, l'ancienne église Sainte-Barbe devint l'église Saint-Élie. Située au lieu-dit Campomoro à Paomia, à l'est - nord-est du village actuel de Cargèse, elle est ruinée. Il n'en reste que des vestiges.
+
+Au milieu du Moyen Âge, une chapelle dédiée à [[Barbe la grande martyre|sainte Barbe]] est élevée sur le territoire de Paomia. Endommagée par les incursions des [[barbaresques]], elle est restaurée en fin du {{s|XVII}} par la colonie grecque de Vitylo, qui la dédie au prophète [[Élie]]. En 1731, lors de la révolte des Corses contre l'autorité de [[République de Gênes|Gênes]], Elle est dévastée et définitivement délaissée comme lieu de culte.
+
+Elle est inscrite à l'[[Inventaire général du patrimoine culturel]] - Dossier versé le {{date|27 juillet 2007}}<ref>{{Base Mérimée|IA2A000105}}.</ref>.
+
+=== Patrimoine naturel ===
+==== Parc naturel régional ====
+Cargèse est une commune adhérente au [[parc naturel régional de Corse]], dans son « territoire de vie » appelé [[Deux-Sevi|Dui-Sevi]]<ref>{{Lien web |titre=Le Parc naturel régional de corse sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR8000012 |site=mnhn.fr |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20230405001030/https://inpn.mnhn.fr/espace/protege/FR8000012 |archive-date=5 avril 2023}}.</ref>.
+
+==== Terrains acquis par le Conservatoire de l'Espace Littoral ====
+;Capizzolu
+Ce sont {{unité|33|ha}} de la commune, situés à la Pointe des Moines, entre la mer et la route D81. La zone englobe la plage de Capizzolu et s'arrête à la plage de Stagnoli. Ces terrains font l'objet de la fiche Capizzolu (FR1100363)<ref>{{Lien web |titre=Capizzolu sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR1100363 |site=mnhn.fr |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20250126052901/https://inpn.mnhn.fr/espace/protege/FR1100363 |archive-date=26 janvier 2025}}.</ref>.
+
+;Molendinu
+Les {{unité|30|ha}} de Molendinu occupent la bande littorale de la Punta di Molendinu. Ils font l'objet de la fiche Molendinu (FR1100066)<ref>{{Lien web |titre=Molendinu sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR1100066 |site=mnhn.fr |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20250126052943/https://inpn.mnhn.fr/espace/protege/FR1100066 |archive-date=26 janvier 2025}}.</ref>.
+
+;Omigna
+Ces {{unité|170|ha}} de la commune, occupent la pointe d'Omigna, depuis la plage de Chiuni au nord jusqu'à proximité de la plage de Peru au sud. Ils font l'objet de la fiche Omigna (FR1100063)<ref>{{Lien web |titre=Omigna sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR1100063 |site=mnhn.fr |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20250126052741/https://inpn.mnhn.fr/espace/protege/FR1100063 |archive-date=26 janvier 2025}}.</ref>.
+
+;Orchinu
+Les {{unité|107|ha}} de cette zone communale représente toute la pointe d'Orchinu, depuis les limites septentrionales de Cargèse jusqu'à l'embouchure du Chiuni au nord de la plage éponyme. Ils font l'objet de la fiche Orchinu (FR1100062)<ref>{{Lien web |titre=Orchinu sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR1100062 |site=mnhn.fr |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20250126053035/https://inpn.mnhn.fr/espace/protege/FR1100062 |archive-date=26 janvier 2025}}.</ref>.
+
+;Puntiglione
+Cette zone de {{unité|49|ha}}, occupe la pointe de Cargèse, soit la partie à l'ouest de Cargèse sur laquelle avait été construite la tour génoise de Cargèse. Elle fait l'objet de la fiche Puntiglione (FR1100064)<ref>{{Lien web |titre=Puntiglione sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR1100064 |site=mnhn.fr |brisé le=27 novembre 2026 |archive-url=https://web.archive.org/web/20250126052944/https://inpn.mnhn.fr/espace/protege/FR1100064 |archive-date=26 janvier 2025}}.</ref>.
+
+;Spelunca
+Spelunca est une zone située entre mer et route D81 à la sortie sud du village. Elle tire son nom du petit hameau de Spelunca. D'une superficie de {{unité|8|ha}}, elle fait l'objet de la fiche Spelunca (FR1100065)<ref>[http://inpn.mnhn.fr/espace/protege/FR1100065 Spelunca sur le site de l'INPN]</ref>.
+
+==== Zone naturelle d'intérêt écologique, faunistique et floristique ====
+Cargèse est concernée par trois de ces zones (communément appelées ZNIEFF) de {{2e|génération}} :
+
+;Chênaie verte d'Esigna-Revinda-Menasina-Paomia
+L'intérêt porte sur l'espèce déterminante de reptile [[Algyroides fitzingeri]] (Wiegmann, 1834).
+Le secteur couvre {{unité|803|ha}} des communes de Cargèse et de Marignana. Il est constitué d'un ensemble de quatre zones séparées géographiquement, dans l'arrière pays de Cargèse.
+Au nord, la zone de Revinda est divisée en deux parties distribuées sur les versants opposés de la colline de Revinda où se situe le hameau.
+Au centre, la zone d'Esigna, la forêt d'Esigna, qui est la plus vaste, s'étend sur cinq kilomètres de longueur sur le versant nord du Capu di Bagliu, en rive gauche du ruisseau d'Esigna.
+Au sud-ouest, la zone de Menasina, traversée par le ruisseau de Menasin, se présente sous l'aspect d'un petit cirque boisé qui domine la mer.
+À l'ouest de Menasina, la zone de Paomia occupe le haut bassin du ruisseau d'Arbitreccia entre {{nombre|150}} et {{unité|400|mètres}} d'altitude en aval du hameau de Rondulinu.
+
+Ces quatre zones réparties sur des versants et des coteaux de l'étage méditerranéen ont une végétation constituée essentiellement de chênes verts associés à un haut maquis à bruyères et à arbousiers à Revinda et Paomia, au frêne orne à Esigna et à l'olivier à Menasina<ref name="ZNIEFF 940004135"/>.
+
+;Punta d'Omigna, punta di Cargese, plages de Peru et de Chiuni
+Le secteur couvre {{unité|429|ha}} de dunes et falaises au nord du village, englobant deux pointes rocheuses (Punta di Cargèse et Punta d’Omigna) ainsi que deux plages (Peru et Chiuni). Il présente son intérêt pour {{nombre|25}} espèces déterminantes recensées de gastéropodes, oiseaux, reptiles et plantes<ref>{{ZNIEFF|type=2|no=940030288|nom=Punta d'Omigna, punta di Cargese, plages de Peru et de Chiuni|noR=00000230}}.</ref>.
+
+;Punta d'Orchinu, Golfe de Topiti, Arone
+Le secteur couvre {{unité|495|ha}} de dunes et falaises des communes de Cargèse et de Piana, entre le littoral et {{unité|364|mètres}} d’altitude. Il présente de l'intérêt pour {{nombre|20}} espèces déterminantes recensées de gastéropodes, mammifères, oiseaux, reptiles et plantes. À la richesse faunistique se rajoute un important cortège floristique et de nombreux habitats remarquables comme les formations à [[Euphorbe arborescente]]. La plage d’Arone, présente quant à elle des habitats et une flore qu’il est nécessaire de préserver, notamment la [[Matthiole]] à fruits à trois cornes<ref>{{ZNIEFF|type=2|no=940013118|nom=Punta d'Orchinu, Golfe de Topiti, Arone|noR=00830000}}.</ref>.
+
+==== Natura 2000 ====
+;Sites d'Intérêt Communautaire (Dir. Habitats, faune, flore)
+;;Porto/Scandola/Revellata/Calvi/Calanches de Piana (zone terrestre et marine) 
+:Le [[Site d'intérêt communautaire|SIC]] de la directive « Habitats, faune, flore », Porto/Scandola/Revellata/Calvi/Calanches de Piana est un ensemble de côtes rocheuses et de fonds marins remarquables dont l'intégrité est unique en Europe. Il s'étend sur une superficie de {{unité|50227|ha}}, et est particulièrement fragile du fait d'une pression humaine estivale non négligeable.
+
+:Le site est inscrit à l'[[Inventaire national du patrimoine naturel]] sous la fiche FR9400574 - Porto/Scandola/Revellata/Calvi/Calanches de Piana<ref>{{Natura 2000 | FR9400613 | nom=Porto/Scandola/Revellata/Calvi/Calanches de Piana| texte=oui | consulté le=6 novembre 2013 }}.</ref>.
+
+;;Cap Rossu, Scandola, Pointe de la Reveletta, Canyon de Calvi
+:Le [[Site d'intérêt communautaire|SIC]] de la directive « Habitats, faune, flore », Cap Rossu, Scandola, Pointe de la Reveletta, Canyon de Calvi, s'étend sur une superficie de {{unité|74139|ha}}. Le plateau continental au large de Calvi fait partie d'un ensemble qui s'étend entre [[Saint-Florent (Haute-Corse)|Saint-Florent]] et le Cap Cavallo. Le plateau continental à l'ouest de la Corse est coupé en trois blocs par des failles récentes qui se manifestent dans les canyons de [[L'Île-Rousse]] et de [[Calvi]].
+ 
+:Le site qui abrite différents habitats remarquables tels que les récifs et les grottes submergées, est inscrit à l'[[Inventaire national du patrimoine naturel]] sous la fiche FR9402018 - Cap Rossu, Scandola, Pointe de la Reveletta, Canyon de Calvi<ref>{{Natura 2000|FR9402018|nom=Cap Rossu, Scandola, Pointe de la Reveletta, Canyon de Calvi|texte=oui|consulté le=11 août 2014}}.</ref>.
+
+=== Coutumes ===
+==== Costume traditionnel ====
+Le costume traditionnel de Cargèse est un apport des réfugiés grecs sur le territoire<ref>{{Lien web|titre=Costumes de Corse - Beaux livres et albums - Albiana|url=https://www.albiana.fr/beaux-livres-et-albums/250-costumes-de-corse-beaux-livres-et-albums.html|site=Les éditions Albiana|consulté le=2024-04-19}}.</ref>.
+
+=== Personnalités liées à la commune ===
+* [[Louis-Charles-René de Marbeuf]] ([[1712]]-[[1786]]), comte de [[Marbeuf]], marquis de Cargèse, gouverneur de la [[Corse]].
+* Jean Ulacacci<ref>[http://membres.lycos.fr/artcorse/fourphotogalery.html Les peintres en Corse de 1386 à 1900)]</ref>, peintre né à Cargèse en 1818.
+* [[Patrick Fiori]], chanteur, ayant passé une partie de sa jeunesse à Cargèse.
+* [[Jean-Hugues Colonna]], né à Cargèse, ancien député des [[Alpes-Maritimes]].
+* [[Yvan Colonna]] ([[1960]]-[[2022]]), fils de [[Jean-Hugues Colonna]], surnommé « le berger de Cargèse », condamné pour le meurtre du préfet [[Claude Érignac]] en 1998.
+* Rosy Ferrandini, chevalier des arts et des lettres, directrice des deux chorales de Cargèse. Elle a notamment publié un livre sur Cargèse autrefois.
+* Bernard Fieschi, guitariste, compositeur, professeur au Conservatoire de Strasbourg. Il a écrit une œuvre considérable dont ''Thalassa'' et ''Musique pour une belle histoire''. {{1er|prix}} du Conservatoire national supérieur de musique, ancien élève d'[[Alexandre Lagoya]], il a travaillé avec John Williams et a reçu les félicitations d'[[Andrés Segovia]] pour la qualité de son jeu.
+* [[Georges Charpak]] (1924-2010), prix Nobel de Physique en 1992, a été fait citoyen d'honneur de Cargèse depuis le {{date|28 juillet 1993}}. Il fut l'un des premiers chercheurs à fréquenter l'institut de recherches scientifiques fondé dans la commune à la fin des années 1950 par Maurice Lévy.
+* Dimétrius Dragacci, chevalier de la Légion d'honneur, officier du Mérite national, [[Commissaire de police (France)|commissaire divisionnaire]], ancien directeur régional de la police judiciaire de Corse en fonction lors de l'assassinat du préfet de Corse [[Claude Érignac]].
+* Martin Frasali (Paomia 1920 - Paris 1988). Professeur d’anglais. Linguiste et pédagogue. Secrétaire particulier de [[Jacques Faggianelli]], ministre de la Marine marchande (1957).
+* Elie Papadacci (Piana 1902 - Aiacciu 1989). Secrétaire de l’association ''Parlemu corsu''. Journaliste, écrivain. Historien de ''Paomia, Carghjese, Vicu''.
+* Natale Rochiccioli (Carghjese 1911 - Carghjese 2002). Écrivain et poète aux adaptations très libres des fables de La Fontaine. En hommage, le centre culturel de Carghjese porte son nom.
+
+=== Héraldique, logotype et devise ===
+{{Article connexe|Armorial des communes de la Corse-du-Sud}}
+{{Blason commune
+|commune             = Cargèse
+|image               = Blason ville fr Cargèse (Corse du Sud).svg
+|taille_image        = 120
+|blasonnement        = D’azur à la colline d’argent, herbée de sinople, sommée d’une tour d’argent, surmontée d’une couronne d’or, à la champagne d’azur chargée d’un voilier contourné d’argent.
+}}
+
+{{Clr|left}}
+
+== Voir aussi ==
+=== Bibliographie ===
+* R. Comnène Stefanopoli, ''Une colonie grecque en Corse'', dans ''Bulletin de la Société des sciences historiques et naturelles de la Corse'' [https://gallica.bnf.fr/ark:/12148/bpt6k65722101/f113.image.r= {{1re}} partie, ''La colonie de Paomia'', 1918, {{p.|87-133}}], [https://gallica.bnf.fr/ark:/12148/bpt6k65722101/f113.image.r= {{2e}} partie, ''Colonie de Cargèse'', {{p.|105-160}}], [https://gallica.bnf.fr/ark:/12148/bpt6k6103570r/f59.item.r= {{3e}} partie, ''Le marquisat de Marbeuf'', octobre 1919, {{p.|153-235}}]
+* G. H. Blanken, ''Les grecs de Cargèse, Corse, Recherches sur leur langue et leur histoire'', Leyde, 1951
+* Marie-Anne Comnène, ''Cargèse. Une colonie grecque en Corse'', dans ''Bulletin de l'Association Guillaume Budé'', 1959 [https://www.persee.fr/doc/bude_0004-5527_1959_num_1_2_3855 {{n°|2}}, {{p.|216-239}}], [https://www.persee.fr/doc/bude_0004-5527_1959_num_1_3_3868 1959, (''suite et fin''), {{p.|345-389}}]
+* {{Article|auteur=C. Candiotti|titre=Du Péloponnèse en Corse : l’Odyssée d’un petit peuple|périodique=[[Revue des Deux Mondes]]|date=15 novembre 1962|pages=242-256|lire en ligne=https://www.jstor.org/stable/44589042|id=cc}}
+* Jean-Christophe Eon, ''Lexique de grec Cargésien'', Collection Études grecques dirigée par René-Paule Debaisieux, L'Harmattan, 2015
+
+=== Articles connexes ===
+* [[Liste des communes de la Corse-du-Sud]]
+* [[Liste des tours génoises en Corse]]
+* [[Liste des couvents de Corse]]
+* [[Liste des sites du Conservatoire du Littoral en Corse]]
+* [[Montresta]], commune [[Sardaigne|sarde]] fondée par d'autres Maniotes fuyant les Ottomans.
+
+=== Liens externes ===
+{{Autres projets
+ | commons     = Category:Cargèse
+ | wiktionary  = Cargèse
+}}
+{{GeoGroup}}
+* {{Lien web |titre=Site de la mairie |url=http://www.cargese.fr/ |site=Commune de Cargèse - Cumuna di…}}
+* {{Site de l'Insee  |url=http://www.recensement.insee.fr/searchResults.action?zoneSearchField=&codeZone=2A065-COM  |nom=Cargèse}}
+* {{Lien web |titre=Site de l'office de tourisme |url=http://www.cargese.net |site=cargese.net}}
+* {{Lien web |titre=Site du pôle Touristique du Ouest Corse |url=http://www.ouestcorsica.com |site=Ouest Corsica}}
+ 
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Palette|Communes de Corse}}
+
+{{Portail|communes de France|Corse|Méditerranée|Grèce}}
+
+[[Catégorie:Cargèse|*]]
+[[Catégorie:Commune en Corse-du-Sud]]
+[[Catégorie:Commune membre du parc naturel régional de Corse]]

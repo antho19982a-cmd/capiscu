@@ -1,0 +1,374 @@
+{{Infobox Commune de France
+| nom                = Calacuccia
+| image              = Calacuccia-5_Frati-Paglia_Orba.jpg
+| légende            = Vue de Calacuccia. Au fond, la [[Paglia Orba]].
+| région             = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Haute-Corse]]
+| arrondissement     = [[Arrondissement de Corte|Corte]]
+| canton             = [[Canton de Golo-Morosaglia|Golo-Morosaglia]]
+| insee              = 2B047
+| cp                 = 20224
+| maire              = Mathieu Acquaviva  
+| mandat maire       = 2021-2026
+| intercomm          = [[Communauté de communes Pasquale Paoli]]
+| longitude          = 9.01805555556
+| latitude           = 42.3366666667
+| altitude           = 847
+| alt mini           = 705
+| alt maxi           = 1760
+| superficie         = 18.77
+| gentilé            = Calacuccese
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+| population         = {{Population de France/dernière_pop}}<!-- Insertion automatique ne pas modifier -->
+| année_pop          = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique ne pas modifier -->
+| géoloc-département = Haute-Corse
+}}
+
+'''Calacuccia''' {{API-fr|kalakuʧa||}} est une [[commune (France)|commune française]] dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Niolo]] dont elle était le chef-lieu.
+
+== Géographie ==
+=== Situation ===
+'''Calacuccia''' est une commune du Niolu, l'une des douze communes du [[canton de Niolu-Omessa]]. Elle fait partie du « territoire de vie » ''Niolu'' du [[parc naturel régional de Corse]] dont elle est adhérente.
+
+;Communes limitrophes
+{{Localisation ville
+|ville=Calacuccia
+|nord-ouest=[[Lozzi]], <br />[[Albertacce]]
+|nord=[[Lozzi]], [[Corscia]]
+|nord-est=[[Corscia]] 
+|est=[[Corscia]] 
+|sud-est=[[Corte]] 
+|sud=[[Casamaccioli]], [[Corte]] 
+|sud-ouest=[[Casamaccioli]]
+|ouest=[[Albertacce]]
+|enclave=
+}}
+
+=== Géologie et relief ===
+[[Fichier:Calacuccia monte Cinto.jpg|vignette|Vue de Calacuccia.|alt=]]
+
+==== Géologie ====
+Calacuccia est située dans l'"En-Deça des Monts », dans la « Corse cristalline » à roches magmatiques qui couvre les deux tiers de l'île, à l'ouest de la ligne partant de [[Calvi]] et rejoignant [[Sari-Solenzara|Solenzara]]. <br />
+Des lambeaux de gneiss et de micaschistes existent à l'est et au nord de Calacuccia dans le Niolo<ref>D. Hollande in ''Géologie de la Corse'', Bulletin de la Société des Sciences historiques et naturelles de la Corse - Imprimerie Allier Frères 16, cours de Saint-André Grenoble, janvier 1917 - {{p.|14}}.</ref>. Des lambeaux de sédiments anthracolitiques ont été également signalés. {{Citation|À noter que l'on a signalé la présence de charbon à [[Évisa]], à [[Ota (Corse-du-Sud)|Ota]] à Calacuccia et à [[Lozzi]] ( ?) - D. Hollande in ''Géologie de la Corse'', note de bas de {{p.|35}}.}}
+
+==== Relief ====
+[[Fichier:Calacuccia Panorama sur le lac.jpg|vignette|Panorama du [[lac de Calacuccia]].]]
+La commune se trouve au fond d'une cuvette traversée par le [[Golo]], occupée de nos jours par les eaux du [[lac de Calacuccia|lac de barrage de Calacuccia]]. Cette plus haute vallée insulaire est ceinturée des montagnes splendides du [[Niolo]], avec des sommets remarquables tels :
+* de l'est au nord, des sommets du massif du Cinto : [[Paglia Orba]] ({{unité|2525|m}}), Cinque Frate ({{unité|1986|m}}), Capu Fallu ({{unité|2456|m}}), Punta Crucetta ({{unité|2499|m}}), Pointe des Éboulis ({{unité|2607|m}}), [[Monte Cinto]] ({{unité|2706|m}}), Capu Ciuntrone ({{unité|2656|m}}), Punta Selolla ({{unité|2592|m}}) et sa ligne de crête, Capu a u Verdatu ({{unité|2583|m}}) et Capu Biancu ({{unité|2562|m}}) ;
+* du sud à l'ouest, des sommets moins élevés du massif du Rotondo : Capu a u Tozzu ({{unité|2007|m}}), [[Punta Artica]] ({{unité|2327|m}}), Capu a u Facciatu ({{unité|2113|m}}), Punta Finosa ({{unité|1855|m}}) et Pinerole ({{unité|1951|m}}).
+Aucun de ces sommets n'est cependant situé sur la commune de Calacuccia.
+
+Parallèle à la démarcation méridionale, se situe sur son territoire une ligne de crête passant par l'oratoire de Bocca a Croce ({{unité|1602|m}}), Bocca a l'Arinella ({{unité|1592|m}}), Capu di a Borba ({{unité|1760|m}}), Capu Niolatu ({{unité|1713|m}}), puis rejoignant le Pinerole({{unité|1951|m}}). Entre les deux limites, se situe la partie nord-ouest de la forêt territoriale de Melo.
+
+Au milieu de cette cuvette au sol siliceux peu profond, reposant sur un socle hercynien granitique, a été construit le barrage de Calacuccia. Le barrage de retenue forme un plan d'eau artificiel, d'une superficie de {{unité|130|ha}} ; il a été mis en service en 1968.
+
+;Limites territoriales
+* Du nord, à environ {{unité|500|m}} en aval du [[pont génois]] d'Erco, la démarcation est matérialisée par le ruisseau d'[[Erco]] jusqu'à sa confluence avec le [[Golo]]. De là elle part direction sud-est, remontant sur près d'un kilomètre le cours du ruisseau de Sughilia pour ensuite, suivre une ligne de crête démarrant à Capu d'Arinzone ({{unité|973|m}}), passant par Monte Rossi ({{unité|1634|m}}) et Petra a u Misoghiu ({{unité|1627|m}}), et se terminant à Colletta di Melo ({{unité|1444|m}}).
+* De l est, la démarcation prend l'orientation sud-ouest en une ligne rectiligne passant à Capo Aleri ({{unité|1634|m}}), et allant jusqu'au lieu-dit « Pascio », {{unité|600|m}} avant les bergeries de Menta, en un point à {{unité|1325|m}} d'altitude qui marque l'extrémité méridionale de la commune.
+* De « Pascio » au sud, la ligne remonte au nord jusqu'à Bocca a l'Arinella ({{unité|1592|m}}), puis se dirige au sud-est jusqu'à l'oratoire de Bocca a Croce ({{unité|1602|m}}), et part direction le hameau de Sidossi jusqu'au milieu du lac, traversant la forêt de Cavallo Morto, suivant une ligne de crête descendant jusqu'au lac, coupant la route D 218b qui longe ses berges.
+* Du lac, la ligne suit l'ancien lit du [[Golo]] devenu limite de partage entre Calacuccia et [[Casamaccioli]], jusqu'à la confluence du ruisseau de Sialari. De là, la démarcation remonte jusqu'à la route D 84, la longe sur {{unité|400m}} direction est, remonte à l'ouest du [[#Cunventu San Francescu|couvent Saint-François-du-Niolu]], et se dirige au nord-est, longeant en grande partie le flanc de montagne à {{unité|950m}} d'altitude. Enfin, elle suit une ligne de crête passant par Bocca di Sansario ({{unité|1014m}}), Sansario ({{unité|1048m}}) et rejoint le ruisseau d'Erco.
+
+=== Hydrographie ===
+{{Article détaillé|Golo}}
+La commune est traversée par le [[Golo]] sur le cours duquel a été dressé le barrage éponyme. Le réseau hydrographique n'est pas dense. Outre les ruisseaux de l'Erco et de Sialari<ref>{{Sandre|Y7001500|Ruisseau de Sialari|consulté le=17 décembre 2018}}.</ref> qui lui « servent » en partie de limites administratives, le lac reçoit les eaux d'un ruisseau de Vergalellu<ref>{{Sandre|Y7000580|Ruisseau de Vergalellu|consulté le=17 décembre 2018}}.</ref>, à l'est de Sidossi.<br />
+Sur la rive sud du lac a été édifié l'usine électrique de Sovenzia, alimentée par conduite forcée depuis une prise d'eau sur le [[Tavignano]] à ({{unité|1092|m}}) d'altitude. Cette usine fait partie de l'aménagement hydroélectrique du Golo par [[Électricité de France|EDF]], constitué du barrage de Calacuccia et des autres usines hydroélectriques de Corscia et de Castirla.<br />
+En dessous du barrage de Calacuccia, dans la [[Scala di Santa Regina]], se trouve un [[Corscia#Économie|petit barrage]] sur la commune de [[Corscia]], et, à la sortie des gorges, l'usine électrique de Pont de Castirla.
+
+=== Climat et végétation ===
+Comme dans tout le Niolu, Calacuccia bénéficie d'un climat local très différent du climat méditerranéen baignant l'ensemble de l'île. Sa position géographique centrée dans l'île, la présence des hauts reliefs environnants, l'étendue aquatique, donne des étés secs mais frais, et des hivers humides et tempérés.
+Hormis [[Casamaccioli]] qui est bâti à l'[[ubac]], au sud du lac, les autres villages sont à l'[[adret]], bien exposés.
+
+La couverture végétale est aussi très différente. À l'ubac, Calacuccia possède des forêts, la forêt de Cavallo Morto « à cheval » sur Calacuccia et Casamaccioli, dans le prolongement de la forêt communale de cette dernière, la forêt communale de Calacuccia s'étalant au flanc du Capu di a Borba ({{unité|1760|m}}), et une partie de la forêt territoriale de Melo, « à cheval » sur Calacuccia, [[Corte]] et [[Corscia]].
+
+À l'adret, les flancs de montagne avaient été déboisés au fil des siècles pour leur mise en culture. Abandonnées depuis, ils sont recouverts d'une rare végétation, composée essentiellement de [[Ronce commune|ronces]], églantiers de Pouzin (''[[Rosa pouzinii]]''), [[Juniperus oxycedrus|genévriers cade]] et des [[Castanea|châtaigniers]] à cet étage.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+Une seule route, la D 84, principal maillon de l'axe routier reliant [[Corte]] à [[Vico (Corse-du-Sud)|Vico]], traverse le [[Niolo]]. Elle dessert toutes les communes de la microrégion.
+
+La D 84 relie la [[Route territoriale 20]] à l'Est depuis Francardo ([[Omessa]]) à la [[Route du bord de mer corse#La côte ouest (partie nord)|D 81]] à l'ouest à [[Porto (Corse-du-Sud)|Porto]]. Elle passe par de remarquables sites touristiques : à l'est le célèbre défilé de la [[Scala di Santa Regina]] ([[Corscia]]), au centre le [[col de Vergio]] ({{unité|1478|m}}) où se dresse l'imposante statue (6 mètres de haut) du ''Christ Roi'' œuvre du sculpteur [[Noël Bonardi]], et à l'ouest les remarquables [[gorges de la Spelunca]] ([[Marignana]]).
+
+Un embranchement peu avant [[Évisa]] permet de bifurquer à gauche sur la D 70 pour rallier [[Vico (Corse-du-Sud)|Vico]] (ancienne ville [[sous-préfecture]]). En prolongeant jusqu'à [[Sagone]], la D 70 rejoint la [[Route du bord de mer corse|D 81]]. Ce trajet constitue le plus court chemin depuis le Niolo vers [[Ajaccio]] et [[Sartène]].
+
+Depuis Calacuccia partent deux routes D 218 et D 218b qui permettent de faire le tour du lac.
+
+Le village est distant, par route, de :
+{{colonnes|nombre=4|
+* {{unité|21|km}} de [[Omessa#Francardo|Francardo]],
+* {{unité|23|km}} de [[Prato-di-Giovellina]],
+* {{unité|24|km}} d'[[Omessa]],
+* {{unité|34|km}} de [[Corte]],
+* {{unité|36|km}} d'[[Évisa]],
+* {{unité|53|km}} de [[Vico (Corse-du-Sud)|Vico]],
+* {{unité|58|km}} de [[Porto (Corse-du-Sud)|Porto]],
+* {{unité|64|km}} de [[Sagone]],
+* {{unité|70|km}} de [[L'Île-Rousse]],
+* {{unité|75|km}} de [[Bastia]],
+* {{unité|80|km}} d'[[Aléria]],
+* {{unité|82|km}} de [[Saint-Florent (Haute-Corse)|Saint-Florent]],
+* {{unité|83|km}} de [[Cervione]],
+* {{unité|93|km}} de [[Calvi]],
+* {{unité|101|km}} d'[[Ajaccio]],
+* {{unité|106|km}} de [[Galéria]],
+* {{unité|115|km}} de [[Rogliano]],
+* {{unité|151|km}} de [[Porto-Vecchio]],
+* {{unité|161|km}} de [[Propriano]],
+* {{unité|173|km}} de [[Sartène]],
+* {{unité|179|km}} de [[Bonifacio]].
+}}
+
+==== Transports ====
+Calacuccia est desservi par un service d'autocar (ligne [[Corte]] - Calacuccia - [[Col de Vergio]]) fonctionnant sur réservation en période estivale. La gare la plus proche est celle de [[Gare de Francardo|Francardo]], distante de {{unité|22|km}}.
+
+Le village est distant de :
+{{colonnes|nombre=2|
+* {{unité|61|km}} de l'[[aéroport de Bastia Poretta]],
+* {{unité|92|km}} de l'[[aéroport de Calvi-Sainte-Catherine]],
+* {{unité|104|km}} de l'[[aéroport d'Ajaccio-Napoléon-Bonaparte]],
+* {{unité|71|km}} du port de commerce de [[L'Île-Rousse]],
+* {{unité|78|km}} du port de commerce de [[Bastia]],
+* {{unité|107|km}} du port de commerce d'[[Ajaccio]].
+}}
+
+== Toponymie ==
+Le nom [[Corse (langue)|corse]] de la commune est ''{{langue|co|Calacuccia}}'' {{MSAPI|[kalaˈɡuʧːa]}}.
+
+''Cala'' provient de l'arabe signifiant baie, port abrité, station navale sûre, « ''sinus maritimus, locus a ventis tutus, tuta navium statio''. » d'après Wenrich, {{p.|310}}<ref name="Cantu" />.
+{{citation|Le préfixe cala qui entre dans les noms de localités non maritimes (Calacuccia, Calasima), vient du grec (''ϰαλία'', hutte, cabane) ; employé à [[Sartène]], comme en [[Espagne]], comme à [[Venise]], pour désigner des voies, il trouve son étymologie directe dans le ''callis'' des Latins}}<ref>[[Pierre-Paul Raoul Colonna de Cesari Rocca|Colonna de Cesari Rocca]] in Histoire de Corse - Paris Ancienne librairie Furne Boivin et Cie, éditeurs 1916 {{p.|68}}.</ref>.
+
+{{citation bloc|Il est aussi probable que des colonies sarrasines de Corte ou de la Balagne harcelées par les patriotes chrétiens, ont été refoulées dans le Niolo, où nous trouvons les noms significatifs de Calaguccia et de Calasima appliqués à deux villages|[[Xavier Poli]] in ''La Corse dans l'Antiquité et le Haut Moyen-Âge'', 1907 - Chapitre X. § 6 {{p.|180}}.}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Calacuccia est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=insee,fr|date=28 mai 2024 |consulté le= 1 juillet 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B047|calacuccia|Calacuccia}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/information/4803954|titre=Base des aires d'attraction des villes 2020.|date=21 octobre 2020|site=insee.fr |consulté le= 1 juillet 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=insee.fr |consulté le= 1 juillet 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (92,5 % en 2018), en augmentation par rapport à 1990 (88,4 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (62,5 %), forêts (17,4 %), espaces ouverts, sans ou avec peu de végétation (12,6 %), eaux continentales<ref group="Note">Les eaux continentales désignent toutes les eaux de surface, en général des eaux douces issues d'eau de pluie, qui se trouvent à l'intérieur des terres.</ref> (5,2 %), zones urbanisées (2,3 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |url= https://remonterletemps.ign.fr/comparer/basic?x=9.01805555556&y=42.3366666667&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap|titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes|auteur=IGN |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+
+<gallery mode="packed" heights=200px>
+2B047-Calacuccia-Sols.png|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).
+Calacuccia - Avenue Valdoniello.jpg|Avenue Valdoniello.=1.6
+</gallery>
+
+== Histoire ==
+[[Fichier:Calacuccia-Plaque couvent St-François.jpg|vignette|Plaque commémorative 23 juin 1774.]]
+En l'état actuel des connaissances et recherches historiques, les périodes liées à la [[Préhistoire]] et au [[Moyen Âge]] sont largement à découvrir et demeurent presque ''terra incognita''.
+
+Selon [[Ptolémée]], la Corse était habitée par douze nations qui, pour la plupart autochtones, n'ont subi l'influence romaine que dans de faibles proportions.
+Le Niolu a été habité par les Licnini, une peuplade qui occupait le bassin moyen du [[Golo]]. Maîtres des pays de Casacconi et d'Ampugnani ils ont dû être refoulés vers la montagne, peuplant les cantons de Caccia et du Niolo<ref name="Xavier Poli 1907">[https://archive.org/stream/lacorsedanslant00poligoog/lacorsedanslant00poligoog_djvu.txt ''la Corse dans l'Antiquité et dans le haut Moyen âge'' - Xavier Poli, Fontemoing 1907]</ref>. Les Grecs utilisaient le terme « Lieninoï » pour désigner la peuplade.
+
+=== Moyen Âge ===
+« Les [[Sarrasins]] de [[Sicile]], pressés de toutes parts par les chrétiens, furent obligés d'élever, pour leur sûreté, de nombreuses fortifications, désignées encore aujourd'hui par le nom de Cala ou de Calata<ref name="Cantu">César Cantu - Histoire Univ. t. IX, p. 56.</ref> »... Selon X. Poli, il est probable que des colonies [[Sarrasins|sarrasines]] de [[Corte]] ou de la [[Balagne]], harcelées par les patriotes chrétiens, aient été refoulées dans le Niolu où l'on trouve les noms significatifs de Calacuccia et de Calasima appliqués à deux villages »<ref name="Xavier Poli 1907"/>.
+* [[1453]] - L'[[Office de Saint Georges]] vide le [[Niolo]] de tous ses habitants. Il le ruine sans cesse de 1460 à 1530 car hostile à Gênes.
+* [[1470]] - [[Giovan Paolo di Leca]] qui s'affirme comme le plus puissant des [[Cinarca (château)#Les Cinarchesi|''Cinarchesi'']], domine un vaste territoire qui s’étend du [[Filosorma]] et du Niolu jusqu’à la vallée de la [[Gravona]]. En 1483, il se soumet à l’Office de Saint Georges et obtient la nationalité génoise.
+* Vers [[1520]], au {{s-|XVI}}, la [[piève (circonscription)|piève]] du [[Niolo]] était inhabitée. Le [[Office de Saint Georges|''Magnifico Officio'']] qui assurait la gestion de la Corse depuis [[1453]], avait fait détruire en [[1503]] par les troupes de Nicolo Doria, les habitations des villages de Lozzi, l’Acquale, Erco, Corscia, Calacuccia, Casamaccioli, Sidossi et l’Erbechincie<ref name="ADECEC">[http://www.adecec.net/adecec-net/parutions/nommi2.html ADECEC Éléments pour un dictionnaire des noms propres.]</ref>.
+
+=== Temps modernes ===
+Vers la fin du {{s-|XVI}}, la population que l'[[Office de Saint Georges]] avait contraint à déserter la piève, revient occuper les lieux. Ceux qui arrivent sont des bergers transhumants qui forment des communautés rurales.
+
+==== Calacuccia et le Niolu dans la Grande révolte contre Gênes ====
+Extraits de la Chronologie écrite par Antoine-Dominique Monti, président de l'ADECEC, publiée par celle-ci en 1979<ref>[http://www.adecec.net/adecec-net/parutions/granderevoltecorse2.html La Grande révolte des Corses contre les Génois 1729-1769 A-D Monti ADECEC 1979]</ref> :
+* [[1729]], {{date|27 décembre}}. Des troubles sont signalés dans le Niolu (Calacuccia) qui s'était opposé à la publication de décisions de justice.
+* [[1730]], {{date|4 mars}}. Felice Pinelli gouverneur élu le {{date|1 avril 1728}}, apprend que les gens du Niolu ont occupé [[Vico (Corse-du-Sud)|Vicu]] et se sont emparés de 200 fusils dans la maison du lieutenant.
+* [[1731]], {{date|10 août}}. Débarquement de troupes. Le marquis Camillo Doria, commissaire auquel la République a donné les pleins pouvoirs militaires, publie un édit du doge et des assemblées, daté du {{date|4 août}}, qui accorde le pardon général aux Corses à condition qu'ils rejoignent leurs foyers, qu'ils remettent les armes avant 15 jours et qu'ils restituent le fort de [[Saint-Florent (Haute-Corse)|San Fiurenzu]] et la tour de Mortella. Sont exclus du pardon : sept hommes et plusieurs communautés dont [[Corscia]] et Calacuccia.
+* [[1731]], {{date|12 avril}}. Luigi Giafferi et Andria Ceccaldi, généraux de la Nation, envoient une ambassade composée de seize officiers du Niolu à Paomia pour demander aux Grecs de se déclarer contre Gênes, de payer l'impôt de 20 sous, de former un régiment sous les ordres des Généraux et de faire un don de cent fusils. La réponse est négative.
+* [[1734]], mars. Corté est bloqué. Les troupes génoises opèrent des mouvements concertés pour débloquer la ville. : - le major Marchelli est chargé de passer de San Pellegrinu en Casinca pour faire diversion ; Paoli l'attaque à la Venzulasca et l'oblige à se replier ; - une petite troupe chargée de rejoindre Corti, en passant par Aleria, est contrainte de se réfugier à San Pellegrinu ; - d'Aiacciu, Cattaneo envoie {{nombre|200}} hommes par Bucugnanu et Vivariu ; attaqués, ils font demi-tour par Bastelica ; - Ghjacumu Santu Petriconi, à la tête de {{nombre|300}} hommes (des Grecs pour la plupart), s'embarque à Aiacciu pour Sagone ; il doit se rendre à Corti par le Niolu ; dans la nuit du 29 au {{date|30 mars}}, Ghjuvan Ghjacumu Ambrosi de Castineta, dit Castineta, notable de la piève du Rustinu, l'attaque à '''Camputile''' (vallée supérieure du Tavignanu - Niolu) et l'oblige à se replier sur Vicu.
+* [[1739]], {{date|24 juin}}, le lieutenant-général [[Jean-Baptiste Desmarets de Maillebois|Jean-Baptiste-François des Marets]], marquis de Maillebois, commandant en chef de l'armée du roi en Corse, pénètre dans Corti. Venacu, Nuceta et le '''Niolu''', viennent assurer le général de leur obéissance.
+* [[1740]], {{date|10 août}}. Un courrier de Paris apporte à Maillebois un plan d'occupation de la Corse par les troupes autrichiennes et françaises. Les premières devaient s'installer sur la côte orientale et dans les pièves de '''Niolu''', Ghjuvellina et Boziu. Villemur et Contades à Bastia donneront un avis défavorable.
+* [[1742]], {{date|10 octobre}}. La Balagne qui s'oppose à l'oppression génoise, demande des secours au Niolu.
+* [[1744]], {{date|23 août}} - Le célèbre prédicateur père Léonard, de Port-Maurice, des Mineurs réformés, est envoyé en mission auprès des chefs corses par Beaujeu pour ramener les Corses à l'obéissance. Le {{date|20 août}} il est à Vezzani.
+* [[1745]], {{date|17 novembre}}. Au camp de San Brancaziu, les provinces du Nebbiu et de la Balagne, les pieve de Talcini, '''Niolu''', Ortu (Biguglia, Petrabugna) et Costere, ainsi que quelques habitants de la Terre du Commun, élisent général, avec les pouvoirs civils et militaires, le comte Dumenicu Rivarola.
+* [[1751]]
+** {{date|17 juin}}. Consulte à Orezza pour le vote d'une constitution, pour un gouvernement indépendant de Gênes, qui sera applicable dès le départ des Français. Le Niolu refuse d'y participer.
+** {{date|13 août}}. Sur ordre de [[François Claude Chauvelin|Chauvelin]], des troupes françaises sont prêtes à investir le Niolu qui demeurait réfractaire. Au dernier moment ses habitants font leur soumission.
+* [[1754]], {{date|12 novembre}}. Le Conseil supérieur commande une action dans le Niolu contre les parents des Romei, accusés d'avoir participé à l'assassinat de Ghjuvan Petru Gaffori le {{date|2 octobre}} au soir à Corté et qui s'étaient réfugiés à Gênes.
+* 1768 - Avec la cession de la Corse par les Génois, l'île passe sous administration française. La piève du Niolu garde son nom.
+
+==== La Corse française ====
+* 1773 - Révolte du Niolu, impitoyablement réprimée par les troupes du général [[Léopold Prosper Philibert Sionville|Sionville]] et ses supplétifs corses. Le {{date|23 juin 1774}}, Sionville fera pendre aux châtaigniers du couvent Saint-François-di-Niolu (''Conventu San Francescu'') de Calacuccia, onze paysans Niolins, le plus jeune avait 17 ans.
+* 1789 - La Corse fait partie du royaume de France.
+* 1790 - Avec la [[Révolution française]] est créé le département de Corse, puis en 1793, ceux du Golo (l'actuelle Haute-Corse) et du Liamone (l'actuelle Corse-du-Sud).
+* 1793 - La commune porte le nom de Calacuccia. La piève du [[Niolu]] devient le canton de Niolu, dans le district de [[Vico (Corse-du-Sud)|Vico]] et dans le département du Liamone.
+* 1801 - La commune de Calacuccia est dans le canton du Niolu, dans le département du Liamone.
+* 1811 - Golo et Liamone fusionnent pour ne former qu'un seul département, celui de Corse.
+* 1828 - Le canton du Niolu prend le nom de canton de Calacuccia<ref name="Cassini"/>.
+
+==== La fiancée du Niolu ====
+{{article détaillé|Niolo#La fiancée du Niolo{{!}}La fiancée du Niolo}}
+Maria Felice est née en 1807 au hameau de Castellacce (de nos jours, on peut voir la maison de la « fiancée du Niolu »). À la mort de son frère prêtre assassiné, elle composa un ''voceru'' (chant funèbre exécuté par une femme). Maria demanda à son fiancé de venger sa mort, ce qu'il lui refusa. Elle en mourut de chagrin. [[Prosper Mérimée|Mérimée]] traduisit les paroles de cette ''vocera''.
+
+=== Époque contemporaine ===
+* 1942 - {{date|11 novembre}} : Une délégation d'une dizaine de personnes, conduite par Raymond Lenziani (sous-officier de la marine nationale), dépose une gerbe devant le monument aux morts de la commune, et ce, malgré l'interdiction des autorités vichystes.
+* 1943 (février-octobre) : C'est dans la commune que réside le responsable de l'organisation du réseau de résistance cantonal (Lenziani Raymond). Cf. archives François Vittori (Archives départementales de Haute-Corse, série 3J).
+* 1954 - Le canton de Calacuccia était composé des communes de [[Albertacce]], Calacuccia, [[Casamaccioli]], [[Corscia]] et [[Lozzi]]. La commune de Calacuccia comptait alors {{nombre|1112}} habitants<ref name="ADECEC"/>.
+* 1968 - Est mis en eau le barrage de retenue Calacuccia, construit au sud du village, à la fois pour régulariser les débits du [[Golo]] en vue de l'irrigation de la Plaine Orientale et pour alimenter l'usine électrique de Sevenzia. Le [[lac de Calacuccia]] a profondément changé le paysage du Niolu, procurant en été un nouvel espace de loisirs (base nautique à Sidossi, baignade, pêche, etc.).
+* 1973 - Le [[canton de Niolu-Omessa]] est créé avec la fusion imposée des anciens cantons d'[[Omessa]] et de Calacuccia. Calacuccia en est le chef-lieu.
+* 1975 - Calacuccia est dans le département de la Haute-Corse nouvellement créé, l'île étant divisée en deux départements.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+{{Élu |Début= 1800|Fin= 1807|Identité= Jean-Mathieu Geronimi |Parti=  |Qualité= }}
+{{Élu |Début= nov. 1807|Fin= dec. 1807|Identité= François-Marie Giammarchi |Parti=  |Qualité= }}
+{{Élu |Début= 1808|Fin= 1811|Identité= Paul-François Luciani |Parti=  |Qualité= }}
+{{Élu |Début= 1811|Fin= 1816|Identité= Marc Aurèle Negroni|Parti=  |Qualité= }}
+{{Élu |Début= 1816|Fin= 1821|Identité= Jean-Mathieu Gentili|Parti=  |Qualité= }}
+{{Élu |Début= janv. 1821|Fin= avr. 1821|Identité= Don Mathieu Martini|Parti=  |Qualité= }}
+{{Élu |Début= 1821|Fin= 1823 |Identité= Joseph Ordioni|Parti=  |Qualité= }}
+{{Élu |Début= 1823|Fin= 1826|Identité= Jean-Mathieu Geronimi |Parti=  |Qualité= }}
+{{Élu |Début= 1826|Fin= 1847|Identité= Pierre Grimaldi |Parti=  |Qualité= }}
+{{Élu |Début= 1847|Fin= 1848|Identité= Don Mathieu Martini |Parti=  |Qualité= }}
+{{Élu |Début= 1848|Fin= 1858|Identité= Pierre-François Grimaldi |Parti=  |Qualité= }}
+{{Élu |Début= 1858|Fin= 1859|Identité= Jean-Baptiste  Grimaldi|Parti=  |Qualité= }}
+{{Élu |Début= 1859|Fin= 1861 |Identité= Pierre-Paul Ordioni |Parti=  |Qualité= }}
+{{Élu |Début= 1861|Fin= 1865 |Identité= Jean-Baptiste Grimaldi |Parti=  |Qualité= }}
+{{Élu |Début= 4/08/1865 |Fin= 30/09/1865 |Identité= Jean-Luc Luciani |Parti=  |Qualité= }}
+{{Élu |Début= 1865|Fin= 1870 |Identité= Jean-Baptiste Grimaldi |Parti=  |Qualité= }}
+{{Élu |Début= 1870|Fin= 1871 |Identité= ? Castellani |Parti=  |Qualité= }}
+{{Élu |Début= 25/05/1871 |Fin= 16/06/1871 |Identité=  Pierre-François Grimaldi |Parti=  |Qualité= }}
+{{Élu |Début= 1871|Fin= 1873 |Identité=  Jean-François Grimaldi|Parti=  |Qualité= }}
+{{Élu |Début= 3/03/1873 |Fin= 5/04/1873 |Identité= Geronimi/Paccioni|Parti=  |Qualité= }}
+{{Élu |Début= 1873|Fin= 1877 |Identité= Antoine-Louis Ordioni |Parti= Républicain |Qualité= }}
+{{Élu |Début= juin 1877 |Fin= déc. 1877 |Identité= Jean-François Grimaldi |Parti=  |Qualité= }}
+{{Élu |Début= 1878|Fin= 1882 |Identité= Antoine-Louis Ordioni |Parti= Républicain |Qualité= }}
+{{Élu |Début= 1882|Fin= 1886 |Identité= François Geronimi |Parti=  |Qualité= }}
+{{Élu |Début= 28/09/1886 |Fin= 10/10/1886 |Identité= Pierre-Paul Ordioni |Parti=  |Qualité= }}
+{{Élu |Début= 1886|Fin= 1887 |Identité= François-Marie Geronimi |Parti=  |Qualité= }}
+{{Élu |Début= 1887|Fin= 1888|Identité= Pierre-Paul Ordioni |Parti=  |Qualité= }}
+{{Élu |Début= 1888|Fin= 1912 |Identité= Antoine-Louis Ordioni|Parti= Républicain (Casabianquiste) |Qualité= }}
+{{Élu |Début= 1912|Fin= 1925|Identité=  François-Marie Geronimi |Parti= Landryste|Qualité= }}
+{{Élu |Début= 1925|Fin= 1927 |Identité= Paul-François Geronimi |Parti= Landryste |Qualité= }}
+{{Élu |Début= 1927|Fin= 1929 |Identité= Napoléon Luciani |Parti= Landryste |Qualité= }}
+{{Élu |Début= 1929|Fin= 1931 |Identité= Antoine Martini |Parti= Landryste |Qualité= }}
+{{Élu |Début= 1931|Fin= 1935 |Identité= Pierre Ordioni|Parti= Landryste |Qualité= }}
+{{Élu |Début= 1935|Fin= 1941 |Identité= Jean-Pierre Leca|Parti= Landryste  |Qualité= }}
+{{Élu |Début= 1941|Fin= 1943 |Identité= Délégation spéciale <br />de Vichy|Parti= Pietriste |Qualité= }}
+{{Élu |Début= 1943|Fin= 1945 |Identité= Délégation spéciale <br />du Gouvernement provisoire|Parti= Socialo-communistes, <br />radicaux, gavinistes |Qualité= }}
+{{Élu |Début= 1945|Fin= 1947|Identité=  Mathieu Castellani |Parti= Gaviniste  |Qualité= }}
+{{Élu |Début= 13/04/1947 |Fin= 26/10/1947 |Identité= Jean-Baptiste Geronimi |Parti= Communiste  |Qualité= }}
+{{Élu |Début=  1947|Fin= 1953 |Identité= Jean-Jacques Grimaldi |Parti= Radical-socialiste|Qualité= }}
+{{Élu |Début= 1953 |Fin= 1995 |Identité= [[François-Marie Geronimi]] |Parti= Radical puis [[Rassemblement pour la République|RPR]]            |Qualité=Docteur en médecine<br>Député suppléant de [[Jean-Paul de Rocca Serra]] (1962-1978)<br>Député européen (1980-1984) }}
+{{Élu |Début= juin 1995 |Fin=mai 2021 |Identité=Jean-Baptiste Castellani  |Parti=[[Rassemblement pour la République|RPR]] <br />puis [[Union pour un mouvement populaire|UMP]]-[[Les Républicains (parti français)|LR]]  |Qualité=Conseiller général (1992-2015)}}
+{{Élu actuel|Début= mai 2021  |Identité=Mathieu Acquaviva|Parti= |Qualité=Directeur de camping }}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+{{Population de France/section}}
+
+=== Manifestations culturelles et festivités ===
+* {{date|2 août}}, fête patronale de la Portioncule
+* {{date|29 juin}}, fête communale
+* {{date|8 septembre}}, foire rurale de la Santa du Niolu
+
+=== Sports ===
+==== Randonnées ====
+===== Sentier Mare a Mare Nord =====
+Le Mare a Mare Nord traverse la commune et passe à [[Lozzi]] et à Poggio di Lozzi. Il relie depuis [[Cargèse]], la [[mer Méditerranée]] baignant la côte occidentale de l'île, à [[Moriani-Plage]] ([[San Nicolao]]) sur la côte orientale baignée par la [[mer Tyrrhénienne]], en passant par [[Évisa]], le [[col de Vergio]], [[Albertacce]], Calacuccia, [[Corte]], etc.
+
+===== Sentier L'Île-Rousse - Corte =====
+Calacuccia est traversé par le sentier de grande randonnée [[L'Île-Rousse]] - [[Corte]], qui relie les deux villes en passant par la [[vallée du Regino]], le [[Giussani]], la [[vallée d'Asco]] et les gorges du [[Tavignano]] via plusieurs chaînes montagneuses, perpendiculaires d'ouest en est, à l'arête centrale orientée nord-sud de l'île.
+
+===== Autres =====
+* Sentiers de transhumances
+* D'autres sentiers permettant de rejoindre le [[Sentier de grande randonnée 20|GR20]] depuis Calacuccia.
+
+== Économie ==
+{{...}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+==== Pont génois de Fontanella ====
+[[Fichier:Calacuccia pont de Fontanella.jpg|vignette|Pont génois de Fontanella.]]
+Le pont génois de Fontanella du {{s-|XV}}, est situé sur le Golo, sous le barrage de Calacuccia. C'est un pont à cinq arches, une grosse et quatre petites. Déjà en partie détérioré lors de la crue de 1994, le pont a été entièrement emporté lors de la tempête Fabien de {{date|décembre 2019}}<ref>{{Lien web |langue=fr |titre=Dans le Niolu, l'ancien pont de Funtanella victime de la tempête Fabien |url=https://www.corsematin.com/article/article/dans-le-niolu-lancien-pont-de-funtanella-victime-de-fabien |site=www.corsematin.com |date=2020-01-24 |consulté le=2024-08-16}}</ref>. Sa reconstruction ne semble pas prévue, malgré le dépôt d'une motion en ce sens à l'[[Assemblée de Corse]]<ref>{{Lien web |langue=fr-FR |nom=Timothée |titre=La disparition silencieuse d'un pont du 15e siècle |url=https://la-caverne.eu/2024/08/la-disparition-silencieuse-dun-pont-du-15e-siecle/ |site=La Caverne |date=2024-08-12 |consulté le=2024-08-16}}</ref>.
+
+==== Cunventu San Francescu ====
+[[Fichier:Calacuccia-conventu San Francescu.jpg|vignette|Couvent Saint-François.|redresse=2]]
+Le [[couvent]] Saint-[[François d'Assise|François]] du Niolu est situé à {{unité|2|km}} environ à l'ouest de Calacuccia, sur la droite de la route d'[[Albertacce]]. Repérable par son clocher depuis la rive opposée du lac, il était entouré de gros châtaigniers aujourd'hui en majorité morts. Construit en 1600, il sert actuellement de gîte, de lieu de retraite et de halte spirituelle, et abrite un petit musée [[Ethnographie|ethnographique]] qui rassemble les objets usuels des Niolins du siècle dernier.
+
+Devant son entrée, se trouve une plaque commémorative concernant la pendaison, le {{date|25 juin 1774}}, sur ordre du général français Sionville désireux de mâter l’une des innombrables révoltes du Niolu, de onze paysans aux châtaigniers du couvent. Le plus jeune avait 17 ans.
+Parmi eux, deux hommes originaires de Calacuccia : Don Ignaziu Geronimi, 40 ans, de Bonamanacce, et Ghjaseppu Maria Luciani, 38 ans, de Sidossi.
+
+==== Église Saint-Pierre-et-Saint-Paul ====
+[[Fichier:Calacuccia St-Pierre St-Paul.jpg|vignette|Eglise Saint-Pierre-et-Saint-Paul.]]
+L'[[église paroissiale]] Saint-[[Pierre (apôtre)|Pierre]]-et-Saint-[[Paul de Tarse|Paul]] datée du {{s-|XVIII}}, est située à la sortie ouest du village. À l'intérieur se trouve un remarquable [[Crucifix|Christ]] d'art populaire, en bois sculpté au visage expressif. Son clocher date du {{s-|XVII}}.
+
+==== Autres ====
+* Chapelles Saint-[[Jean le Baptiste|Jean]] et Sainte-[[Lucie de Syracuse|Lucie]] dans le bourg.
+* Chapelle Saint-[[Michel (archange)|Michel]] du {{s-|XVIII}}, située au hameau de Bona Manacce.
+* Chapelle Saint [[Antoine de Padoue]] située au hameau de Castellacce.
+* Chapelle de l'[[Immaculée Conception|Immaculée-Conception]] au hameau de Sidossi
+* Vestiges de la chapelle romane Saint-Jean.
+
+=== Sites naturels ===
+==== Parc naturel régional de Corse ====
+Calacuccia est l'une des cinq communes du « territoire de vie » nommé ''[[Niolo|Niolu]]'' du [[parc naturel régional de Corse]]. Ce vaste espace protégé de {{unité|362978|ha}} est repris à l'[[Inventaire national du patrimoine naturel]] sous la fiche Corse (FR8000012)<ref>[http://inpn.mnhn.fr/espace/protege/FR8000012 Parc Naturel Régional Corse (FR8000012) sur le site de l'INPN]</ref>.
+
+==== ZNIEFF ====
+;Crêtes et hauts versants asylvatiques du Monte Rotondo
+Calacuccia fait partie des vingt-cinq communes comprises dans la [[Zone naturelle d'intérêt écologique, faunistique et floristique]] de {{2e|génération}} nommée « ZNIEFF 940004246 - Crêtes et hauts versants asylvatiques du [[Monte Rotondo]] ». Cette zone située au cœur de la chaîne montagnarde de la Corse, est comprise entre 800 et {{nombre|2622}} mètres d’altitude. La végétation qui la couvre est caractéristique des crêtes et hauts sommets de l'île<ref>[http://inpn.mnhn.fr/zone/znieff/940004246 ZNIEFF 940004246 - Crêtes et hauts versants asylvatiques du Monte Rotondo sur le site de l'INPN]</ref>.
+
+;Forêt d'altitude de Corscia-Calacuccia
+La forêt que partagent les communes de [[Castirla]], [[Corscia]] et Calacuccia au sud de leur territoire, est située à l'[[ubac]] de la vallée du [[Golo]], au-dessus du barrage de Corscia et de la [[Scala di Santa Regina]]. Ce secteur s'étend de part et d'autre du Monte Agutu qui culmine à {{nombre|1641}} mètres, est une zone naturelle d'intérêt nommée « ZNIEFF 940004207 - Forêt d'altitude de Corscia-Calacuccia » - {{2e|génération}}<ref>[http://inpn.mnhn.fr/zone/znieff/940004207 ZNIEFF 940004207 - Forêt d'altitude de Corscia-Calacuccia sur le site de l'INPN]</ref>.
+
+;Forêt d'altitude de Valdoniello
+La forêt d'une superficie de {{unité|4150|Ha}} que partagent les communes de [[Casamaccioli]], [[Albertacce]] et Calacuccia est classée en zone naturelle d'intérêt nommée « ZNIEFF 940004208 - Forêt d'altitude de Forêt d'altitude de Valdoniello » - {{2e|génération}}<ref>[http://inpn.mnhn.fr/zone/znieff/940004208 ZNIEFF 940004208 - Forêt d'altitude de Valdoniello sur le site de l'INPN]</ref>.
+
+La zone couvre l'ensemble des forêts d'altitude de la partie occidentale de la cuvette du [[Niolo]] qui s'étagent entre 900 et {{nombre|1600}} mètres d'altitude. Elle comprend la forêt communale de Casamaccioli, la forêt territoriale de [[Forêt de Valdu Niellu|Valdu Niellu]] et la forêt communale d'Albertacce.
+
+;Gorges et forêt du Tavignano
+Cette zone naturelle d'intérêt nommée « ZNIEFF 940004245 - Gorges et forêt du Tavignano » - {{2e|génération}}<ref>[http://inpn.mnhn.fr/zone/znieff/940004245 ZNIEFF 940004245 - Gorges et forêt du Tavignano sur le site de l'INPN]</ref>, concerne cinq communes : Calacuccia, Corscia, Casamaccioli, [[Corte]] et [[Soveria]]. Elle couvre la haute vallée du Tavignano, en amont de Corte.
+
+=== Personnalités liées à la commune ===
+* Ange-Etienne Gentili (abbé -) (''Prete Gentili Anghjulu-Stefanu''), (Calacuccia 1885 -Lozzi 1961), [[Conservateur de musée|conservateur]] du musée de [[Bastia]], écrivain et poète de langue corse avec le pseudonyme de « Prete Gnigninu ». Il publia ''Pascura'', un recueil de contes et proverbes en [[1958]].
+* Joseph Giustiniani, O.F.M. en religion « frère Augustin », (Zigliara 1873 - Calacuccia 1923). Évêque titulaire d’{{lien|lang=de|trad=Titularerzbistum Aenus|fr=Archevêché titulaire d'Aenus|texte=Aenus}}, auxiliaire de {{Mgr|Simeone}} évêque d’Ajaccio<ref name="ADECEC"/>.
+* Antoine-Louis Ordioni, maire pendant 32 ans à travers trois mandatures ({{s2|XVIII|e|XIX|e}}), a marqué de son empreinte la vie de la commune.[[Fichier:Plaque à Gracieux Lamperti (Calacuccia).jpg|vignette|Plaque commémorative apposée en l'honneur de Gracieux Lamperti, dans le village de Calacuccia.]]
+* [[Pierre Griffi]] (de la [[mission secrète Pearl Harbour]]) dut s'établir quelques jours fin 1942 dans le village pour passer des messages très importants aux services spéciaux de la Défense Nationale établis à Alger et au [[commandant l'Herminier]] du sous marin [[Casabianca (Q 183)|Casabianca]].
+* François-Marie Geronimi ({{Dr}}). Maire de [[1953]] à [[1995]], qui a accompli le plus long mandat municipal connu jusqu'alors.
+* [[Gracieux Lamperti]] (champion d'Europe de boxe, poids plume, de [[1959]] à [[1962]]), figure sportive la plus prestigieuse du village.
+* Jean-Baptiste Margheriti (gardien de but), Victor Negroni (inter), tous deux évoluant au [[Sporting Club de Bastia|SCB]] (après un séjour au CAB et à l’Étoile), et Jean Geronimi (inter), joueur au FCA.
+
+== Voir aussi ==
+=== Bibliographie ===
+L'époque contemporaine est mieux cernée, au regard de certains travaux portant sur les {{s2|XVIII|e|XIX|e}} et {{s|XX}}.
+L'ouvrage de Charles de La Morandière (1930), de même que l'article de Maestrale (Dominique Versini), publié en 1929, évoquent de manière précise l'histoire et le quotidien de Calacuccia, à l'aune des informations disponibles à l'époque. On pourrait également citer un papier de F. Alfonsi, écrit en 1949, lequel évoque la situation de l'époque, à travers un regard critique. Dans la foulée, la série de reportages effectués par Marthe Renucci, en 1957-1958, pour le ''[[Nice-Matin]]'', est un excellent arrêt sur image. On y trouve une excellente description des activités de la commune, avec quelques références historiques. En 1972, le rapport Blasini évoque Calacuccia dans le cadre plus large de l'aménagement du canton, avec un chapitre introductif sur l'histoire - brève - du [[Niolo]].
+Il faut attendre les [[années 1980]] pour que deux ouvrages universitaires apportent un regard plus précis sur l'histoire de Calacuccia. Il s'agit, tout d'abord, de la publication, en 1983, de la thèse de Georges Ravis-Giordani (Bergers Corses), lequel étudie, de manière approfondie, les structures socio-économiques de la communauté nioline, à travers un regard d'ethnologue, en incluant tous les aspects productifs et reproductifs. Ensuite, en 1989, la thèse (Familles et Pouvoir à Calacuccia, 1925-1955), soutenue à l'[[université d'Aix-Marseille]] I par Hubert Lenziani, aborde, pour la première fois, les mécanismes du pouvoir municipal à Calacuccia, sur le long terme ({{s2-|XIX|e|XX|e}}), à travers l'analyse de toutes les consultations électorales et l'étude des stratégies familiales. Ce travail devrait donner lieu à publication en 2009.
+On ne saurait oublier l'entame des recherches sur le terrain (Sidossi), menées à partir de 2007 par Jean-Philippe Antolini, afin de reconstituer certains éléments relatifs à l'activité humaine à l'intérieur du Niolu durant l'époque préhistorique. En 2008, a été créée une association (''E funtanelle'') visant à la réhabilitation du patrimoine de la commune, avec, comme premier objectif, la restauration du pont génois de Funtanelle.
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes de la Haute-Corse]]
+* [[Niolo]]
+* [[Scala di Santa Regina]]
+* [[Lac de Calacuccia]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Autres projets | commons = category:Calacuccia }}
+* {{site officiel|http://www.office-tourisme-niolu.com/terre-de-traditions-les-villages-calacuccia_25.html Office du Tourisme du Niolu - }}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Haute-Corse]]
+[[Catégorie:Chef-lieu de canton en Corse]]
+[[Catégorie:Commune membre du parc naturel régional de Corse]]
