@@ -1,0 +1,13 @@
+name: Histoire des villages
+on: { push: { branches: [recherche], paths: ['histoire_villages.py'] } }
+permissions: { contents: write }
+jobs:
+  histoire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 histoire_villages.py 2>&1 | tee journal-histoire.txt
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add -A; git commit -qm "Histoire des villages"; git pull -q --rebase; git push -q
