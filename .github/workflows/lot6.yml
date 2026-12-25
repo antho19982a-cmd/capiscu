@@ -1,0 +1,13 @@
+name: Histoire, lot 6
+on: { push: { branches: [recherche], paths: ['histoire_lot6.py'] } }
+permissions: { contents: write }
+jobs:
+  histoire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 histoire_lot6.py 2>&1 | tee journal-lot6.txt; python3 pop_lot6.py 2>&1 | tee -a journal-lot6.txt
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add -A; git commit -qm "Histoire, lot 6"; git pull -q --rebase; git push -q
