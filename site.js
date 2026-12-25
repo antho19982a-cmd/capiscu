@@ -110,4 +110,4 @@ chercher([["Ajaccio",76706],["Bastia",46111],["Porto-Vecchio",11462],["Borgo",10
 
 // les 3 prochaines courses officielles
 {const a=quand(new Date,{year:'numeric',month:'2-digit',day:'2-digit'}).split('/').reverse().join('-');let n=0;[...$('cp3').children].forEach(l=>{l.hidden=l.dataset.d<a||n>2;if(!l.hidden)n++});if(!n)$('courses').hidden=true}
-})();
+{const x=$('cx');x&&x.addEventListener('input',()=>$('cmp').style.setProperty('--x',x.value+'%'))}})();
