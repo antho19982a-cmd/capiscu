@@ -17,6 +17,8 @@ css+=ORDI_CSS+CSS_M+CSS_ACC+CSS_POP+CSS_VIEUX+CSS_SUIVI+CSS_COU+CSS_FET+CSS_SERR
 exec(open(R+'src/religion.py').read()); css+=CSS_RELI
 exec(open(R+'src/communes/communes.py').read()); css+=CSS_COMM
 exec(open(R+'src/finances/finances.py').read()); css+=CSS_ARG
+TEMPS_OK=bool(os.environ.get('TEMPS')) and os.path.exists(R+'attente/temps/temps.py')   # la Corse à travers le temps, aperçu seulement
+if TEMPS_OK: exec(open(R+'attente/temps/temps.py').read())
 if DECHETS: exec(open(R+'attente/dechets/dechets.py').read()); css+=CSS_DECH; exec(open(R+'attente/logement/logement.py').read()); css+=CSS_LOGE;
 head=v[v.index('<header>'):v.index('</header>')+9]; logo=re.search(r'cap<span>.*?</span>scu',head,re.S).group(0)
 def r(s,a,b,c=1): assert s.count(a)==c,(a,s.count(a)); return s.replace(a,b)
@@ -109,6 +111,9 @@ open(O+'meteo.js','w').write('(()=>{'+OUTILS+TEMPS+METEO_PAGE_JS+'})();')
 page('/meteo/','La météo en Corse, heure par heure','La météo des 360 communes de Corse, le vent en direct sur la carte et les meilleurs coins du jour.',CARTE+LISTE,SM)
 for p_ in PAGES: page(f'/meteo/{p_[1]}/',f'Météo à {p_[0]}, heure par heure sur 4 jours',f'Température, pluie et vent à {p_[0]} heure par heure sur 4 jours, avec les prévisions de Météo-France calculées pour le village.',commune(p_),SM,corps=' data-c="'+js_([p_[0],p_[2],p_[3]]).replace('"','&quot;')+'"')
 open(O+'argent.js','w').write(ARGJS); t_=SITES['fiches.js']; assert t_.count("+'/'})")==1; open(O+'argent-cherche.js','w',encoding='utf-8').write(t_.replace("+'/'})","+'/#argent'})")); page('/argent-des-mairies/','L’argent des mairies corses, commune par commune','Ce que dépense chaque mairie de Corse, sa dette et sa taxe foncière en 2025, pour les 360 communes.',ARGENT,'<script src="/argent-cherche.js"></script><script src="/argent.js"></script>')
+if TEMPS_OK:
+    import hashlib; VT=hashlib.md5(open(R+'attente/temps/temps.js','rb').read()+CSS_TEMPS.encode()).hexdigest()[:7]
+    shutil.copytree(R+'attente/temps/donnees',O+'temps'); shutil.copy(R+'attente/temps/temps.js',O+'temps.js'); page('/corse-dans-le-temps/','La Corse à travers le temps, photos aériennes de 1951 à 2024','Compare ton village en 1951 et aujourd’hui sur les photos aériennes de l’IGN, et mesure ce qui a été construit depuis.',TEMPS_.replace('@DOSSIER@',DOS_TEMPS).replace('@METHODE@',MET_TEMPS),f'<script src="/temps.js?v={VT}"></script>',f'\n<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="/temps.css?v={VT}">'); open(O+'temps.css','w').write(CSS_TEMPS)   # page de test : ni menu, ni plan du site, ni Google
 page('/mentions-legales/','Mentions légales de Capiscu','Qui publie Capiscu, comment nous écrire et comment tes données sont utilisées.',ML,'','<meta name="robots" content="noindex">')
 os.makedirs(O+'courses'); open(O+'courses/index.html','w').write('<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><title>Le sport en Corse en 2027</title><link rel="canonical" href="https://capiscu.fr/sport/"><meta http-equiv="refresh" content="0;url=/sport/"><a href="/sport/">Le sport en Corse en 2027</a></html>')
 if 1:

@@ -55,3 +55,13 @@ Les prévisions brutes sont trop chaudes la nuit et au petit matin (en moyenne +
 - `src/finances/` : `finances.json` (comptes 2018 à 2025 des 360 communes, OFGL, budgets consolidés, et taux de taxe foncière DGFiP), `finances.py` (section « La mairie dépense » des pages de communes et page /argent-des-mairies/). Collecte dans la branche « recherche » (`collecte_finances.py`).
 - L'OFGL met ses comptes à jour chaque été : relancer la collecte puis refaire `finances.json`.
 - Ensuite : la barre « Pose une question » (réponses fabriquées avec nos chiffres, sans IA payante), puis « Le radar des décisions publiques », à voir plus tard avec lui.
+
+## La Corse à travers le temps (aperçu, PAS EN LIGNE tant qu'Anthony n'a pas dit oui)
+- Aperçu : `TEMPS=1 python3 build.py`, page `/corse-dans-le-temps/`. Un `python3 build.py` normal l'enlève. Fichiers dans `site/attente/temps/` (`temps.py` = page et style, `prep.py` = données, `observations.json` = ce qu'on voit sur 12 zones d'Ajaccio, `dossier.html` et `methode.html` = produits par `dossier.py`).
+- Code de la carte : `/home/claude/temps/app.js`, assemblé par `npx esbuild app.js --bundle --minify --target=es2020 --outfile=temps.js`, puis copié dans `attente/temps/`.
+- Photos IGN lues en direct (WMTS, sans clé, licence ouverte). 11 époques, de 1951 à 2024. Les vraies dates de prise de vue sont dans `donnees/dates.json`.
+- Bâtiments : BD TOPO. 63 % n'ont pas de date au cadastre, donc toujours écrire la part inconnue. Autour d'Ajaccio, lecture automatique des photos (branche `recherche`, `detecte_temps.py`), jugée sur des quartiers jamais vus (`qualite.json`).
+- Ordre pour refaire : `prep.py`, `zones.py` (mesures), `dossier.py`, build. Ne jamais taper un chiffre à la main dans le dossier.
+- À faire plus tard : assistant qui répond aux questions, dossiers Bastia, Porto-Vecchio, Balagne, plaine orientale.
+- Lecture des photos affinée le 25 décembre (`affine.py` → `lecture.npz`, `fiabilite.json`) : 95, 92, 89 et 93 % de bonnes réponses. Bâtiments de plus de 2 000 m² relus à l'œil (`relecture.json`), sinon sans date. Vérifier la citadelle et la vieille ville avec `vieille.py` après chaque recalcul. Pas testé : photos IGN en direct dans la page, recherche de lieux-dits, partage depuis un iPhone.
+- 25 décembre : page de test EN LIGNE à https://capiscu.fr/corse-dans-le-temps/ (Anthony a dit oui pour un test seulement). Sans lien, sans plan du site, `noindex`. Envoi : `TEMPS=1 bash deploy.sh "message"`. Son style est à part (`temps.css`) pour ne rien changer ailleurs. Ne pas l'ajouter au menu ni l'annoncer sans son accord.
