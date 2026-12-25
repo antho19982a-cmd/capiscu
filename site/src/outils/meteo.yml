@@ -29,6 +29,10 @@ jobs:
           if git fetch --depth=1 origin donnees; then git archive FETCH_HEAD | tar -x -C donnees; fi
       - name: Récupérer la météo et la vigilance
         run: node outils/meteo.mjs donnees
+      - name: Récupérer les titres des médias corses pour la veille
+        continue-on-error: true
+        timeout-minutes: 2
+        run: node outils/veille.mjs donnees
       - name: Récupérer les rivières et les nappes
         if: inputs.rapide != 'oui'
         continue-on-error: true
