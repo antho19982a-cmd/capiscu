@@ -64,7 +64,7 @@ _L7={
  t=[('André Spada, le dernier guillotiné',['Le bandit André Spada était originaire de Lopigna. Il rançonnait l’autobus qui reliait le village à Ajaccio. Il est condamné à mort et exécuté en 1935. Il est le dernier homme guillotiné en Corse.']),
     ('Plus de 4 fois moins d’habitants qu’en 1866',['Lopigna comptait 536 habitants en 1866 et 355 en 1936. Il en reste 115. En 1951, des champs s’étendent encore autour du village.'])],
  m=[('Le Christ en croix','19e siècle, classé en 1984.'),('La Vierge à l’Enfant','16e siècle, inscrite en 1985.'),('Le tableau de saint Thomas','1865, peint par Jérôme Maglioli. Inscrit en 2016.')],
- s=f'{_hG}. Wikipédia pour André Spada. {_hM}. {_hP}.'),
+ s=f'{_hG}. Wikipédia et presse de 1935 pour André Spada. {_hM}. {_hP}.'),
 'serra-di-scopamene':dict(
  t=[('Un village de l’âge du fer',['Bien avant Serra, des hommes vivaient plus haut dans la montagne, à Cuciurpula. Les archéologues y ont trouvé une quarantaine de maisons, à environ 1 000 mètres d’altitude. Ils fouillent le site depuis 2008. Il s’étend aussi sur la commune de Sorbollano.']),
     ('Près de 5 fois moins d’habitants qu’en 1866',['Serra-di-Scopamène comptait 678 habitants en 1866 et 756 en 1936. Il en reste 138. En 1951, les arbres sont espacés autour du village. En 2024, la forêt est fermée.'])],
@@ -251,11 +251,11 @@ _L7={
  m=[('La Vierge à l’Enfant','19e siècle, classée en 1984.')],
  s=f'{_hG}. Wikipédia pour le château. {_hM}. {_hP}.'),
 'azzana':dict(
- t=[('Le poète Santu Casanova',['Santu Casanova naît à Azzana en 1850. Il fonde en 1896 « A Tramuntana », le premier journal entièrement écrit en corse.']),
+ t=[('Le poète Santu Casanova',['Santu Casanova naît à Azzana en 1850. En 1896, il crée « A Tramuntana », un journal hebdomadaire entièrement écrit en corse.']),
     ('Un village abandonné, puis repeuplé',['Les guerres contre Gênes vident Azzana à la fin du 15e siècle, puis sans doute une 2e fois au 16e. Au début du 18e siècle, de nouveaux habitants s’y installent. Beaucoup viennent de Guagno, selon la tradition.']),
     ('8 fois moins d’habitants qu’en 1866',['Azzana comptait 380 habitants en 1866 et 173 en 1936. Il en reste 46.'])],
  m=[('Le ciboire','18e siècle, inscrit en 2017.')],
- s=f'{_hG}. Wikipédia pour Santu Casanova. Inventaire de la Collectivité de Corse, 2010, repris par Wikipédia, pour l’histoire du village. {_hM}. {_hP}.'),
+ s=f'{_hG}. Article universitaire sur A Tramuntana et Wikipédia pour Santu Casanova. Inventaire de la Collectivité de Corse, 2010, repris par Wikipédia, pour l’histoire du village. {_hM}. {_hP}.'),
 'bilia':dict(
  t=[('5 fois moins d’habitants qu’en 1866',['Bilia comptait 295 habitants en 1866 et 242 en 1936. Il en reste 57. Le Plan Terrier note une fontaine et une chapelle Saint-Laurent près du village. En 1951, des champs entourent les maisons. En 2024, la forêt en a recouvert une grande partie.'])],
  m=[('Le calice','Sans doute 18e siècle, inscrit en 2017.')],
