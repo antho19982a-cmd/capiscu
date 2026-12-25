@@ -1,0 +1,279 @@
+{{voir homonymes}}
+{{Infobox Commune de France
+| nom                = Asco
+| image              = Asco-village.jpg
+| région             = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    = [[Haute-Corse]]
+| arrondissement     = [[Arrondissement de Corte|Corte]]
+| canton             = [[Canton de Golo-Morosaglia|Golo-Morosaglia]]
+| insee              = 2B023
+| cp                 = 20276
+ | maire              = Bernard Franceschetti
+ | mandat maire       = [[Élections municipales de 2020 en Haute-Corse|2020]]-2026
+| intercomm          = [[Communauté de communes Pasquale Paoli]]
+| longitude          = 9.03305555556
+| latitude           = 42.4544444444
+| alt mini           = 383
+| alt maxi           = 2706
+| superficie         = 122.81
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+ | population         = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+| année_pop          = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+| gentilé            = Ascais
+| siteweb            = 
+| géoloc-département = Corse
+}}
+
+'''Asco''' est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartenait à la [[Piève (circonscription)|pieve]] de [[Caccia (piève)|Caccia]].
+
+La station de ski alpin d'[[Asco-Stagnu]], rouverte en 2015 après 23 ans d'interruption, se trouve sur la commune.
+
+== Géographie ==
+=== Situation ===
+Asco est une commune de l'ancienne [[piève (circonscription)|pieve]] de [[Caccia (pieve)|Caccia]], constituée des villages d'Asco, [[Castifao]] et [[Moltifao]]. Elle fait partie des dix communes du [[canton de Castifao-Morosaglia]]. Elle est située dans le [[parc naturel régional de Corse]].
+
+Sa situation encaissée au cœur du [[massif du Monte Cinto]] en fit le berceau de l'[[alpinisme]] et du [[ski alpin]] insulaires, ce qui lui valut parfois le surnom de « [[Chamonix-Mont-Blanc|Chamonix]] corse ».
+
+=== Communes limitrophes ===
+{{Localisation ville
+|nord-ouest=[[Calenzana]] 
+|nord=[[Olmi-Cappella]]
+|nord-est=[[Vallica]]
+|ouest=[[Calenzana]], [[Manso]]
+|ville=Asco
+|est=[[Moltifao]] 
+|sud-ouest=[[Manso]]
+|sud=[[Albertacce]], [[Lozzi]], [[Corscia]]
+|sud-est=[[Castiglione (Haute-Corse)|Castiglione]] 
+|enclave=
+}}
+
+=== Relief ===
+[[Fichier:Asco-Cirque Trimbolacciu-pano.jpg|vignette|redresse=2.4|center|Cirque Trimbolacciu et Capu Larghia.]]
+Asco est avec [[Moltifao]] l'un des deux villages occupant la [[vallée d'Asco]]. Asco occupe la partie haute de la vallée qui doit son nom à la rivière [[Asco (rivière)|Asco]]. Le bassin versant de la rivière est délimité par une chaîne de hautes montagnes comprenant quelques-uns des plus hauts sommets de l'île : [[Aiguilles de Popolasca|Cima a i Mori]] ({{unité|2180|m}}), Capu Biancu ({{unité|2562|m}}), Capu a u Verdatu ({{unité|2583|m}}), Punta Selolla ({{unité|2592|m}}), Capu Ciuntrone ({{unité|2656|m}}), [[Monte Cinto]] ({{unité|2706|m}}) sur le versant occidental duquel elle naît, Pointe des Éboulis ({{unité|2607|m}}), Punta Crucetta ({{unité|2499|m}}), [[Capu Larghia]] ({{unité|2503|m}}), [[Punta Minuta]] ({{unité|2556|m}}), Punta Missoghiu ({{unité|2201|m}}), Muvrella ({{unité|2148|m}}), Monte Corona ({{unité|2144|m}}), Cima di a Statoghia ({{unité|2305|m}}) et [[Monte Padro]] ({{unité|2390|m}}). Elle coule sur la commune jusqu'à sa confluence avec le ruisseau de Cabanne où existe une passerelle. Une autre passerelle située au début des gorges de l'Asco a été détruite par une récente crue.
+
+=== Hydrographie ===
+[[Fichier:Asco-pont génois baignade.jpg|vignette|Baignade dans les piscines naturelles de l'Asco.]]
+
+Le principal cours d'eau est la rivière [[Asco (rivière)|Asco]]<ref group="Note">Dans sa base de données, le SANDRE répertorie le cours d'eau sous le nom de '''L'Asco'''</ref> qui prend sa source sous la Punta Rossa ou Pic Von Cube ({{unité|2247|m}}) sur le territoire communal, sous le nom de ruisseau de Tighiettu, puis, plus en aval, celui de ruisseau de Stranciacone. Il quitte le territoire d'Asco à la passerelle située à la confluence du ruisseau de Cabanne, dans sa partie dite « Gorges de l'Asco ». Cette passerelle à {{unité|383|m}} d'altitude, permet d'accéder au parc aventure existant pour l'accro-branche, via ferrata, etc.
+L'Asco reçoit les eaux de nombreux ruisseaux. Treize sont répertoriés sur la commune<ref>{{Sandre|id=Y71-0400|nom=rivière L'Asco}}.</ref>.
+
+Une centrale électrique a été construite en amont du pont génois d'Asco.
+
+À moins de {{unité|400|m}} « à vol d'oiseau » au nord-ouest du [[Monte Cinto]], se trouve le [[lac d'Argentu]] ({{unité|2300|m}}).
+
+=== Climat et végétation ===
+[[Fichier:Asco-village-pano.jpg|vignette|redresse=2.4|Panorama du village au pied des escarpements du [[Monte Padro]].|alt=]]
+Asco offre une gamme de paysages extrêmement riche et variée, dans un monde minéral et cristallin nu dans les remarquables gorges de l'Asco, couverts par un maquis d'une densité quasiment impénétrable sur les hauteurs des gorges, sec et aride avec une forêt de [[Genévrier cade|genévriers cades]] dans les alentours du village et d'épaisses forêts de [[pin noir|pins laricio]] en amont du village. Sous les lignes de crêtes, poussent d'épais buissons d'aulne odorant<ref name="Carte_PNR">Carte découverte du Parc naturel régional de Corse</ref>, ''u bassu'' en [[langue corse]], arbuste endémique sans tronc. La remarquable forêt communale d'Asco qui couvre la haute vallée englobe la forêt de Vecchietto et la forêt de Carrozzica plus grande et plus en altitude, toutes deux sur les versants droits de l'Asco. Ces paysages rappellent les hautes vallées alpines. La présence d'une [[station de ski]] ne fait que renforcer cette illusion.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+On pénètre principalement dans la vallée d'Asco par la route D47 (jonction avec la [[Route territoriale 30|T30]] au lieu-dit ''Ponte Rossu''). La D47 est la voie desservant les villages de [[Moltifao]] et de [[Castifao]]. Pour atteindre Asco et la haute vallée, il faut quitter la D47 en empruntant la route D147 au carrefour de Capanacce. Depuis cette jonction, la D147 dessert le village distant de {{unité|12|km}}, en traversant les gorges de l'Asco. Après avoir traversé la remarquable forêt communale d'Asco, elle se termine en cul-de-sac à la station de ski d'[[Asco-Stagnu]], distante du village de {{unité|14|km}}.
+
+Afin d'améliorer la circulation, la D147 emprunte un itinéraire passant au-dessus le village, le contournant. L'ancienne traversée du village nommée D147a permet de découvrir le village.
+
+On peut aussi arriver dans la [[vallée d'Asco]] par la D547 qui relie le [[Giussani]] à [[Castifao]].
+
+==== Transports ====
+{{article détaillé|Gare de Ponte-Leccia}}
+Il n'existe aucun transporteur routier de personnes et/ou de marchandises. La voie des [[chemins de fer de la Corse]] passe à Ponte-Leccia où se trouve une gare.
+
+L'aéroport le plus proche est l'[[aéroport de Bastia-Poretta]] et le port de commerce, celui de [[Bastia]].
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Asco est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |url=https://www.insee.fr/fr/information/6439600|titre=La grille communale de densité |site=insee,fr|date=28 mai 2024 |consulté le= 27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B023|asco}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web|url=https://www.insee.fr/fr/information/4803954|titre=Base des aires d'attraction des villes 2020.|date=21 octobre 2020|site=insee.fr |consulté le= 27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web|url=https://www.insee.fr/fr/statistiques/4806694 |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |date=21 octobre 2020 |site=insee.fr |consulté le= 27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (99,8 % en 2018), une proportion identique à celle de 1990 (99,7 %). La répartition détaillée en 2018 est la suivante : 
+espaces ouverts, sans ou avec peu de végétation (60,1 %), milieux à végétation arbustive et/ou herbacée (30,3 %), forêts (9,4 %), zones agricoles hétérogènes (0,3 %)<ref name="CLC">{{Lien web |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |site=le site des données et études statistiques du ministère de la Transition écologique.|consulté le= 28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |url= https://remonterletemps.ign.fr/comparer/basic?x=9.03305555556&y=42.4544444444&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap|titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes|auteur=IGN |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2B023-Asco-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Le village ===
+Les gens d'Asco vivent regroupés au village bâti à une altitude moyenne de {{unité|600|mètres}}. Le village date du {{s|XI}}. Les anciennes habitations dont beaucoup ont été rénovées, sont enserrées dans la partie basse du village où se trouve l'église paroissiale Saint-Michel-Archange au typique clocher ainsi que le monument aux morts qui l'avoisine.
+
+Asco était enclavé jusqu'au milieu du {{s|XX}}, la première route ayant été ouverte en 1937. Celle menant au Haut-Asco a été ouverte en 1968.
+
+=== Haut-Asco ===
+Le Haut-Asco occupe le plateau du Stagno à {{unité|1422|m}} d'altitude. Il est desservi par la route D147 qui s'y termine en « cul-de-sac ». Cette route, étroite, pentue et sinueuse, est interdite d'accès aux autocars de plus de {{unité|11|m}} de long, à partir de la jonction des routes D47 et D147.
+
+Le site du Haut-Asco est fréquenté en hiver pour sa [[Asco-Stagnu|station de ski]] ouverte en 1964 (la seconde en [[Corse]] après celle de [[col de Vergio|Vergio]] en 1963). Celle-ci ouvre ses pistes durant de courtes périodes neigeuses. À cet effet, plusieurs chalets, toujours présents, ont été construits dans l'alignement de l'ancien téléski. De violentes intempéries ([[inondation]]s, [[coulées de boue]]) touchant la vallée le {{date|27 septembre 1992}} eurent raison des équipements de la station de ski, qui demeura à l'abandon jusqu'en 2015.
+
+La réouverture de la station est effective depuis 2015. Des équipements neufs ont été installés (1 téléski à enrouleurs, 1 tapis roulant et 1 télécorde)  ainsi qu'un écomusée de {{unité|250|m²}}. Un télésiège et plusieurs téléskis dont la construction était prévue pour l'été 2016 devaient permettre à la station d'exploiter l'intégralité de son domaine jusqu'à {{unité|2000|mètres}} d'altitude<ref>[https://france3-regions.francetvinfo.fr/corse/la-station-de-ski-d-asco-rouvre-ses-portes-ce-mercredi-828885.html Article France 3 Corse du 13/10/2015 sur la réouverture de la station de ski d'Asco]</ref>, mais rien n'a été fait en {{date|avril 2024}}, la faute à un manque de financement (la commune ne peut payer que 10 % du prix des travaux) et au fait que la neige manquant régulièrement, la mairie hésite à payer pour un investissement peut-être peu fiable.
+
+Le Haut-Asco attire de nombreux visiteurs durant la saison estivale, par les randonneurs pour le refuge Ascu Stagnu du [[Parc naturel régional de Corse|PNRC]] et son gîte d'étape, et par les touristes pour son site attrayant.
+
+== Toponymie ==
+{{…}}
+
+== Histoire ==
+=== Moyen Âge ===
+Asco faisait partie de [[Caccia (pieve)|Caccia]], pieve d'environ {{unité|3500}} habitants (avec [[Pietralba|Petralba]]). Vers 1520, les lieux habités étaient ''la Petrella, Castifao, la Roma, la Paganosa, le Piazze, Moltifao, Cheta, Merezoli, Campolato, lo Borgo, Sevola, Asco, Canavaggia et la Costa''<ref>[http://www.adecec.net/adecec-net/infcor.html Base Infcor]</ref>.<br>
+La commune est restée très longtemps enclavée et sa population vivait en autarcie. Les seules voies existantes étaient des sentiers utilisées déjà au [[Moyen Âge]] ; les cours d'eau étaient franchis sur des ponts dits « [[République de Gênes|génois]] ». Coupés du monde extérieur, les habitants s'étaient organisés en communauté avec des règles de vie uniques en Corse. Ils élisaient déjà démocratiquement un sage chargé de veiller au respect des règles de solidarité et d'égalité.
+
+=== Les temps modernes ===
+* 1768 - L'île passe sous administration militaire française. la [[piève (circonscription)|pieve]] de [[Caccia (pieve)|Caccia]] garde son nom.
+* 1789 - La Corse appartient au [[royaume de France]]. Asco se trouve dans le ressort de la juridiction royale de Corte. Survient la [[Révolution française]] qui supprime les juridictions royales. La Constituante divise la France en 83 départements.
+* 1790 - Le département de Corse est créé avec [[Bastia]] pour [[préfecture]]. L'île est partagée en neuf districts (ex-juridictions). Le district est partagé en cantons (ex-pievi), le canton en communes. Les anciennes communautés ou paroisses prennent le nom de communes.
+* 1791 - [[Corte]] devient chef-lieu du département ; le siège de l’évêché est fixé à [[Ajaccio]].
+* 1793 - An II. La [[Convention nationale|Convention]] par décret du {{date|1 juillet 1793}}, divise l'île en deux départements : Golo (l'actuelle [[Haute-Corse]]) et Liamone (l'actuelle [[Corse-du-Sud]]) sont créés. Asco est dans le canton de Caccia, dans le district de Calvi et dans le département du Golo.
+* 1801 - Sous le [[Consulat (histoire de France)|Consulat]]<ref group="Note">La loi du 28 pluviôse an VIII (19 février 1800) porte sur l'administration locale. Elle conserve les départements hérités de la Révolution mais elle redécoupe les divisions intérieures. Les districts deviennent des arrondissements, la commune est définie et le canton créé. À chaque niveau on trouve un fonctionnaire public (nommé) ainsi qu'une assemblée consultative (élue)</ref>, au Bulletin des Lois, la commune d'Asco passe dans l'arrondissement de Corte, dans le département du Golo
+* 1805 - Chute d'une météorite de {{unité|41|g}}, qui fut conservée un moment dans l'église. Acquise par la marquis de Drée, qui la revendra a un marchand anglais, elle sera ensuite acquise par le muséum de Vienne.
+* 1811 - Les départements du Golo et du Liamone sont fusionnés pour former le département de Corse.
+* 1828 - Le canton de Caccia devient le canton de Castifao.
+
+=== Époque contemporaine ===
+* 1937 - Une première route est construite pour désenclaver Asco et la haute vallée. La route du défilé dans les gorges de l'Asco fut ouverte en [[1968]].
+* 1954 - Asco fait partie du canton de Castifao qui est composé avec les communes d'Asco, [[Castifao]] et [[Moltifao]].
+* 1973 - Le [[canton de Castifao-Morosaglia]] (chef-lieu Morosaglia) est créé avec la fusion imposée des anciens cantons de Castifao et [[Morosaglia]].
+* 1975 - L'île est à nouveau divisée en deux départements : [[Haute-Corse]] et [[Corse-du-Sud]]. Asco se retrouve dans celui de Haute-Corse.
+* 2022 - Asco est placée en 3ème place sur le point de l'endettement de la ville par le Journal du Net ( JDN )<ref>{{Lien web |titre=Villes les plus endettées de France : le classement 2022 |url=https://www.journaldunet.com/business/budget-ville/classement/villes/dette |site=www.journaldunet.com |consulté le=2024-10-24}}</ref>.
+
+== Politique et administration ==
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs}}
+
+{{Élu |Début=  |Fin=1929|Identité=Luc Trojani |Parti=[[Divers gauche|DVG]]  |Qualité= }}
+{{Élu |Début= 1929 |Fin=1977|Identité=Jean-Vitus Guerrini  |Parti= DVD|Qualité=Chevalier de la Légion d'honneur }}
+
+{{Élu |Début= mars 1977|Fin=1983|Identité=Pasquin Massimi|Parti=[[Divers gauche|PS]]  |Qualité= }}
+
+{{Élu |Début= mars 1983 |Fin=2010 |Identité=François Franceschetti  |Parti=[[Divers gauche|DVG]]  |Qualité=Enseignant }}
+{{Élu actuel|Début=mai 2010|Fin=|Identité=Bernard Franceschetti|Parti=[[Divers gauche|DVG]]|Qualité=Employé ONF}}
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+{{...}}
+
+=== Santé ===
+{{...}}
+
+=== Cultes ===
+{{...}}
+
+=== Manifestations culturelles et festivités ===
+Chaque année, le {{date|29 septembre}}, jour de la Saint-Michel, la fête du saint du village est célébrée en commençant par une messe en l'église du village suivi d'une procession à travers la rue principale du village.
+
+=== Sports ===
+==== Randonnées ====
+* Le [[sentier de grande randonnée 20]] fait une incursion dans la commune d'Asco, entre Bocca di Stagnu ({{unité|1990|m}}) et Bocca Tumasginasca ({{unité|2183|m}}) à ({{unité|500|m}}) au nord-ouest de Punta Minuta ({{unité|2556|m}}), pour passer au refuge de Asco Stagnu du [[Parc naturel régional de Corse|PNRC]] où le bivouac est possible.
+* Au départ d'Asco, il est possible de rejoindre le sommet du [[Monte Cinto]] avec le [[sentier de grande randonnée 20]], en passant par la passerelle du Tighiettu, le [[lac d'Argento]] et la pointe des Éboulis. Cette randonnée est classée comme difficile<ref>{{Lien web |langue=fr |titre=Monte Cinto : rando majestueuse au sommet de la Corse |url=https://www.decathlon-outdoor.com/fr-fr/inspire/france/randonnee-monte-cinto-haute-corse |site=www.decathlon-outdoor.com |consulté le=2024-10-15}}</ref>.
+* Sentier partant du village d'Asco, qui pénètre dans le [[Giussani]] par Bocca di Laggiarello ({{unité|1232|m}}), traverse la [[forêt de Tartagine-Melaja]], longe la [[Tartagine]], franchit Bocca di l'Ondela ({{unité|1845|m}}), emprunte la rive droite du ruisseau de l'Ondella qui prend plus bas le nom de ruisseau de la Tassineta, pour rejoindre la D 147 à la [[Vallée d'Asco#La Maison du Mouflon et de la Nature|Maison du Mouflon et de la Nature]].
+
+<gallery>
+Fichier:Montagnesdasco.jpg|Montagnes dans la vallée de l'Asco.
+Fichier:Asco-En amont des gorges.jpg|La vallée en amont des gorges.
+Fichier:Asco-plateau du Stagnu.jpg|Le plateau du Stagnu.
+Fichier:Asco-St Michel clocher.jpg|Clocher de l'église Saint-Michel.
+</gallery>
+
+== Économie ==
+[[Fichier:Asco-Stranciacone.jpg|vignette|Ruisseau de Stranciacone.|alt=]]
+La vallée d'Asco est connue pour sa production ancestrale de couteaux très caractéristiques, la queue du manche représentant une tête de chien stylisée. Il n'y a hélas plus aujourd'hui de fabricant de couteaux dans la vallée, cependant certains couteliers corses réputés continuent à faire vivre la tradition. Asco produisait également dans des fours, de la [[Poix (matière)|poix]] qui était destinée à l'étanchéité des barques en bois de l'époque. La poix était récoltée localement sur les troncs des [[pin noir|pins laricio]]. Cette poix n'est plus produite aujourd'hui.
+Outre le [[pastoralisme]], [[miel]], [[fromage]]s et [[charcuterie]] sont des produits sources de revenus pour quelques montagnards.
+
+Avec la relance de la station de ski d'Asco depuis 2015, l'[[éco-tourisme]] se développe avec le regain de la fréquentation de la montagne par les vacanciers. Un camping municipal ("Monte Cintu") existe depuis de nombreuses années dans la forêt de Carrozzica, en bordure du ruisseau de Stranciacone. Au milieu des gorges de l'Asco un parc aventure "In Terra Corsa" s'est ouvert pour l'accro-branche, via ferrata, etc. Un hôtel et plusieurs commerces de restauration ouvrent en périodes de ski et estivale pour recevoir, héberger et nourrir les visiteurs.
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+* Monument aux morts, érigé en face à l'église Saint-Michel-Archange.
+
+==== Pont génois d'Asco ====
+Ce pont sur l'[[Asco (rivière)|Asco]] date du {{s|XV}}, époque d'occupation génoise. Il est situé au lieu-dit ''Lamella'' à {{unité|535|m}} d'altitude, en contrebas du village. Propriété de la commune, il est inscrit aux [[Monument historique (France)|Monuments historiques]]<ref>{{Base Mérimée|PA00099156}}.</ref> par arrêté du {{date|5 décembre 1984}}.
+
+Ce pont est accessible par la D 441, petite route sinueuse d'environ un kilomètre de long, qui se termine en cul-de-sac au pont et dont l'embranchement se situe sur la D 147 à la sortie du village en direction d'Asco-Stagnu (distant de {{unité|14|km}}). Il se trouvait sur l'antique chemin qui reliait la vallée au Niolo.
+Sous le pont, l'Asco a creusé une immense piscine naturelle très fréquentée par les locaux et touristes en période estivale. Notez qu'à la mi-{{date|juin 2010}}, on a relevé une température de l'eau de {{unité|13.7|°C}} lors d'un prélèvement effectué pour déterminer la qualité des eaux de baignade.
+
+<gallery>
+Fichier:Asco pont génois.jpg|Vue de l'aval.
+Fichier:Asco pont génois amont.jpg|Vue de l'amont.
+Fichier:Asco en amont du pont génois.jpg|L'Asco en amont du pont.
+Fichier:Asco-pont génois.jpg|Passage.
+</gallery>
+
+==== Église Saint-Michel-Archange ====
+[[Fichier:Asco-St Michel Archange.jpg|vignette|Église Saint-Michel-Archange masquant le Capo Bianco ({{unité|2562|m}}).|alt=]]
+
+L'[[Église (édifice)|église]] Saint-[[Michel (archange)|Michel-Archange]] au clocher en pierres apparentes, est située en contrebas de la route intérieure desservant le village et interdite à la circulation sauf aux riverains. Dans la niche située au-dessus de la porte d'entrée se trouve la statue de l'archange saint Michel.
+
+==== Chapelle de Sant'Angelo ====
+La chapelle ruinée de Sant'Angelo est située à {{unité|929|mètres}} d'altitude au nord du village. Elle se trouve sur le parcours d'un sentier de randonnée.
+
+=== Patrimoine naturel ===
+==== Parc naturel régional ====
+{{article détaillé|Parc naturel régional de Corse}}
+Asco est une commune adhérente au [[parc naturel régional de Corse]], dans son « territoire de vie » appelé [[Caccia-Ghjunsani]]<ref>[http://inpn.mnhn.fr/espace/protege/FR8000012 Le Parc naturel régional de Corse sur le site de l'INPN]</ref>.
+
+==== Réserve de Biosphère, zone centrale Vallée du Fango ====
+La [[vallée du Fango]] qui concerne neuf communes dont Asco, pour une superficie de {{unité|4416|ha}}, a été déclarée [[réserve de biosphère]], zone centrale sous le nom de vallée du Fango (FR6300002)<ref>[http://inpn.mnhn.fr/isb/espace/protege/FR6300002 FR6300002 Vallée du Fango]</ref>.
+
+==== ZNIEFF ====
+Asco est concernée par huit [[Zone naturelle d'intérêt écologique, faunistique et floristique|zones naturelles d'intérêt écologique, faunistique et floristique]] (ZNIEFF) de deuxième génération :
+* Chênaie de Vallica (940004205)
+* Crêtes et hauts versants asylvatiques du monte Cinto (940004233)
+* Cuvette sylvopastorale d'Asco (940004188)
+* Forêt d'altitude de Carozzica (940004189)
+* Gorges de l'Asco (940004187)
+* Pelouses sommitales du monte Cinto (940013188)
+* Pont d'Asco (940030398)
+* Vallon de la Tassinetta (940004203)
+
+==== Autres ====
+Les gorges de l'Asco sont un défilé remarquable que traverse la D 147 sur près de {{unité|6|km}}, dans un décor sauvage de roche granitique aux parois abruptes. Dans le lit de la rivière, l'Asco a créé de grandes piscines naturelles très fréquentées en période estivale.
+
+La station de ski a rouvert depuis l'hiver 2015-2016 avec de nouveaux équipements. Le plateau d'Asco-Stagnu, terminus de la route D 147, se trouve au pied d'un remarquable site montagneux.
+
+=== Personnalités liées à la commune ===
+* Jean-Vitus Guerrini (Asco 1901- Marseille 1983), maire d'Asco 1929-1977, chevalier de la Légion d'honneur.
+* Jean Maestrali (Ascu 1903 - [[L'Île-Rousse]] 1972), poète<ref>{{Lien web |langue=fr |titre=La Corse, poèmes · FR |url=https://m3c.universita.corsica/s/fr/item/7529 |site=m3c.universita.corsica |consulté le=2025-01-31}}</ref>.
+* Antoine-Léonard Massiani ([[Novella (Corse)|Novella]] 1816-1888), médecin. Il a publié ''Viaghiu in Ascu o sia La Cuccagna di Bazzicone''<ref>{{Lien web |langue=fr |titre=Viaghiu in Ascu o sia La Cuccagna di Bazzicone · FR |url=https://m3c.universita.corsica/s/fr/item/5538 |site=m3c.universita.corsica |consulté le=2025-01-31}}</ref> en [[Corse (langue)|langue corse]].
+* Antoine Trojani (Asco 1901 - [[Ajaccio]] 1991), remarquable écrivain de [[Corse (langue)|langue corse]]. Militant pour l’unification de l’écriture.
+* Dominique Marie Grimaldi (dit Minellu) (Asco 1884 - [[Corte]] 1965), poète improvisateur de renom<ref>{{Article|langue=Français|auteur1=Bonifacio, Antoine|auteur2=Arrighi, Paul|auteur3=Leca, Pierre|titre=Un concours d'improvisateurs corses|périodique=L'Annu Corsu
+Revue du Cyrnéisme|numéro=sixième année|pages=183 et 184|date=1928|lire en ligne=https://m3c.universita.corsica/s/fr/item/113677}}</ref>, connu pour ses "Chiam' è rispondi"<ref>{{Ouvrage|auteur1=Bibliothèque nationale (Phonothèque nationale) / Felix Quilici|titre=Musique corse de tradition orale. Enregistrements effectués par Félix Quilici|lieu=Paris|éditeur=Bibliothèque nationale (Phonothèque nationale)|nature ouvrage=Document sonore, coffret de trois disques vinyles 33 tours.|année=1982|passage=n°48 chiam'e rispondi (face 6, dernière plage)|isbn=2-7177-1644-0|lire en ligne=https://editions.bnf.fr/musique-corse-de-tradition-orale}}</ref>
+
+== Voir aussi ==
+=== Bibliographie ===
+{{…}}
+
+=== Articles connexes ===<!--Liens vers des pages de l'encyclopédie fr.wikipedia-->
+* [[Liste des communes de la Haute-Corse]]
+* La rivière [[Asco (rivière)|Asco]]
+* La [[vallée d'Asco]]
+* Pieve de [[Caccia (pieve)|Caccia]]
+
+=== Liens externes ===<!--Liens vers des pages web externes à l'encyclopédie fr.wikipedia-->
+{{Autres projets
+| commons = category:Asco
+}}
+* [http://www.recensement.insee.fr/RP99/rp99/co_navigation.co_page?nivgeo=C&codgeo=2B023&theme=ALL&typeprod=ALL&lang=FR&quelcas=LISTE Asco sur le site de l'Insee]
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+{{portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Haute-Corse|Asco]]
+[[Catégorie:Commune membre du parc naturel régional de Corse]]

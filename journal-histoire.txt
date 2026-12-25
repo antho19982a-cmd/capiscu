@@ -1,0 +1,33 @@
+/home/runner/.local/lib/python3.14/site-packages/PIL/Image.py:1134: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+POP/base-merimee.csv None
+POP/merimee.csv 206
+POP/base-palissy.csv None
+POP/palissy.csv 206
+POP/merimee_mh.csv None
+POP/base_merimee.csv None
+GOUV Immeubles protégés au titre des Monuments Historiques [('csv', 'https://ministere-culture.s3.sbg.io.cloud.ovh.net/POP/merimee.csv', 100345204)]
+wiki Bastelica 24683
+wiki Centuri 42008
+wiki Asco 27461
+wiki Bastelicaccia 11005
+wiki Haut-Asco 27461
+wiki Val d'Ese 4553
+wiki Sampiero Corso 14707
+ECHEC http://cassini.ehess.fr/fr/html/fiche.php?select_resultat=2847 HTTP Error 404: Not Found
+bastelica terrier
+bastelica etatmajor
+bastelica 1951
+bastelica 2024
+centuri terrier
+centuri etatmajor
+centuri 1951
+centuri 2024
+centuri-large terrier
+centuri-large etatmajor
+centuri-large 1951
+centuri-large 2024
+asco terrier
+asco etatmajor
+asco 1951
+asco 2024

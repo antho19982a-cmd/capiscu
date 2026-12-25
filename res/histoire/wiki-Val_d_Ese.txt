@@ -1,0 +1,77 @@
+{{ébauche|ski|Corse-du-Sud}}
+
+{{Infobox Station de ski
+ | nom                           = Val d'Ese
+ | image                         = Val d'Ese 03.JPG
+ | légende                       = Vue estivale de Val d'Ese
+ | logo                          = 
+ | latitude                      = 41/59/58/N
+ | longitude                     = 09/07/24/E
+ | pays                          = {{France}}
+ | massif                        = [[Massif du Monte Renoso]]
+ | subdivision                   = [[Corse]]
+ | lien subdivision              = [[Région (France)|Région]]
+ | subdivision2                  = [[Corse-du-Sud]]
+ | lien subdivision2             = 
+ | subdivision3                  = [[Bastelica]]
+ | altitude station              = {{unité|1620|mètres}}
+ | altitude mini                 = {{unité|1620|mètres}}
+ | altitude maxi                 = {{unité|1825|mètres}}
+ | lié à                         = 
+ | domaine                       = 
+ | nombre remontées              = 4
+ | téléphérique                  = 
+ | funiculaire                   = 
+ | télécabine                    = 
+ | télésiège                     = 
+ | téléski                       = 4
+ | fil neige                     = 
+ | débit                         = 
+ | pistes alpin                  = 6
+ | noires alpin                  = 
+ | rouges alpin                  = 4
+ | bleues alpin                  = 1
+ | vertes alpin                  = 1
+ | km alpin                      = 
+ | installations nouvelle glisse = 
+ | pistes fond                   = 
+ | noires fond                   = 
+ | rouges fond                   = 
+ | bleues fond                   = 
+ | vertes fond                   = 
+ | km fond                       = 
+ | canons                        = 
+ | superficie artificielle       = 
+ | website                       = bastelica.fr/index.php/sport/station-de-ski/station-de-ski
+ | géolocalisation               = Corse-du-Sud/Corse
+}}
+
+'''Val d'Ese''' {{API-fr|val.deze||}} est une [[station de ski]] française située sur la commune de [[Bastelica]] dans le département de [[Corse-du-Sud]]. Le domaine est situé à 51km de la ville d'Ajaccio.
+
+== Geographie ==
+La station est implantée sur le plateau d'Ese entre les vallées du [[Prunelli (fleuve)|Prunelli]] et du [[Taravo]] et se situe à {{unité|1620|mètres}} d'altitude à proximité du golfe d'Ajaccio. Les pistes du domaine s'étendent sur les communes de [[Bastelica]] et de [[Ciamannacce]].
+
+== Histoire ==
+L'aménagement du plateau a commencé avec la création de la route d'accès dans les années 1970. Les infrastructures ont été installées à partir de 1976 avec la création des premiers téléskis.
+
+Depuis 2005, l'État, la [[Collectivité Territoriale De Corse]] et la commune de Bastelica travaillent en vue d'une mise en service qui devrait intervenir pour la saison 2010-2011. L'aboutissement du projet - d'un montant global de {{unité|800000|euros}} doublera la superficie du domaine skiable pour la porter à 20 hectares, avec la réouverture d'un téléski fermé depuis plusieurs années en raison notamment de la [[Tempêtes de fin décembre 1999 en Europe|tempête de 1999]]<ref name=":0" />.
+
+== Équipements ==
+Pour la saison [[2010]]-[[2011]], le domaine, qui s'étend sur environ 20 hectares de pistes et 100 hectares de hors-pistes, propose quatre remontées mécaniques (uniquement des [[téléskis]] débrayables) ainsi que six pistes (quatre rouges, une bleue, une verte et deux de jonction)<ref name=":0">{{Lien web |langue=fr |nom=remontees-mecaniques.net |titre=Téléski à perches débrayables (TKD) des Débutants - www.remontees-mecaniques.net |url=https://www.remontees-mecaniques.net/ |site=www.remontees-mecaniques.net |consulté le=2026-05-06}}</ref>.
+
+L'[[École du ski français]] proposait jusqu'à sa fermeture des cours sur place à destination du public de la station<ref>{{Lien web |titre=Accueil - esf Val d'Ese |url=https://www.esf-corse.fr/ |site=www.esf-corse.fr |consulté le=2026-05-06}}</ref>.
+
+== Liens externes ==
+* {{Lien web |titre=La station du Val d'Ese à Bastelica |url=http://www.ski-bastelica.com/ |site=ski-bastelica.com}}
+*[http://www.valdese.fr www.valdese.fr], location de ski et matériels de glisse.
+*[https://www.bastelica.fr/index.php/sport/station-de-ski/station-de-ski/113-la-station-du-val-d-ese-a-bastelica], Mairie de Bastelica.
+
+
+{{Portail|sports d'hiver|Corse}}
+== Notes et références ==
+{{Références}}
+
+[[Catégorie:Équipement sportif achevé en 1976]]
+[[Catégorie:Station de sports d'hiver en Corse]]
+[[Catégorie:Sport en Corse-du-Sud]]
+[[Catégorie:Domaine nordique en France]]

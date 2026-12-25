@@ -1,0 +1,303 @@
+{{Voir homonymes|Bastelica (homonymie)}}
+
+{{Infobox Commune de France
+ | nom                      = Bastelica
+ | image                    = Bastelica.jpg
+ | légende                  = Vue du village
+ | blason                   = Blason ville Bastelica haute corse.svg
+ | légende blason           = #Héraldique
+ | région                   = [[Corse]]
+ | collectivité             = [[Corse]]
+ | circonscription          = [[Corse-du-Sud]]
+ | arrondissement           = [[Arrondissement d'Ajaccio|Ajaccio]]
+ | canton                   = [[Canton de Gravona-Prunelli|Gravona-Prunelli]]
+ | insee                    = 2A031
+ | cp                       = 20119
+ | maire                    = Jean Pittilloni
+ | mandat maire             = [[Élections municipales de 2026 en Corse-du-Sud|2026]]-2032
+ | intercomm                = 
+ | longitude                = 9.05138888889
+ | latitude                 = 42.0027777778
+ | altitude                 = 808
+ | alt mini                 = 290
+ | alt maxi                 = 2352
+ | superficie               = 127.69
+ | gentilé                  = Bastélicais
+ | type                     = Commune rurale à habitat dispersé
+ | unité urbaine            = Hors unité urbaine
+ | aire d'attraction        = [[Aire d'attraction d'Ajaccio|Ajaccio]] <br><small>(commune de la couronne)</small>
+ | population               = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+ | année_pop                = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+ | géoloc-département       = Corse
+ | siteweb                  = [https://bastelica.fr/ bastelica.fr]
+}}
+
+'''Bastelica''' est une [[commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Corse-du-Sud]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Cauro (piève)|Cauro]] dont elle était le chef-lieu.
+
+== Géographie ==
+=== Situation ===
+Bastelica est une commune de l'intérieur de l'île, située dans la haute vallée du [[Prunelli (fleuve)|Prunelli]] au Sud-Ouest du [[massif du Monte Renoso]] dont elle partage le sommet ({{unité|2 352|m}}) avec [[Bocognano]] et [[Ghisoni]], dans le « territoire de vie » appelé « Gravona » du [[parc naturel régional de Corse]] auquel elle a adhéré.
+
+Bastelica est avec [[Levie]] la commune corse ayant le plus de territoires limitrophes, à savoir 16.
+
+L'intersection du {{42e}} [[parallèle (géographie)|parallèle]] Nord et du {{9e}} [[méridien]] à l'Est de [[Greenwich (Londres)|Greenwich]] se trouve sur le territoire de la commune (voir aussi le ''[[Degree Confluence Project]]'').
+
+{{Localisation ville
+|nord-ouest=[[Peri (Corse-du-Sud)|Peri]], [[Ucciani]]
+|nord=[[Tavera]], [[Bocognano]]
+|nord-est=[[Ghisoni]]
+|ouest=[[Tolla]]
+|est=[[Palneca]]
+|ville=Bastelica
+|sud-ouest=[[Eccica-Suarella]], [[Cauro]], [[Grosseto-Prugna]]
+|sud=[[Santa-Maria-Siché]], [[Quasquara]], [[Frasseto]]
+|sud-est=[[Ciamannacce]], [[Tasso]], [[Guitera-les-Bains]]
+|enclave= 
+}}
+
+=== Géologie et relief ===
+{{...}}
+
+=== Hydrographie ===
+Le village est traversé par le [[Prunelli (fleuve) ]] qui prend sa source au Nord à la limite de [[Bocognano]] à la sortie du [[lac de Bracca]], en traversant le village vers le Sud en servant de limites communale avec le village de [[Tolla]], pour ensuite traverser la commune et entrer dans celle d'[[Ocana]] et poursuivre sa route vers le golfe d'Ajaccio en recevant la [[Gravona]] à 200 m de son embouchure après un parcours de 44,2 km.
+
+Au XIX<sup>e</sup> siècle (1875), la commune s'est dotée d'un [[canal d'irrigation]] (de la Volta ou de l'Ajara)  afin d'irriguer 140 ha de terres cultivées et d'alimenter les fontaines du village. Aujourd'hui hors service, le canal acheminait, sur 3,6 km, l'eau captée dans l'Ajara à la hauteur de la cascade d'Ortala. Un appel aux dons a été lancé en 2025 en vue de sa restauration<ref>{{Lien web |langue=fr |nom1=VL |titre=Bastelica se mobilise pour restaurer le canal de l’Ajara |url=https://www.corsenetinfos.corsica/Bastelica-se-mobilise-pour-restaurer-le-canal-de-l-Ajara_a85828.html |site=Corse Net Infos - Pure player corse |consulté le=2025-09-10}}</ref>.
+
+=== Climat et végétation ===
+Le village de Bastelica est entouré d’alpages, de bois et forêt de châtaigniers.
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+Le village est distant, par la route<ref>Viamichelin.fr</ref>, de :
+* {{unité|38|km}} d'[[Ajaccio]] ;
+* {{unité|62|km}} de [[Corte]].
+
+==== Transports ====
+{{...}}
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Bastelica est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=1 juillet 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2A031|bastelica|Bastelica}}</ref>. Par ailleurs la commune fait partie de l'[[aire d'attraction d'Ajaccio]], dont elle est une commune de la couronne<ref group=Note>La notion d'[[aire d'attraction d'une ville|aire d'attraction des villes]] a remplacé en octobre 2020 l'ancienne notion d'[[aire urbaine (France)|aire urbaine]], pour permettre des comparaisons cohérentes avec les autres pays de l'[[Union européenne]].</ref>{{,}}<ref name=meta-insee/>. Cette aire, qui regroupe {{Unité|79|communes}}, est catégorisée dans les aires de {{formatnum:50000}} à moins de {{Unité|200000|habitants}}<ref name="AAV2020">{{Lien web |titre=Liste des communes composant l'aire d'attraction d'Ajaccio |url=https://www.insee.fr/fr/metadonnees/geographie/aire-attraction-des-villes-2020/098-ajaccio |site=insee.fr |consulté le=1 juillet 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=1 juillet 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (97,3 % en 2018), néanmoins en diminution par rapport à 1990 (98,6 %). La répartition détaillée en 2018 est la suivante : 
+forêts (49,6 %), milieux à végétation arbustive et/ou herbacée (26,8 %), espaces ouverts, sans ou avec peu de végétation (20,9 %), zones agricoles hétérogènes (1,4 %), prairies (0,6 %), zones urbanisées (0,4 %), zones humides intérieures (0,2 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.05138888889&y=42.0027777778&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+
+<gallery mode="packed" heights=200px>
+2A031-Bastelica-Sols.png|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).
+Le village de Bastelica.jpg|Vue de Bastelica, depuis le col de Scaldasole.
+</gallery>
+
+== Toponymie ==
+{{...}}
+
+== Histoire ==
+=== Moyen Âge ===
+{{...}}
+
+=== Temps modernes ===
+{{...}}
+
+=== Époque contemporaine ===
+{{...}}
+
+== Politique et administration ==
+=== Administration territoriale ===
+Ancien chef-lieu de [[Canton de Bastelica|canton]], Bastelica fait partie depuis 2015 du [[canton de Gravona-Prunelli]] dont le [[bureau centralisateur]] est situé à [[Afa]].
+
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des maires ===
+{{ÉluDébut |Titre= Liste des maires successifs |Charte= commune}}
+<!-- {{Élu |Début=  |Fin=  |Identité=  |Parti=  |Qualité= }} -->
+{{ÉluDonnées}}
+{{Élu|Début=avant 1904|Fin=?|Identité=François Folacci|Parti=|Qualité=}}
+{{ÉluDonnées}}
+{{Élu|Début= 1918 |Fin= 1974 |Identité= Jean Augustin Seta<br><small>(1885-1978)</small> |Parti= [[Parti républicain, radical et radical-socialiste|Rad.]] |Qualité= Médecin<br>[[Canton de Bastelica|Conseiller général de Bastelica]] <small>(1919 → 1940 et 1945 → 1967)</small><br>Président du [[conseil général de la Corse]] <small>(1953 → 1956)</small>}}
+{{ÉluDonnées}}
+{{Élu |Début= 1977 |Fin= 1990 |Identité= Pierre Porri	|Parti= [[Divers gauche|DVG]] puis [[Divers droite|DVD]] |Qualité= Chirurgien-dentiste<br>[[Canton de Bastelica|Conseiller général de Bastelica]] <small>(1979 → 1992)</small>}}
+{{ÉluDonnées}}
+{{Élu |Début= juin 1995 |Fin= mars 2026 |Identité= Jean-Baptiste Giffon |Parti= [[Divers droite|DVD]] |Qualité= Agriculteur retraité}}
+{{Élu actuel |Début= mars 2026 |Fin=  |Identité= Jean Pittilloni |Parti=  |Qualité= Cadre administratif et commercial}}
+{{ÉluFin}}
+
+=== Intercommunalité ===
+Bastelica est membre de la [[communauté de communes Celavu-Prunelli]] depuis 2017.
+
+== Population et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle.
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Enseignement ===
+{{...}}
+
+=== Manifestations culturelles et festivités ===
+{{...}}
+[[Fichier:Bastelica sampiero corso statue.JPG|vignette|droite|Statue de [[Sampiero Corso]] par [[Vital Gabriel Dubray]] - Place de l'église]]
+Dans un passé récent, les journées Sampiero avaient lieu tous les ans pendant 2 jours au mois d’août.
+
+De nombreuses manifestations étaient organisées telles que<ref>{{Lien web |langue=fr-fr |prénom1=Mairie de |nom1=Bastelica |titre=Journées Sampiero |url=http://www.bastelica.fr/index.php/bastelica/medias/agenda/194-journees-sampiero |site=bastelica.fr |consulté le=2017-10-21 |brisé le=2024-02-12 |archive-url=https://web.archive.org/web/20171021220830/http://www.bastelica.fr/index.php/bastelica/medias/agenda/194-journees-sampiero |archive-date=21 octobre 2017}}.</ref> : des conférences, marché artisanal, concerts et parade costumée.
+
+=== Santé ===
+{{...}}
+
+=== Sports ===
+==== Ski ====
+La station de sports d'hiver du [[Val d'Ese]] se situe sur la commune.
+
+==== Randonnées ====
+{{...}}
+
+=== Cultes ===
+L'église paroissiale [[#Église Saint-Michel|''San Michele'']] relève du [[diocèse d'Ajaccio]].
+
+=== Jumelages ===
+* [[Brizon]] ([[Haute-Savoie]]) depuis {{date|juin 2013}}<ref>{{Lien web |titre=Jumelage brison haute savoie 74 bastelica corse commune brizon |url=http://www.mairie-brison.fr/la_commune/le_jumelage |site=mairie-brison.fr |consulté le=2021-09-12}}.</ref>{{,}}<ref>{{Lien web |langue=FR-fr |titre=Brison. La charte de jumelage Brison-Bastelica signée |url=https://www.ledauphine.com/haute-savoie/2013/06/19/la-charte-de-jumelage-brison-bastelica-signee |accès url=payant |site=ledauphine.com |date=19-06-2013 |consulté le=2021-09-12}}.</ref>.
+
+== Économie ==
+{{...}}
+
+== Culture locale et patrimoine ==
+=== Lieux et monuments ===
+[[Fichier:Bastelica monument aux morts.jpg|vignette|Monument aux morts]]
+* Le Monument aux morts des guerres de 1914-1918 est l'oeuvre de [[Anna Bass]] et de 1939-1945 à Dominicacci.
+* La [[Chapelle]] L'Anunziata de Dominicacci.
+
+==== Pont génois de Zipitoli ====
+{{Article détaillé|Pont génois de Zippitoli}}
+[[Fichier:0 Bastelica - Pont génois de Zippitoli (1).JPG|vignette|Pont génois de Zipitoli en 2008, avant son effondrement en 2023.]]
+Le [[pont génois de Zippitoli]], sur la rivière [[Ese]], aujourd'hui effondré, se situait au sud de la commune au lieu-dit Zipitoli, dans la ''forêt territoriale de Pineta''. Au {{s|XVI}} il permettait de relier Bastelica à Ajaccio. Avec une arche unique, il est construit en dos d'âne comme la plupart des ponts de cette époque. Il est désaffecté lors de la construction de la « route forestière {{N°|1}} de Cauro à Bastelica » devenue la route départementale D27. L'ouvrage est classé [[Monument historique (France)|Monument historique]]<ref>{{Base Mérimée|PA00099075}}.</ref>. En {{date|novembre 2023}}, le pont est emporté par une crue de l'Ese faisant suite à la tempête [[Tempête Ciarán|Ciarán]]<ref>{{Lien web |langue=fr-FR |prénom1=La Corse |nom1=Autrement |titre=Balade en forêt vers le pont génois de Zipitoli en Corse |url=https://www.la-corse-autrement.com/pont-genois-zipitoli/ |site=La Corse Autrement |date=2024-01-21 |consulté le=2025-08-03}}</ref>.
+
+==== Monument commémoratif de Sampiero Corso ====
+[[Fichier:Bastelica (Santo).jpg|vignette|''[[Sampiero Corso (Dubray)|Sampiero Corso]]'' par [[Vital Gabriel Dubray]].]]
+
+{{Article détaillé|Sampiero Corso (Dubray){{!}}Sampiero Corso}}
+Œuvre du sculpteur [[Vital Gabriel Dubray]], cette statue en bronze moulée, haute de {{unité|3.50|m}} réalisée en 1890 se dresse dans un carrefour au centre du village, entre l'église paroissiale, le groupe scolaire (anciennement le couvent Saint-François) et la mairie. La statue est classée [[Monument historique (France)|Monument historique]]<ref>{{Base Mérimée|PA2A000002}}.</ref>.
+
+==== Église Saint-Michel ====
+L'[[église paroissiale]] Saint-[[Michel (archange)|Michel]] (''San Michele'') se trouve dans le quartier Santo (''Santu''), au centre du village. De style baroque, construite au {{s|XVII}}, son plan est en forme de croix latine. La nef centrale bordée de piliers carrés et flanquée de deux [[bas-côtés]] (ou nefs latérales), est prolongée par un chœur où trône le [[maître-autel]]. Elle est pourvue de deux chapelles latérales opposées, dotées d'autels secondaires, dédiées à [[Michel (archange)|Saint Michel]] et [[Saint Antoine de Padoue]].
+Le clocher porche à quatre étages, encastré dans la façade principale symétrique conçue à deux étages et surmontée par un fronton triangulaire, est couronné d'une coupolette.
+
+L'édifice religieux renferme des œuvres remarquables, inscrites ou classées [[Monument historique (France)|Monuments historiques]] :
+* un [[chemin de croix]] (14 stations) de 1905<ref>{{Base Palissy|PM2A000463}}.</ref> ;
+* une statue en bois ''Vierge à l'Enfant, Notre-Dame du Rosaire'' du {{s|XIX}}<ref>{{Base Palissy|PM2A000462}}.</ref> ;
+* un tableau ''Le calvaire'' du {{s|XVII}}<ref>{{Base Palissy|PM2A000461}}.</ref> ;
+* un [[bénitier]] en marbre du {{s|XVII}}<ref>{{Base Palissy|PM2A000460}}.</ref> ;
+* un autel, [[Tabernacle (meuble)|tabernacle]] (maître-autel) du {{s|XVII}}, provenant du couvent de la Trinité de Bastelica aujourd'hui disparu, classé<ref>{{Base Palissy|PM2A000241}}.</ref> ;
+* une statue de [[saint Antoine de Padoue]] du {{s|XVII}}, provenant du couvent de la Trinité de Bastelica aujourd'hui disparu, classée<ref>{{Base Palissy|PM2A000061}}.</ref>.
+
+<gallery>
+Bastelica église Saint-Michel.jpg|L'église Saint-Michel.
+Bastelica intérieur église Saint-Michel.jpg|l'Intérieur de l'église.
+Bastelica vitraux du chœur de l'église Saint-Michel.jpg|Les Vitraux du chœur.
+Bastelica chapelle latérale Saint Michel église Saint-Michel.jpg|La chapelle latérale Saint Michel.
+</gallery>
+
+==== Les Fontaines du village ====
+La commune possède plusieurs fontaines et fontaines-lavoirs remarquables :
+* fontaine de Boccialacce ;
+* fontaine-lavoir de Piscia D'Urtolu à Stazzona ;
+* fontana vechja de Dominicacci ;
+* fontaine de Verga ;
+* fontaine dite Funtana maiò à Vassalacci ;
+* fontaine lavoir dite fontaine de Costa ou fontaine de Tricolacci.
+
+<gallery>
+Bastelica fontaine de Boccialacce.jpg|Fontaine de Boccialacce.
+Bastelica fontaine-lavoir de Dominicacci.jpg|Fontaine-lavoir de Dominicacci.
+Bastelica fontana vechja de Dominicacci.jpg|Fontana vechja de Dominicacci.
+</gallery>
+
+==== Autres ====
+[[Fichier:Bastelica l’Anunciata.jpg|vignette|Chapelle ''L'Annunziata''.]]
+* Chapelle de l'Annonciation (''l'Annunziata'') à Dominicacci, face au Monument aux morts.
+* Chapelle Notre-Dame-du-Mont-Carmel dite ''a Ghjisgiola'' à Vassalacci.
+* Chapelle Sainte-Bernadette à Radicale.
+* Chapelle ''Sant'Austinu di Basterga'' à Sant'Agostino.
+
+=== Patrimoine naturel ===
+==== Parc naturel régional ====
+{{article détaillé|Parc naturel régional de Corse}}
+Bastelica est une commune adhérente au [[parc naturel régional de Corse]], dans son « territoire de vie » appelé [[Gravona (région)|Gravona]]<ref>{{Lien web |titre=Le Parc naturel régional de Corse sur le site de l'INPN |url=http://inpn.mnhn.fr/espace/protege/FR8000012 |site=mnhn.fr |brisé le=29 octobre 2026 |archive-url=https://web.archive.org/web/20230405001030/https://inpn.mnhn.fr/espace/protege/FR8000012 |archive-date=5 avril 2023}}.</ref>.
+
+==== ZNIEFF ====
+La commune est concernée par huit [[zone naturelle d'intérêt écologique, faunistique et floristique|zones naturelles d'intérêt écologique, faunistique et floristique]] de {{2e|génération}} :
+
+;Forêt de Pineta-Quarceta et massif montagneux de Punta di Forca d'Olmu
+Bastelica et [[Frasseto]] sont concernées par la [[Zone naturelle d'intérêt écologique, faunistique et floristique|ZNIEFF]] appelée « Forêt de Pineta-Quarceta et massif montagneux de Punta di Forca d'Olmu ». La zone, comprise entre {{nombre|522}} et {{nombre|1679}} mètres d’altitude, s’étend sur {{unité|3007|ha}}. Elle fait l'objet de la fiche ZNIEFF 940004164 - Forêt de Pineta-Quarceta et massif montagneux de Punta di Forca d'Olmu<ref>{{ZNIEFF|type=1|no=940004164|nom=Forêt de Pineta-Quarceta et massif montagneux de Punta di Forca d'Olmu}}.</ref>.
+
+;Forêt des cinq communes et col d'Arusula
+Bastelica, Frasseto, [[Guitera-les-Bains]], et [[Tasso]] se partagent cette zone de {{unité|2 529|ha}} de massif forestier s'étendant au Nord du col d'Arusula {{unité|1 206|m}} « à cheval » sur Frasseto et Guitera-les-Bains, s'étalant entre {{unité|789|m}} et {{unité|1 569|m}}. La végétation présente des chênaies vertes à l’étage méditerranéen et des hêtraies et sapinières à l’étage montagnard. Elle fait l'objet de la fiche ZNIEFF 940004165 - Forêt des cinq communes et col d'Arusula<ref>{{ZNIEFF|type=2|no=940004165|nom=Forêt des cinq communes et col d'Arusula}}.</ref>.
+
+;Hêtraies de Bastelica
+Bastelica abrite cette zone de {{unité|946|ha}} de massif forestier, s'étalant entre {{unité|900|m}} et {{unité|1 750|m}}. Elle fait l'objet de la fiche ZNIEFF 940004166 - Hêtraies de Bastelica<ref>{{ZNIEFF|type=2|no=940004166 |nom=Hêtraies de Bastelica}}.</ref>.
+
+;Châtaigneraie-hêtraie de Bastelica
+La zone sur la seule commune de Bastelica, couvre {{unité|1 492|ha}} de massif forestier s'étalant entre {{unité|700|m}} et {{unité|1 210|m}}. Elle fait l'objet de la fiche ZNIEFF 940004167 - Châtaigneraie-hêtraie de Bastelica<ref>{{ZNIEFF|type=2|no=940004167 |nom=Châtaigneraie-hêtraie de Bastelica}}.</ref>.
+
+;Cirques et lacs glaciaires du Monte Renoso
+La zone couvre une superficie de {{unité|1 762|ha}} des communes de Bastelica, [[Bocognano]] et [[Ghisoni]]. Elle est centrée sur le [[Monte Renoso]], entre {{unité|1 600|m}} et {{unité|2 352|m}} d'altitude. Elle fait l'objet de la fiche ZNIEFF 940004171 - Cirques et lacs glaciaires du Monte Renoso<ref>{{ZNIEFF|type=2|no=940004171|nom=Cirques et lacs glaciaires du Monte Renoso}}.</ref>.
+
+;Crêtes et hauts versants asylvatiques du monte Renoso
+Bastelica fait partie des 8 communes situées dans la [[Zone naturelle d'intérêt écologique, faunistique et floristique|ZNIEFF]] appelée « Crêtes et hauts versants asylvatiques du [[monte Renoso]] ».
+La zone, comprise entre {{nombre|950}} et {{nombre|2 352}} mètres d’altitude, s’étend sur {{unité|5 111|ha}}. Elle est un lieu traditionnellement fréquenté par les bergers pour l'estive des troupeaux ; de nombreuses bergeries s'y trouvent. Les stations de ski de Ghisoni sur le versant oriental du Renoso et celle d'Ese au-dessus de Bastelica y ont été implantées. Elle est l'objet de la fiche ZNIEFF 940004214 - Crêtes et hauts versants asylvatiques du monte Renoso<ref>{{ZNIEFF|type=2|no=940004214 |nom=Crêtes et hauts versants asylvatiques du monte Renoso}}.</ref>.
+
+;Sapinière du haut ravin de Marmano
+Bastelica, Palneca et Ghisoni sont concernés par cette zone de {{unité|217|ha}} située à l'Ouest du [[col de Verde]] et comprenant la partie supérieure du vallon de Marmano. Elle est l'objet de la fiche ZNIEFF 940004220 - Sapinière du haut ravin de Marmano<ref>{{ZNIEFF|type=2|no=940004220|nom=Sapinière du haut ravin de Marmano}}.</ref>.
+
+;Hêtraie-sapinière de Punteniello
+La zone concerne les communes de Bastelica, Ciamannacce et Tasso. Elle couvre {{unité|523|ha}} de massif forestier s'étalant entre {{unité|1 200|m}} et {{unité|1 800|m}}. Elle fait l'objet de la fiche ZNIEFF 940004221 - Hêtraie-sapinière de Punteniello<ref>{{ZNIEFF|type=1|no=940004221 |nom=Hêtraie-sapinière de Punteniello}}.</ref>.
+
+==== Natura 2000 ====
+;Sites d'Intérêt Communautaire (Dir. Habitat)
+;;Massif du Renoso
+:Le massif du Renoso abrite un [[Site d'intérêt communautaire|SIC]] de la directive "Habitats, faune, flore", d'une superficie de {{unité|6 107|ha}}, inscrit à l'[[Inventaire national du patrimoine naturel]] sous la fiche FR9400611 - Massif du Renoso<ref>{{Natura 2000 | FR9400611 | nom=Massif du Renoso | texte=oui | consulté le=31 octobre 2015}}.</ref>.
+
+;Zone de Protection Spéciale (Dir. Oiseaux)
+;;Forêts territoriales de Corse
+:La [[Zone de protection spéciale|ZPS]] « Haute vallée du Verghello », site de la directive "Oiseaux" [[Réseau Natura 2000|Natura 2000]], couvre une superficie de {{unité|13 223|ha}}, entre 200 et {{nombre|2 057 mètres}} d'altitude. Elle est fréquentée par trois espèces d'oiseaux protégés : l'[[autour des palombes]] (ssp. de Corse) (''Accipiter gentilis arrigonii (Kleinschmidt, 1903)''), l'aigle royal (''Aquila chrysaetos (Linnaeus, 1758)'') et la Sittelle corse (''Sitta whiteheadi Sharpe, 1884'') dans les pinèdes d'altitude. La zone est inscrite à l'[[Inventaire national du patrimoine naturel|INPN]] sous la fiche FR9410113 - Forêts territoriales de Corse<ref>{{Natura 2000 | FR9410113 | nom=Forêts territoriales de Corse | texte=oui | consulté le=31 octobre 2015}}.</ref>.
+
+=== Personnalités liées à la commune ===
+* [[Sampiero Corso]]  y naquît le {{date|23 mai 1498}}, il manqua d'arracher l'île à la mainmise génoise. Il tomba dans une embuscade le dimanche {{date|5 janvier 1567}}, près du village d'Eccica, dans un lieu qui prit le nom de "Senza Populi" ou "Tamanti Populi". Son prénom pourrait venir de Santu pieru (Toussaint pierre).
+* [[Alphonse d'Ornano]], fils du précédent, né à Bastelica en 1548, [[maréchal de France]] pendant les [[Guerres de religion (France)|guerres de religion]], il meurt à [[Bordeaux]] en 1610.
+* [[Marcel Lorenzoni]], ancien parachutiste, agriculteur et militant nationaliste, décédé en 2000.
+
+=== Héraldique ===
+{{Article connexe|Armorial des communes de la Corse-du-Sud}}
+
+{{Blason commune
+|commune = Bastelica
+|image =Blason ville Bastelica haute corse.svg
+|blasonnement = Écartelé: aux 1er et 4e de gueules à la tour donjonnée d'or maçonnée de sable, aux 2e et 3e d'or au lion de gueules et au chef d'azur à la fleur de lis d'or<ref>{{AdFref|18655}}</ref>.
+}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références}}
+
+== Voir aussi ==
+{{Autres projets|commons=Category:Bastelica}}
+=== Articles connexes ===
+* [[Liste des communes de la Corse-du-Sud]]
+
+=== Liens externes ===
+{{Liens}}
+* {{Site de l'Insee  |url=http://www.recensement.insee.fr/searchResults.action?zoneSearchField=&codeZone=2A031-COM  |nom=Bastelica}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Commune en Corse-du-Sud]]
+[[Catégorie:Chef-lieu de canton en Corse]]
+[[Catégorie:Aire d'attraction d'Ajaccio]]

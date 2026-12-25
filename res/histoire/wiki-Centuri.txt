@@ -1,0 +1,391 @@
+{{Autre|l'entreprise Centuri|Centuri (entreprise)}}
+{{Infobox Commune de France
+| nom                = Centuri
+| image              = Centuri-marina-1.jpg
+| légende            = Vue de la marine de Centuri.
+| région             = [[Corse]]
+| collectivité       = [[Corse]]
+| circonscription    =  [[Haute-Corse]]
+| arrondissement     = [[Arrondissement de Bastia|Bastia]]
+| canton             = [[Canton du Cap Corse|Cap Corse]]
+| insee              = 2B086
+| cp                 = 20238
+| maire              = Pierre Rimattei
+| mandat maire       = [[Élections municipales françaises de 2020|2020]]-2026
+| intercomm          = [[Communauté de communes du Cap Corse]]
+| longitude          = 9.36972222222
+| latitude           = 42.9611111111
+| altitude           = 210
+| alt mini           = 0
+| alt maxi           = 562
+| superficie         = 8.3
+| gentilé            = Centurais
+ | type                        = Commune rurale à habitat dispersé
+ | unité urbaine               = Hors unité urbaine
+ | aire d'attraction           = Hors attraction des villes
+ | population         = {{Population de France/dernière_pop}}<!-- Insertion automatique, ne pas modifier -->
+| année_pop          = {{Population de France/dernière_année_Infobox}}<!-- Insertion automatique, ne pas modifier -->
+| géoloc-département = Haute-Corse
+}}
+
+'''Centuri''' est une [[Commune (France)|commune française]] située dans la [[Administration territoriale de la France|circonscription départementale]] de la [[Haute-Corse]] et le territoire de la [[collectivité territoriale unique|collectivité]] de [[Corse]]. Elle appartient à l'ancienne [[piève (circonscription)|piève]] de [[Rogliano (piève)|Rogliano]], dans le [[cap Corse]].
+
+== Géographie ==
+[[image:Centuri-port-pano.jpg|vignette|center|redresse=2.4|Vue d'ensemble du village depuis son petit port.|alt=]]
+
+=== Situation ===
+Centuri est une commune de la côte occidentale du [[Cap Corse]], l'une des dix-huit communes regroupées au sein de la [[Communauté de communes du Cap Corse]].
+
+;Communes limitrophes
+{{Localisation ville |nord-ouest=[[Mer Méditerranée]] 
+|ville=Centuri
+|nord=[[Ersa]]
+|nord-est=[[Ersa]]
+|est=[[Ersa]],<br>[[Rogliano]] 
+|sud-est=[[Rogliano]] 
+|sud=[[Morsiglia]]
+|sud-ouest=[[Mer Méditerranée]]
+|ouest=[[Mer Méditerranée]]
+|enclave=
+}}
+
+=== Géologie et relief ===
+[[Fichier:Centuri-Capo Bianco.jpg|vignette|Le Cap Bianco qui a donné son nom au canton.|alt=]]
+Le [[Cap Corse]] est un bloc de [[schistes]] lustrés édifiés au [[tertiaire (géologie)|tertiaire]] lors de la [[Surrection (géologie)|surrection]] des [[Alpes]] sur un socle [[hercynien]]. Les plus anciens de ces schistes lustrés se trouvent entre Tollari et jusqu'au sud de Gualdo d'Ersa, ainsi que dans l'île de Capense. Ils appartiennent au socle hercynien tectonisé lors de la surrection des Alpes : déformés, broyés ils se sont chevauchés avec des gneiss antécambriens intercalés d'amphibolites vert-foncé et de filons granitiques kaolinisés par l'action des eaux au contact du feldspath du granite, en surface et dans les fissures<ref name="Tardy_1994">Fascinant Cap Corse de Alerius Tardy 1994</ref>.
+
+Au nord de la marine de Centuri, le Capo Bianco offre un paysage au relief abrupt et aigu, dû à la présence d'[[ophiolite]]s composées de roches magmatiques nommées [[péridotite]]s transformées en [[serpentinite]]s (teintées en vert par l'[[olivine]]).
+
+Située sur la côte nord-ouest du [[Cap Corse]], la commune est bordée au nord et à l'est par la crête de Mandrioni (Punta di Pietra Campana {{unité|310|m}}, Punta di Vitellagiu {{unité|320|m}}, Punta di Tizzoli {{unité|338|m}}) et une ligne de hauteurs passant par Bocca di Serra ({{unité|365|m}}), Cima Santa Catalina ({{unité|533|m}}), Pointe de Torricella (ancienne station radar de l'Armée de l'air) culminant à {{unité|562|m}}, Monte Poggiu ({{unité|504|m}}), cima d'Albucetta ({{unité|491|m}}), cima Santa Chiara ({{unité|459|m}}) et Punta di Colombara ({{unité|510|m}}), qui la séparent d'[[Ersa]] et [[Rogliano]]. Ces montagnes forment une vaste vallée côtière. Au sud, elle est séparée de [[Morsiglia]] par la plus grande partie du cours du ruisseau Guadi<ref>{{Lien web |titre=Sandre Code Y7420500 |url=http://services.sandre.eaufrance.fr/References/1.0.0/References.php?service=References&version=1.0.0&request=getReferenceElements&outputFormat=text/xhtmlv2&outputSchema=&CdReferentiel=CEA&Filter=%3CFilter%3E%3CCdSandre%3EY7420500%3C/CdSandre%3E%3C/Filter%3E |site=eaufrance.fr |consulté le=}}.</ref> qui est situé depuis sa source jusqu'à l'embouchure sur Morsiglia.
+<br />Sa façade littorale s'étend avec des côtes accores, de Punta di Corno di Becco (au nord du Capo Bianco (''Capi Biancu'')) au nord, jusqu'à la plage de galets de Mute (Morsiglia) au sud. Elle inclut l'île de [[Îlot de Capense|Capense]] (réserve ornithologique). Le petit port de pêche de Centuri est l'un des rares abris de la côte occidentale du Cap Corse.
+
+=== Hydrographie ===
+Huit petits cours d'eau côtiers prennent naissance sur son territoire, sur le versant occidental de la dorsale du Cap Corse (ou Serra). Ils ont tous tributaires de la [[mer Méditerranée]]. Les sept premiers ci-dessous ont leur source sur la commune, ne sont pas référencés au [[Service d'administration nationale des données et référentiels sur l'eau|SANDRE]] mais apparaissent sur la carte Géoportail/Parcelles cadastrales. Du nord au sud ils sont : 
+* ''fiume Sundarelli (ruisseau de Sundarelli)
+* ''fiume L'acqua all'Angiu''' (ruisseau de L'acqua all'Angio), source au sud de la punta di Vitellaggiu, {{unité|340|m}} d'altitude ;
+* ''fiume Tizzoli'', source à {{unité|310|m}}, à l'est de la pointe de Tizzoli ({{unité|300|m}}) ;
+* ''fiume Bolzaja'', (ruisseau de Bolzaja), source à {{unité|310|m}} d'altitude, au sud-est de la pointe de Tizzoli ;
+* ''fiume Serella'', source à {{unité|310|m}} d'altitude, au nord-ouest du hameau de [[#Cannelle|Cannelle]] ; son embouchure se situe entre la Cala del Pesce au nord et le Capu Callarone au sud ;
+* ''fiume Pietralunga'', (ruisseau de Pietra longa), qui porte en amont le nom de ruisseau d'Acquatella ; il a source au sud de Cannelle et son embouchure au nord du port de Centuri ; il est alimenté par le ruisseau d'Ortale (rd) ;
+* ''fiume Canapaju'' ou ruisseau de Canapajo (code européen : FRER11682) ; sa source se trouve à {{unité|170|m}} d'altitude sous [[#Orche|Orche]], au lieu-dit Chiosare, et son embouchure au sud du port de Centuri. Il alimente un réservoir d'eau ; il reçoit les eaux de son affluent le ruisseau de Palombese (rg) ou ruisseau de Campo en amont. Sa source se situe à {{unité|420|m}} d'altitude au sud de la pointe de Torricella ([[Ersa]]).
+* ''fiume Guadi'' (ruisseau Guadi)<ref>{{Sandre|Y7420500)|Ruisseau Guadi|consulté le=6 août 2014}}.</ref>, long de {{unité|3.6|km}}, délimite Centuri et [[Morsiglia]]. Il a son embouchure à [[#Mute|Mute]].
+
+=== Climat et végétation ===
+Du fait de sa situation au nord du Cap Corse, la commune est soumise à des vents forts et assez fréquents tels le [[libeccio]] souvent mêlé au ponant (''punente''), la ''tramuntana'' et les traînes de mistral. Les écarts thermiques y sont modérés. Au Cap Corse, l'hiver est plus chaud et l'été plus tempéré que sur le restant du littoral de l'île, sous l'effet de la mer qui réchauffe les températures. En été soufflent les brises (''ventulellu''), celles de mer (''ambata'' ou ''mezudiornu'') entre 10 et 16 heures, et celles de terre (''muntese'' ou ''terranu'') dès la nuit venue. Jadis elles étaient utiles pour permettre aux navires à voile de gagner le large. En hiver il ne gèle quasiment pas sur le littoral. Les étés sont en général secs. 
+ 
+La couverture végétale est un [[maquis (botanique)|maquis]] bas incluant des [[chêne vert|chênes verts]], des [[arbousier]]s, des [[Pistachier lentisque|lentisque]]s, des épineux, des [[Andromeda (genre)|bruyère]]s, des [[ciste]]s, quelques [[câprier]]s, etc. Sur de nombreuses et étroites terrasses<ref group="Note">Une terrasse de culture se nommait une ''lènza'' (latin ''linea'' signifiant "ligne"). La ''Presa'', du latin populaire ''prensionem'' appréhendé, est une terre prise au maquis</ref> autrefois cultivées en [[Viticulture|vigne]], [[cédrat]] et [[Orge commune|orge]] principalement, aujourd'hui abandonnées, le maquis a repris ses droits. Il est sculpté par les vents en bordure de mer. L'exposition étant importante, le maquis présente tôt en été des couleurs roussies et il est très facilement inflammable.
+
+Comme sur tout le littoral de la côte occidentale, on remarquera ici aussi, accrochés aux pentes rocailleuses du littoral, la présence de nombreux [[agave]]s et [[figuier de Barbarie|figuiers de Barbarie]].
+
+=== Voies de communication et transports ===
+==== Accès routiers ====
+'''Centuri''' est traversée par la route [[Route du bord de mer corse#Le Cap Corse|D 80]], depuis le col de la Serra ({{unité|365|m}}) au nord en direction de [[Morsiglia]] au sud en passant par [[#Camera|Camera]], principal village de la commune de Centuri.
+Une "corniche", la D 35, et divers "chemins" classés entretenus desservent les villages et hameaux de la commune. La D 35 fait jonction avec la D 80 à Camera et à [[Morsiglia]] et se poursuit jusqu'à [[Meria]] sur la côte orientale du Cap. Longue de {{unité|8.5|km}} (plus {{unité|13|km}} jusqu'à [[Meria]]), sinueuse, elle passe devant la mairie de Centuri qui est située entre Orche et Merlacce.
+
+Si la commune ne dispose pas de station-service pour se ravitailler, il faut se rendre soit à Morsiglia (à 4&nbsp;km), soit à Valle ([[Pino]]) (à {{unité|15|km}}), seules stations d'essence de la côte occidentale du Cap avant St Florent, soit à [[Macinaggio]] ([[Rogliano|Marine de Rogliano]]) à {{unité|18|km}} au nord de la côte Est., soit à Santa Severa (Marine de Luri),
+
+==== Transports ====
+Le port de Centuri trop exigu ne permet pas de recevoir des bateaux de la grande plaisance. En été, de nombreux navires trouvaient un mouillage abrité dans la petite « baie » située entre l'île de Capense et la côte. Cet abri est désormais officiellement interdit, pour protéger des herbiers de posidonies et des nacres présents dans les fonds marins de cette baie. Le Parc Naturel Marin a déposé un décret en ce sens. De plus, la création de la réserve des îles du Cap Corse interdit accès sur l'îlot et les rochers qui le compose et le mouillage à moins de 10 mètres de l'île de Capense.
+
+Une compagnie de promenades en mer relie le port de Centuri à Barcaggio et Macinaggio.
+
+Centuri est distant, par route, de {{unité|50|km}} du port de commerce de [[Bastia]], de {{unité|51|km}} de la gare des [[Chemins de fer de la Corse|CFC]] de [[Gare de Bastia|Bastia]] et de {{unité|71|km}} de l'[[aéroport de Bastia Poretta]].
+
+== Urbanisme ==
+=== Typologie ===
+Au {{date|1er janvier 2024}}, Centuri est catégorisée commune rurale à habitat dispersé, selon la nouvelle grille communale de densité à sept niveaux définie par l'Insee en 2022<ref>{{Lien web |titre=La grille communale de densité |url=https://www.insee.fr/fr/information/6439600 |site=insee,fr |date=28 mai 2024 |consulté le=27 juin 2024}}.</ref>.
+Elle est située hors unité urbaine<ref name=meta-insee>{{Métadonnées Commune|2B086|centuri|Centuri}}</ref> et hors attraction des villes<ref name="AAV2020">{{Lien web |titre=Base des aires d'attraction des villes 2020. |url=https://www.insee.fr/fr/information/4803954 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>{{,}}<ref name="AAV20202b">{{Lien web |auteur=Marie-Pierre de Bellefon, Pascal Eusebio, Jocelyn Forest, Olivier Pégaz-Blanc et Raymond Warnod (Insee) |titre=En France, neuf personnes sur dix vivent dans l’aire d’attraction d’une ville |url=https://www.insee.fr/fr/statistiques/4806694 |site=insee.fr |date=21 octobre 2020 |consulté le=27 juin 2024}}.</ref>.
+
+La commune, bordée par la [[mer Méditerranée]], est également une commune littorale au sens de la loi du {{date-|3 janvier 1986}}, dite [[loi littoral]]<ref>{{Lien web |titre=Les communes soumises à la loi littoral. |url=https://www.observatoire-des-territoires.gouv.fr/kiosque/zonage-les-communes-soumises-la-loi-littoral |site=www.observatoire-des-territoires.gouv.fr |date=2021 |consulté le=27 juin 2024}}.</ref>. Des dispositions spécifiques d’urbanisme s’y appliquent dès lors afin de préserver les espaces naturels, les sites, les paysages et l’[[écologie|équilibre écologique]] du [[littoral]], tel le principe d'inconstructibilité, en dehors des espaces urbanisés, sur la bande littorale des {{nb|100|mètres}}, ou plus si le [[plan local d’urbanisme]] le prévoit<ref>{{Lien web |titre=Loi relative à l’aménagement, la protection et la mise en valeur du littoral. |url=https://www.cohesion-territoires.gouv.fr/loi-relative-lamenagement-la-protection-et-la-mise-en-valeur-du-littoral |site=www.cohesion-territoires.gouv.fr |consulté le=27 juin 2024}}.</ref>.
+
+=== Occupation des sols ===
+L'occupation des sols de la commune, telle qu'elle ressort de la [[base de données]] [[Europe|européenne]] d’occupation [[biophysique]] des sols [[Corine Land Cover]] (CLC), est marquée par l'importance des forêts et milieux semi-naturels (91,9 % en 2018), une proportion sensiblement équivalente à celle de 1990 (93,1 %). La répartition détaillée en 2018 est la suivante : 
+milieux à végétation arbustive et/ou herbacée (59,7 %), espaces ouverts, sans ou avec peu de végétation (17,2 %), forêts (15 %), zones agricoles hétérogènes (3 %), zones urbanisées (2,9 %), eaux maritimes (2,2 %)<ref name="CLC">{{Lien web |titre=CORINE Land Cover (CLC) - Répartition des superficies en 15 postes d'occupation des sols (métropole). |url=https://www.statistiques.developpement-durable.gouv.fr/corine-land-cover-0 |site=le site des données et études statistiques du ministère de la Transition écologique. |consulté le=28 mai 2021}}.</ref>. L'évolution de l’occupation des sols de la commune et de ses infrastructures peut être observée sur les différentes représentations cartographiques du territoire : la [[carte de Cassini]] ({{s-|XVIII}}), la [[carte d'état-major]] (1820-1866) et les cartes ou photos aériennes de l'[[Institut national de l'information géographique et forestière|IGN]] pour la période actuelle (1950 à aujourd'hui)<ref group=Carte>{{Lien web |auteur=IGN |titre=Évolution comparée de l'occupation des sols de la commune sur cartes anciennes |url=https://remonterletemps.ign.fr/comparer/basic?x=9.36972222222&y=42.9611111111&z=14&layer1=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&layer2=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&mode=doubleMap |site=remonterletemps.ign.fr |consulté le=15 juillet 2023}}.</ref>.
+[[Fichier:2B086-Centuri-Sols.png|vignette|redresse=1.4|centre|alt=Carte en couleurs présentant l'occupation des sols.|Carte des infrastructures et de l'occupation des sols de la commune en 2018 ([[Corine Land Cover|CLC]]).]]
+
+=== Camera ===
+[[Fichier:Centuri Camera.jpg|vignette|Le village de Camera dominé par l'église Saint-Sylvestre et son clocher.|alt=]]
+Camera (en corse ''A Càmera'') est le principal village de piémont de la commune (près de 50 habitants l'hiver). Du haut de ses {{unité|233|mètres}} d'altitude, il est le plus haut lieu habité de la commune et le seul traversé par la route D80 qui fait le tour du Cap Corse. Camera, mot qui vient du grec ''kamarà'' signifiant « maison voûtée », est parfois appelé ''Corte-Camera'', le petit hameau de Corte se situant juste en dessous.
+<br>Dominant le village et l'ensemble de la commune, on y trouve l'ensemble paroissial qui comprend l'église à coupole Saint-Sylvestre ({{s|XVI|e}} ; début {{s|XIX|e}}), la chapelle de la [[Confrérie]] Sainte-Croix (''Cunfraterna Santa Croce'') dédiée à l'[[Immaculée Conception]] et le clocher, ensemble classés [[Monument historique (France)|Monuments historiques]].
+Près de l'église, se situe la monumentale chapelle funéraire des [[Leonetto Cipriani|Cipriani]] ({{s|XVI|e}}).
+
+À droite de l'église, se situe le monument aux morts de 1914 - 1918.
+
+=== Cannelle ===
+[[Fichier:Centuri-Ortinella.jpg|vignette|Le village de Cannelle.|alt=]]
+{{Citation bloc|Voici quels sont dans le Cap-Corse les lieux habités. En commençant par la côte extérieure, on rencontre Centuri qui est dans une vallée bien peuplée ; il renferme quatre villages parmi lesquels les Cannelle, dont parle Ptolémée.|[[Agostino Giustiniani|{{Mgr}} Giustiniani]] in ''Dialogo nominato Corsica'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse, Description de la Corse'' - Tome I, {{p.|7}}}}
+Cannelle (en corse ''E Cannelle''), vieux village médiéval, perché, typique, est accroché sur la pente entre le « moulin Mattei » sur la crête et la marine de Centuri. Il est desservi par la "Via", sa voie centrale pavée à l'antique. Au fond du village, la vieille tour pisane du {{s|XI|e}} où [[Pascal Paoli|Paoli]] séjourna (propriété privée), a été réaménagée ; le village qui présente tous ses toits en lauze, a été restauré en respect de l'existant. Subsistent encore quelques habitations en ruine. Près de l'antique chapelle ''San Ghjacumu'' se trouvent les restes d'une autre tour.
+On accède à Cannelle par une petite route en cul-de-sac depuis sa jonction avec la D 35 au village d'Orche.
+Le village recèle une remarquable source dont la fontaine fut restaurée au {{s|XIX|e}} au pied d'une paroi schisteuse érodée. Son accès par la "Via", est fléché au terminus de la route goudronnée menant au village.
+
+=== Orche ===
+Le village d'Orche (en corse ''L'Orche'') était autrefois nommé Orca. La chapelle de la Sainte-Trinité fut probablement reconstruite au {{s-|XVIII|e}} sur les fondations d'une précédente chapelle ; elle renferme un retable classé.
+Sous le village se dresse l'ancienne chapelle Santa Maria.
+Orche est la patrie de Don Santo Antomattei, marin qui navigua longtemps en [[Amérique centrale]], devint noble d'[[Espagne]] en [[1755]] par le roi [[Ferdinand VI d'Espagne|Ferdinand VI]] et se retira à [[Livourne]].
+La mairie y est installée ainsi que l'association ''U Campanile di Centuri'' (déclarée le 4 juillet 2002) organisatrice des festivités et des manifestations sportives ou socioculturelles locales.
+
+=== Ortinola ===
+[[Fichier:Centuri château de Bellavista à Ortinola.jpg|vignette|Château de Bellavista.|alt=]]
+Ortinola (en corse ''L'Artìnula''), groupé autour de la chapelle Saint-Roch (''San Roccu''), fut mis à sac et brûlé en [[1563]] par les [[Turquie|Turcs]] conduits par Mammi Pacha dit ''Mammi Corsu'' (de son vrai nom Filippu Arbellara), renégat originaire de [[Pino]], ce qui fut l'occasion d'une belle résistance de Zaccagnino, dans la tour centrale du village.
+Le général comte [[Leonetto Cipriani]] y fit construire à la fin du {{s-|XIX|e}} un château néo-médiéval, aujourd'hui restauré. 
+
+Le philosophe [[Henri Joly (philosophe)|Henri Joly]], spécialisé dans la philosophie platonicienne, possédait une résidence secondaire dans le hameau d'Ortinola. Il trouve la mort le 22 août 1988 près de sa maison, sur la plage du "Cimetière aux ânes", emporté par les vagues. Sa femme, Françoise Joly, retrace sa mort dans son livre ''Ragamù'', publié en janvier 2002.
+
+=== Bovalo ===
+Le hameau de Bovalo (en corse ''Bolvalu'') se situe à 50 m au nord-ouest et en contrebas de Camera. Les maisons du bas sont ruinées. L'accès à ce hameau se fait par un chemin non carrossable, aboutissant à la [[Chapelle Sainte-Anne de Bovalo|chapelle Sainte-Anne]].
+
+=== Merlacce ===
+Le petit hameau se situe sur la route départementale D 35, entre Camera et Orche. Près de la chapelle Saint-Michel, la famille de Franceschi, marquis de Sedilo au {{s|XX|e}}, transforma en château l'ancienne tour quadrangulaire des Preziosi par l'ajout d'un [[pastiche]] [[Moyen Âge|médiéval]]. A {{unité|250|m}} au nord de ce curieux château, se trouve le petit hameau de Trelu dominé par une tour carrée ruinée.
+
+=== Centuri-port ===
+[[Fichier:Centuri-marina-1.jpg|vignette|Port de Centuri vue vers le Sud.|alt=]]
+Centuri-port est le nom de la marine de Centuri, une marine aux maisons anciennes aux toits de [[lauze (pierre)|lauze]]s, et des rues pavées. Le port occuperait la partie littorale du site romain de la "Centurinum Civitas" d'après les quelques faibles traces trouvées en remontant, à partir du pont de Pastricciola et aux lieux-dits "Cività" et "Palombese". Le site du port et l'[[îlot de Capense]], fortifiés vers le {{s|XII|e}} ou le {{s|XIII|e}}, étaient surveillés par la [[tour génoise]] ronde encore visible à la marine, non loin de la chapelle Saint-Antoine ; elle serait un vestige du château des "Motti". De nos jours les principaux commerces :
+hôtels, restaurants, épicerie et boutiques de souvenirs, se trouvent à Centuri-port même, ouverts uniquement en période estivale.
+
+Sur l'îlot de Capense, la chapelle médiévale de Santa-Maria-Maddalena est aujourd'hui en ruines. La structure générale du port date du [[Second Empire]], la flotte britannique ayant brûlé le précédent, ainsi que celui de [[Macinaggio]] en [[1794]].<br />
+Durant la période estivale, chaque année le centre et le contour de la marine est en zone piétonne de {{Heure|10|30}} à {{Heure|4}} du matin.
+
+=== Mute ===
+Petit hameau à l'extrême sud du littoral de Centuri, Mute est « à cheval » sur Centuri et [[Morsiglia]]. Il est traversé par le ruisseau Guadi. Construit au fond d'une petite crique, il est bordé par une plage de galets entrecoupée de rochers acérés.
+
+== Toponymie ==
+{{...}}
+Le nom [[Corse (langue)|corse]] de la commune est ''{{langue|co|Cinturi}}'' {{API|/t͡ʃinˈturi/}}. Ses habitants sont les ''Cinturesi''.
+
+== Histoire ==
+[[Fichier:Centuri port.JPG|vignette|Le Port de Centuri vue vers le Nord.|alt=]]
+=== Antiquité ===
+Au {{Ier siècle av. J.-C.}}, il existait déjà un port du nom de ''Centurinum Civitas''. [[Ptolémée]] cita également un port du nom de "Centurinon".
+
+Centurinum aurait existé déjà six siècles {{av JC}} et était relié à Macinaggiu ([[Rogliano]]) par une voie romaine passant au col de Cataro (''collu di u Cataru'' - {{unité|192|m}}) situé au nord de Granaggiolo ([[Ersa]]).
+
+=== Moyen Âge ===
+[[Fichier:Centuri Canelle la via 2.jpg|vignette|Cannelle, venelle dans le village médiéval.|alt=]]
+De la fin du {{s-|IX|e}} à [[1197]], Centuri a été le domaine de la famille seigneuriale Peverelli soutenus par la république de Gênes, puis de [[1198]] à [[1248]] aux Avogari qui l'ont cédée à [[Ansaldo da Mare]].
+
+Au {{s-|XIII|e}} l'île de Capense fut fortifiée. En [[1268]], les Avogari et leurs alliées [[Famille Da Mare (Gênes)|Da Mare]] y furent assiégés par [[Sinucello Della Rocca]], vainement par manque de bateaux.
+
+Au {{s-|XIV|e}}, Centuri est constitué en [[apanage]] par Galeotto da Mare pour son fils naturel Crescione, - Nicolas fils de Crescione héritera de Morsiglia avant d'être peu après aussi seigneur de Centuri, avant d'entrer en [[1431]], dans le fief de [[Rogliano#San Colombano de Rogliano|San Colombano]], des [[Famille Da Mare (Gênes)|Da Mare]].
+
+En [[1563]] le village d'Ortinella est brûlé par des forces de l'armée Algérienne commandées par Mammi Pacha dit [[Mami Corso]].<br>En [[1592]] [[République de Gênes|Gênes]] impose son administration sur le nord du Cap Corse, au détriment des da Mare.
+Ainsi naît la ''Provincia di Capo Corso'', d'obédience génoise, succédant à l'État feudataire des Da Mare-Negroni.
+
+Vers [[1600]], communauté de la seigneurie Da Mare, Centuri était peuplée d'environ {{nombre|700}} habitants. Les lieux habités étaient ''Trello, Bovalo, le Merlacce, Lorche, la Casanova, Ortinola, Orneto, Camera, le Casevecchie, le Camelle''.
+
+=== Les temps modernes ===
+[[Fichier:Centuri-panorama jetée.jpg|vignette|redresse=2|Jetée du port de Centuri.|alt=]]
+Au {{s-|XVII|e}}, Centuri était après [[Brando (Haute-Corse)|Erbalunga]], le deuxième port le plus actif de Corse, avec une centaine de marins, de nombreux bateaux et entrepôts (''magazzini''). Trois familles parviennent à la fortune et à la noblesse : les Cipriani et les Napollone grâce au commerce, et les Franceschi armateurs, officiers de marine, amiraux au service de la [[Toscane]], du Pape ou de la France.
+
+Au {{s-|XVIII|e}}, un généreux bienfaiteur fait construire d'une jetée pour la protection du port.
+
+Petit Port de commerce florissant, les importations portaient sur les produits indispensables à la vie quotidienne et au commerce tels que : grains, sel, planches, chaux, ustensiles, vêtements et récipients en terre cuite. Les exportations concernaient : vin, huile, agrumes, bois, céréales, écorces de tannage, bétail et cocons de soie.
+
+[[Fichier:Centuri les canons du port.jpg|vignette|Les vestiges des canons du port.]]
+* 1757 - [[Pascal Paoli]] décide de faire du port de pêche de Centuri, un port de guerre.
+* 1767 - En mai, Paul Mattei natif de Centuri dirige un corps expéditionnaire composé de Corses et Capicorsins et enlève l'île de [[Île de Capraia|Capraia]] à [[République de Gênes|Gênes]].
+* 1789 - La Corse fait partie du royaume de France.
+* 1790 - Avec la [[Révolution française]] est créé le département de Corse - Préfecture Bastia. La province du Cap Corse est supprimée et divisée en quatre cantons : Capobianco, Seneca, Santa Giulia et Sagro. Rogliano perd son tribunal qui est transféré à Bastia.
+* 1791 - Pascal Paoli transfère à [[Corte]] l'évêché.
+* 1793 - Les départements Golo - l'actuelle Haute-Corse - et du Liamone - l'actuelle Corse-du-Sud - sont créés. Centuri qui a toujours gardé son nom, appartient à la pieve de Capobianco. Celle-ci devient le canton de Capobianco. Paris déclare [[Pascal Paoli|Paoli]] hors-la-loi.
+* 1794 - En février, le port de Centuri, ainsi que Macinaggio sont incendiés par une flottille de l'amiral anglais [[Alexander Hood (1er vicomte Bridport)|Samuel Hood]].
+* 1801 - La commune de Centuri fait partie du canton de Capobianco dans le département du Golo.
+* 1812 - Chaque paroisse doit ouvrir un cimetière, les morts ne sont plus inhumés dans les églises.
+* 1828 - Le canton de Capobianco prend le nom de canton de Rogliano<ref name="Cassini" />
+* 1833 - La langue française remplace la langue italienne.
+
+Au {{s-|XIX|e}}, la culture du [[cédrat]]ier s'avère très lucrative. Depuis, le déclin rapide de l'agriculture locale a fait disparaître les vergers et le vignoble avec {{unité|175|ha}} de vigne en 1790, pratiquement plus rien aujourd'hui, en s'accompagnant d'un dépeuplement sensible de la population - 720 habitants en [[1852]], mais inférieur à celui de certaines communes limitrophes, en particulier après la [[Première Guerre mondiale]], fait classique en Corse.
+
+Centuri fut à l'époque de la Nation corse indépendante, l'arsenal de la marine nationale corse de Pasquale Paoli.
+
+=== Époque contemporaine ===
+[[Fichier:Centuri monument aux morts.jpg|vignette|Monument aux morts au hameau de Camera.|alt=]]
+
+* 1954 - Les communes de [[Ersa]], [[Morsiglia]], [[Rogliano]], [[Tomino]] et Centuri forment toujours depuis cette date le canton de Rogliano. La commune de Centuri compte 275 habitants.
+* 1973 - Le [[canton de Capobianco]] est créé avec la fusion imposée des anciens cantons de Rogliano et de [[Luri]]. De fait, Centuri se trouve dans le nouveau canton de Capobianco - chef-lieu Rogliano.
+* 2025 - Joseph Micheli, maire de la commune, est reconnu coupable de « faux et usage de faux » pour de fausses délibérations du conseil municipal et est condamné à 5 ans d’inéligibilité<ref>https://www.mediapart.fr/journal/fil-dactualites/120325/cinq-ans-d-ineligibilite-pour-un-ex-maire-de-corse-reconnu-coupable-de-faux-et-usage-de-faux</ref>.
+
+== Politique et administration ==
+[[Fichier:Centuri Corse française.jpg|vignette|Plaque commémorative du 31 Décembre 1938.|alt=]]
+=== Tendances politiques et résultats ===
+{{Article connexe|Élections municipales de 2014 en Haute-Corse}}
+{{…}}
+
+=== Liste des [[maires]] ===
+{{ÉluDébut|Titre=Liste des maires successifs}}
+|align=center|avant [[1988]]||align="center"|1989||align="center"|Jean-Paul Antonsanti||align="center"|[[Parti communiste français|PCF]]
+|-
+|-
+| align=center| [[mars (mois)|mars]] [[1989]] ||align="center"|2001 ||align="center"|Pierre Carrara||align="center"| [[Parti communiste français|PCF]] || 
+|-
+|-
+| align=center| [[mars (mois)|mars]] [[2001]] ||align="center"| 2014 ||align="center"|Joseph Micheli ||align="center"| [[Nationalisme corse|Nationaliste]] || 
+|-
+|-
+| align=center| [[mars (mois)|mars]] [[2014]] 
+|| [[2020]]
+||David Brugioni 
+|| [[Régionalisme (politique)|REG]] ||Employé
+|-
+|-
+| align=center| [[2020]] 
+|| en cours
+|| Pierre Rimattei
+||
+|||-
+{{ÉluDonnées}}
+{{ÉluFin}}
+
+== [[Population]] et société ==
+=== Démographie ===
+<!--Le paragraphe que vous essayez de modifier est rédigé automatiquement par un modèle. 
+Veuillez insérer votre texte après {{Population de France/section}} -->
+
+{{Population de France/section}}
+
+=== Manifestations culturelles et festivités ===
+==== Fêtes et loisirs ====
+* Le sentier des Douaniers relie Centuri à Macinaggio en longeant les côtes Nord du Cap Corse.
+* Il existe un centre de plongée sous marine, ouvert durant la saison touristique.
+
+== Économie ==
+[[Fichier:Centuri-anciens moulins.jpg|vignette|left|Vestiges d'un ancien moulin à Bocca di la Serra.|alt=]]
+[[Fichier:Centuri-Débarquement de pêche.jpg|vignette|Retour de pêche.|alt=]]
+Centuri est le premier port français de pêche à la [[Palinuridae|langouste]]. On y pêche également divers poissons et du corail, ce qui le maintient au première rang dans le [[Cap Corse]].
+<br />Il y a eu jusqu'à {{nombre|20}} pêcheurs au siècle dernier. Ils pratiquaient la pêche côtière, ramenant [[Palinuridae|langoustes]] et poissons dits « nobles » ([[Mullus surmuletus|rouget]]s, [[Pagellus|pageots]], [[Muraenidae|murènes]], [[Dentex dentex|denti]]s). De nos jours si la pêche à la langouste reste la principale activité du secteur, certains préfèrent la pêche aux [[Thunnus thynnus|thonidé]]s. En 1758, Une tonnara était installée au voisinage de l’îlot de Capense.
+
+En 1757, le port avait connu une activité accrue avec la décision de Pascal Paoli d'en faire une base militaire, avec chantier naval et arsenal.
+
+Au {{s-|XVIII|e}} la commune prospérait du commerce, de son agriculture et de la pêche. Il y avait {{unité|30|ha}} d'[[Olivier européen|oliviers]] et {{unité|171|ha}} de vigne. On semait {{unité|250|ha}}, principalement en [[Orge commune|orge]] et un peu en [[Blé tendre|froment]].
+<br />Il y avait alors 4 moulins à vent, tous ruinés de nos jours. Un moulin situé à environ {{unité|500|m}} au nord du port est visible depuis la jetée. Un autre se trouvait à une vingtaine de mètres d'altitude sur la colline au sud du port. Les deux derniers, voisins, se dressent encore sur la crête à proximité du col de la Serra.
+ 
+Centuri avait un cheptel de {{nombre|450}} têtes de gros bétail, chèvres et ânes essentiellement<ref name="Tardy_1994" />.
+
+De nos jours la vigne a entièrement disparu de la vallée. Les dernières cultures comme l'olivier demeurent traditionnelles et à caractère familial.
+<br>Centuri vit essentiellement du tourisme en période estivale. Commerces de restauration et d'hôtellerie n'ouvrent que pour la saison. Les spécialités proposées dans les établissements sont essentiellement basées sur des produits pêchés localement.
+
+== Culture locale et patrimoine ==
+Centuri compte deux châteaux et plusieurs tours génoises, dont une sur le littoral. En [[1530]], le Cap Corse comptait déjà 10 tours. Elle en aura 30 en [[1730]]. Centuri abrite également de nombreuses chapelles et églises.
+
+=== Lieux et monuments ===
+* Monument aux morts
+* Moulin Mattei - Au col de la Serra ''Bocca di a Serra'' - à {{unité|365|m}} d'altitude, « à cheval » sur [[Ersa]] et Centuri, une courte piste accessible à pied monte jusqu'au Moulin Mattei  à {{unité|404|m}}, qui est un remarquable belvédère sur la pointe du [[Cap Corse]], l'ensemble des villages et hameaux d'[[Ersa]] et de Centuri, la [[Giraglia]], la côte occidentale du Cap et bien sûr à l'ouest la [[mer Méditerranée]], au nord la [[Mer Ligure]] et à l'est la [[Mer Tyrrhénienne]]. La vue embrasse les sommets du nord de la chaîne centrale ([[Monte Padro]], [[Monte Cinto]]...) et le littoral [[Balagne|balanin]] jusqu'à la [[Revellata]].
+
+[[Fichier:Centuri fontaine de Cannelle.jpg|vignette|La fontaine de Cannelle.|alt=]]
+* Fontaine de Cannelle, située au pied d'une remarquable falaise schisteuse creusée par l'érosion. Elle est indiquée « Source » sur un panneau au terminus de la route d'accès au village de Cannelle.
+
+==== Le château de Bellavista à Ortinola ====
+Le général comte [[Leonetto Cipriani]] qui fut [[Consulat (diplomatie)|consul]] de [[Sardaigne]] à [[San Francisco]], gouverneur général des [[Romagne (Italie)|Romagne]]s, ami de [[Victor-Emmanuel II de Savoie|Victor-Emmanuel II]] et de [[Napoléon III]], fit construite ce château de style médiéval à la fin du {{s-|XIX|e}}. D'origine [[Florence|florentine]], les Cipriani s'installèrent en Corse au {{s-|XVI|e}}. Il est actuellement la propriété du sénateur [[Philippe Marini]]<ref>Le canard enchaîné N°4825 du mercredi 17 avril 2013</ref>.
+
+==== Le port de Centuri ====
+Au [[Moyen Âge]], Babilano da Mare, fils de [[Famille Da Mare (Gênes)|Galeotto]], avait fait construire vers 1348 un château au port de Centuri qui faisait partie de sa seigneurie - château de le Mute ou ''li Muti''<ref>[[Giovanni della Grossa]] in ''Chronique'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse'' - Tome I, {{p.|198}}.</ref>. Une tour avait été édifiée {{citation|en face des Mute, l'île de Centuri, très petite et séparée de terre par un canal si étroit qu'une ''tarchia'' peut à peine y passer}}<ref>[[Giustiniani (famille)|Agostino Giustiniani]] in ''Description de la Corse'', traduction de l'[[Lucien Auguste Letteron|Abbé Letteron]] in ''Histoire de la Corse'' - Tome I, {{p.|5}}.</ref>.
+ 
+De nos jours, le petit port de pêche est un véritable attrait touristique en période estivale. Il est réservé aux pêcheurs et aux locaux, les infrastructures ne permettant pas l'accueil de plaisanciers visiteurs. Hors saison touristique qui va bon an mal an des vacances scolaires de Pâques jusqu'à la fin septembre/mi-octobre, aucun commerce n'y est ouvert.
+
+Le port est en zone piétonne de 10 h 30 à 4 h du matin durant la période estivale. Une grande aire de stationnement existe à la sortie sud de la marine.
+
+<gallery mode="packed-hover">
+Fichier:Centuri-marina-10.jpg|Vue sur la marina.
+Fichier:Centuri-marina-5.jpg|Vue sur le quai, partie sud.
+Fichier:Centuri-marina-6.jpg|Vue sur le quai, partie sud.
+Fichier:Centuri-marina-9.jpg|Vue sur le quai, partie nord.
+</gallery>
+
+==== L'île de Capense ====
+[[Fichier:Centuri-îlot de Capuse.jpg|vignette|Vue sur l'île de Capense.|alt=]]
+{{article détaillé|Îlot de Capense}}
+On la nomme aussi '''îlot de Capuse'''. D'une superficie de {{unité|2.5|ha}}, elle a été détachée du Cap Corse par l'érosion marine. Elle avait été fortifiée au {{s-|XIII|e}}. En 1268, faute de navires, [[Sinucello Della Rocca]] avait assiégé en vain l’îlot où s'étaient réfugiés les Avogari et leurs alliées Da Mare.<br />
+En 1757, [[Pascal Paoli]] y avait fait établir un chantier naval.
+
+De nos jours, il ne reste plus sur l’îlot que les vestiges de la chapelle Santa Maria Maddalena.
+
+==== Les tours génoises ====
+[[Fichier:Centuri-tour.jpg|vignette|Vue sur la tour du port.|alt=]]
+* Tour de la marine, ruinée. Elle faisait partie des nombreuses tours de guet que les habitants ont dû construire à leurs frais dès la deuxième moitié du {{s-|XV|e}}. En effet, pour rassurer la population qui était souvent pillée par les [[Barbaresque]]s, les [[République de Gênes|Génois]] qui avaient inféodé la Corse à l'[[Office de Saint Georges]] une banque privée, avaient imposé la construction de ces tours littorales.
+* La tour de Capu Biancu ruinée. Cette tour de guet avait été édifiée au {{s-|XVII|e}} à {{unité|3|km}} de la marine, au lieu-dit Capu Biancu, pour prévenir les habitants de l'arrivée des [[Barbaresque]]s.
+* Jadis une tour existait aussi au hameau de Canelle. Cette tour a été transformée depuis.
+
+==== Ensemble paroissial Saint-Sylvestre ====
+Le remarquable ensemble se situe sur les hauteurs du hameau de Camera, au-dessus de la D 80 et comporte de haut en bas : 
+* L'[[Église (édifice)|église]] Saint-[[Sylvestre Ier|Sylvestre]], mentionnée en 1646. Menaçant la ruine, elle fut reconstruite en 1821. Ses façades sont restaurées depuis 2012.
+* Le clocher carré séparé de l'église Saint-Sylvestre. Les éléments protégés sont le clocher carré et le décor intérieur des {{s-|XVI|e}} - {{s-|XIX|e}}, peints par Paul Prefizzi. L'ensemble étant propriété de la commune, a été inscrit [[Monument historique (France)|MH]] le 9 juillet 1996<ref>{{Base Mérimée|PA2B000001}}.</ref>.
+* La chapelle de la confrérie des pénitents de la Sainte-Croix, mentionnée en 1530, puis en 1646. Sa façade est à fronton triangulaire. C'est l'édifice est en mauvais état. Des travaux sont en cours. Sur la façade principale, une plaque commémorative « Vive la Corse française » a été apposée à la veille de la [[Seconde Guerre mondiale]].
+
+<gallery mode="packed-hover">
+Fichier:Centuri Ensemble Saint-Sylvestre à Camera.jpg|l'Ensemble paroissial.
+Fichier:Centuri église Saint-Sylvestre.jpg|l'Église Saint-Sylvestre.
+Fichier:Centuri clocher église Saint-Sylvestre.jpg|Le Clocher de église Saint-Sylvestre.
+Fichier:Centuri chapelle de confrérie et clocher église Saint-Sylvestre.jpg|La Chapelle de la confrérie et le clocher.
+Fichier:Centuri chapelle de la confrérie des Pénitents de la Sainte-Croix.jpg|La Chapelle de la confrérie.
+</gallery>
+
+==== Autres patrimoine religieux ====
+* [[Chapelle]] de la Sainte-[[Trinité (christianisme)|Trinité]] à Orche. Elle recèle un [[triptyque]] sur bois du {{s-|XVI|e}} représentant ''la [[Trinité (christianisme)|Trinité]] entre la [[Vierge Marie]] et Saint [[Jean le Baptiste|Jean-Baptiste]]. Ce retable est classé [[Monument historique (France)|MH]] le 21 novembre 2005<ref>{{Base Palissy|PM2B000767}}.</ref>.''
+* Chapelle Saint-[[Antoine le Grand|Antoine]] à la marine de Centuri, proche de la tour ruinée
+* Chapelle Sainte-[[Marguerite d'Antioche|Marguerite]] à Camera.
+* Chapelle Saint-[[Jacques le Majeur|Jacques]] à Cannelle.
+* Chapelle Saint-[[Roch de Montpellier|Roch]] à Ortinola.
+* [[Chapelle Sainte-Anne de Bovalo|Chapelle Sainte-Anne à Bovalo]].
+* Chapelle Sainte-[[Claire d'Assise|Claire]] ruinée sur une cime ({{unité|459|m}}) au sud-est et en limite de la commune.
+* Vestiges de la chapelle Santa [[Marie Madeleine|Marìa Maddalena]] sur l'île de Capense.
+
+<gallery mode="packed-hover">
+Centuri chapelle Sainte-Trinité à Orche.jpg|Chapelle Sainte-Trinité à Orche.
+Centuri-St-Antoine.jpg|Chapelle Saint-Antoine à Centuri-port.
+Centuri chapelle Sainte-Marguerite à Camera.jpg|Chapelle Sainte-Marguerite à Camera.
+Centuri chapelle Saint-Jacques à Cannelle.jpg|Chapelle Saint-Jacques à Cannelle.
+Centuri chapelle Saint-Roch d'Ortinola.jpg|Chapelle Saint-Roch à Ortinola.
+</gallery>
+
+=== Patrimoine culturel ===
+==== Le château Tour à Merlacce ====
+[[Fichier:Centuri Merlacce.jpg|vignette|Château de Merlacce.|alt=]]
+Au {{s-|XX|e}}, la famille de [[Michel Vergé-Franceschi|Franceschi]], marquis de Sedilo, transforma en château l'ancienne tour quadrangulaire des Preziosi.
+Les parties constituantes du jardin du château (terrasse en terre-plein et l'escalier indépendant) sont au pré-inventaire général du patrimoine culturel (jardins remarquables ; documentation préalable) - Dossier versé le 4 mars 2003<ref>{{Base Mérimée|IA2B001287}}.</ref>.
+
+=== Patrimoine naturel ===
+==== Espaces protégés et gérés ====
+==== ZNIEFF ====
+La commune de Centuri est concernée par trois ZNIEFF ([[Zone naturelle d'intérêt écologique, faunistique et floristique|Zones naturelles d'intérêt écologique, faunistique et floristique]]) de {{2e|génération}} :
+
+;Chênaies vertes du Cap Corse
+Centuri est l'une des {{nombre|15}} communes concernées par la ZNIEFF « Chênaies vertes du Cap Corse » qui couvre une superficie de {{unité|4112|ha}}. Ces chênaies vertes s'étendent depuis la commune de [[Farinole]], à la base du cap, jusqu'à la commune de [[Rogliano]] au nord-est et à la commune de [[Morsiglia]] au nord-ouest<ref>{{ZNIEFF|type=2|no=940004078|nom=Chênaies vertes du Cap Corse}}.</ref>.
+
+;Île de Capense
+
+;Capo Bianco
+
+==== Natura 2000 ====
+{{...}}
+
+=== Personnalités liées à la commune ===
+* [[Paul de Tarse|Saint Paul]] : la légende raconte qu'il aurait traversé le village primitif de Cannelle, après une escale forcée due à la tempête ;
+* le général comte [[Leonetto Cipriani]] (''Leunettu Cipriani''), sénateur du royaume d’Italie, prit une part très importante aux luttes de l'unité [[italie]]nne au {{s-|XIX|e}} et fit bâtir le château de Bellavista ;
+
+== Voir aussi ==
+=== Bibliographie ===
+* {{Ouvrage|langue=fr|auteur1=[[Stéphane Bern]]|titre=Le village préféré des français, 44 trésors incontournables|lieu=Paris|éditeur=[[Éditions Albin Michel|Albin Michel]]|année=2015|mois=octobre|pages totales=249|isbn=978-2-226-25920-2|pages totales-doublon=256}}{{Commentaire biblio|Ce livre est tiré de l'émission Le village préféré des français, diffusée par [[France Télévisions]], conçue et produite par [[Morgane Production]] : '''Centuri''', pages 242 à 247** I - De la baie de Somme au littoral charentais en passant par la Bretagne,** II – Des Flandres au Jura en passant par l'Alsace,** III – De l' Île-de-France aux monts d'Auvergne en passant par la Bourgogne,** IV – Du littoral atlantique aux Alpes en passant par la Méditerranée.}}
+
+=== Articles connexes ===
+{{commons-inline|Category:Centuri}}{{GeoGroup}}
+{{Autres projets |wiktionary = Centuri}}
+* [[Liste des communes de la Haute-Corse]]
+* Le [[Cap Corse]]
+* [[Route du bord de mer corse]]
+* [[Liste des tours génoises en Corse]]
+
+=== Liens externes ===
+{{Liens}}
+
+== Notes et références ==
+=== Notes ===
+{{Références|groupe=Note|colonnes=2}}
+
+=== Cartes ===
+{{Références|groupe=Carte}}
+
+=== Références ===
+{{Références|colonnes=2}}
+
+{{Portail|Corse|communes de France}}
+
+[[Catégorie:Ville portuaire en France]]
+[[Catégorie:Centuri| ]]
