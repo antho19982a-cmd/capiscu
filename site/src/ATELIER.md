@@ -78,3 +78,4 @@ Les prévisions brutes sont trop chaudes la nuit et au petit matin (en moyenne +
 Sources brutes sur la branche recherche, `res/histoire/` : monuments de toute la Corse (`merimee-corse.json`, `palissy-corse.json`), populations de 1800 à 1931 (`population-wiki.json`, 245 communes sur 360, reprises de Wikipédia qui cite l'EHESS), tableau officiel des communes (`tableau.txt`).
 Ne jamais citer les recensements de 1901 à 1954 tels quels : ils étaient gonflés, et le 1936 de l'Insee est corrigé (divisé par 1,45). La vraie date des photos anciennes est dans `attente/temps/donnees/dates.json` (Centuri, c'est 1948).
 Lot 1 en ligne le 25 décembre 2026 : `src/histoire/lot1.py`. Un lot en attente se met dans `attente/histoire/lotN.py` et `attente/histoire/img/`. Après le oui d'Anthony, déplacer les deux dans `src/histoire/`.
+Lot 2 en ligne le 25 décembre 2026 : `src/histoire/lot2.py`. Anthony veut la suite par lots de 50.
