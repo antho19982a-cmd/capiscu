@@ -1,8 +1,10 @@
-# Menu à 4 entrées et accueil, en ligne depuis le 25 décembre 2026.
-_RUB=(('Villages','/communes/',(('360 communes','/communes/'),('Population','/population/'),('Argent des mairies','/argent-des-mairies/'))),
+# Menu à 5 entrées et accueil, en ligne depuis le 25 décembre 2026.
+_RUB=(('Ton village','/communes/',(('360 communes','/communes/'),('Population','/population/'),('Argent des mairies','/argent-des-mairies/'))),
  ('Météo','/meteo/',(('Prévisions','/meteo/'),('Vigilance','/meteo/#vi'),('Routes','/routes/'),('Eau','/eau/'))),
  ('Décryptages','/decryptages/',(('Tous les décryptages','/decryptages/'),('Où en est-on ?','/ou-en-est-on/'))),
- ('Agenda','/sport/',(('Sport','/sport/'),('Fêtes catholiques','/fetes-catholiques/'))))
+ ('Sport','/sport/',(('Sport','/sport/'),)),
+ ('Fêtes catholiques','/fetes-catholiques/',(('Fêtes catholiques','/fetes-catholiques/'),)))
+_PIED=(('Les villages',)+_RUB[0][1:],)+_RUB[1:3]+(('Sport et fêtes','',_RUB[3][2]+_RUB[4][2]),)
 _AUS={'/traditions-chretiennes/':2,'/esperance-de-vie/':2,'/peuple-corse/':2}
 def _rub(ch):
     if ch in _AUS: return _AUS[ch]
@@ -15,7 +17,7 @@ def head_menu(ch):
     return _tete+'<nav class="n4" aria-label="Rubriques">'+''.join(f'<a href="{u}"{" aria-current=true" if i==k else ""}>{n}</a>' for i,(n,u,_) in enumerate(_RUB))+'</nav></div></header>'
 def sous_menu(ch):
     k=_rub(ch) if ch!='/' else -1
-    if k<0 or not any(b==ch for _,b in _RUB[k][2]): return ''
+    if k<0 or len(_RUB[k][2])<2 or not any(b==ch for _,b in _RUB[k][2]): return ''
     return '<div class="sn"><div class="w"><nav aria-label="Dans cette rubrique">'+''.join(f'<a href="{b}"{" aria-current=page" if b==ch else ""}>{a}</a>' for a,b in _RUB[k][2])+'</nav></div></div>'
 _sec=lambda i:ACCUEIL[ACCUEIL.index(i):ACCUEIL.index('</section>',ACCUEIL.index(i))+10]
 _li=re.findall(r'<li><a href="@(?:tra|vie|art)">.*?</li>',_sec('<section id="decryptages"'),re.S); assert len(_li)==3
@@ -30,7 +32,7 @@ VILLAGE=f'''<section id="village"><div class="w"><div class="vt"><h2>L’histoir
 '''
 _ag=[(x['d'],x['f'] or x['d'],x['gr'],x['n'],x['l'],f'@crs#co{COU.index(x)}') for x in _pr]+[(x['d'],x['f'] or x['d'],x['gr'],x['n'],x['l'],f'@fet#co{i}') for i,x in enumerate(FT_) if x['ok']]
 _ag.sort(key=lambda x:(x[0],x[3]))
-AGENDA='<section id="courses"><div class="w"><h2>L’agenda</h2><ul class="cp3" id="cp3">'+''.join(f'<li data-d="{f.isoformat()}"{" hidden" if i>2 else ""}><a href="{u}"><span class="dj"><b>{g}</b><i>{_MO[d.month-1]}</i></span><span class="cn"><b>{n}</b><span>{l}</span></span></a></li>' for i,(d,f,g,n,l,u) in enumerate(_ag))+f'</ul>\n<p class="bt"><a class="go" href="@crs">Le sport en 2027</a><a class="go" href="@fet">Les fêtes catholiques</a></p></div></section>\n'
+AGENDA='<section id="courses"><div class="w"><h2>Le sport et les fêtes</h2><ul class="cp3" id="cp3">'+''.join(f'<li data-d="{f.isoformat()}"{" hidden" if i>2 else ""}><a href="{u}"><span class="dj"><b>{g}</b><i>{_MO[d.month-1]}</i></span><span class="cn"><b>{n}</b><span>{l}</span></span></a></li>' for i,(d,f,g,n,l,u) in enumerate(_ag))+f'</ul>\n<p class="bt"><a class="go" href="@crs">Le sport en 2027</a><a class="go" href="@fet">Les fêtes catholiques</a></p></div></section>\n'
 COMPTE='''<section id="commune" class="ct1"><div class="w"><div class="cc"><h2>La Corse compte environ</h2>
 <div class="c" id="c">369 000</div>
 <p>habitants. L’île en gagne 1 de plus toutes les 2&nbsp;h&nbsp;35, le prochain dans <b id="nx" style="white-space:nowrap">…</b></p>
@@ -52,17 +54,18 @@ def _r1(s,a,b):
 HUB=_r1(HUB,'Choisis ton village. Sa population depuis 1936, ses maisons, leurs prix, ses revenus, ses commerces et les comptes de sa mairie.','Chaque village a sa page, avec son histoire, ses photos d’hier et d’aujourd’hui, sa population, le prix des maisons et les comptes de la mairie.')
 HUB=_r1(HUB,'<p><a href="/argent-des-mairies/" style="color:inherit">Voir l’argent des 360 mairies</a></p>\n','')
 foot=f'''<footer><div class="w fo"><div><a class="logo" href="@home" style="font-size:44px" aria-label="capiscu, retour à l’accueil">{logo}</a>
-<nav class="rs" aria-label="Réseaux sociaux">{RS}</nav></div><nav class="fg4" aria-label="Pied de page">'''+''.join(f'<div><b>{n}</b>'+''.join(f'<a href="{b}">{a}</a>' for a,b in S)+'</div>' for n,_,S in _RUB)+'</nav><a class="mlg" href="@ml">Mentions légales</a></div></footer>'
+<nav class="rs" aria-label="Réseaux sociaux">{RS}</nav></div><nav class="fg4" aria-label="Pied de page">'''+''.join(f'<div><b>{n}</b>'+''.join(f'<a href="{b}">{a}</a>' for a,b in S)+'</div>' for n,_,S in _PIED)+'</nav><a class="mlg" href="@ml">Mentions légales</a></div></footer>'
 css+='''
 /* ---- menu à 4 entrées et nouvel accueil */
 header nav.n4 a[aria-current]{text-decoration:underline 3px var(--k);text-underline-offset:8px}
 .sn{background:var(--p);border-top:1px solid rgba(163,211,218,.22)}.sn nav{gap:20px;justify-content:flex-start}.sn nav a{font-size:15px;color:var(--b);padding:13px 0}.sn nav a[aria-current]{color:#fff;font-weight:700;text-decoration:underline 2px var(--k);text-underline-offset:6px}
-@media(max-width:560px){header nav.n4{gap:8px;margin-right:0;padding-right:0;justify-content:space-between;-webkit-mask-image:none;mask-image:none}header nav.n4 a{font-size:16.5px;padding:11px 0 13px}.sn nav{gap:18px;margin:0}.sn nav a{font-size:15px}}
+@media(max-width:560px){header{top:-48px}header nav.n4{flex-wrap:wrap;gap:0 22px;max-width:350px;margin-right:0;padding-right:0;padding-bottom:7px;-webkit-mask-image:none;mask-image:none}header nav.n4 a{font-size:17px;padding:6px 0 7px}header nav.n4 a:nth-child(3){margin-right:30px}.sn nav{gap:18px;margin:0}.sn nav a{font-size:15px}}
 #village{background:var(--p2);color:#fff}#village .vt>p:not(.vbt){margin-top:12px;font-size:18px;line-height:1.45;max-width:32em}#village .ch{margin-top:24px}#village .ch label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#village .vbt{margin-top:18px}#village figure{margin:38px 0 0}#village figcaption{margin-top:12px}#village .cmp{margin:0;aspect-ratio:1/1;max-height:none}
 .vbt{display:flex;margin-top:22px}.vbt+.s{margin-top:0!important}#decryptages .vbt{margin:6px 0 22px}#courses .bt{margin-top:8px}.go{text-align:center}
 #suivi{background:var(--p)}#commune.ct1{background:var(--p2)}#commune .vbt .go{margin-top:4px}
 .dcp h2{font-size:clamp(25px,6.6vw,34px);line-height:1.1;margin-top:16px;text-wrap:balance}.dcp .dq{margin-top:28px}
 .fo{align-items:start!important}footer nav.fg4{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;overflow:visible}.fg4 div{display:grid;align-content:start}.fg4 b{font-size:17px;margin-bottom:4px}.fg4 a{color:var(--b);padding:8px 0;font-weight:500}.mlg{font-size:15px;color:var(--b);padding:6px 0}
+@media(min-width:561px) and (max-width:759px){header nav.n4{gap:15px;margin-right:0;padding-right:0;-webkit-mask-image:none;mask-image:none}header nav.n4 a{font-size:15.5px}}
 @media(max-width:380px){.sn nav{gap:13px}.sn nav a{font-size:14px}}
 @media(max-width:700px){#suivi.co .dq{gap:26px;margin:22px 0 24px}#suivi.co .dq a{display:grid;grid-template-columns:118px 1fr;column-gap:16px;align-content:start}#suivi.co .dq img{grid-row:1/5;height:118px;aspect-ratio:1;border-radius:14px}#suivi.co .eta{margin-top:0!important;font-size:15px}#suivi.co h3{font-size:20px;line-height:1.15;margin-top:2px}#suivi.co .dq p:last-child{font-size:15.5px;line-height:1.35;margin-top:5px}}
 @media(max-width:959px){#village .cmp{margin:0 calc(50% - 50vw);width:100vw;border-radius:0}}

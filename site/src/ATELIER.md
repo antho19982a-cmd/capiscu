@@ -96,6 +96,6 @@ Lot 3 (50 villages) en ligne le 25 décembre 2026 : `src/histoire/lot3.py`. `san
 
 - 25 décembre, 16 h 40 : oui d'Anthony, les lots 7 et 8 (137 villages) sont mis en ligne. Les 360 communes ont leur histoire.
 
-## Menu à 4 entrées (en ligne depuis le 25 déc. 2026)
-Villages, Météo, Décryptages, Agenda. Tout est dans `src/menu.py` (menu, sous-menus `_RUB`, accueil, page `/decryptages/`, pied de page), photos dans `src/menu_img/`. Un nouveau décryptage s'ajoute dans `_li`, une nouvelle rubrique dans `_RUB`. La page test `/corse-dans-le-temps/` n'y figure pas. Piège : la classe `.vb` existe déjà (hauteur 14 px), utiliser `.vbt`.
+## Menu à 5 entrées (en ligne depuis le 25 déc. 2026)
+Ton village, Météo, Décryptages, Sport, Fêtes catholiques. Anthony trouvait « Villages » et « Agenda » pas assez parlants, et veut « Fêtes catholiques » en entier. Sur téléphone le menu est sur 2 lignes et le logo s'efface quand on descend. Pied de page `_PIED`. Tout est dans `src/menu.py` (menu, sous-menus `_RUB`, accueil, page `/decryptages/`, pied de page), photos dans `src/menu_img/`. Un nouveau décryptage s'ajoute dans `_li`, une nouvelle rubrique dans `_RUB`. La page test `/corse-dans-le-temps/` n'y figure pas. Piège : la classe `.vb` existe déjà (hauteur 14 px), utiliser `.vbt`.
 Photo de une sur ordinateur (25 déc. 2026) : pleine largeur avec voile léger (`img/catenacciu-grand.webp`, tirée de Catenacciu1.JPG sur Wikimedia Commons). Anthony ne veut ni gros dégradé, ni photo coupée net à droite. Garder ce modèle pour les prochaines unes.
