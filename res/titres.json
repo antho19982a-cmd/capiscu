@@ -1,0 +1,242 @@
+{
+ "t": 1798198410145,
+ "maj": "2026-12-25 12:33",
+ "medias": [
+  {
+   "media": "Corse Net Infos",
+   "lus": 100
+  },
+  {
+   "media": "France 3 Corse",
+   "lus": 30
+  },
+  {
+   "media": "ICI RCFM",
+   "lus": 40
+  },
+  {
+   "media": "Alta Frequenza",
+   "lus": 30
+  },
+  {
+   "media": "Revue de presse corse",
+   "lus": 5
+  },
+  {
+   "media": "Isula.corsica",
+   "lus": 5
+  }
+ ],
+ "titres": [
+  {
+   "heure": "2026-12-25 12:24",
+   "media": "France 3 Corse",
+   "titre": "Suspicion de cyberattaque, le service de télépaiement des contraventions amendes.gouv.fr momentanément suspendu",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/suspicion-de-cyberattaque-le-service-de-telepaiement-des-contraventions-amendes-gouv-fr-momentanement-suspendu-3471506.html"
+  },
+  {
+   "heure": "2026-12-25 11:40",
+   "media": "ICI RCFM",
+   "titre": "Développement de l'IA, jeunes hackers à la recherche de notoriété : pourquoi le nombre de cyberattaques explose",
+   "lien": "https://www.ici.fr/infos/societe/aide-de-l-ia-jeunes-hackeurs-a-la-recherche-de-notoriete-pourquoi-le-nombre-de-cyberattaques-explose-6799113"
+  },
+  {
+   "heure": "2026-12-25 09:40",
+   "media": "Revue de presse corse",
+   "titre": "Les notaires de Corse, une expertise au service du territoire",
+   "lien": "https://www.revuedepressecorse.org/19484926/les-notaires-de-corse-une-expertise-au-service-du-territoire/2026/"
+  },
+  {
+   "heure": "2026-12-25 08:05",
+   "media": "Corse Net Infos",
+   "titre": "A màghjina - A dulcezza di Natale à i Sanguinari",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-A-dulcezza-di-Natale-a-i-Sanguinari_a94362.html"
+  },
+  {
+   "heure": "2026-12-25 08:05",
+   "media": "Revue de presse corse",
+   "titre": "A màghjina – A dulcezza di Natale à i Sanguinari",
+   "lien": "https://www.revuedepressecorse.org/19484732/a-maghjina-a-dulcezza-di-natale-a-i-sanguinari/2026/"
+  },
+  {
+   "heure": "2026-12-25 07:58",
+   "media": "Corse Net Infos",
+   "titre": "U tempu in Corsica",
+   "lien": "https://www.corsenetinfos.corsica/U-tempu-in-Corsica_a94361.html"
+  },
+  {
+   "heure": "2026-12-25 07:58",
+   "media": "Revue de presse corse",
+   "titre": "U tempu in Corsica",
+   "lien": "https://www.revuedepressecorse.org/19484543/u-tempu-in-corsica/2026/"
+  },
+  {
+   "heure": "2026-12-25 07:45",
+   "media": "ICI RCFM",
+   "titre": "Babbu Natale, invitatu eccezziunale di a redazzione di ICI RCFM",
+   "lien": "https://www.ici.fr/emissions/l-invite-de-la-redaction-ici-rcfm/babbu-natale-invitatu-eccezziunale-di-a-redazzione-di-ici-rcfm-8361644"
+  },
+  {
+   "heure": "2026-12-25 07:45",
+   "media": "Revue de presse corse",
+   "titre": "Babbu Natale, invitatu eccezziunale di a redazzione di ICI RCFM",
+   "lien": "https://www.revuedepressecorse.org/19484536/babbu-natale-invitatu-eccezziunale-di-a-redazzione-di-ici-rcfm/2026/"
+  },
+  {
+   "heure": "2026-12-25 00:00",
+   "media": "Revue de presse corse",
+   "titre": "Personnalité corse de l’année 2026 : à vous de voter !",
+   "lien": "https://www.revuedepressecorse.org/19481747/personnalite-corse-de-lannee-2026-a-vous-de-voter/2026/"
+  },
+  {
+   "heure": "2026-12-24 21:44",
+   "media": "Corse Net Infos",
+   "titre": "Biguglia - Une cinquantaine d’enfants anime une crèche vivante",
+   "lien": "https://www.corsenetinfos.corsica/Biguglia-Une-cinquantaine-d-enfants-anime-une-creche-vivante_a94360.html"
+  },
+  {
+   "heure": "2026-12-24 18:22",
+   "media": "France 3 Corse",
+   "titre": "Noël en Corse : des commerçants mobilisés jusqu'au dernier moment",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/noel-en-corse-des-commercants-mobilises-jusqu-au-dernier-moment-3471401.html"
+  },
+  {
+   "heure": "2026-12-24 18:16",
+   "media": "Corse Net Infos",
+   "titre": "Corsica Ferries confie aux étudiants corses le défi du navire interactif",
+   "lien": "https://www.corsenetinfos.corsica/Corsica-Ferries-confie-aux-etudiants-corses-le-defi-du-navire-interactif_a94333.html"
+  },
+  {
+   "heure": "2026-12-24 18:02",
+   "media": "France 3 Corse",
+   "titre": "\"J'adore faire les choses au dernier moment !\" À quelques heures du réveillon, c'est la course aux derniers achats",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/j-adore-faire-les-choses-au-dernier-moment-a-quelques-heures-du-reveillon-c-est-la-course-aux-derniers-achats-3471386.html"
+  },
+  {
+   "heure": "2026-12-24 17:46",
+   "media": "Corse Net Infos",
+   "titre": "Sécurité routière : à Borgo, 300 éthylotests distribués à la veille de Noël",
+   "lien": "https://www.corsenetinfos.corsica/Securite-routiere-a-Borgo-300-ethylotests-distribues-a-la-veille-de-Noel_a94359.html"
+  },
+  {
+   "heure": "2026-12-24 17:19",
+   "media": "Corse Net Infos",
+   "titre": "Bon Natale à tutti, da quì è da altrò !",
+   "lien": "https://www.corsenetinfos.corsica/Bon-Natale-a-tutti-da-qui-e-da-altro-_a94358.html"
+  },
+  {
+   "heure": "2026-12-24 17:18",
+   "media": "Corse Net Infos",
+   "titre": "Carla Paoli et « Bruit bleu » présélectionnés pour la sélection des « iNOUïS 2027 » du Printemps de Bourges",
+   "lien": "https://www.corsenetinfos.corsica/Carla-Paoli-et-Bruit-bleu-preselectionnes-pour-la-selection-des-iNOUiS-2027-du-Printemps-de-Bourges_a94244.html"
+  },
+  {
+   "heure": "2026-12-24 17:00",
+   "media": "France 3 Corse",
+   "titre": "TEMA. Ochju, veillée, feux… Les traditions de Noël en Corse",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/tema-ochju-veillee-feux-les-traditions-de-noel-en-corse-3471080.html"
+  },
+  {
+   "heure": "2026-12-24 16:58",
+   "media": "France 3 Corse",
+   "titre": "Cinéma en Corse : quel bilan pour l’année 2026 ?",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/cinema-en-corse-quel-bilan-pour-l-annee-2026-3471359.html"
+  },
+  {
+   "heure": "2026-12-24 15:45",
+   "media": "France 3 Corse",
+   "titre": "\"On a fini à 5h du matin et cette nuit on recommence ! \" Fromagers ou pâtissiers, ils ne comptent pas leurs heures pour nous régaler de gourmandises",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/on-a-fini-a-5h-du-matin-et-cette-nuit-on-recommence-fromagers-ou-patissiers-ils-ne-comptent-pas-leurs-heures-pour-nous-regaler-de-gourmandises-3471179.html"
+  },
+  {
+   "heure": "2026-12-24 15:08",
+   "media": "Corse Net Infos",
+   "titre": "À Ajaccio, Alexandra Bibikov habille les chiens et rêve d’un concours d’élégance canine",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-Alexandra-Bibikov-habille-les-chiens-et-reve-d-un-concours-d-elegance-canine_a94186.html"
+  },
+  {
+   "heure": "2026-12-24 14:57",
+   "media": "Corse Net Infos",
+   "titre": "Vannina Micheli-Rechtman le 7 janvier à ISP de Bastia",
+   "lien": "https://www.corsenetinfos.corsica/notes/Vannina-Micheli-Rechtman-le-7-janvier-a-ISP-de-Bastia_b99162502.html"
+  },
+  {
+   "heure": "2026-12-24 14:55",
+   "media": "Corse Net Infos",
+   "titre": "City Trail - Samedi le City de Portivechju",
+   "lien": "https://www.corsenetinfos.corsica/notes/City-Trail-Samedi-le-City-de-Portivechju_b99162434.html"
+  },
+  {
+   "heure": "2026-12-24 14:47",
+   "media": "Corse Net Infos",
+   "titre": "Réseaux mobiles en Corse : Orange en tête sur 12 des 13 critères évalués par l’Arcep",
+   "lien": "https://www.corsenetinfos.corsica/Reseaux-mobiles-en-Corse-Orange-en-tete-sur-12-des-13-criteres-evalues-par-l-Arcep_a94353.html"
+  },
+  {
+   "heure": "2026-12-24 13:48",
+   "media": "France 3 Corse",
+   "titre": "Où et à quelle heure assister à la messe de Noël en Corse ?",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/ou-et-a-quelle-heure-assister-a-la-messe-de-noel-en-corse-3470633.html"
+  },
+  {
+   "heure": "2026-12-24 13:26",
+   "media": "France 3 Corse",
+   "titre": "\"Ça reste un plat très cher\" : le cabri a-t-il toujours la cote pour le repas de Noël en Corse ?",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/ca-reste-un-plat-tres-cher-le-cabri-a-t-il-toujours-la-cote-pour-le-repas-de-noel-en-corse-3471143.html"
+  },
+  {
+   "heure": "2026-12-24 13:10",
+   "media": "Corse Net Infos",
+   "titre": "Personnalité corse de l’année 2026 : et si c’était Denis Leonetti ?",
+   "lien": "https://www.corsenetinfos.corsica/Personnalite-corse-de-l-annee-2026-et-si-c-etait-Denis-Leonetti_a94125.html"
+  },
+  {
+   "heure": "2026-12-24 12:53",
+   "media": "Corse Net Infos",
+   "titre": "À Bastia, le père Georges Nicoli enchaînera trois messes pour Noël",
+   "lien": "https://www.corsenetinfos.corsica/A-Bastia-le-pere-Georges-Nicoli-enchainera-trois-messes-pour-Noel_a94342.html"
+  },
+  {
+   "heure": "2026-12-24 10:36",
+   "media": "France 3 Corse",
+   "titre": "« C’est quand même normal qu’à Noël, on soit un peu généreux » : à Ajaccio, les taxis roses offrent les courses du réveillon",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/c-est-quand-meme-normal-qu-a-noel-on-soit-un-peu-genereux-a-ajaccio-les-taxis-roses-offrent-les-courses-du-reveillon-3471044.html"
+  },
+  {
+   "heure": "2026-12-24 08:11",
+   "media": "Alta Frequenza",
+   "titre": "Météo pour ce jeudi 24 décembre 2026 en Corse",
+   "lien": "https://www.alta-frequenza.corsica/meteo-pour-ce-jeudi-24-decembre-2026-en-corse"
+  },
+  {
+   "heure": "2026-12-24 07:45",
+   "media": "ICI RCFM",
+   "titre": "Repas du réveillon de Noël : \"C'est un moment de tradition\" pour David Mezzacqui, chef cuisinier à Ajaccio",
+   "lien": "https://www.ici.fr/emissions/l-invite-de-la-redaction-ici-rcfm/repas-du-reveillon-de-noel-c-est-un-moment-de-tradition-pour-david-mezzacqui-chef-cuisinier-a-ajaccio-7644381"
+  },
+  {
+   "heure": "2026-12-24 07:43",
+   "media": "Corse Net Infos",
+   "titre": "A màghjina - A magia di a luna nanzu a vigilia di Natale",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-A-magia-di-a-luna-nanzu-a-vigilia-di-Natale_a94348.html"
+  },
+  {
+   "heure": "2026-12-24 07:35",
+   "media": "Alta Frequenza",
+   "titre": "Mimoria : un jeu vidéo sur mobile pour (re)découvrir l’histoire de la Corse",
+   "lien": "https://www.alta-frequenza.corsica/mimoria-un-jeu-video-sur-mobile-pour-redecouvrir-lhistoire-de-la-corse"
+  },
+  {
+   "heure": "2026-12-24 07:34",
+   "media": "Corse Net Infos",
+   "titre": "U tempu in Corsica",
+   "lien": "https://www.corsenetinfos.corsica/U-tempu-in-Corsica_a94347.html"
+  },
+  {
+   "heure": "2026-12-24 07:02",
+   "media": "Alta Frequenza",
+   "titre": "Natali 2026 : a parolla di a ghjesia lla Corsica",
+   "lien": "https://www.alta-frequenza.corsica/natali-2026-a-parolla-di-a-ghjesia-lla-corsica"
+  }
+ ]
+}
