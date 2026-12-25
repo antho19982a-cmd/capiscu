@@ -24,4 +24,5 @@ for s,h in HIS.items():
     if re.search(r'[:;—]',txt):print('PONCT',s)
     d=dat('h',L[v][1],L[v][2])[0]
     if ' ' not in h['j'] and int(h['j'])!=int(d[8:]):print('DATE',s,h['j'],d)
-    if (dat('a',L[v][1],L[v][2])[0][:4]=='1948')!=(h['an']=='1948'):print('AN',s)
+    z=dat('a',L[v][1],L[v][2])[0]
+    if z[:4]!=h['an']:print('AN',s,h['an'],z)
