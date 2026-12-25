@@ -65,3 +65,15 @@ Les prévisions brutes sont trop chaudes la nuit et au petit matin (en moyenne +
 - À faire plus tard : assistant qui répond aux questions, dossiers Bastia, Porto-Vecchio, Balagne, plaine orientale.
 - Lecture des photos affinée le 25 décembre (`affine.py` → `lecture.npz`, `fiabilite.json`) : 95, 92, 89 et 93 % de bonnes réponses. Bâtiments de plus de 2 000 m² relus à l'œil (`relecture.json`), sinon sans date. Vérifier la citadelle et la vieille ville avec `vieille.py` après chaque recalcul. Pas testé : photos IGN en direct dans la page, recherche de lieux-dits, partage depuis un iPhone.
 - 25 décembre : page de test EN LIGNE à https://capiscu.fr/corse-dans-le-temps/ (Anthony a dit oui pour un test seulement). Sans lien, sans plan du site, `noindex`. Envoi : `TEMPS=1 bash deploy.sh "message"`. Son style est à part (`temps.css`) pour ne rien changer ailleurs. Ne pas l'ajouter au menu ni l'annoncer sans son accord.
+
+## Idée « Tes ancêtres ici » (25 décembre, rien de construit)
+- But : sur chaque page de commune, dire quels registres existent, les années qui manquent, le lien direct et à qui écrire. Pas d'arbres, pas de carte des noms (Geneanet le fait déjà).
+- Source : archives.isula.corsica, état civil, rangé par commune et par hameau. Recherche `Recherche/FrmRechDOCCritere.asp?MOD=4`, puis liste `Recherche/FrmRechListeHaut.asp?RechDoc=1&page=1&numTri=2&triOrder=ASC&imprimer=`. Lien direct d'un registre : `FrmLotDocFrame.asp?idlot=THOTDESC_199406&idfic=386577&ref=199406&appliCindoc=THOTDESC&init=1`.
+- Test : Bastelica 68 documents dès 1622 ; Corte 165 dès 1802 ; Centuri 14, sans aucun registre d'actes entre 1800 et 1880 (seulement des tables décennales).
+- Autres rubriques du site des archives : recensements, registres matricules, inscrits maritimes, Corsica christiana (paroisses, pas encore regardé).
+- Conditions de réutilisation propres à la Corse : pas trouvées. Demander aux Archives avant de tout récupérer.
+
+## Histoire des villages (en ligne)
+`src/histoire/histoire.py` (textes et style) et `src/histoire/img/`. En ligne depuis le 25 décembre 2026 : Bastelica, Centuri, Asco. Les villages suivants se préparent dans `attente/` et se montrent à Anthony avant la mise en ligne.
+Sources brutes sur la branche recherche, `res/histoire/` : monuments de toute la Corse (`merimee-corse.json`, `palissy-corse.json`), populations de 1800 à 1931 (`population-wiki.json`, 245 communes sur 360, reprises de Wikipédia qui cite l'EHESS), tableau officiel des communes (`tableau.txt`).
+Ne jamais citer les recensements de 1901 à 1954 tels quels : ils étaient gonflés, et le 1936 de l'Insee est corrigé (divisé par 1,45). La vraie date des photos anciennes est dans `attente/temps/donnees/dates.json` (Centuri, c'est 1948).

@@ -92,6 +92,7 @@ def _fetes(x):   # les fêtes catholiques de 2027 dans la commune
 def _rang(r):
     a,m=(r,'plus') if r<=250 else (361-r,'moins')
     return f'Commune la {m} peuplée de Corse' if a==1 else f'{a}e commune la {m} peuplée de Corse sur 360'
+def _hist(x): return ''   # l'histoire du village, remplacée par attente/histoire/histoire.py quand elle est activée
 def FICHE(x):
     P=x['pop']; m,s,v=x['log']; T=m+s+v; ag=x['age']; ta=sum(ag); q=_eq(x); pr=_prix(x)
     ages='' if P[-1]<100 or ta<100 else PARTS('L’âge des habitants',[('Moins de 25 ans',f'{pc(ag[0],ta)} %',ag[0],'zp4'),('De 25 à 64 ans',f'{pc(ag[1],ta)} %',ag[1],'zp2'),('65 ans et plus',f'{pc(ag[2],ta)} %',ag[2],'zp1')])+f'<figcaption>En Corse, 24 % des habitants ont moins de 25 ans et 25 % ont 65 ans ou plus. Insee, 2023.</figcaption>'
@@ -100,7 +101,7 @@ def FICHE(x):
     eq_=f'<ul class="fce">{"".join(f"<li><b>{n_(k)}</b>{a if k<2 else b}</li>" for a,b,k in q)}</ul><p class="s">Insee, équipements recensés en 2025.</p>' if q else '<p>L’Insee n’y recense ni commerce alimentaire, ni école, ni professionnel de santé.</p>'
     ps=pc(s,T); cmp_='plus que la moyenne corse' if ps>38 else 'moins que la moyenne corse' if ps<35 else 'comme la moyenne corse'
     return fr(f'''<article class="art vx sv fc"><div class="tx te fct"><div><a class="ret" href="/communes/">Les 360 communes</a><h1>{x["n"]}</h1>{f'<p class="fcc">{x["co"]} en corse</p>' if x["co"] else ''}
-<p class="fcn"><b>{n_(P[-1])}</b>habitants en 2025</p><p class="chapo">{_rang(RG[x["s"]])}, dans l’intercommunalité {x["ep"]}. Sa surface est de {str(x["km"]).replace(".",",").replace(",0","")} km².</p></div>{_carte(x)}</div>
+<p class="fcn"><b>{n_(P[-1])}</b>habitants en 2025</p><p class="chapo">{_rang(RG[x["s"]])}, dans l’intercommunalité {x["ep"]}. Sa surface est de {str(x["km"]).replace(".",",").replace(",0","")} km².</p></div>{_carte(x)}</div>{_hist(x)}
 <div class="tx bl"><div class="ba"><h2>La population depuis 1936</h2>{_pop(x)}</div><figure>{_courbe(x)}{ages}</figure></div>
 <div class="tx bl"><div class="ba"><h2>{ps} % de résidences secondaires</h2><p>C’est {cmp_}, qui est de 37 %. En 1968, l’Insee {"en comptait "+n_(x["l68"]) if x["l68"] else "n’en comptait aucune"}, et {n_(s)} aujourd’hui.</p>
 <p>Dans l’intercommunalité {x["ep"]}, {str(x["mt"]).replace(".",",")} % des logements ont été proposés en location de vacances en 2025.</p></div><figure>{lo}</figure></div>

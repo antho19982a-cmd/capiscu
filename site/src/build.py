@@ -16,6 +16,7 @@ footer nav{flex-wrap:wrap;overflow:visible;justify-content:flex-start}
 css+=ORDI_CSS+CSS_M+CSS_ACC+CSS_POP+CSS_VIEUX+CSS_SUIVI+CSS_COU+CSS_FET+CSS_SERRE+CSS_EAU
 exec(open(R+'src/religion.py').read()); css+=CSS_RELI
 exec(open(R+'src/communes/communes.py').read()); css+=CSS_COMM
+exec(open(R+'src/histoire/histoire.py',encoding='utf-8').read()); css+=CSS_HIST   # l'histoire des villages, validée le 25 décembre 2026
 exec(open(R+'src/finances/finances.py').read()); css+=CSS_ARG
 TEMPS_OK=bool(os.environ.get('TEMPS')) and os.path.exists(R+'attente/temps/temps.py')   # la Corse à travers le temps, aperçu seulement
 if TEMPS_OK: exec(open(R+'attente/temps/temps.py').read())
@@ -117,6 +118,7 @@ if TEMPS_OK:
 page('/mentions-legales/','Mentions légales de Capiscu','Qui publie Capiscu, comment nous écrire et comment tes données sont utilisées.',ML,'','<meta name="robots" content="noindex">')
 os.makedirs(O+'courses'); open(O+'courses/index.html','w').write('<!DOCTYPE html><html lang="fr"><meta charset="utf-8"><title>Le sport en Corse en 2027</title><link rel="canonical" href="https://capiscu.fr/sport/"><meta http-equiv="refresh" content="0;url=/sport/"><a href="/sport/">Le sport en Corse en 2027</a></html>')
 if 1:
+    shutil.copytree(R+'src/histoire/img',O+'communes/histoire')
     page('/communes/','Les 360 communes de Corse, une page par village','La population depuis 1936, les résidences secondaires, le prix des maisons, les revenus et les commerces des 360 communes de Corse.',HUB,'<script>if(location.hash)location.replace("/population/"+location.hash)</script><script src="/fiches.js"></script>')
     for x_ in FC: page('/communes/'+x_['s']+'/',f"{x_['n']}, population, prix des maisons et résidences secondaires",f"{n_(x_['pop'][-1])} habitants {A_(x_['n'])}. La population depuis 1936, l’âge, les résidences secondaires, le prix des logements, les revenus et les commerces.",FICHE(x_),'')
 open(O+'CNAME','w').write('capiscu.fr\n'); open(O+'.nojekyll','w').close(); shutil.copy('/home/claude/capiscu-repo/breves.json',O); open(O+'README.md','w').write('# capiscu.fr\n\nLe site de Capiscu, le média pour mieux comprendre l’actualité en Corse.\n\n- `infos.js` contient les infos saisies à la main : bandeau d’alerte, vigilance de secours, état des cols.\n- `breves.json` contient les brèves de l’accueil. On les modifie avec `node outils/breves.mjs`.\n- `communes.js` contient la population des 360 communes de 1936 à 2025 (Insee) et leurs contours (IGN).\n')
