@@ -1,0 +1,43 @@
+FLUX 200 https://www.corsenetinfos.corsica/xml/syndication.rss items=100
+   Personnalité corse de l’année 2026 : à vous de voter ! | Thu, 31 Dec 2026 00:00:00 +0100 | https://www.corsenetinfos.corsica/Personnalite-corse-de-l-annee-2026-a-vous-de-voter-_a94190.html
+   A màghjina - A dulcezza di Natale à i Sanguinari | Fri, 25 Dec 2026 08:05:00 +0100 | https://www.corsenetinfos.corsica/A-maghjina-A-dulcezza-di-Natale-a-i-Sanguinari_a94362.html
+   U tempu in Corsica | Fri, 25 Dec 2026 07:58:00 +0100 | https://www.corsenetinfos.corsica/U-tempu-in-Corsica_a94361.html
+FLUX 200 https://www.revuedepressecorse.org/feed/ items=5
+   Les notaires de Corse, une expertise au service du territoire | https://www.revuedepressecorse.org/19484926/les-notaires-de-corse-une-expertise-au-service-du-territoire/2026/ | Fri, 25 Dec 2026 08:40:26 +0000
+   A màghjina &#8211; A dulcezza di Natale à i Sanguinari | https://www.revuedepressecorse.org/19484732/a-maghjina-a-dulcezza-di-natale-a-i-sanguinari/2026/ | Fri, 25 Dec 2026 07:05:00 +0000
+   U tempu in Corsica | https://www.revuedepressecorse.org/19484543/u-tempu-in-corsica/2026/ | Fri, 25 Dec 2026 06:58:00 +0000
+FLUX 200 https://france3-regions.franceinfo.fr/corse/rss items=30
+   Fri, 25 Dec 2026 12:24:30 +0100 | Suspicion de cyberattaque, le service de télépaiement des contraventions amendes.gouv.fr momentanément suspendu | https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/suspicion-de-cyberattaque-le-service-de-telepai
+   Thu, 24 Dec 2026 17:00:34 +0100 | TEMA. Ochju, veillée, feux… Les traditions de Noël en Corse | https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/tema-ochju-veillee-feux-les-traditions-de-noel-en-corse-3471080.html
+   Thu, 24 Dec 2026 18:02:04 +0100 | &quot;J&#039;adore faire les choses au dernier moment !&quot; À quelques heures du réveillon, c&#039;est la course aux derniers achats | https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/j-adore-faire-les-choses
+ERREUR https://www.ici.fr/rss/corse.xml HTTP Error 404: Not Found
+ERREUR https://www.ici.fr/corse/rss.xml HTTP Error 404: Not Found
+FLUX 200 https://www.ici.fr/rss/rcfm/a-la-une.xml items=40
+   Développement de l'IA, jeunes hackers à la recherche de notoriété : pourquoi le nombre de cyberattaques explose | https://www.ici.fr/infos/societe/aide-de-l-ia-jeunes-hackeurs-a-la-recherche-de-notoriete-pourquoi-le-nombre-de-cyberattaques-explose-6799113?at_m
+   Babbu Natale, invitatu eccezziunale di a redazzione di ICI RCFM | https://www.ici.fr/emissions/l-invite-de-la-redaction-ici-rcfm/babbu-natale-invitatu-eccezziunale-di-a-redazzione-di-ici-rcfm-8361644?at_medium=lien_RSS&amp;at_locale=11 | Fri, 25 Dec 2026 07:45
+   Tirs mortels dans une brasserie d'Ajaccio : deux ans après le drame, 250 personnes rendent hommage à Pierre-Louis Giorgi | https://www.ici.fr/corse/tirs-mortels-dans-une-brasserie-deux-ans-apres-le-drame-250-personnes-rendent-hommage-a-pierre-louis-giorgi-6669
+ERREUR https://www.corsematin.com/rss HTTP Error 404: Not Found
+ERREUR https://www.corsematin.com/rss.xml HTTP Error 404: Not Found
+ERREUR https://www.alta-frequenza.corsica/rss.xml HTTP Error 404: Not Found
+FLUX 200 https://www.alta-frequenza.corsica/feed items=30
+   Météo pour ce jeudi 24 décembre 2026 en Corse | https://www.alta-frequenza.corsica/meteo-pour-ce-jeudi-24-decembre-2026-en-corse | Thu, 24 Dec 2026 07:11:19 +0000
+   Mimoria : un jeu vidéo sur mobile pour (re)découvrir l&#8217;histoire de la Corse | https://www.alta-frequenza.corsica/mimoria-un-jeu-video-sur-mobile-pour-redecouvrir-lhistoire-de-la-corse | Thu, 24 Dec 2026 06:35:00 +0000
+   Natali 2026 : a parolla di a ghjesia lla Corsica | https://www.alta-frequenza.corsica/natali-2026-a-parolla-di-a-ghjesia-lla-corsica | Thu, 24 Dec 2026 06:02:06 +0000
+FLUX 200 https://www.isula.corsica/xml/syndication.rss items=5
+   "Generazione Lingua Corsa !" : une politique linguistique à l’échelle d'une génération | Fri, 18 Dec 2026 11:20:00 +0100 | https://www.isula.corsica/Generazione-Lingua-Corsa--une-politique-linguistique-a-l-echelle-d-une-generation_a6395.html
+   Cerimonia di premiazione di u Premiu Andria Fazi 2026, u 17 di dicembre in Aiacciu | Thu, 17 Dec 2026 13:00:00 +0100 | https://www.isula.corsica/Cerimonia-di-premiazione-di-u-Premiu-Andria-Fazi-2026-u-17-di-dicembre-in-Aiacciu_a6397.html
+   Sessione strasurdinaria di l'Assemblea di Corsica di i 17 è 18 di dicembre di u 2026 | Thu, 17 Dec 2026 09:30:00 +0100 | https://www.isula.corsica/Sessione-strasurdinaria-di-l-Assemblea-di-Corsica-di-i-17-e-18-di-dicembre-di-u-2026_a6392.html
+robots https://www.haute-corse.gouv.fr HTTP Error 403: Forbidden
+ERREUR https://www.haute-corse.gouv.fr/syndication/flux/actualites HTTP Error 404: Not Found
+robots https://www.corse-du-sud.gouv.fr HTTP Error 403: Forbidden
+ERREUR https://www.corse-du-sud.gouv.fr/syndication/flux/actualites HTTP Error 404: Not Found
+ERREUR https://www.prefectures-regions.gouv.fr/corse/rss HTTP Error 403: Forbidden
+PAGE 200 https://www.corsenetinfos.corsica/ 97885 flux={'/xml/syndication.rss', '/xml/atom.xml'}
+PAGE 200 https://france3-regions.franceinfo.fr/corse/ 803153 flux={'https://www.franceinfo.fr/culture/arts-expos/peinture/comment-le-peintre-maurice-utrillo-a-sublime-montmartre-sous-la-neige_8343446.html#xtor=RSS-3-%5Bfrance%5D', 'https://www.franceinfo.fr/faits-divers/bebes-de-trois-mois-jetes-du-3e-etage-sous-le-choc-apres-la-mort-d-un-des-nourrissons-des-temoins-racontent-le-drame_8343404.html#xtor=RSS-3-%5Bfrance%5D', 'https://www.franceinfo.fr/environnement/meteo/neige/en-aubrac-la-neige-fait-son-retour-pour-noel-dans-la-station-de-laguiole_8343098.html#xtor=RSS-3-%5Bfrance%5D', 'https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D'}
+PAGE 200 https://www.ici.fr/radio/rcfm 386391 flux={'https://www.ici.fr/rss/rcfm', '/rss', '/client/immutable/assets/bundle.DiGr4Y9X.svg#icon-ici-filled-social-rss-rounded', '/client/immutable/assets/bundle.DiGr4Y9X.svg#icon-ici-filled-social-rss'}
+PAGE 200 https://www.ici.fr/corse 382007 flux={'/client/immutable/assets/bundle.DiGr4Y9X.svg#icon-ici-filled-social-rss-rounded', '/rss'}
+PAGE 200 https://www.corsematin.com/ 898943 flux=set()
+PAGE 200 https://www.alta-frequenza.corsica/ 284018 flux={'https://www.alta-frequenza.corsica/comments/feed', 'https://www.alta-frequenza.corsica/sample-page/feed', 'https://www.alta-frequenza.corsica/feed'}
+PAGE 200 https://www.isula.corsica/ 98448 flux={'/xml/syndication.rss', '/xml/atom.xml', 'https://www.isula.corsica/feeds/'}
+PAGE 200 https://www.haute-corse.gouv.fr/ 66993 flux=set()
+PAGE 200 https://www.corse-du-sud.gouv.fr/ 102254 flux=set()
