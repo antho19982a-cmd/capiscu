@@ -79,3 +79,5 @@ Sources brutes sur la branche recherche, `res/histoire/` : monuments de toute la
 Ne jamais citer les recensements de 1901 à 1954 tels quels : ils étaient gonflés, et le 1936 de l'Insee est corrigé (divisé par 1,45). La vraie date des photos anciennes est dans `attente/temps/donnees/dates.json` (Centuri, c'est 1948).
 Lot 1 en ligne le 25 décembre 2026 : `src/histoire/lot1.py`. Un lot en attente se met dans `attente/histoire/lotN.py` et `attente/histoire/img/`. Après le oui d'Anthony, déplacer les deux dans `src/histoire/`.
 Lot 2 en ligne le 25 décembre 2026 : `src/histoire/lot2.py`. Anthony veut la suite par lots de 50.
+
+Lot 3 (50 villages) en ligne le 25 décembre 2026 : `src/histoire/lot3.py`. `sans=1` dans une fiche retire la photo ancienne (Muracciole, assemblage IGN décalé). Il reste 287 communes. Le lot 4 (50 villages) se prépare dans `attente/histoire/`, en attente du oui d'Anthony.

@@ -25,8 +25,8 @@ HIS={
 def _hist(x):
     h=HIS.get(x['s'])
     if not h: return ''
-    s=x['s']; V=[('plan','Vers 1780',f'Le Plan Terrier, dressé entre 1770 et 1795'),('avant',h['an'],f'Photo prise {h["dat"]}'),('2024','2024',f'Photo prise le {h.get("j","11")} juillet 2024')]; L=h.get('lieu',''); K=f'{L}. ' if L else ''
-    vues='<div class="hv">'+''.join(f'<input type="radio" name="hv" id="hv{i}"{" checked" if i==0 else ""}>' for i in range(3))+'<div class="hvb">'+''.join(f'<label for="hv{i}">{b}</label>' for i,(_,b,_) in enumerate(V))+'</div><div class="hvi">'+''.join(f'<img src="/communes/histoire/{s}-{a}.webp" width="1080" height="1080" loading="lazy" alt="{L or x["n"]} vu du dessus. {c}">' for a,_,c in V)+'</div>'+''.join(f'<figcaption>{K}{c}, IGN. Même endroit, même échelle.</figcaption>' for _,_,c in V)+'</div>'
+    s=x['s']; J=h.get('j','11'); V=[('plan','Vers 1780',f'Le Plan Terrier, dressé entre 1770 et 1795'),('avant',h['an'],f'Photo prise {h["dat"]}'),('2024','2024',f'Photo prise le {J if " " in J else J+" juillet 2024"}')]; V=[v for v in V if not (h.get('sans') and v[0]=='avant')]; L=h.get('lieu',''); K=f'{L}. ' if L else ''
+    vues='<div class="hv">'+''.join(f'<input type="radio" name="hv" id="hv{i}"{" checked" if i==0 else ""}>' for i in range(len(V)))+'<div class="hvb">'+''.join(f'<label for="hv{i}">{b}</label>' for i,(_,b,_) in enumerate(V))+'</div><div class="hvi">'+''.join(f'<img src="/communes/histoire/{s}-{a}.webp" width="1080" height="1080" loading="lazy" alt="{L or x["n"]} vu du dessus. {c}">' for a,_,c in V)+'</div>'+''.join(f'<figcaption>{K}{c}, IGN. Même endroit, même échelle.</figcaption>' for _,_,c in V)+'</div>'
     T=''.join(f'<h3>{a}</h3>'+''.join(f'<p>{p}</p>' for p in P) for a,P in h['t'])
     M=''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in h['m'])
     return f'<div class="tx bl hi"><div class="ba"><h2>L’histoire {D_(x["n"])}</h2>{T}</div><figure>{vues}{f'<h3>{h.get("mt") or ("Les monuments protégés" if len(h["m"])>1 else "Le monument protégé")}</h3><ul class="him">{M}</ul>' if M else ""}</figure></div><div class="tx"><p class="s his">{h["s"]}</p></div>'
