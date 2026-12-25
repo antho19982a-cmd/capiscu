@@ -1,7 +1,7 @@
 # Sources pour l'histoire des villages : monuments (Mérimée, Palissy), population ancienne (EHESS), pages Wikipédia avec leurs références, cartes et photos IGN
-import urllib.request,urllib.parse,json,math,io,re,time,concurrent.futures as cf
+import os,csv,urllib.request,urllib.parse,json,math,io,re,time,concurrent.futures as cf
 from PIL import Image
-UA={'User-Agent':'capiscu.fr (histoire des villages)'};O='res/histoire/'
+UA={'User-Agent':'capiscu.fr (histoire des villages)'};O='res/histoire/';os.makedirs(O,exist_ok=True)
 def g(u,t=90):
     for k in range(3):
         try:return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=t).read()
@@ -10,14 +10,17 @@ def g(u,t=90):
 def J(u):
     r=g(u)
     try:return json.loads(r)
-    except Exception:print('PAS JSON',u[:140],str(r)[:200]);return None
-B='https://data.culture.gouv.fr/api/explore/v2.1/catalog/datasets'
-for m in('monuments historiques','palissy','merimee'):
-    d=J(B+'?limit=30&'+urllib.parse.urlencode({'where':f'"{m}"'}))
-    if d:print(m,[(q['dataset_id'],q['metas']['default']['records_count']) for q in d.get('results',[])])
-for m in('merimee monuments historiques','base palissy'):
-    d=J('https://www.data.gouv.fr/api/1/datasets/?page_size=8&'+urllib.parse.urlencode({'q':m}))
-    for q in (d or {}).get('data',[]):print('GOUV',q['title'],[(r['format'],r['url'][:150],r.get('filesize')) for r in q['resources']][:6])
+    except Exception:print('PAS JSON',u[:140]);return None
+S3='https://ministere-culture.s3.sbg.io.cloud.ovh.net/'
+def tete(u):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u,headers={**UA,'Range':'bytes=0-900'}),timeout=60) as r:return r.status,r.read(900)
+    except Exception as e:return None,str(e)[:80]
+for n in('POP/base-merimee.csv','POP/merimee.csv','POP/base-palissy.csv','POP/palissy.csv','POP/merimee_mh.csv','POP/base_merimee.csv'):print(n,tete(S3+n)[0])
+for m in('immeubles protégés monuments historiques','objets mobiliers protégés palissy','inventaire général patrimoine merimee'):
+    d=J('https://www.data.gouv.fr/api/1/datasets/?page_size=10&'+urllib.parse.urlencode({'q':m}))
+    for q in (d or {}).get('data',[]):
+        if 'ultur' in str((q.get('organization') or {}).get('name')):print('GOUV',q['title'],[(r['format'],r['url'][:170],r.get('filesize')) for r in q['resources']][:5])
 for t in('Bastelica','Centuri','Asco (Haute-Corse)','Asco (France)','Asco','Bastelicaccia','Haut-Asco',"Val d'Ese",'Sampiero Corso'):
     r=g('https://fr.wikipedia.org/w/api.php?'+urllib.parse.urlencode({'action':'parse','page':t,'prop':'wikitext','format':'json','redirects':1}))
     if r:
