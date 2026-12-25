@@ -1,0 +1,13 @@
+name: Textes, lot 1
+on: { push: { branches: [recherche], paths: ['textes_lot1.py'] } }
+permissions: { contents: write }
+jobs:
+  textes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -qq -y poppler-utils >/dev/null && python3 textes_lot1.py 2>&1 | tee journal-textes1.txt
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add -A; git commit -qm "Textes, lot 1"; git pull -q --rebase; git push -q
