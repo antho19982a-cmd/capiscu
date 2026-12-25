@@ -82,4 +82,4 @@ Lot 2 en ligne le 25 décembre 2026 : `src/histoire/lot2.py`. Anthony veut la su
 
 Lot 3 (50 villages) en ligne le 25 décembre 2026 : `src/histoire/lot3.py`. `sans=1` dans une fiche retire la photo ancienne (Muracciole, assemblage IGN décalé). Il reste 287 communes. Le lot 4 (50 villages) se prépare dans `attente/histoire/`, en attente du oui d'Anthony.
 
-- Lot 4 (50 villages, dont Ajaccio et Bastia) écrit, relu et testé le 25 décembre 2026. EN ATTENTE du oui d'Anthony dans attente/histoire/lot4.py (images dans attente/histoire/img). Après publication, il reste 237 communes.
+- Lot 4 (50 villages, dont Ajaccio et Bastia) EN LIGNE depuis le 25 décembre 2026. 123 communes ont leur histoire, il en reste 237. Lot 5 (50 villages) écrit, relu et testé, EN ATTENTE du oui d’Anthony dans attente/histoire/lot5.py. Après lui, il reste 187 communes. Outils copiés sur la branche recherche (dossier, lit, pop, verif, hist3, apercu).
