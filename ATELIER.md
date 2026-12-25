@@ -44,6 +44,8 @@ Les prévisions brutes sont trop chaudes la nuit et au petit matin (en moyenne +
 
 ## Idées de côté (24 décembre 2026)
 - « Au même endroit » : refaire aujourd'hui, au même endroit, la photo d'une carte postale ancienne, avec un curseur pour passer d'une époque à l'autre. Anthony aime l'idée, pas urgent, 1 lieu par semaine au plus. À vérifier avant : les droits des cartes postales et si quelqu'un l'a déjà fait en Corse.
+- « La langue corse » (idée d'Anthony, 26 décembre 2026) : un post sur l'historique de la langue corse et les raisons de son recul progressif. Rien de construit. Pistes : frise des grandes dates, puis les causes une par une (école, administration, exode, transmission dans les familles), puis où on en est aujourd'hui. Vérifier avant d'écrire : nombre de locuteurs (enquêtes de la Collectivité de Corse), dates à la source. Dire « recul » tant que « disparition » n'est pas démontré.
+- « Le téléporté Angelo » (idée d'Anthony, 25 décembre 2026) : dossier possible dans « Où en est-on ? », coût, recettes, fréquentation. Rien de construit, proposition faite, attendre son oui. À vérifier : les 600 000 € de recettes (Corse-Matin, 8 août 2026, lu seulement via Wikipédia), un comptage officiel 2026 de la CAPA.
 - Refusées : « Les lumières de la Corse » (logements occupés hiver et été), « La Corse répond » (question du jour et carte des votes). Ne pas les reproposer.
 
 ## Correction des températures (24 décembre 2026, PAS en ligne, en attente de l'accord d'Anthony)
