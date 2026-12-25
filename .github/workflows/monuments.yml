@@ -1,0 +1,13 @@
+name: Monuments de Corse
+on: { push: { branches: [recherche], paths: ['monuments_corse.py'] } }
+permissions: { contents: write }
+jobs:
+  monuments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 monuments_corse.py 2>&1 | tee journal-monuments.txt
+      - run: |
+          git config user.name Capiscu; git config user.email antho19982a-cmd@users.noreply.github.com
+          git add -A; git commit -qm "Monuments de Corse"; git pull -q --rebase; git push -q
