@@ -115,3 +115,7 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 
 ## Page baleines, en ligne depuis le 26 déc. 2026
 - Validée par Anthony. Tout est dans `src/baleines/` (texte, script, formes, images). Première dans « Les décryptages » et sur l’accueil (menu.py, `_li`). Copies de travail : `supprimées.
+
+## Toujours tester avec Safari (26 déc. 2026)
+- Anthony lit sur iPhone. Sur Safari, un modèle de dessin placé dans un `<svg width="0" height="0">` s'affiche en géant et en noir s'il n'est pas dans `<defs>`. Toujours mettre les modèles dans `<defs>`.
+- Avant d'annoncer une nouvelle page, lancer `src/outils_local/test_safari.py` : le copier en `une.py` dans la branche recherche, pousser, lire `res/safari/`.
