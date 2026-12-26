@@ -133,7 +133,7 @@ def s5b(H):
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+lb+o
 cot=[np.array([ex(a,b) for a,b in p]) for p in json.load(open('/home/claude/flash/cetaces/cote.json')) if len(p)>3]
 def s6(H):
-    o,ty,fin,bas=cadre(H,'Le futur bateau irait jusqu’à 65 km/h.','3 lignes prévues dans<br>'+C('le sanctuaire Pelagos'),96,'L’intérêt du projet est le temps gagné.<br>Bastia-Livourne se ferait en '+C('2 h 15')+',<br>contre environ '+C('4 h 30')+' en ferry.',48,'Sources : Cors’Express, comparateurs de ferries pour la durée habituelle, Natural Earth, accord Pelagos.<br>Tracés indicatifs, durées annoncées par la compagnie.')
+    o,ty,fin,bas=cadre(H,'Et le projet est en zone protégée.','La Corse est au cœur<br>'+C('du sanctuaire Pelagos'),96,C('3 lignes')+' le traverseraient depuis Bastia.<br>L’intérêt du projet est le temps gagné, 2 h 15<br>pour Livourne contre environ 4 h 30 en ferry.',46,'Sources : Cors’Express, comparateurs de ferries pour la durée habituelle, Natural Earth, accord Pelagos.<br>Tracés indicatifs, durées annoncées par la compagnie.')
     A,B=fin+30,bas-10;S=4;c0=ex(9.35,42.75);lar=6.75*728.18;sc=1080/lar
     if H>1500:sc*=1.0
     W_,H_=1080*S,int(H*S)
@@ -151,7 +151,7 @@ def s6(H):
     Z=np.zeros((H_,W_),np.uint8);q=np.array([[(ex(a,b)[0]-c0[0])*sc*S+540*S,(ex(a,b)[1]-c0[1])*sc*S+(A+B)/2*S] for a,b in ((6.0983,43.0283),(8.2,40.9667),(9.5217,41.155),(11.5167,42.3567),(11.9,44.6),(6.0983,44.6))]);cv2.fillPoly(Z,[np.round(q*16).astype(np.int32)],255,cv2.LINE_AA,4)
     co_=np.zeros((H_,W_),np.uint8)
     for u_ in cote:cv2.fillPoly(co_,[np.round((u_*sc*S+np.array([540*S-c0[0]*sc*S,(A+B)/2*S-c0[1]*sc*S]))*16).astype(np.int32)],255,cv2.LINE_AA,4)
-    Zf=(Z/255.*(1-co_/255.))[...,None];im=im*(1-Zf*.55)+np.array([0x8A,0x86,0x2E],np.float32)*Zf*.55
+    Zf=(Z/255.*(1-co_/255.))[...,None];im=im*(1-Zf*.68)+np.array([0x9C,0x98,0x30],np.float32)*Zf*.68;ct_=np.zeros((H_,W_),np.uint8);cv2.polylines(ct_,[np.round(q[:2]*16).astype(np.int32),np.round(q[2:4]*16).astype(np.int32)],False,255,5*S,cv2.LINE_AA,4);ct_=(ct_/255.*(1-co_/255.))[...,None];im=im*(1-ct_)+np.array([0xEA,0xF6,0xFF],np.float32)*ct_;cc_=(co_/255.)[...,None]*.3;im=im*(1-cc_)+np.array([0xEA,0xF6,0xFF],np.float32)*cc_
     im=im*(1-k)+np.array([0x50,0x4A,0x1E],np.float32)*k;im=cv2.resize(im.astype(np.uint8),(1080,H),interpolation=cv2.INTER_AREA)
     pt=lambda lo,la:tuple(v/S for v in P(lo,la))
     b=pt(9.455,42.70);sv=''
@@ -161,7 +161,7 @@ def s6(H):
     def lab(lo,la,t,u,dx,dy,al='l',sz=36):
         x,y=pt(lo,la);tr='' if al=='l' else 'transform:translateX(-100%)';sh='text-align:'+('left' if al=='l' else 'right')
         return tx(y+dy,t+(f'<br><span style="font-size:29px;font-weight:600">{u}</span>' if u else ''),sz,CR,800,x+dx,1.1,tr+';'+sh)
-    lb=lab(10.29,43.54,'Livourne','2 h 15',20,-26)+lab(8.92,44.38,'Gênes','3 h 30',-22,-10,'r')+lab(11.76,42.08,'Civitavecchia','3 h 15',-22,-2,'r')+lab(9.455,42.70,'Bastia','',-22,-24,'r',42)+lab(6.72,43.33,'Sanctuaire Pelagos','créé pour les baleines<br>et les dauphins',0,0,'l',34)
+    lb=lab(10.29,43.54,'Livourne','2 h 15',20,-26)+lab(8.92,44.38,'Gênes','3 h 30',-22,-10,'r')+lab(11.76,42.08,'Civitavecchia','3 h 15',90,18,'r')+lab(9.455,42.70,'Bastia','',-22,-24,'r',42)+lab(6.72,43.33,'Sanctuaire Pelagos','créé pour les baleines<br>et les dauphins',0,0,'l',34)
     return f'<div style="position:absolute;inset:0;background:rgb({D})"></div><img src="{uri(im)}" style="position:absolute;left:0;top:0"><svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg><div style="position:absolute;inset:0;background:{fondu(fin-70,fin+36,bas-70,bas+20)}"></div>'+lb+o
 def _pic(k,cx,cy,z):
     # pictogrammes dessines dans un carre de 200, centre en (cx,cy)
