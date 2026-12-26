@@ -68,7 +68,7 @@ def tirage(im,cx,cy,w,a,n,sc=(.5,0,190,-3)):
     return f'<div style="position:absolute;left:{cx-w/2:.0f}px;top:{cy-h/2:.0f}px;width:{w}px;height:{h}px;transform:rotate({a}deg)"><div style="position:absolute;inset:0;background:#FBF9F4;box-shadow:0 2px 5px rgba(0,0,0,.35),0 26px 48px rgba(0,0,0,.5)"></div><img src="{uri(q,96)}" style="position:absolute;left:{b}px;top:{b}px;width:{iw}px;height:{ih}px">{scotch(sc[0]*w,sc[1]+4,sc[2],54,sc[3],n)}</div>'
 AER='Isabelle Cheret, Ifremer, CC BY 4.0'
 def s1(H):
-    o,ty,fin,bas=cadre(H,'','Un bateau à 65 km/h<br>doit relier la Corse.<br>'+C('Les baleines n’auraient<br>presque aucune chance'),90,'Elles auraient moins de 3 secondes pour<br>l’éviter, et le choc serait presque toujours mortel.',43,'Sources : Vanderlaan et Taggart, 2007 ; Corse Net Infos. 65 km/h est la vitesse maximale du bateau.<br>Photos d’illustration, un autre hydroptère, Petr Vykoukal, CC BY 2.5, et un rorqual au Groenland, Aqqa Rosing-Asvid, CC BY 2.0, recadrées.')
+    o,ty,fin,bas=cadre(H,'','Un bateau à 65 km/h<br>doit arriver en Corse.<br>'+C('Il pourrait être mortel<br>pour les baleines'),94,'Il relierait Bastia à l’Italie au printemps 2027,<br>à travers leur sanctuaire.',43,'Sources : Vanderlaan et Taggart, 2007 ; Corse Net Infos. 65 km/h est la vitesse maximale du bateau.<br>Photos d’illustration, un autre hydroptère, Petr Vykoukal, CC BY 2.5, et un rorqual au Groenland, Aqqa Rosing-Asvid, CC BY 2.0, recadrées.')
     k=1 if H>1400 else .9;m=(fin+bas)/2+6
     return FONDI+tirage(crop('o5.jpg',.55,.45,.78,1.5),668,m+62*k,int(700*k),2.4,1,(.6,0,180,4))+tirage(crop('../bateau/o0.jpg',.46,.55,.66,1.45),330,m-84*k,int(545*k),-3.2,2,(.45,0,160,-4))+o
 def s2(H):
