@@ -14,7 +14,7 @@ def tx(y,t,sz=48,c=CR,w=700,x=72,lh=1.22,e=''):return f'<div class="t" style="po
 IDX=0
 def fil(n,top):
     # le bateau avance vers la baleine, slide apres slide
-    a,b=330,748;x=a+(b-a)*(n-1)/8;y=top+31
+    a,b=330,748;x=a+(b-a)*(n-1)/9;y=top+31
     return (f'<svg style="position:absolute;left:0;top:0;overflow:visible" width="1080" height="200"><path d="M{x+88:.0f} {y}H892" stroke="{CR}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".55"/>'
      +(f'<path d="M{a-6} {y}H{x-6:.0f}" stroke="{K}" stroke-width="4" stroke-linecap="round"/>' if n>1 else '')+hydro(x,y-30,80,K)+'</svg>'+rq(902,y-13,106,CR))
 def cadre(H,lien,t,ts,b,bs,so,fond=''):
@@ -129,7 +129,7 @@ def s5b(H):
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+lb+o
 cot=[np.array([ex(a,b) for a,b in p]) for p in json.load(open('/home/claude/flash/cetaces/cote.json')) if len(p)>3]
 def s6(H):
-    o,ty,fin,bas=cadre(H,'Or il traverserait une zone protégée.','3 lignes prévues dans<br>'+C('le sanctuaire Pelagos'),96,'Cors’Express vise le printemps 2027, avec<br>un bateau qui irait jusqu’à '+C('65 km/h')+'. Des ferries<br>y passent déjà, entre 28 et 41 km/h.',47,'Sources : Corse Net Infos, Groupe de recherche sur les cétacés, Natural Earth, accord Pelagos.<br>Tracés indicatifs. 65 km/h est la vitesse maximale.')
+    o,ty,fin,bas=cadre(H,'Or il traverserait une zone protégée.','3 lignes prévues dans<br>'+C('le sanctuaire Pelagos'),96,'L’intérêt du projet est le temps gagné.<br>Bastia-Livourne se ferait en '+C('2 h 15')+',<br>contre environ '+C('4 h 30')+' en ferry.',48,'Sources : Cors’Express, comparateurs de ferries pour la durée habituelle, Natural Earth, accord Pelagos.<br>Tracés indicatifs, durées annoncées par la compagnie.')
     A,B=fin+30,bas-10;S=4;c0=ex(9.35,42.75);lar=6.75*728.18;sc=1080/lar
     if H>1500:sc*=1.0
     W_,H_=1080*S,int(H*S)
@@ -159,8 +159,17 @@ def s6(H):
         return tx(y+dy,t+(f'<br><span style="font-size:29px;font-weight:600">{u}</span>' if u else ''),sz,CR,800,x+dx,1.1,tr+';'+sh)
     lb=lab(10.29,43.54,'Livourne','2 h 15',20,-26)+lab(8.92,44.38,'Gênes','3 h 30',-22,-10,'r')+lab(11.76,42.08,'Civitavecchia','3 h 15',-22,-2,'r')+lab(9.455,42.70,'Bastia','',-22,-24,'r',42)+lab(6.72,43.33,'Sanctuaire Pelagos','créé pour les baleines<br>et les dauphins',0,0,'l',34)
     return f'<div style="position:absolute;inset:0;background:rgb({D})"></div><img src="{uri(im)}" style="position:absolute;left:0;top:0"><svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg><div style="position:absolute;inset:0;background:{fondu(fin-70,fin+36,bas-70,bas+20)}"></div>'+lb+o
+def s7a(H):
+    o,ty,fin,bas=cadre(H,'La compagnie propose des solutions.','Que valent les 4 mesures<br>'+C('de Cors’Express')+' ?',86,'La compagnie promet aussi d’adapter sa vitesse<br>et sa route si une baleine est repérée.',44,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018 ; autonomie d’après un drone DJI Matrice 4T.<br>Durée calculée à 65 km/h, vitesse maximale du bateau.')
+    L=(('Naviguer seulement de jour','Faisable','Mais une baleine sous l’eau reste invisible.'),('Former l’équipage à guetter','Faisable','Mais le bateau fait 1 km en moins d’1 minute.'),('Partager les positions des baleines','Existe déjà','Mais en 2018, les navires équipés n’avaient pas ralenti.'),('Utiliser un drone','À l’essai','Mais un drone courant vole moins d’1 heure d’affilée.'))
+    blk=(bas-fin-56)/4;v=''
+    for i,(a,b,c) in enumerate(L):
+        y=fin+44+i*blk+(blk-104)/2-6
+        o+=tx(y,a,43,CR,800,72,1.15)+tx(y+4,b,36,K,800,1010,1.2,'transform:translateX(-100%)')+tx(y+56,c,36,CR,600,72,1.2,'opacity:.92')
+        if i:v+=f'<path d="M72 {fin+44+i*blk-4:.0f}H1008" stroke="{CR}" stroke-width="2" opacity=".22"/>'
+    return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+o
 def s7(H):
-    o,ty,fin,bas=cadre(H,'Alors, comment les protéger ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est l’avis des experts quand un bateau<br>ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' étudie un drone de<br>détection, dont l’efficacité reste à prouver.',44,'Sources : Accobams, accord international sur la protection des cétacés en Méditerranée, résolution 8.18, 2022 ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
+    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui marche vraiment ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est l’avis des experts quand un bateau<br>ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',46,'Sources : Accobams, accord international sur la protection des cétacés en Méditerranée, résolution 8.18, 2022 ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
     return FONDI+tirage(crop('../bateau/o0.jpg',.47,.55,.86,1.62),540,(fin+bas)/2+12,740,2,5,(.5,0,200,-3))+o
 def s8(H):
     o,ty,fin,bas=cadre(H,'Pour l’instant, rien n’est décidé.','Des mesures attendues<br>'+C('d’ici mars 2027'),94,'On ne sait pas encore si la vitesse des bateaux<br>sera limitée pour protéger les baleines.',46,'Sources : préfecture maritime de la Méditerranée, Corse Net Infos.<br>Rorqual vu du ciel en Méditerranée, '+AER+', recadrée.')
@@ -169,7 +178,7 @@ def s8(H):
     for i,(a,b,c) in enumerate(L):
         y=y0+i*blk;sv+=f'<circle cx="92" cy="{y+30:.0f}" r="17" fill="{c}" stroke="#0C3B42" stroke-width="6"/>';o+=tx(y,a,52,c,800,146,1.1)+tx(y+62,b,42,CR,600,146,1.18)
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg>'+tirage(crop('o1.jpg',.445,.49,.27,.78),838,(fin+bas)/2+6,352,3,9,(.5,0,140,-3))+o
-F=[s1,s5,s5b,s6,s4,s2,s3b,s7,s8]
+F=[s1,s5,s5b,s6,s4,s2,s3b,s7a,s7,s8]
 if __name__=='__main__':
     with sync_playwright() as p:
         br=p.chromium.launch()
