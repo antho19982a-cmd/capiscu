@@ -14,7 +14,7 @@ def tx(y,t,sz=48,c=CR,w=700,x=72,lh=1.22,e=''):return f'<div class="t" style="po
 IDX=0
 def fil(n,top):
     # le bateau avance vers la baleine, slide apres slide
-    a,b=330,748;x=a+(b-a)*(n-1)/10;y=top+31
+    a,b=330,748;x=a+(b-a)*(n-1)/11;y=top+31
     return (f'<svg style="position:absolute;left:0;top:0;overflow:visible" width="1080" height="200"><path d="M{x+88:.0f} {y}H892" stroke="{CR}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".55"/>'
      +(f'<path d="M{a-6} {y}H{x-6:.0f}" stroke="{K}" stroke-width="4" stroke-linecap="round"/>' if n>1 else '')+hydro(x,y-30,80,K)+'</svg>'+rq(902,y-13,106,CR))
 def cadre(H,lien,t,ts,b,bs,so,fond=''):
@@ -192,37 +192,37 @@ def _mer(x,y,w,h,n):
     return f'<defs><linearGradient id="me{n}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3FA7B0" stop-opacity=".5"/><stop offset="1" stop-color="#3FA7B0" stop-opacity="0"/></linearGradient><linearGradient id="mh{n}"><stop offset="0" stop-color="#000"/><stop offset=".14" stop-color="#fff"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="mk{n}" maskUnits="userSpaceOnUse" x="{x-5}" y="{y-20:.0f}" width="{w+10}" height="{h+30:.0f}"><rect x="{x-5}" y="{y-20:.0f}" width="{w+10}" height="{h+30:.0f}" fill="url(#mh{n})"/></mask></defs><path d="{d}V{y+h}H{x}Z" fill="url(#me{n})" mask="url(#mk{n})"/><path d="{d}" stroke="{CR}" stroke-width="5" fill="none" stroke-linecap="round"/>'
 def _ferry(x,y,w,c):
     return f'<g transform="translate({x:.0f} {y:.0f}) scale({w/100:.3f})"><path fill="{c}" d="M2 30H98L88 48H12ZM16 14H78V27H12ZM28 2H60V11H26ZM66 0H74V12H66Z"/></g>'
-def s7a(H):
-    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','4 mesures sont prévues<br>'+C('chacune a une limite'),90,'La vitesse serait aussi adaptée si une baleine<br>est vue. L’efficacité reste à démontrer.',44,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018, dans les zones à risque.<br>Durées calculées à 65 km/h, vitesse maximale du bateau. Dessins sans échelle.')
-    L=(('Naviguer de jour','Faisable','On voit mieux, mais pas toujours<br>une baleine juste sous l’eau.'),
-       ('Former l’équipage','Faisable','Une baleine vue à 1 km est rejointe<br>en moins d’1 minute.'),
-       ('Partager les positions','Existe déjà','21 navires équipés suivis en 2018,<br>aucun n’avait ralenti.'),
-       ('Utiliser un drone','À l’essai','À 65 km/h, le bateau parcourt ces<br>100 mètres en moins de 6 secondes.'))
-    blk=(bas-fin-26)/2;v='';W_=440;sh=min(190,blk-190)
-    for i,(a,b,d) in enumerate(L):
-        x=(72,568)[i%2];y=fin+24+i//2*blk
-        o+=tx(y,a,40,CR,800,x,1.1)+tx(y+45,b,29,CR,600,x,1.15,'opacity:.7')+tx(y+94+sh+4,d,29,CR,600,x,1.22)
-        t=y+88;ea=t+sh*.42
-        if i==0:
-            v+=_mer(x,ea,W_,sh*.58,i)+hydro(x+14,ea-52,112,CR)
-            v+=f'<circle cx="{x+392}" cy="{ea-46:.0f}" r="20" fill="{K}"/>'+''.join(f'<path d="M{x+392+30*math.cos(q):.1f} {ea-46+30*math.sin(q):.1f}L{x+392+41*math.cos(q):.1f} {ea-46+41*math.sin(q):.1f}" stroke="{K}" stroke-width="6" stroke-linecap="round"/>' for q in [k*math.pi/4 for k in range(8)])
-            v+=f'<path d="M{x+138} {ea-26:.0f}H{x+330}" stroke="{CR}" stroke-width="5" stroke-dasharray="2 13" stroke-linecap="round"/>'+_bal(x+112,ea+30,290,K)
-        elif i==1:
-            v+=_mer(x,ea,W_,sh*.58,i)+hydro(x+4,ea-50,108,CR)+_bal(x+318,ea-20,118,K)
-            v+=f'<path d="M{x+124} {ea+52:.0f}H{x+312}M{x+140} {ea+38:.0f}L{x+124} {ea+52:.0f}L{x+140} {ea+66:.0f}M{x+296} {ea+38:.0f}L{x+312} {ea+52:.0f}L{x+296} {ea+66:.0f}" stroke="{CR}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
-            o+=tx(ea-62,'1 km',50,K,800,x+218,1.05,'transform:translateX(-50%)')
-        elif i==2:
-            for q in range(21):v+=_ferry(x+q%7*63,t+12+q//7*(sh*.3),52,CR)
+def _fl(x0,x1,y):
+    return f'<path d="M{x0} {y:.0f}H{x1}M{x0+20} {y-18:.0f}L{x0} {y:.0f}L{x0+20} {y+18:.0f}M{x1-20} {y-18:.0f}L{x1} {y:.0f}L{x1-20} {y+18:.0f}" stroke="{CR}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+def _duo(H,lien,t,ts,b,bs,so,L):
+    o,ty,fin,bas=cadre(H,lien,t,ts,b,bs,so);v='';x=72;W_=936
+    blk=(bas-fin-26)/2;sh=min(235,blk-216)
+    for i,(k,a,st,d) in enumerate(L):
+        y=fin+36+i*blk;t_=y+64;ea=t_+sh*.46
+        o+=tx(y,a,48,CR,800,x,1.1)+tx(y+8,st,38,K,800,1008,1.1,'transform:translateX(-100%)')+tx(t_+sh+(2 if k!='positions' else 12),d,38,CR,600,x,1.2)
+        if k!='positions':v+=_mer(x,ea,W_,sh*.54,k)
+        if k=='jour':
+            v+=hydro(x+30,ea-84,182,CR)+f'<circle cx="905" cy="{ea-58:.0f}" r="28" fill="{K}"/>'+''.join(f'<path d="M{905+41*math.cos(q):.1f} {ea-58+41*math.sin(q):.1f}L{905+56*math.cos(q):.1f} {ea-58+56*math.sin(q):.1f}" stroke="{K}" stroke-width="8" stroke-linecap="round"/>' for q in [z*math.pi/4 for z in range(8)])
+            v+=f'<path d="M{x+236} {ea-42:.0f}H812" stroke="{CR}" stroke-width="6" stroke-dasharray="2 17" stroke-linecap="round"/>'+_bal(400,ea+28,440,K)
+        elif k=='equipage':
+            v+=hydro(x+20,ea-84,182,CR)+_bal(770,ea-36,218,K)+_fl(300,745,ea+62)
+            o+=tx(ea-98,'1 km',74,K,800,522,1.05,'transform:translateX(-50%)')
+        elif k=='positions':
+            for q in range(21):v+=_ferry(x+q%7*137,t_+14+q//7*(sh*.32),110,CR)
         else:
-            v+=_mer(x,ea+14,W_,sh*.58-14,i)+hydro(x+4,ea-36,108,CR)
-            dx,dy=x+345,t-4
-            v+=f'<path d="M{dx} {dy+44}L{dx-66} {t+sh:.0f}H{dx+66}Z" fill="{K}" opacity=".32"/>'+_bal(dx-60,ea+38,122,K)
-            v+=f'<g transform="translate({dx-52} {dy-12}) scale(.52)"><path d="M34 62L76 78M166 62L124 78M34 62V46M166 62V46M4 44H64M136 44H196" stroke="{CR}" stroke-width="11" stroke-linecap="round" fill="none"/><rect x="62" y="62" width="76" height="40" rx="16" fill="{CR}"/><circle cx="100" cy="108" r="15" fill="{CR}"/></g>'
-            v+=f'<path d="M{x+124} {ea+60:.0f}H{x+266}M{x+140} {ea+46:.0f}L{x+124} {ea+60:.0f}L{x+140} {ea+74:.0f}M{x+250} {ea+46:.0f}L{x+266} {ea+60:.0f}L{x+250} {ea+74:.0f}" stroke="{CR}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
-            o+=tx(ea-62,'100 m',46,K,800,x+200,1.05,'transform:translateX(-50%)')
+            dx,dy=800,t_-14
+            v+=hydro(x+20,ea-84,182,CR)+f'<path d="M{dx} {dy+66}L{dx-120} {t_+sh:.0f}H{dx+120}Z" fill="{K}" opacity=".3"/>'+_bal(dx-112,ea+34,224,K)+_fl(300,650,ea+62)
+            v+=f'<g transform="translate({dx-78} {dy-16}) scale(.78)"><path d="M34 62L76 78M166 62L124 78M34 62V46M166 62V46M4 44H64M136 44H196" stroke="{CR}" stroke-width="10" stroke-linecap="round" fill="none"/><rect x="62" y="62" width="76" height="40" rx="16" fill="{CR}"/><circle cx="100" cy="108" r="15" fill="{CR}"/></g>'
+            o+=tx(ea-98,'100 m',74,K,800,476,1.05,'transform:translateX(-50%)')
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+o
+def s7a(H):
+    return _duo(H,'Que propose la compagnie ?','D’abord, mieux<br>'+C('repérer les baleines'),92,'',2,'Source : Corse Net Infos. Durée calculée à 65 km/h, vitesse maximale du bateau. Dessins sans échelle.',
+        (('jour','Naviguer de jour','Faisable','On voit mieux, mais une baleine<br>juste sous l’eau peut rester invisible.'),('equipage','Former l’équipage','Faisable','À 65 km/h, le bateau parcourt<br>1 km en moins d’1 minute.')))
+def s7c(H):
+    return _duo(H,'2 autres outils sont prévus.','Ensuite, anticiper<br>'+C('leur présence'),92,'L’efficacité de ces 4 mesures reste à démontrer.',42,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018, dans les zones à risque.<br>Durée calculée à 65 km/h, vitesse maximale du bateau. Dessins sans échelle.',
+        (('positions','Partager les positions','Existe déjà','Dans une étude de 2018, les 21 navires<br>équipés suivis n’avaient pas ralenti.'),('drone','Utiliser un drone','À l’essai','À 65 km/h, le bateau parcourt ces<br>100 mètres en moins de 6 secondes.')))
 def s7(H):
-    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
+    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' promet d’adapter la sienne<br>si une baleine est repérée.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
     return FONDI+tirage(crop('../bateau/o0.jpg',.47,.55,.86,1.62),540,(fin+bas)/2+12,740,2,5,(.5,0,200,-3))+o
 def s8(H):
     o,ty,fin,bas=cadre(H,'Pour l’instant, rien n’est décidé.','Des mesures attendues<br>'+C('d’ici mars 2027'),94,'On ne sait pas encore si la vitesse des bateaux<br>sera limitée pour protéger les baleines.',46,'Sources : préfecture maritime de la Méditerranée, Corse Net Infos.<br>Rorqual vu du ciel en Méditerranée, '+AER+', recadrée.')
@@ -231,7 +231,7 @@ def s8(H):
     for i,(a,b,c) in enumerate(L):
         y=y0+i*blk;sv+=f'<circle cx="92" cy="{y+30:.0f}" r="17" fill="{c}" stroke="#0C3B42" stroke-width="6"/>';o+=tx(y,a,52,c,800,146,1.1)+tx(y+62,b,42,CR,600,146,1.18)
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg>'+tirage(crop('o1.jpg',.445,.49,.27,.78),838,(fin+bas)/2+6,352,3,9,(.5,0,140,-3))+o
-F=[s1,s5,s5b,s6,s4,s4b,s2,s3b,s7a,s7,s8]
+F=[s1,s5,s5b,s6,s4,s4b,s2,s3b,s7a,s7c,s7,s8]
 if __name__=='__main__':
     with sync_playwright() as p:
         br=p.chromium.launch()
