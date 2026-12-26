@@ -113,6 +113,5 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 - Une slide = 2 idées au plus. Si une slide devient dense, la couper en 2 et agrandir les dessins (26 décembre 2026).
 - Carrousels : viser 8 slides au plus, la photo la plus forte dès la 2e. Les détails vont dans le texte (26 décembre 2026).
 
-## Page baleines (26 déc. 2026), en attente de son OK
-- Dossier `attente/baleines/` (copie dans la branche recherche, `outils_locaux/page-baleines`). Aperçu : `BALEINES=1 python3 src/build.py`. Aperçu privé d'un seul fichier : `apercu-baleines/index.html`.
-- À la validation : déplacer dans `src/`, retirer la condition BALEINES de build.py, ajouter à la liste des décryptages (`_li` dans menu.py), au sitemap, à la liste og:type article et à `vv` pour `baleines.js`.
+## Page baleines, en ligne depuis le 26 déc. 2026
+- Validée par Anthony. Tout est dans `src/baleines/` (texte, script, formes, images). Première dans « Les décryptages » et sur l’accueil (menu.py, `_li`). Copies de travail : `attente/baleines/`, ne plus y toucher.

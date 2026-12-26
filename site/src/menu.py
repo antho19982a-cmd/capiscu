@@ -5,7 +5,7 @@ _RUB=(('Ton village','/communes/',(('360 communes','/communes/'),('Population','
  ('Sport','/sport/',(('Sport','/sport/'),)),
  ('Fêtes catholiques','/fetes-catholiques/',(('Fêtes catholiques','/fetes-catholiques/'),)))
 _PIED=(('Les villages',)+_RUB[0][1:],)+_RUB[1:3]+(('Sport et fêtes','',_RUB[3][2]+_RUB[4][2]),)
-_AUS={'/traditions-chretiennes/':2,'/esperance-de-vie/':2,'/peuple-corse/':2}
+_AUS={'/baleines/':2,'/traditions-chretiennes/':2,'/esperance-de-vie/':2,'/peuple-corse/':2}
 def _rub(ch):
     if ch in _AUS: return _AUS[ch]
     for i,(_,u,S) in enumerate(_RUB):
@@ -21,6 +21,8 @@ def sous_menu(ch):
     return '<div class="sn"><div class="w"><nav aria-label="Dans cette rubrique">'+''.join(f'<a href="{b}"{" aria-current=page" if b==ch else ""}>{a}</a>' for a,b in _RUB[k][2])+'</nav></div></div>'
 _sec=lambda i:ACCUEIL[ACCUEIL.index(i):ACCUEIL.index('</section>',ACCUEIL.index(i))+10]
 _li=re.findall(r'<li><a href="@(?:tra|vie|art)">.*?</li>',_sec('<section id="decryptages"'),re.S); assert len(_li)==3
+_li=[x.replace('loading="lazy"',f'style="object-position:{o}" loading="lazy"',1) for x,o in zip(_li,('46% 24%','50% 34%','60% 82%'))]
+_li=['<li><a href="@bal"><img src="@img/rorqual-grand.webp" alt="" width="2400" height="1600" style="object-position:62% 50%" loading="lazy"><h3>Le bateau rapide qui inquiète pour les baleines</h3><p>Il doit relier Bastia à l’Italie au printemps 2027. On a vérifié les arguments des 2 côtés.</p></a></li>']+_li
 _une=_sec('<section id="une"'); _jour=_sec('<section id="jour"'); _brev=_sec('<section id="breves"')
 _jour=_jour.replace('</ul>',f'<li><a href="@eau"><i>{GOUTTE}</i><div><h3>L’eau</h3><p>Les fleuves en direct, les nappes et les barrages.</p></div>{CHEV}</a></li></ul>',1).replace('class="ra jo"','class="ra jo j4"')
 _FL='<svg width="26" height="16" viewBox="0 0 26 16" fill="none" stroke="#0A3439" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2 2 8l6 6M18 2l6 6-6 6"/></svg>'
@@ -39,15 +41,15 @@ COMPTE='''<section id="commune" class="ct1"><div class="w"><div class="cc"><h2>L
 <p class="s">Estimation à partir des chiffres de l’Insee.</p><p class="vbt"><a class="go" href="@pop">La population commune par commune</a></p></div></div></section>
 '''
 _DEC=f'''<section id="decryptages"><div class="w"><h2>Les décryptages</h2>
-<ul class="dq d2">{_li[1]}
+<ul class="dq d2">{_li[0]}
 {_li[2]}</ul>
 <p class="vbt"><a class="go" href="/decryptages/">Voir tous les décryptages</a></p>
-<p class="s">Photos, Aysegul Aytören, Unsplash. Bonifacio en août 1975, Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, recadrée.</p></div></section>
+<p class="s">Photos, un rorqual commun au Groenland, Aqqa Rosing-Asvid, Wikimedia Commons, CC BY 2.0. Aysegul Aytören, Unsplash.</p></div></section>
 '''
 ACCUEIL='<div id="al"></div>\n'+_une+'\n'+_jour+'\n'+_brev+'\n'+VILLAGE+_DEC+BLOC_SUIVI.replace('id="suivi"','id="suivi" class="co"')+AGENDA+COMPTE
 DECRYPT=fr(f'''<section class="pg dcp"><div class="w"><h1>Les décryptages</h1>
-<ul class="dq t3">{"".join(re.sub("h3>","h2>",x) for x in _li)}</ul>
-<p class="s">Photos, la Cerca à Calvi en 2011, Pierre Bona, Wikimedia Commons, CC BY-SA 3.0, recadrée. Aysegul Aytören, Unsplash. Bonifacio en août 1975, Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, recadrée.</p></div></section>
+<ul class="dq t4">{"".join(re.sub("h3>","h2>",x) for x in _li)}</ul>
+<p class="s">Photos, un rorqual commun au Groenland, Aqqa Rosing-Asvid, Wikimedia Commons, CC BY 2.0, recadrée. La Cerca à Calvi en 2011, Pierre Bona, Wikimedia Commons, CC BY-SA 3.0, recadrée. Aysegul Aytören, Unsplash. Bonifacio en août 1975, Buonasera / Hic et nunc, Wikimedia Commons, CC BY-SA 3.0, recadrée.</p></div></section>
 ''')+BLOC_SUIVI
 def _r1(s,a,b):
     assert s.count(a)==1,(a,s.count(a)); return s.replace(a,b)
@@ -56,6 +58,7 @@ HUB=_r1(HUB,'<p><a href="/argent-des-mairies/" style="color:inherit">Voir l’ar
 foot=f'''<footer><div class="w fo"><div><a class="logo" href="@home" style="font-size:44px" aria-label="capiscu, retour à l’accueil">{logo}</a>
 <nav class="rs" aria-label="Réseaux sociaux">{RS}</nav></div><nav class="fg4" aria-label="Pied de page">'''+''.join(f'<div><b>{n}</b>'+''.join(f'<a href="{b}">{a}</a>' for a,b in S)+'</div>' for n,_,S in _PIED)+'</nav><a class="mlg" href="@ml">Mentions légales</a></div></footer>'
 css+='''
+.dq.t4{gap:48px 56px}
 /* ---- menu à 4 entrées et nouvel accueil */
 header nav.n4 a[aria-current]{text-decoration:underline 3px var(--k);text-underline-offset:8px}
 .sn{background:var(--p);border-top:1px solid rgba(163,211,218,.22)}.sn nav{gap:20px;justify-content:flex-start}.sn nav a{font-size:15px;color:var(--b);padding:13px 0}.sn nav a[aria-current]{color:#fff;font-weight:700;text-decoration:underline 2px var(--k);text-underline-offset:6px}
