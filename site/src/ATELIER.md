@@ -104,3 +104,6 @@ Photo de une sur ordinateur (25 déc. 2026) : pleine largeur avec voile léger (
 
 ## Carrousels : photos en tirages scotchés (26 déc. 2026)
 Anthony trouve les photos plein cadre mal insérées quand elles sont trop agrandies. Il veut des photos plus petites, avec un cadre blanc, un peu inclinées et tenues par un bout de scotch. Modèle dans `/home/claude/flash/cetaces/car.py` (fonctions `tirage` et `scotch`, rendu en double taille puis réduit). Attendre son avis avant d'en faire la règle partout.
+
+## Méthode des décryptages (demande d'Anthony, 26 décembre 2026)
+Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du projet, ce que propose l'autre partie, mesure par mesure, avec ce qui est faisable techniquement et sa limite, puis seulement la mesure qui est prouvée, avec sa source. Ne pas partir sur une solution extrême (interdire). Ne pas donner notre avis, laisser parler les sources.
