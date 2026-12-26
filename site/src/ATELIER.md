@@ -111,3 +111,4 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 - Ne plus envoyer la version TikTok à Anthony, sauf s’il la demande (26 décembre 2026). Envoyer Instagram, Facebook et X.
 - Slides de mesures ou de listes : pictogrammes et très peu de texte, jamais un tableau de phrases (26 décembre 2026).
 - Une slide = 2 idées au plus. Si une slide devient dense, la couper en 2 et agrandir les dessins (26 décembre 2026).
+- Carrousels : viser 8 slides au plus, la photo la plus forte dès la 2e. Les détails vont dans le texte (26 décembre 2026).
