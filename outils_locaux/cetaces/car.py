@@ -163,14 +163,33 @@ def s6(H):
         return tx(y+dy,t+(f'<br><span style="font-size:29px;font-weight:600">{u}</span>' if u else ''),sz,CR,800,x+dx,1.1,tr+';'+sh)
     lb=lab(10.29,43.54,'Livourne','2 h 15',20,-26)+lab(8.92,44.38,'Gênes','3 h 30',-22,-10,'r')+lab(11.76,42.08,'Civitavecchia','3 h 15',-22,-2,'r')+lab(9.455,42.70,'Bastia','',-22,-24,'r',42)+lab(6.72,43.33,'Sanctuaire Pelagos','créé pour les baleines<br>et les dauphins',0,0,'l',34)
     return f'<div style="position:absolute;inset:0;background:rgb({D})"></div><img src="{uri(im)}" style="position:absolute;left:0;top:0"><svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg><div style="position:absolute;inset:0;background:{fondu(fin-70,fin+36,bas-70,bas+20)}"></div>'+lb+o
+def _pic(k,cx,cy,z):
+    # pictogrammes dessines dans un carre de 200, centre en (cx,cy)
+    T='#0F434B';W=f'stroke="{CR}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"'
+    if k=='jour':
+        g=f'<path d="M48 118A52 52 0 0 1 152 118Z" fill="{K}"/>'
+        for a in(180,216,252,288,324,360):
+            r=math.radians(a);g+=f'<path d="M{100+70*math.cos(r):.1f} {118+70*math.sin(r)-(4 if a in(180,360) else 0):.1f}L{100+94*math.cos(r):.1f} {118+94*math.sin(r)-(4 if a in(180,360) else 0):.1f}" stroke="{K}" stroke-width="10" stroke-linecap="round"/>'
+        g+=f'<path d="M10 142C25 128 40 128 55 142S85 156 100 142S130 128 145 142S175 156 190 142" {W}/><path d="M34 172C47 160 60 160 73 172S99 184 112 172S140 160 153 172" {W}/>'
+    elif k=='equipage':
+        g=(f'<path fill="{CR}" d="M46 42H82V60L94 118A40 40 0 1 1 14 122L38 62ZM154 42H118V60L106 118A40 40 0 1 0 186 122L162 62Z"/><rect x="84" y="70" width="32" height="38" rx="6" fill="{CR}"/>'
+           f'<circle cx="54" cy="128" r="27" fill="{T}"/><circle cx="146" cy="128" r="27" fill="{T}"/><circle cx="54" cy="128" r="17" fill="{K}"/><circle cx="146" cy="128" r="17" fill="{K}"/>')
+    elif k=='positions':
+        e=74/bw_
+        g=(f'<path fill="{CR}" d="M100 186C70 146 48 118 48 84A52 52 0 1 1 152 84C152 118 130 146 100 186Z"/><g transform="translate(63 {84-37*AS:.1f}) scale({e:.4f})"><path fill="{T}" d="{DB}"/></g>')
+        for d,o_ in((0,1),(20,.6)):g+=f'<path d="M{32-d} {52-d*.6:.0f}A{58+d} {58+d} 0 0 0 {32-d} {116+d*.6:.0f}M{168+d} {52-d*.6:.0f}A{58+d} {58+d} 0 0 1 {168+d} {116+d*.6:.0f}" stroke="{K}" stroke-width="9" stroke-linecap="round" fill="none" opacity="{o_}"/>'
+    else:
+        g=(f'<path d="M100 104L42 190H158Z" fill="{K}" opacity=".5"/><path d="M34 62L76 78M166 62L124 78" {W}/><path d="M34 62V46M166 62V46" {W}/><path d="M4 44H64M136 44H196" {W}/>'
+           f'<rect x="66" y="64" width="68" height="34" rx="14" fill="{CR}"/><circle cx="100" cy="106" r="17" fill="{CR}"/><circle cx="100" cy="106" r="8" fill="{K}"/>')
+    return f'<g transform="translate({cx-z/2:.0f} {cy-z/2:.0f}) scale({z/200:.3f})">{g}</g>'
 def s7a(H):
-    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','Cors’Express prévoit<br>'+C('4 mesures de protection'),88,'La compagnie promet aussi d’adapter sa vitesse<br>et sa route si une baleine est repérée. L’efficacité<br>de ces mesures reste à démontrer.',43,'Sources : Corse Net Infos ; Accobams, 2022 ; étude Quiet-Oceans pour le WWF, limitée à un été et à des navires déjà équipés.')
-    L=(('Naviguer seulement de jour','Faisable','La veille est plus facile, sauf quand la baleine plonge.'),('Former l’équipage à guetter','Faisable','La vitesse laisse peu de temps pour réagir.'),('Partager les positions des baleines','Existe déjà','À l’été 2018, 21 navires équipés n’ont pas ralenti.'),('Utiliser un drone de détection','À l’essai','Son modèle et son autonomie ne sont pas précisés.'))
-    blk=(bas-fin-56)/4;v=''
-    for i,(a,b,c) in enumerate(L):
-        y=fin+44+i*blk+(blk-104)/2-6
-        o+=tx(y,a,43,CR,800,72,1.15)+tx(y+4,b,36,K,800,1010,1.2,'transform:translateX(-100%)')+tx(y+56,c,36,CR,600,72,1.2,'opacity:.92')
-        if i:v+=f'<path d="M72 {fin+44+i*blk-4:.0f}H1008" stroke="{CR}" stroke-width="2" opacity=".22"/>'
+    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','Cors’Express prévoit<br>'+C('4 mesures de protection'),88,'La vitesse serait adaptée si une baleine est vue.<br>L’efficacité de ces mesures reste à démontrer.',44,'Sources : Corse Net Infos ; Accobams, 2022 ; étude Quiet-Oceans pour le WWF, limitée à l’été 2018 et à 21 navires équipés.')
+    L=(('jour','Naviguer de jour','Faisable','La baleine peut plonger'),('equipage','Former l’équipage','Faisable','Peu de temps pour réagir'),('positions','Partager les positions','Existe déjà','Aucun ralentissement en 2018'),('drone','Utiliser un drone','À l’essai','Autonomie non précisée'))
+    blk=(bas-fin-40)/2;v='';z=min(190,blk-200)
+    for i,(k,a,b,c) in enumerate(L):
+        cx=(296,784)[i%2];y=fin+36+i//2*blk;m='transform:translateX(-50%);text-align:center'
+        v+=_pic(k,cx,y+z/2,z)
+        o+=tx(y+z+14,a,42,CR,800,cx,1.15,m)+tx(y+z+66,b,38,K,800,cx,1.15,m)+tx(y+z+116,c,33,CR,600,cx,1.15,m+';opacity:.9')
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+o
 def s7(H):
     o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
