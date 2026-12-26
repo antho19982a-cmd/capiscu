@@ -1,0 +1,266 @@
+{
+ "t": 1798321003809,
+ "maj": "2026-12-26 22:36",
+ "medias": [
+  {
+   "media": "Corse Net Infos",
+   "lus": 100
+  },
+  {
+   "media": "France 3 Corse",
+   "lus": 30
+  },
+  {
+   "media": "ICI RCFM",
+   "lus": 40
+  },
+  {
+   "media": "Alta Frequenza",
+   "lus": 30
+  },
+  {
+   "media": "Revue de presse corse",
+   "lus": 5
+  },
+  {
+   "media": "Isula.corsica",
+   "lus": 5
+  }
+ ],
+ "titres": [
+  {
+   "heure": "2026-12-26 22:24",
+   "media": "Corse Net Infos",
+   "titre": "Trail In Paesu - Succès de Santoni et Alzon à Portivechju",
+   "lien": "https://www.corsenetinfos.corsica/Trail-In-Paesu-Succes-de-Santoni-et-Alzon-a-Portivechju_a94372.html"
+  },
+  {
+   "heure": "2026-12-26 20:42",
+   "media": "ICI RCFM",
+   "titre": "Disparition de Joy : son téléphone retrouvé dans le canal",
+   "lien": "https://www.ici.fr/grand-est/meurthe-et-moselle-54/bauzemont/disparition-de-joy-son-telephone-retrouve-dans-le-canal-6393470"
+  },
+  {
+   "heure": "2026-12-26 19:40",
+   "media": "Corse Net Infos",
+   "titre": "Conférence musicale à Bastia - De la Corse à l’Amérique latine : mandolines et guitares, l’accord parfait",
+   "lien": "https://www.corsenetinfos.corsica/Conference-musicale-a-Bastia-De-la-Corse-a-l-Amerique-latine -mandolines-et-guitares-l-accord-parfait_a94369.html"
+  },
+  {
+   "heure": "2026-12-26 19:40",
+   "media": "Revue de presse corse",
+   "titre": "Conférence musicale à Bastia – De la Corse à l’Amérique latine : mandolines et guitares, l’accord parfait",
+   "lien": "https://www.revuedepressecorse.org/19491771/conference-musicale-a-bastia-de-la-corse-a-lamerique-latine-mandolines-et-guitares-laccord-parfait/2026/"
+  },
+  {
+   "heure": "2026-12-26 19:30",
+   "media": "Corse Net Infos",
+   "titre": "Barbaghju : trois hectares de végétation brûlés",
+   "lien": "https://www.corsenetinfos.corsica/Barbaghju-trois-hectares-de-vegetation-brules_a94371.html"
+  },
+  {
+   "heure": "2026-12-26 19:30",
+   "media": "Revue de presse corse",
+   "titre": "Barbaghju : trois hectares de végétation brûlés",
+   "lien": "https://www.revuedepressecorse.org/19491775/barbaghju-trois-hectares-de-vegetation-brules/2026/"
+  },
+  {
+   "heure": "2026-12-26 19:22",
+   "media": "Corse Net Infos",
+   "titre": "Paroisse de Sartene : Les célébrations religieuses de la fin de l’année",
+   "lien": "https://www.corsenetinfos.corsica/notes/Paroisse-de-Sartene-Les-celebrations-religieuses-de-la-fin-de-l-annee_b99176539.html"
+  },
+  {
+   "heure": "2026-12-26 19:22",
+   "media": "Revue de presse corse",
+   "titre": "Paroisse de Sartene",
+   "lien": "https://www.revuedepressecorse.org/19491765/paroisse-de-sartene/2026/"
+  },
+  {
+   "heure": "2026-12-26 19:19",
+   "media": "France 3 Corse",
+   "titre": "Trois hectares de végétation brûlés dans un incendie à Barbaghju",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/trois-hectares-de-vegetation-brules-dans-un-incendie-a-barbaghju-3471953.html"
+  },
+  {
+   "heure": "2026-12-26 19:19",
+   "media": "Revue de presse corse",
+   "titre": "Trois hectares de végétation brûlés dans un incendie à Barbaghju",
+   "lien": "https://www.revuedepressecorse.org/19491767/trois-hectares-de-vegetation-brules-dans-un-incendie-a-barbaghju/2026/"
+  },
+  {
+   "heure": "2026-12-26 18:39",
+   "media": "France 3 Corse",
+   "titre": "« Pour nous, c’est une punition » : les gérants du Lamparo contestent la fermeture administrative du bar",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/pour-nous-c-est-une-punition-les-gerants-du-lamparo-contestent-la-fermeture-administrative-du-bar-3471851.html"
+  },
+  {
+   "heure": "2026-12-26 18:25",
+   "media": "France 3 Corse",
+   "titre": "\"Le temps est meilleur que chez nous et c’est plus calme\" : à Ajaccio, les fêtes relancent l'activité touristique",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/le-temps-est-meilleur-que-chez-nous-et-c-est-plus-calme-a-ajaccio-les-fetes-relancent-l-activite-touristique-3471887.html"
+  },
+  {
+   "heure": "2026-12-26 18:25",
+   "media": "Revue de presse corse",
+   "titre": "« Le temps est meilleur que chez nous et c’est plus calme » : à Ajaccio, les fêtes relancent l’activité touristique",
+   "lien": "https://www.revuedepressecorse.org/19491564/le-temps-est-meilleur-que-chez-nous-et-cest-plus-calme-a-ajaccio-les-fetes-relancent-lactivite-touristique/2026/"
+  },
+  {
+   "heure": "2026-12-26 18:07",
+   "media": "Corse Net Infos",
+   "titre": "Una Fiara Nova : cinq voix, une identité et un nouvel album à faire découvrir à Bastia",
+   "lien": "https://www.corsenetinfos.corsica/Una-Fiara-Nova-cinq-voix-une-identite-et-un-nouvel-album-a-faire-decouvrir-a-Bastia_a93972.html"
+  },
+  {
+   "heure": "2026-12-26 18:01",
+   "media": "Corse Net Infos",
+   "titre": "Queen G Création : un écrin au cœur de la ville pour la créatrice bastiaise",
+   "lien": "https://www.corsenetinfos.corsica/Queen-G-Creation-un-ecrin-au-coeur-de-la-ville-pour-la-creatrice-bastiaise_a94304.html"
+  },
+  {
+   "heure": "2026-12-26 17:30",
+   "media": "Corse Net Infos",
+   "titre": "Ajaccio - Le Logis Corse mise sur la location accession pour faciliter l’accès à la propriété",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-Le-Logis-Corse-mise-sur-la-location-accession-pour-faciliter-l-acces-a-la-propriete_a94319.html"
+  },
+  {
+   "heure": "2026-12-26 17:20",
+   "media": "Corse Net Infos",
+   "titre": "De Bastia à l'Opéra de Paris, Frida Lopez Astarita découvre les coulisses d'un rêve devenu réalité",
+   "lien": "https://www.corsenetinfos.corsica/De-Bastia-a-l-Opera-de-Paris-Frida-Lopez-Astarita-decouvre-les-coulisses-d-un-reve-devenu-realite_a94318.html"
+  },
+  {
+   "heure": "2026-12-26 17:00",
+   "media": "Corse Net Infos",
+   "titre": "Pollution de l'air : les Corses bientôt alertés plus tôt en cas de pic",
+   "lien": "https://www.corsenetinfos.corsica/Pollution-de-l-air-les-Corses-bientot-alertes-plus-tot-en-cas-de-pic_a94339.html"
+  },
+  {
+   "heure": "2026-12-26 14:39",
+   "media": "ICI RCFM",
+   "titre": "Ajaccio : \"Le Lamparo\" de nouveau fermé par la préfecture, la direction dit avoir proposé des \"mesures fortes\"",
+   "lien": "https://www.ici.fr/corse/ajaccio-le-lamparo-de-nouveau-ferme-par-la-prefecture-la-direction-dit-avoir-propose-des-mesures-fortes-7122478"
+  },
+  {
+   "heure": "2026-12-26 12:30",
+   "media": "France 3 Corse",
+   "titre": "500 000 euros par an pour 6 800 visiteurs : ce musée épinglé pour sa fréquentation décevante",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/500-000-euros-par-an-pour-6-800-visiteurs-ce-musee-epingle-pour-sa-frequentation-decevante-3471752.html"
+  },
+  {
+   "heure": "2026-12-26 12:13",
+   "media": "Corse Net Infos",
+   "titre": "À Ajaccio, une future voie verte de 1,2 km pour relier le Vazzio à Vignetta",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-une-future-voie-verte-de-12-km-pour-relier-le-Vazzio-a-Vignetta_a94351.html"
+  },
+  {
+   "heure": "2026-12-26 08:08",
+   "media": "Alta Frequenza",
+   "titre": "Alcool au volant : les forces de l’ordre mobilisées pour contrôler, mais aussi pour prévenir lors des fêtes",
+   "lien": "https://www.alta-frequenza.corsica/alcool-au-volant-les-forces-de-lordre-mobilisees-pour-controler-mais-aussi-pour-prevenir-lors-des-fetes"
+  },
+  {
+   "heure": "2026-12-26 08:08",
+   "media": "Corse Net Infos",
+   "titre": "A màghjina - A luna di Natale veglia nant’à Petralba",
+   "lien": "https://www.corsenetinfos.corsica/A-maghjina-A-luna-di-Natale-veglia-nant-a-Petralba_a94368.html"
+  },
+  {
+   "heure": "2026-12-26 08:01",
+   "media": "Corse Net Infos",
+   "titre": "U tempu in Corsica",
+   "lien": "https://www.corsenetinfos.corsica/U-tempu-in-Corsica_a94367.html"
+  },
+  {
+   "heure": "2026-12-26 08:00",
+   "media": "ICI RCFM",
+   "titre": "Fusion de l'IRA de Bastia : six postes supprimés, les syndicats inquiets sur le futur de la formation",
+   "lien": "https://www.ici.fr/corse/fusion-de-l-ira-de-bastia-six-postes-supprimes-les-syndicats-inquiets-sur-le-futur-de-la-formation-1163222"
+  },
+  {
+   "heure": "2026-12-26 07:54",
+   "media": "Alta Frequenza",
+   "titre": "Les inquiétudes de la CFDT de l’IRA (futur ISP) de Bastia devant plusieurs suppressions de postes",
+   "lien": "https://www.alta-frequenza.corsica/les-inquietudes-de-la-cfdt-de-lira-futur-isp-de-bastia-devant-plusieurs-suppressions-de-postes"
+  },
+  {
+   "heure": "2026-12-25 19:51",
+   "media": "France 3 Corse",
+   "titre": "« J’ai bien mangé, j’ai bien bu » : les sportifs s’activent pour éliminer les excès du réveillon",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/j-ai-bien-mange-j-ai-bien-bu-les-sportifs-s-activent-pour-eliminer-les-exces-du-reveillon-3471674.html"
+  },
+  {
+   "heure": "2026-12-25 19:47",
+   "media": "France 3 Corse",
+   "titre": "À peine déballés, déjà essayés : les petits Corses étrennent leurs cadeaux de Noël",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/a-peine-deballes-deja-essayes-les-petits-corses-etrennent-leurs-cadeaux-de-noel-3471683.html"
+  },
+  {
+   "heure": "2026-12-25 19:15",
+   "media": "ICI RCFM",
+   "titre": "Les salles obscures de Corse dans une année lumineuse, avec une fréquentation en nette hausse",
+   "lien": "https://www.ici.fr/corse/les-salles-obscures-de-corse-dans-une-annee-lumineuse-avec-une-frequentation-en-nette-hausse-8794290"
+  },
+  {
+   "heure": "2026-12-25 18:09",
+   "media": "Corse Net Infos",
+   "titre": "Ventiseri - Il développe une appli ludique pour faciliter la vie des diabétiques",
+   "lien": "https://www.corsenetinfos.corsica/Ventiseri-Il-developpe-une-appli-ludique-pour-faciliter-la-vie-des-diabetiques_a94279.html"
+  },
+  {
+   "heure": "2026-12-25 18:05",
+   "media": "Corse Net Infos",
+   "titre": "Padel : la Corse et la Sardaigne vont s’affronter lors des premières Islands Series",
+   "lien": "https://www.corsenetinfos.corsica/Padel-la-Corse-et-la-Sardaigne-vont-s-affronter-lors-des-premieres-Islands-Series_a94365.html"
+  },
+  {
+   "heure": "2026-12-25 17:36",
+   "media": "France 3 Corse",
+   "titre": "Deux personnes légèrement blessées dans un accident de la route à Pietracorbara",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/deux-personnes-legerement-blessees-dans-un-accident-de-la-route-a-pietracorbara-3471569.html"
+  },
+  {
+   "heure": "2026-12-25 17:19",
+   "media": "France 3 Corse",
+   "titre": "\"Ça permet de ne pas rester seul\" : une quarantaine de personnes réunies pour un réveillon de Noël solidaire à Bastia",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/ca-permet-de-ne-pas-rester-seul-a-bastia-une-quarantaine-de-personnes-reunies-pour-un-reveillon-de-noel-solidaire-3471578.html"
+  },
+  {
+   "heure": "2026-12-25 17:06",
+   "media": "France 3 Corse",
+   "titre": "\"J’ai failli pleurer\" : à Ajaccio, les enfants du catéchisme font vivre la crèche de Noël",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/j-ai-failli-pleurer-a-ajaccio-les-enfants-du-catechisme-font-vivre-la-creche-de-noel-3471539.html"
+  },
+  {
+   "heure": "2026-12-25 16:54",
+   "media": "France 3 Corse",
+   "titre": "Suspicion de cyberattaque, le service de télépaiement des contraventions amendes.gouv.fr momentanément suspendu",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/suspicion-de-cyberattaque-le-service-de-telepaiement-des-contraventions-amendes-gouv-fr-momentanement-suspendu-3471506.html"
+  },
+  {
+   "heure": "2026-12-25 16:33",
+   "media": "Corse Net Infos",
+   "titre": "Des associations appellent à interdire les navires à grande vitesse en Méditerranée pour préserver les cétacés",
+   "lien": "https://www.corsenetinfos.corsica/Des-associations-appellent-a-interdire-les-navires-a-grande-vitesse-en-Mediterranee-pour-preserver-les-cetaces_a94188.html"
+  },
+  {
+   "heure": "2026-12-25 15:45",
+   "media": "Corse Net Infos",
+   "titre": "Réforme des IRA : l'avenir du site bastiais suscite des inquiétudes",
+   "lien": "https://www.corsenetinfos.corsica/Reforme-des-IRA-l-avenir-du-site-bastiais-suscite-des-inquietudes_a94350.html"
+  },
+  {
+   "heure": "2026-12-25 15:10",
+   "media": "Corse Net Infos",
+   "titre": "Ajaccio - Dès le 4 janvier, des collégiens du Stiletto prendront le téléporté pour se rendre en cours",
+   "lien": "https://www.corsenetinfos.corsica/Ajaccio-Des-le-4-janvier-des-collegiens-du-Stiletto-prendront-le-teleporte-pour-se-rendre-en-cours_a94352.html"
+  },
+  {
+   "heure": "2026-12-25 14:32",
+   "media": "Corse Net Infos",
+   "titre": "Pietracorbara - Une voiture chute en contrebas de la RD80, deux septuagénaires blessés",
+   "lien": "https://www.corsenetinfos.corsica/Pietracorbara-Une-voiture-chute-en-contrebas-de-la-RD80-deux-septuagenaires-blesses_a94364.html"
+  }
+ ]
+}
