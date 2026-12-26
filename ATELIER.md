@@ -119,3 +119,6 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 ## Toujours tester avec Safari (26 déc. 2026)
 - Anthony lit sur iPhone. Sur Safari, un modèle de dessin placé dans un `<svg width="0" height="0">` s'affiche en géant et en noir s'il n'est pas dans `<defs>`. Toujours mettre les modèles dans `<defs>`.
 - Avant d'annoncer une nouvelle page, lancer `src/outils_local/test_safari.py` : le copier en `une.py` dans la branche recherche, pousser, lire `res/safari/`.
+
+## Photos de rue libres (26 déc. 2026)
+- Pour un flash sur un lieu précis, chercher d'abord sur Panoramax (api.panoramax.xyz, équivalent libre de Street View). L'IGN a fait Ajaccio à 360° en mars 2025, Licence Ouverte 2.0, à créditer « Photo IGN, Panoramax ». Jamais de capture de Street View. Modèle : /home/claude/flash/lamparo/rue.py (recadrage à 360°, visages floutés). Passer par le serveur de la branche recherche.
