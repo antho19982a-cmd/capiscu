@@ -14,7 +14,7 @@ def tx(y,t,sz=48,c=CR,w=700,x=72,lh=1.22,e=''):return f'<div class="t" style="po
 IDX=0
 def fil(n,top):
     # le bateau avance vers la baleine, slide apres slide
-    a,b=330,748;x=a+(b-a)*(n-1)/9;y=top+31
+    a,b=330,748;x=a+(b-a)*(n-1)/10;y=top+31
     return (f'<svg style="position:absolute;left:0;top:0;overflow:visible" width="1080" height="200"><path d="M{x+88:.0f} {y}H892" stroke="{CR}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".55"/>'
      +(f'<path d="M{a-6} {y}H{x-6:.0f}" stroke="{K}" stroke-width="4" stroke-linecap="round"/>' if n>1 else '')+hydro(x,y-30,80,K)+'</svg>'+rq(902,y-13,106,CR))
 def cadre(H,lien,t,ts,b,bs,so,fond=''):
@@ -61,16 +61,20 @@ def scotch(x,y,w,h,a,n):
     L=[(rng.uniform(0,7),k*h/8) for k in range(9)];D_=[(w-rng.uniform(0,7),h-k*h/8) for k in range(9)]
     P=' '.join(f'{a_:.1f},{b_:.1f}' for a_,b_ in L[::-1][::-1][:1]+[(w-3,0)]+D_[::-1]+[(3,h)]+L[::-1])
     return f'<svg style="position:absolute;left:{x-w/2:.0f}px;top:{y-h/2:.0f}px;transform:rotate({a}deg);filter:drop-shadow(0 3px 5px rgba(0,0,0,.28))" width="{w}" height="{h}"><defs><linearGradient id="sc{n}" x1="0" x2="1" y1="0" y2=".25"><stop offset="0" stop-color="#F3E7C6" stop-opacity=".86"/><stop offset=".45" stop-color="#FBF3DC" stop-opacity=".78"/><stop offset="1" stop-color="#E9DBB4" stop-opacity=".86"/></linearGradient></defs><polygon points="{P}" fill="url(#sc{n})"/></svg>'
-def tirage(im,cx,cy,w,a,n,sc=(.5,0,190,-3)):
+def tirage(im,cx,cy,w,a,n,sc=(.5,0,190,-3),nom='',cred='',haut=0):
     # tirage photo a bord blanc, incline, tenu par un bout de scotch ; w = largeur totale
     b=round(w*.03);iw=w-2*b;ih=round(iw*im.shape[0]/im.shape[1]);h=ih+2*b
     q=cv2.resize(im,(2*iw,2*ih),interpolation=cv2.INTER_AREA if im.shape[1]>2*iw else cv2.INTER_LANCZOS4)
-    return f'<div style="position:absolute;left:{cx-w/2:.0f}px;top:{cy-h/2:.0f}px;width:{w}px;height:{h}px;transform:rotate({a}deg)"><div style="position:absolute;inset:0;background:#FBF9F4;box-shadow:0 2px 5px rgba(0,0,0,.35),0 26px 48px rgba(0,0,0,.5)"></div><img src="{uri(q,96)}" style="position:absolute;left:{b}px;top:{b}px;width:{iw}px;height:{ih}px">{scotch(sc[0]*w,sc[1]+4,sc[2],54,sc[3],n)}</div>'
+    return f'<div style="position:absolute;left:{cx-w/2:.0f}px;top:{cy-h/2:.0f}px;width:{w}px;height:{h}px;transform:rotate({a}deg)"><div style="position:absolute;inset:0;background:#FBF9F4;box-shadow:0 2px 5px rgba(0,0,0,.35),0 26px 48px rgba(0,0,0,.5)"></div><img src="{uri(q,96)}" style="position:absolute;left:{b}px;top:{b}px;width:{iw}px;height:{ih}px">'+(f'<div style="position:absolute;left:{b}px;right:{b}px;bottom:{b}px;height:110px;background:linear-gradient(0deg,rgba(0,0,0,.72),rgba(0,0,0,0))"></div><div style="position:absolute;left:{b+18}px;bottom:{b+12}px;font-size:32px;font-weight:800;color:#fff;letter-spacing:-.02em">{nom}</div><div style="position:absolute;right:{b+16}px;{"top" if haut else "bottom"}:{b+14}px;font-size:22px;font-weight:700;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.8)">{cred}</div>' if cred else '')+f'{scotch(sc[0]*w,sc[1]+4,sc[2],54,sc[3],n)}</div>'
 AER='Isabelle Cheret, Ifremer, CC BY 4.0'
 def s1(H):
     o,ty,fin,bas=cadre(H,'','Un bateau pouvant atteindre<br>65 km/h est prévu en Corse.<br>'+C('Il pourrait être mortel<br>pour les baleines'),78,'Il relierait Bastia à l’Italie au printemps 2027,<br>à travers le sanctuaire marin Pelagos.',43,'Sources : Vanderlaan et Taggart, 2007 ; Corse Net Infos.<br>Photos d’illustration, un autre hydroptère, Petr Vykoukal, CC BY 2.5, et un rorqual au Groenland, Aqqa Rosing-Asvid, CC BY 2.0, recadrées.')
     k=1 if H>1400 else .9;m=(fin+bas)/2+6
     return FONDI+tirage(crop('o5.jpg',.55,.45,.78,1.5),668,m+62*k,int(700*k),2.4,1,(.6,0,180,4))+tirage(crop('../bateau/o0.jpg',.46,.55,.66,1.45),330,m-84*k,int(545*k),-3.2,2,(.45,0,160,-4))+o
+def s4b(H):
+    o,ty,fin,bas=cadre(H,'Certaines baleines survivent, blessées.','Des cachalots portent<br>'+C('des marques d’hélices'),94,'Survivor a le dos entaillé par une hélice. Athos<br>a perdu une partie de la queue. Ces 2 cachalots<br>ont été vus '+C('en Méditerranée en 2026')+'.',46,'Photos V&amp;F Sarano / Longitude 181, avec leur accord. L’association fait partie des signataires de la tribune contre la grande vitesse.<br>Elle ne précise pas la cause de la blessure d’Athos.')
+    m=(fin+bas)/2+8;k=1 if H<1500 else 1.05;cr='© V&amp;F Sarano / Longitude 181'
+    return FONDI+tirage(crop('../l181/05.img',.45,.5,.98,2.15),500,m-132*k,int(820*k),-2,11,(.3,0,180,-3),'Survivor',cr,1)+tirage(crop('../l181/06.img',.5,.5,.99,1.72),655,m+146*k,int(630*k),2.4,12,(.72,0,160,3),'Athos',cr)+o
 def s2(H):
     o,ty,fin,bas=cadre(H,'2 espèces sont surtout concernées.','Le rorqual et le cachalot<br>'+C('sont en danger ici'),88,'Le rorqual est le 2e plus grand animal du monde.<br>Il y en aurait environ '+C('3 300')+' en Méditerranée,<br>et environ '+C('2 700')+' cachalots.',45,'Sources : UICN ; campagne Accobams de 2018, estimations, de 1 700 à 4 100 cachalots.<br>Dessin d’après Chris Huh, CC BY-SA 3.0. Photo prise à l’île Maurice, Gabriel Barathieu, Wikimedia Commons, CC BY-SA 2.0.')
     k=(bas-fin)/640;w=860;y=fin+34*k;h=w*AS;pw=610 if H<1500 else 700
@@ -178,7 +182,7 @@ def s8(H):
     for i,(a,b,c) in enumerate(L):
         y=y0+i*blk;sv+=f'<circle cx="92" cy="{y+30:.0f}" r="17" fill="{c}" stroke="#0C3B42" stroke-width="6"/>';o+=tx(y,a,52,c,800,146,1.1)+tx(y+62,b,42,CR,600,146,1.18)
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg>'+tirage(crop('o1.jpg',.445,.49,.27,.78),838,(fin+bas)/2+6,352,3,9,(.5,0,140,-3))+o
-F=[s1,s5,s5b,s6,s4,s2,s3b,s7a,s7,s8]
+F=[s1,s5,s5b,s6,s4,s4b,s2,s3b,s7a,s7,s8]
 if __name__=='__main__':
     with sync_playwright() as p:
         br=p.chromium.launch()
