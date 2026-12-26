@@ -123,3 +123,4 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 ## Photos de rue libres (26 déc. 2026)
 - Pour un flash sur un lieu précis, chercher d'abord sur Panoramax (api.panoramax.xyz, équivalent libre de Street View). L'IGN a fait Ajaccio à 360° en mars 2025, Licence Ouverte 2.0, à créditer « Photo IGN, Panoramax ». Jamais de capture de Street View. Modèle : /home/claude/flash/lamparo/rue.py (recadrage à 360°, visages floutés). Passer par le serveur de la branche recherche.
 - Texte des visuels flash (26 déc. 2026) : ton de presse. Dire qui décide et ce qui est décidé (« La préfecture ordonne la fermeture du Lamparo pour 1 mois »), puis le motif officiel, puis la suite. Pas de mots parlés comme « bagarre » ou « est fermé ».
+- Flash : citer un seul média, celui qui a sorti l'info (demande d'Anthony, 26 déc. 2026), plus le crédit photo s'il est obligatoire.
