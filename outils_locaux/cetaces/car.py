@@ -14,7 +14,7 @@ def tx(y,t,sz=48,c=CR,w=700,x=72,lh=1.22,e=''):return f'<div class="t" style="po
 IDX=0
 def fil(n,top):
     # le bateau avance vers la baleine, slide apres slide
-    a,b=330,748;x=a+(b-a)*(n-1)/11;y=top+31
+    a,b=330,748;x=a+(b-a)*(n-1)/(len(F)-1);y=top+31
     return (f'<svg style="position:absolute;left:0;top:0;overflow:visible" width="1080" height="200"><path d="M{x+88:.0f} {y}H892" stroke="{CR}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".55"/>'
      +(f'<path d="M{a-6} {y}H{x-6:.0f}" stroke="{K}" stroke-width="4" stroke-linecap="round"/>' if n>1 else '')+hydro(x,y-30,80,K)+'</svg>'+rq(902,y-13,106,CR))
 def cadre(H,lien,t,ts,b,bs,so,fond=''):
@@ -72,7 +72,7 @@ def s1(H):
     k=1 if H>1400 else .9;m=(fin+bas)/2+6
     return FONDI+tirage(crop('o5.jpg',.55,.45,.78,1.5),668,m+62*k,int(700*k),2.4,1,(.6,0,180,4))+tirage(crop('../bateau/o0.jpg',.46,.55,.66,1.45),330,m-84*k,int(545*k),-3.2,2,(.45,0,160,-4))+o
 def s4b(H):
-    o,ty,fin,bas=cadre(H,'Certaines baleines survivent, blessées.','Des cachalots portent<br>'+C('des marques d’hélices'),94,'Survivor a le dos entaillé par une hélice. Athos<br>a perdu une partie de la queue. Ces 2 cachalots<br>ont été vus '+C('en Méditerranée en 2026')+'.',46,'Photos V&amp;F Sarano / Longitude 181, avec leur accord. L’association fait partie des signataires de la tribune contre la grande vitesse.<br>Elle ne précise pas la cause de la blessure d’Athos.')
+    o,ty,fin,bas=cadre(H,'Des bateaux blessent déjà des baleines.','Des cachalots portent<br>'+C('des marques d’hélices'),94,'Survivor a le dos entaillé par une hélice. Athos<br>a perdu une partie de la queue. Ces 2 cachalots<br>ont été vus '+C('en Méditerranée en 2026')+'.',46,'Photos V&amp;F Sarano / Longitude 181, avec leur accord. L’association fait partie des signataires de la tribune contre la grande vitesse.<br>Elle ne précise pas la cause de la blessure d’Athos.')
     m=(fin+bas)/2+8;k=1 if H<1500 else 1.05;cr='© V&amp;F Sarano / Longitude 181'
     return FONDI+tirage(crop('../l181/05.img',.45,.5,.98,2.15),500,m-132*k,int(820*k),-2,11,(.3,0,180,-3),'Survivor',cr,1)+tirage(crop('../l181/06.img',.5,.5,.99,1.72),655,m+146*k,int(630*k),2.4,12,(.72,0,160,3),'Athos',cr)+o
 def s2(H):
@@ -90,7 +90,7 @@ def s3b(H):
     m=(fin+bas)/2+8;k=1 if H<1500 else 1.06
     return FONDI+tirage(crop('../krill/k3.jpg',.5,.5,.99,1.62),430,m-62*k,int(690*k),-2.6,7,(.45,0,180,-3))+tirage(crop('../souseau/o21.jpg',.52,.45,.9,1.5),745,m+128*k,int(520*k),3,8,(.5,0,150,3))+o
 def s4(H):
-    o,ty,fin,bas=cadre(H,'Des bateaux tuent déjà des baleines.',C('Jusqu’à 33 rorquals')+'<br>seraient tués par an',96,'C’est une estimation pour le nord-ouest<br>de la Méditerranée, faite à partir des baleines<br>échouées. Elle va '+C('de 17 à 33')+' selon la méthode.',46,'Source : Sèbe et autres, Ocean and Coastal Management, 2023, d’après les échouages de 2012 à 2018.<br>17 avec les seules collisions confirmées, 33 avec les collisions suspectées.')
+    o,ty,fin,bas=cadre(H,'Et d’autres n’y survivent pas.',C('Jusqu’à 33 rorquals')+'<br>seraient tués par an',96,'L’estimation va '+C('de 17 à 33')+' pour le nord-ouest<br>de la Méditerranée. Le rorqual et le cachalot<br>y sont classés en danger.',46,'Source : Sèbe et autres, Ocean and Coastal Management, 2023, d’après les échouages de 2012 à 2018 ; UICN.<br>17 avec les seules collisions confirmées, 33 avec les collisions suspectées.')
     n=5;g=936/n;L=7;w=g*.9;p=min((bas-fin-90)/L,w*AS+46);y0=(fin+bas)/2-(p*L-(p-w*AS))/2
     for i in range(33):o+=rq(72+i%n*g,y0+i//n*p,w,K if i<17 else CR,1 if i<17 else .62)
     y=y0+6*p+w*.135-40
@@ -102,7 +102,7 @@ def hydro(x,y,w,c):
     return f'<g transform="translate({x:.0f} {y:.0f}) scale({w/200:.3f})"><path fill="{c}" d="M2 44H196C190 58 176 66 160 68H22C12 66 6 58 2 44ZM26 40L34 22H150L176 40ZM60 18L66 6H112L122 18ZM84 3V-12H88V3Z"/><path stroke="{c}" stroke-width="6" stroke-linecap="round" fill="none" d="M44 68L36 88M24 88H60M150 66L160 88M142 88H178"/></g>'
 def s5(H):
     ig=H<1500
-    o,ty,fin,bas=cadre(H,'Pourquoi ? À cause de sa vitesse.','Plus un bateau va vite,<br>'+C('plus un choc peut tuer'),94,'La courbe montre le risque de mort en cas<br>de choc. Près des baleines, il est recommandé<br>d’aller '+C('entre 19 et 24 km/h')+', sans obligation.',46,'Source : Vanderlaan et Taggart, 2007, courbe calculée d’après leur modèle, tracé jusqu’à 44 km/h dans l’étude et prolongé ici en pointillé.<br>Vitesse recommandée depuis 2023 par l’Organisation maritime internationale là où des baleines sont signalées.')
+    o,ty,fin,bas=cadre(H,'Or la vitesse aggrave le choc.','Plus un bateau va vite,<br>'+C('plus un choc peut tuer'),94,'La courbe montre le risque de mort en cas<br>de choc. Près des baleines, il est recommandé<br>d’aller '+C('entre 19 et 24 km/h')+', sans obligation.',46,'Source : Vanderlaan et Taggart, 2007, courbe calculée d’après leur modèle, tracé jusqu’à 44 km/h dans l’étude et prolongé ici en pointillé.<br>Vitesse recommandée depuis 2023 par l’Organisation maritime internationale là où des baleines sont signalées.')
     x0,x1=118,1010;yt=fin+150;yb=bas-84;X=lambda k:x0+(x1-x0)*k/70;Y=lambda p:yb-(yb-yt)*p
     pts=[(X(k/2),Y(PL(k/2))) for k in range(0,141)];ln='L'.join(f'{a:.1f} {b:.1f}' for a,b in pts)
     v=f'<defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{K}" stop-opacity=".62"/><stop offset="1" stop-color="{K}" stop-opacity=".06"/></linearGradient></defs>'
@@ -133,7 +133,7 @@ def s5b(H):
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+lb+o
 cot=[np.array([ex(a,b) for a,b in p]) for p in json.load(open('/home/claude/flash/cetaces/cote.json')) if len(p)>3]
 def s6(H):
-    o,ty,fin,bas=cadre(H,'Or il traverserait une zone protégée.','3 lignes prévues dans<br>'+C('le sanctuaire Pelagos'),96,'L’intérêt du projet est le temps gagné.<br>Bastia-Livourne se ferait en '+C('2 h 15')+',<br>contre environ '+C('4 h 30')+' en ferry.',48,'Sources : Cors’Express, comparateurs de ferries pour la durée habituelle, Natural Earth, accord Pelagos.<br>Tracés indicatifs, durées annoncées par la compagnie.')
+    o,ty,fin,bas=cadre(H,'Le futur bateau irait jusqu’à 65 km/h.','3 lignes prévues dans<br>'+C('le sanctuaire Pelagos'),96,'L’intérêt du projet est le temps gagné.<br>Bastia-Livourne se ferait en '+C('2 h 15')+',<br>contre environ '+C('4 h 30')+' en ferry.',48,'Sources : Cors’Express, comparateurs de ferries pour la durée habituelle, Natural Earth, accord Pelagos.<br>Tracés indicatifs, durées annoncées par la compagnie.')
     A,B=fin+30,bas-10;S=4;c0=ex(9.35,42.75);lar=6.75*728.18;sc=1080/lar
     if H>1500:sc*=1.0
     W_,H_=1080*S,int(H*S)
@@ -222,7 +222,7 @@ def s7c(H):
     return _duo(H,'2 autres outils sont prévus.','Ensuite, anticiper<br>'+C('leur présence'),92,'L’efficacité de ces 4 mesures reste à démontrer.',42,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018, dans les zones à risque.<br>Durée calculée à 65 km/h, vitesse maximale du bateau. Dessins sans échelle.',
         (('positions','Partager les positions','Existe déjà','Dans une étude de 2018, les 21 navires<br>équipés suivis n’avaient pas ralenti.'),('drone','Utiliser un drone','À l’essai','À 65 km/h, le bateau parcourt ces<br>100 mètres en moins de 6 secondes.')))
 def s7(H):
-    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' promet d’adapter la sienne<br>si une baleine est repérée.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
+    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('Cors’Express')+' promet d’adapter sa vitesse si une<br>baleine est repérée. Des mesures officielles<br>sont attendues '+C('d’ici mars 2027')+'.',44,'Sources : Accobams, accord de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos ; préfecture maritime.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
     return FONDI+tirage(crop('../bateau/o0.jpg',.47,.55,.86,1.62),540,(fin+bas)/2+12,740,2,5,(.5,0,200,-3))+o
 def s8(H):
     o,ty,fin,bas=cadre(H,'Pour l’instant, rien n’est décidé.','Des mesures attendues<br>'+C('d’ici mars 2027'),94,'On ne sait pas encore si la vitesse des bateaux<br>sera limitée pour protéger les baleines.',46,'Sources : préfecture maritime de la Méditerranée, Corse Net Infos.<br>Rorqual vu du ciel en Méditerranée, '+AER+', recadrée.')
@@ -231,7 +231,7 @@ def s8(H):
     for i,(a,b,c) in enumerate(L):
         y=y0+i*blk;sv+=f'<circle cx="92" cy="{y+30:.0f}" r="17" fill="{c}" stroke="#0C3B42" stroke-width="6"/>';o+=tx(y,a,52,c,800,146,1.1)+tx(y+62,b,42,CR,600,146,1.18)
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg>'+tirage(crop('o1.jpg',.445,.49,.27,.78),838,(fin+bas)/2+6,352,3,9,(.5,0,140,-3))+o
-F=[s1,s5,s5b,s6,s4,s4b,s2,s3b,s7a,s7c,s7,s8]
+F=[s1,s4b,s4,s5,s6,s7a,s7c,s7]
 if __name__=='__main__':
     with sync_playwright() as p:
         br=p.chromium.launch()
