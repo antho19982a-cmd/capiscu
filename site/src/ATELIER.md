@@ -109,3 +109,4 @@ Anthony trouve les photos plein cadre mal insérées quand elles sont trop agran
 Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du projet, ce que propose l'autre partie, mesure par mesure, avec ce qui est faisable techniquement et sa limite, puis seulement la mesure qui est prouvée, avec sa source. Ne pas partir sur une solution extrême (interdire). Ne pas donner notre avis, laisser parler les sources.
 - Pas de point dans les gros titres des slides (26 décembre 2026). Les petites phrases de transition et les textes gardent le leur.
 - Ne plus envoyer la version TikTok à Anthony, sauf s’il la demande (26 décembre 2026). Envoyer Instagram, Facebook et X.
+- Slides de mesures ou de listes : pictogrammes et très peu de texte, jamais un tableau de phrases (26 décembre 2026).
