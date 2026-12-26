@@ -23,6 +23,7 @@ def cadre(H,lien,t,ts,b,bs,so,fond=''):
     sy=H-(52 if ig else 300);bas=sy-34-nb*bs*1.22
     o=f'<div style="position:absolute;left:72px;top:{top}px">{wm2(38,CR)}</div>'
     if IDX:o+=fil(IDX,top)
+    lien=lien.rstrip('.')
     if lien:o+=tx(top+74,lien,52,CR,700,72,1.1)
     o+=f'<div class="t" style="position:absolute;left:70px;top:{ty}px;font-size:{ts}px;line-height:1.02;font-weight:800;letter-spacing:-.045em;color:{CR};white-space:nowrap;{OM}">{t}</div>'
     o+=tx(bas,b,bs)+f'<div class="t" style="position:absolute;left:72px;top:{sy-6}px;font-size:{14 if ig else 15}px;font-weight:500;color:{CR};opacity:.75;white-space:nowrap">{so}</div>'
