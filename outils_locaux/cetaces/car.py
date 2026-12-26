@@ -68,11 +68,11 @@ def tirage(im,cx,cy,w,a,n,sc=(.5,0,190,-3)):
     return f'<div style="position:absolute;left:{cx-w/2:.0f}px;top:{cy-h/2:.0f}px;width:{w}px;height:{h}px;transform:rotate({a}deg)"><div style="position:absolute;inset:0;background:#FBF9F4;box-shadow:0 2px 5px rgba(0,0,0,.35),0 26px 48px rgba(0,0,0,.5)"></div><img src="{uri(q,96)}" style="position:absolute;left:{b}px;top:{b}px;width:{iw}px;height:{ih}px">{scotch(sc[0]*w,sc[1]+4,sc[2],54,sc[3],n)}</div>'
 AER='Isabelle Cheret, Ifremer, CC BY 4.0'
 def s1(H):
-    o,ty,fin,bas=cadre(H,'','Un bateau à 65 km/h<br>est prévu en Corse.<br>'+C('Il pourrait être mortel<br>pour les baleines'),94,'Il relierait Bastia à l’Italie au printemps 2027,<br>à travers le sanctuaire marin Pelagos.',43,'Sources : Vanderlaan et Taggart, 2007 ; Corse Net Infos. 65 km/h est la vitesse maximale du bateau.<br>Photos d’illustration, un autre hydroptère, Petr Vykoukal, CC BY 2.5, et un rorqual au Groenland, Aqqa Rosing-Asvid, CC BY 2.0, recadrées.')
+    o,ty,fin,bas=cadre(H,'','Un bateau pouvant atteindre<br>65 km/h est prévu en Corse.<br>'+C('Il pourrait être mortel<br>pour les baleines'),78,'Il relierait Bastia à l’Italie au printemps 2027,<br>à travers le sanctuaire marin Pelagos.',43,'Sources : Vanderlaan et Taggart, 2007 ; Corse Net Infos.<br>Photos d’illustration, un autre hydroptère, Petr Vykoukal, CC BY 2.5, et un rorqual au Groenland, Aqqa Rosing-Asvid, CC BY 2.0, recadrées.')
     k=1 if H>1400 else .9;m=(fin+bas)/2+6
     return FONDI+tirage(crop('o5.jpg',.55,.45,.78,1.5),668,m+62*k,int(700*k),2.4,1,(.6,0,180,4))+tirage(crop('../bateau/o0.jpg',.46,.55,.66,1.45),330,m-84*k,int(545*k),-3.2,2,(.45,0,160,-4))+o
 def s2(H):
-    o,ty,fin,bas=cadre(H,'2 espèces sont surtout concernées.','Le rorqual et le cachalot<br>'+C('sont en danger ici'),88,'Le rorqual est le 2e plus grand animal du monde.<br>Il y en aurait environ '+C('3 300')+' en Méditerranée,<br>et environ '+C('2 700')+' cachalots.',45,'Sources : UICN ; campagne Accobams de 2018, estimations. Dessin à l’échelle d’après Chris Huh, CC BY-SA 3.0.<br>Photo d’illustration, cachalots à l’île Maurice, Gabriel Barathieu, Wikimedia Commons, CC BY-SA 2.0.')
+    o,ty,fin,bas=cadre(H,'2 espèces sont surtout concernées.','Le rorqual et le cachalot<br>'+C('sont en danger ici'),88,'Le rorqual est le 2e plus grand animal du monde.<br>Il y en aurait environ '+C('3 300')+' en Méditerranée,<br>et environ '+C('2 700')+' cachalots.',45,'Sources : UICN ; campagne Accobams de 2018, estimations, de 1 700 à 4 100 cachalots.<br>Dessin d’après Chris Huh, CC BY-SA 3.0. Photo prise à l’île Maurice, Gabriel Barathieu, Wikimedia Commons, CC BY-SA 2.0.')
     k=(bas-fin)/640;w=860;y=fin+34*k;h=w*AS;pw=610 if H<1500 else 700
     o+=rq(72,y+16,w,CR,1,1);ym=y+h+34
     o+=tx(ym,'Rorqual, jusqu’à 20 m, avec un '+C('plongeur')+' à la même échelle',32,CR,700)
@@ -86,7 +86,7 @@ def s3b(H):
     m=(fin+bas)/2+8;k=1 if H<1500 else 1.06
     return FONDI+tirage(crop('../krill/k3.jpg',.5,.5,.99,1.62),430,m-62*k,int(690*k),-2.6,7,(.45,0,180,-3))+tirage(crop('../souseau/o21.jpg',.52,.45,.9,1.5),745,m+128*k,int(520*k),3,8,(.5,0,150,3))+o
 def s4(H):
-    o,ty,fin,bas=cadre(H,'Des bateaux tuent déjà des baleines.',C('Jusqu’à 33 rorquals')+'<br>meurent percutés par an',92,'C’est une estimation pour le nord-ouest<br>de la Méditerranée, faite à partir des baleines<br>échouées. Elle va '+C('de 17 à 33')+' selon la méthode.',46,'Source : Sèbe et autres, Ocean and Coastal Management, 2023, d’après les échouages de 2012 à 2018.<br>17 avec les seules collisions confirmées, 33 avec les collisions suspectées.')
+    o,ty,fin,bas=cadre(H,'Des bateaux tuent déjà des baleines.',C('Jusqu’à 33 rorquals')+'<br>seraient tués par an',96,'C’est une estimation pour le nord-ouest<br>de la Méditerranée, faite à partir des baleines<br>échouées. Elle va '+C('de 17 à 33')+' selon la méthode.',46,'Source : Sèbe et autres, Ocean and Coastal Management, 2023, d’après les échouages de 2012 à 2018.<br>17 avec les seules collisions confirmées, 33 avec les collisions suspectées.')
     n=5;g=936/n;L=7;w=g*.9;p=min((bas-fin-90)/L,w*AS+46);y0=(fin+bas)/2-(p*L-(p-w*AS))/2
     for i in range(33):o+=rq(72+i%n*g,y0+i//n*p,w,K if i<17 else CR,1 if i<17 else .62)
     y=y0+6*p+w*.135-40
@@ -98,27 +98,27 @@ def hydro(x,y,w,c):
     return f'<g transform="translate({x:.0f} {y:.0f}) scale({w/200:.3f})"><path fill="{c}" d="M2 44H196C190 58 176 66 160 68H22C12 66 6 58 2 44ZM26 40L34 22H150L176 40ZM60 18L66 6H112L122 18ZM84 3V-12H88V3Z"/><path stroke="{c}" stroke-width="6" stroke-linecap="round" fill="none" d="M44 68L36 88M24 88H60M150 66L160 88M142 88H178"/></g>'
 def s5(H):
     ig=H<1500
-    o,ty,fin,bas=cadre(H,'Pourquoi ? À cause de sa vitesse.','Plus un bateau va vite,<br>'+C('plus le choc est mortel'),94,'La courbe montre le risque de mort en cas<br>de choc. Près des baleines, il est recommandé<br>d’aller '+C('entre 19 et 24 km/h')+', sans obligation.',46,'Source : Vanderlaan et Taggart, 2007, courbe calculée d’après leur modèle, établi sur des collisions passées.<br>Vitesse recommandée depuis 2023 par l’Organisation maritime internationale là où des baleines sont signalées.')
+    o,ty,fin,bas=cadre(H,'Pourquoi ? À cause de sa vitesse.','Plus un bateau va vite,<br>'+C('plus un choc peut tuer'),94,'La courbe montre le risque de mort en cas<br>de choc. Près des baleines, il est recommandé<br>d’aller '+C('entre 19 et 24 km/h')+', sans obligation.',46,'Source : Vanderlaan et Taggart, 2007, courbe calculée d’après leur modèle, tracé jusqu’à 44 km/h dans l’étude et prolongé ici en pointillé.<br>Vitesse recommandée depuis 2023 par l’Organisation maritime internationale là où des baleines sont signalées.')
     x0,x1=118,1010;yt=fin+150;yb=bas-84;X=lambda k:x0+(x1-x0)*k/70;Y=lambda p:yb-(yb-yt)*p
     pts=[(X(k/2),Y(PL(k/2))) for k in range(0,141)];ln='L'.join(f'{a:.1f} {b:.1f}' for a,b in pts)
     v=f'<defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{K}" stop-opacity=".62"/><stop offset="1" stop-color="{K}" stop-opacity=".06"/></linearGradient></defs>'
     for p in(0,.5,1):v+=f'<path d="M{x0} {Y(p):.0f}H{x1}" stroke="{CR}" stroke-width="{2.5 if p==0 else 1.5}" opacity="{.6 if p==0 else .22}"/>'
     v+=f'<path d="M{x0} {yb}L{ln}L{x1} {yb}Z" fill="url(#ga)"/>'
     for a,b,c in((19,24,CR),(28,41,CR)):v+=f'<rect x="{X(a):.0f}" y="{Y(1):.0f}" width="{X(b)-X(a):.0f}" height="{yb-Y(1):.0f}" fill="{c}" opacity="{.26 if a==19 else .13}"/>'
-    v+=f'<path d="M{ln}" stroke="{K}" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M{X(65):.0f} {Y(1):.0f}V{yb}" stroke="{CR}" stroke-width="3" stroke-dasharray="4 9" opacity=".7"/>'
-    for k in(16,22,28,65):v+=f'<circle cx="{X(k):.0f}" cy="{Y(PL(k)):.0f}" r="11" fill="{CR}" stroke="#0C3B42" stroke-width="4"/>'
+    la='L'.join(f'{a:.1f} {b:.1f}' for a,b in pts[:89]);v+=f'<path d="M{la}" stroke="{K}" stroke-width="9" fill="none" stroke-linejoin="round" stroke-linecap="round"/><path d="M{pts[88][0]+16:.1f} {Y(1):.1f}H{x1}" stroke="{K}" stroke-width="8" stroke-dasharray="1 19" stroke-linecap="round"/><path d="M{X(65):.0f} {Y(1):.0f}V{yb}" stroke="{CR}" stroke-width="3" stroke-dasharray="4 9" opacity=".7"/>'
+    for k in(16,22,28,44,65):v+=f'<circle cx="{X(k):.0f}" cy="{Y(PL(k)):.0f}" r="11" fill="{CR}" stroke="#0C3B42" stroke-width="4"/>'
     v+=hydro(X(65)-62,Y(1)-86,118,CR)
     lb=''
     def m(x,y,t,z=32,c=CR,al='c',w=700):return tx(y,t,z,c,w,x,1.08,'text-align:'+{'c':'center','l':'left','r':'right'}[al]+';transform:translateX('+{'c':'-50%','l':'0','r':'-100%'}[al]+')')
     lb+=m(X(16)-20,Y(PL(16))-48,'2 sur 10',40,CR,'r',800)+m(X(22)-20,Y(PL(22))-46,'5 sur 10',40,CR,'r',800)+m(X(28)-20,Y(PL(28))-46,'8 sur 10',40,CR,'r',800)
-    lb+=m(X(46.5),Y(1)-60,'presque 10 sur 10',40,CR,'c',800)
+    lb+=m(X(41.5),Y(1)-62,'presque 10 sur 10',40,CR,'c',800)
     lb+=m(x0,yt-96,'Baleines tuées<br>en cas de choc',32,CR,'l',600)
-    for k in(0,16,22,28,65):lb+=m(X(k),yb+10,f'{k}',32,CR,'c',700)
+    for k in(0,16,22,28,44,65):lb+=m(X(k),yb+10,f'{k}',32,CR,'c',700)
     lb+=m(X(65)+27,yb+16,'km/h',24,CR,'l',600)
     lb+=m(X(34.5),yb-92,'Ferry<br>classique',28,CR,'c',700)+m(X(26.2)-8,yb-40,'conseillé',24,CR,'r',700)+m(X(63.4),yb-92,'Cors’<br>Express',28,CR,'r',700)
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+lb+o
 def s5b(H):
-    o,ty,fin,bas=cadre(H,'Et plus il va vite, moins il reste de temps.','50 mètres parcourus<br>'+C('en moins de 3 secondes'),92,'C’est le temps avant le choc quand une baleine<br>est à 50 mètres devant le bateau. À la vitesse<br>recommandée, il est presque 3 fois plus long.',46,'Calcul de Capiscu, 50 m parcourus à vitesse constante. Vitesse moyenne d’un ferry, 33 km/h, d’après le Groupe de recherche sur les cétacés.')
+    o,ty,fin,bas=cadre(H,'Et plus il va vite, moins il reste de temps.','50 mètres parcourus<br>'+C('en moins de 3 secondes'),92,'C’est le temps avant le choc si une baleine<br>reste sur la route du bateau. À la vitesse<br>recommandée, il est presque 3 fois plus long.',47,'Calcul de Capiscu, 50 m parcourus à vitesse constante. Il ne dit pas si la baleine peut réagir à temps.<br>Vitesse moyenne d’un ferry, 33 km/h, d’après le Groupe de recherche sur les cétacés.')
     blk=(bas-fin-34)/3;v='';lb='';x0=72;L=640/8.2
     for i,(n,kmh,sec,c) in enumerate((('À 22 km/h, la vitesse recommandée',22,'8 secondes',CR),('À 33 km/h, un ferry classique',33,'5 secondes',CR),('À 65 km/h, Cors’Express',65,'moins de 3',K))):
         t=50/(kmh/3.6);y=fin+34+i*blk;w=t*L;h=min(92,blk*.46)
@@ -160,8 +160,8 @@ def s6(H):
     lb=lab(10.29,43.54,'Livourne','2 h 15',20,-26)+lab(8.92,44.38,'Gênes','3 h 30',-22,-10,'r')+lab(11.76,42.08,'Civitavecchia','3 h 15',-22,-2,'r')+lab(9.455,42.70,'Bastia','',-22,-24,'r',42)+lab(6.72,43.33,'Sanctuaire Pelagos','créé pour les baleines<br>et les dauphins',0,0,'l',34)
     return f'<div style="position:absolute;inset:0;background:rgb({D})"></div><img src="{uri(im)}" style="position:absolute;left:0;top:0"><svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{sv}</svg><div style="position:absolute;inset:0;background:{fondu(fin-70,fin+36,bas-70,bas+20)}"></div>'+lb+o
 def s7a(H):
-    o,ty,fin,bas=cadre(H,'La compagnie propose des solutions.','Que valent les 4 mesures<br>'+C('de Cors’Express')+' ?',86,'La compagnie promet aussi d’adapter sa vitesse<br>et sa route si une baleine est repérée.',44,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018 ; autonomie d’après un drone DJI Matrice 4T.<br>Durée calculée à 65 km/h, vitesse maximale du bateau.')
-    L=(('Naviguer seulement de jour','Faisable','Mais une baleine sous l’eau reste invisible.'),('Former l’équipage à guetter','Faisable','Mais le bateau fait 1 km en moins d’1 minute.'),('Partager les positions des baleines','Existe déjà','Mais en 2018, les navires équipés n’avaient pas ralenti.'),('Utiliser un drone','À l’essai','Mais un drone courant vole moins d’1 heure d’affilée.'))
+    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','Cors’Express prévoit<br>'+C('4 mesures de protection'),88,'La compagnie promet aussi d’adapter sa vitesse<br>et sa route si une baleine est repérée. L’efficacité<br>de ces mesures reste à démontrer.',43,'Sources : Corse Net Infos ; Accobams, 2022 ; étude Quiet-Oceans pour le WWF, limitée à un été et à des navires déjà équipés.')
+    L=(('Naviguer seulement de jour','Faisable','La veille est plus facile, sauf quand la baleine plonge.'),('Former l’équipage à guetter','Faisable','La vitesse laisse peu de temps pour réagir.'),('Partager les positions des baleines','Existe déjà','À l’été 2018, 21 navires équipés n’ont pas ralenti.'),('Utiliser un drone de détection','À l’essai','Son modèle et son autonomie ne sont pas précisés.'))
     blk=(bas-fin-56)/4;v=''
     for i,(a,b,c) in enumerate(L):
         y=fin+44+i*blk+(blk-104)/2-6
@@ -169,7 +169,7 @@ def s7a(H):
         if i:v+=f'<path d="M72 {fin+44+i*blk-4:.0f}H1008" stroke="{CR}" stroke-width="2" opacity=".22"/>'
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+o
 def s7(H):
-    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui marche vraiment ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est l’avis des experts quand un bateau<br>ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',46,'Sources : Accobams, accord international sur la protection des cétacés en Méditerranée, résolution 8.18, 2022 ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
+    o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
     return FONDI+tirage(crop('../bateau/o0.jpg',.47,.55,.86,1.62),540,(fin+bas)/2+12,740,2,5,(.5,0,200,-3))+o
 def s8(H):
     o,ty,fin,bas=cadre(H,'Pour l’instant, rien n’est décidé.','Des mesures attendues<br>'+C('d’ici mars 2027'),94,'On ne sait pas encore si la vitesse des bateaux<br>sera limitée pour protéger les baleines.',46,'Sources : préfecture maritime de la Méditerranée, Corse Net Infos.<br>Rorqual vu du ciel en Méditerranée, '+AER+', recadrée.')
