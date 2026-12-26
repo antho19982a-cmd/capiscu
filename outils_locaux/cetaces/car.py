@@ -184,19 +184,42 @@ def _pic(k,cx,cy,z):
         g=(f'<path d="M100 104L42 190H158Z" fill="{K}" opacity=".5"/><path d="M34 62L76 78M166 62L124 78" {W}/><path d="M34 62V46M166 62V46" {W}/><path d="M4 44H64M136 44H196" {W}/>'
            f'<rect x="66" y="64" width="68" height="34" rx="14" fill="{CR}"/><circle cx="100" cy="106" r="17" fill="{CR}"/><circle cx="100" cy="106" r="8" fill="{K}"/>')
     return f'<g transform="translate({cx-z/2:.0f} {cy-z/2:.0f}) scale({z/200:.3f})">{g}</g>'
+def _bal(x,y,w,c,op=1):
+    e=w/bw_;return f'<g transform="translate({x:.0f} {y:.0f}) scale({e:.4f})" opacity="{op}"><path fill="{c}" d="{DB}"/></g>'
+def _mer(x,y,w,h,n):
+    # surface de l'eau, vagues, et eau qui s'efface vers le bas
+    p=w/8;d=f'M{x} {y}'+''.join(f'q{p/2:.1f} {(-9 if k%2==0 else 9)} {p:.1f} 0' for k in range(8))
+    return f'<defs><linearGradient id="me{n}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3FA7B0" stop-opacity=".5"/><stop offset="1" stop-color="#3FA7B0" stop-opacity="0"/></linearGradient><linearGradient id="mh{n}"><stop offset="0" stop-color="#000"/><stop offset=".14" stop-color="#fff"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="mk{n}" maskUnits="userSpaceOnUse" x="{x-5}" y="{y-20:.0f}" width="{w+10}" height="{h+30:.0f}"><rect x="{x-5}" y="{y-20:.0f}" width="{w+10}" height="{h+30:.0f}" fill="url(#mh{n})"/></mask></defs><path d="{d}V{y+h}H{x}Z" fill="url(#me{n})" mask="url(#mk{n})"/><path d="{d}" stroke="{CR}" stroke-width="5" fill="none" stroke-linecap="round"/>'
+def _ferry(x,y,w,c):
+    return f'<g transform="translate({x:.0f} {y:.0f}) scale({w/100:.3f})"><path fill="{c}" d="M2 30H98L88 48H12ZM16 14H78V27H12ZM28 2H60V11H26ZM66 0H74V12H66Z"/></g>'
 def s7a(H):
-    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','4 mesures sont prévues<br>'+C('chacune a une limite'),90,'La vitesse serait aussi adaptée si une baleine<br>est vue. L’efficacité reste à démontrer.',44,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018, dans les zones à risque.<br>Durées calculées à 65 km/h, vitesse maximale du bateau.')
-    L=(('jour','Naviguer<br>de jour','Faisable','Cachée sous l’eau','On voit mieux, mais pas toujours<br>une baleine juste sous la surface.'),
-       ('equipage','Former<br>l’équipage','Faisable','1 km','Le bateau le parcourt en moins<br>d’1 minute, il faut donc réagir vite.'),
-       ('positions','Partager<br>les positions','Existe déjà','0 sur 21','Aucun des 21 navires équipés suivis<br>en 2018 n’avait ralenti.'),
-       ('drone','Utiliser<br>un drone','À l’essai','6 secondes','C’est l’avance maximale du drone,<br>s’il vole à 100 m devant le bateau.'))
-    blk=(bas-fin-38)/4;v='';z=min(132,blk-44)
-    for i,(k,a,b,c,d) in enumerate(L):
-        y=fin+34+i*blk;m=y+blk/2-8;zz=z*1.14 if k=='jour' else z
-        v+=_pic(k,72+z/2,m,zz)
-        o+=tx(m-72,a,36,CR,800,72+z+24,1.1)+tx(m+16,b,30,CR,600,72+z+24,1.2,'opacity:.75')
-        o+=tx(m-74,c,62,K,800,508,1.05,'letter-spacing:-.04em')+tx(m-4,d,30,CR,600,510,1.22)
-        if i:v+=f'<path d="M72 {y-8:.0f}H1008" stroke="{CR}" stroke-width="2" opacity=".18"/>'
+    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','4 mesures sont prévues<br>'+C('chacune a une limite'),90,'La vitesse serait aussi adaptée si une baleine<br>est vue. L’efficacité reste à démontrer.',44,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018, dans les zones à risque.<br>Durées calculées à 65 km/h, vitesse maximale du bateau. Dessins sans échelle.')
+    L=(('Naviguer de jour','Faisable','On voit mieux, mais pas toujours<br>une baleine juste sous l’eau.'),
+       ('Former l’équipage','Faisable','Une baleine vue à 1 km est rejointe<br>en moins d’1 minute.'),
+       ('Partager les positions','Existe déjà','21 navires équipés suivis en 2018,<br>aucun n’avait ralenti.'),
+       ('Utiliser un drone','À l’essai','Il aurait au plus 6 secondes<br>d’avance sur le bateau.'))
+    blk=(bas-fin-26)/2;v='';W_=440;sh=min(190,blk-190)
+    for i,(a,b,d) in enumerate(L):
+        x=(72,568)[i%2];y=fin+24+i//2*blk
+        o+=tx(y,a,40,CR,800,x,1.1)+tx(y+45,b,29,CR,600,x,1.15,'opacity:.7')+tx(y+94+sh+4,d,29,CR,600,x,1.22)
+        t=y+88;ea=t+sh*.42
+        if i==0:
+            v+=_mer(x,ea,W_,sh*.58,i)+hydro(x+14,ea-52,112,CR)
+            v+=f'<circle cx="{x+392}" cy="{ea-46:.0f}" r="20" fill="{K}"/>'+''.join(f'<path d="M{x+392+30*math.cos(q):.1f} {ea-46+30*math.sin(q):.1f}L{x+392+41*math.cos(q):.1f} {ea-46+41*math.sin(q):.1f}" stroke="{K}" stroke-width="6" stroke-linecap="round"/>' for q in [k*math.pi/4 for k in range(8)])
+            v+=f'<path d="M{x+138} {ea-26:.0f}H{x+330}" stroke="{CR}" stroke-width="5" stroke-dasharray="2 13" stroke-linecap="round"/>'+_bal(x+112,ea+30,290,K)
+        elif i==1:
+            v+=_mer(x,ea,W_,sh*.58,i)+hydro(x+4,ea-50,108,CR)+_bal(x+318,ea-20,118,K)
+            v+=f'<path d="M{x+124} {ea+52:.0f}H{x+312}M{x+140} {ea+38:.0f}L{x+124} {ea+52:.0f}L{x+140} {ea+66:.0f}M{x+296} {ea+38:.0f}L{x+312} {ea+52:.0f}L{x+296} {ea+66:.0f}" stroke="{CR}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+            o+=tx(ea-62,'1 km',50,K,800,x+218,1.05,'transform:translateX(-50%)')
+        elif i==2:
+            for q in range(21):v+=_ferry(x+q%7*63,t+12+q//7*(sh*.3),52,CR)
+        else:
+            v+=_mer(x,ea+14,W_,sh*.58-14,i)+hydro(x+4,ea-36,108,CR)
+            dx,dy=x+345,t-4
+            v+=f'<path d="M{dx} {dy+44}L{dx-66} {t+sh:.0f}H{dx+66}Z" fill="{K}" opacity=".32"/>'+_bal(dx-60,ea+38,122,K)
+            v+=f'<g transform="translate({dx-52} {dy-12}) scale(.52)"><path d="M34 62L76 78M166 62L124 78M34 62V46M166 62V46M4 44H64M136 44H196" stroke="{CR}" stroke-width="11" stroke-linecap="round" fill="none"/><rect x="62" y="62" width="76" height="40" rx="16" fill="{CR}"/><circle cx="100" cy="108" r="15" fill="{CR}"/></g>'
+            v+=f'<path d="M{x+124} {ea+60:.0f}H{x+266}M{x+140} {ea+46:.0f}L{x+124} {ea+60:.0f}L{x+140} {ea+74:.0f}M{x+250} {ea+46:.0f}L{x+266} {ea+60:.0f}L{x+250} {ea+74:.0f}" stroke="{CR}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+            o+=tx(ea-62,'100 m',46,K,800,x+200,1.05,'transform:translateX(-50%)')
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+o
 def s7(H):
     o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
