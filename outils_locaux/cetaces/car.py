@@ -167,10 +167,12 @@ def _pic(k,cx,cy,z):
     # pictogrammes dessines dans un carre de 200, centre en (cx,cy)
     T='#0F434B';W=f'stroke="{CR}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"'
     if k=='jour':
-        g=f'<path d="M48 118A52 52 0 0 1 152 118Z" fill="{K}"/>'
+        g=f'<path d="M58 92A42 42 0 0 1 142 92Z" fill="{K}"/>'
         for a in(180,216,252,288,324,360):
-            r=math.radians(a);g+=f'<path d="M{100+70*math.cos(r):.1f} {118+70*math.sin(r)-(4 if a in(180,360) else 0):.1f}L{100+94*math.cos(r):.1f} {118+94*math.sin(r)-(4 if a in(180,360) else 0):.1f}" stroke="{K}" stroke-width="10" stroke-linecap="round"/>'
-        g+=f'<path d="M10 142C25 128 40 128 55 142S85 156 100 142S130 128 145 142S175 156 190 142" {W}/><path d="M34 172C47 160 60 160 73 172S99 184 112 172S140 160 153 172" {W}/>'
+            r=math.radians(a);d=4 if a in(180,360) else 0
+            g+=f'<path d="M{100+58*math.cos(r):.1f} {92+58*math.sin(r)-d:.1f}L{100+80*math.cos(r):.1f} {92+80*math.sin(r)-d:.1f}" stroke="{K}" stroke-width="10" stroke-linecap="round"/>'
+        g+=f'<path d="M4 114C20 101 36 101 52 114S84 127 100 114S132 101 148 114S180 127 196 114" {W}/>'
+        e=172/bw_;g+=f'<g transform="translate(14 138) scale({e:.4f})" opacity=".62"><path fill="{CR}" d="{DB}"/></g>'
     elif k=='equipage':
         g=(f'<path fill="{CR}" d="M46 42H82V60L94 118A40 40 0 1 1 14 122L38 62ZM154 42H118V60L106 118A40 40 0 1 0 186 122L162 62Z"/><rect x="84" y="70" width="32" height="38" rx="6" fill="{CR}"/>'
            f'<circle cx="54" cy="128" r="27" fill="{T}"/><circle cx="146" cy="128" r="27" fill="{T}"/><circle cx="54" cy="128" r="17" fill="{K}"/><circle cx="146" cy="128" r="17" fill="{K}"/>')
@@ -183,15 +185,15 @@ def _pic(k,cx,cy,z):
            f'<rect x="66" y="64" width="68" height="34" rx="14" fill="{CR}"/><circle cx="100" cy="106" r="17" fill="{CR}"/><circle cx="100" cy="106" r="8" fill="{K}"/>')
     return f'<g transform="translate({cx-z/2:.0f} {cy-z/2:.0f}) scale({z/200:.3f})">{g}</g>'
 def s7a(H):
-    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','4 mesures sont prévues<br>'+C('chacune a une limite'),90,'La vitesse serait aussi adaptée si une baleine<br>est vue. L’efficacité reste à démontrer.',44,'Sources : Corse Net Infos ; Drouot et autres, 2004, et Watwood et autres, 2006, pour les plongées ; Quiet-Oceans pour le WWF, été 2018,<br>dans les zones à risque. Durées calculées à 65 km/h, vitesse maximale du bateau.')
-    L=(('jour','Naviguer<br>de jour','Faisable','45 minutes','C’est le temps moyen que passe un<br>cachalot sous l’eau à chaque plongée.'),
+    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','4 mesures sont prévues<br>'+C('chacune a une limite'),90,'La vitesse serait aussi adaptée si une baleine<br>est vue. L’efficacité reste à démontrer.',44,'Sources : Corse Net Infos ; étude Quiet-Oceans pour le WWF, été 2018, dans les zones à risque.<br>Durées calculées à 65 km/h, vitesse maximale du bateau.')
+    L=(('jour','Naviguer<br>de jour','Faisable','Cachée sous l’eau','On voit mieux, mais pas toujours<br>une baleine juste sous la surface.'),
        ('equipage','Former<br>l’équipage','Faisable','1 km','Le bateau le parcourt en moins<br>d’1 minute, il faut donc réagir vite.'),
        ('positions','Partager<br>les positions','Existe déjà','0 sur 21','Aucun des 21 navires équipés suivis<br>en 2018 n’avait ralenti.'),
        ('drone','Utiliser<br>un drone','À l’essai','6 secondes','C’est l’avance maximale du drone,<br>s’il vole à 100 m devant le bateau.'))
     blk=(bas-fin-38)/4;v='';z=min(132,blk-44)
     for i,(k,a,b,c,d) in enumerate(L):
-        y=fin+34+i*blk;m=y+blk/2-8
-        v+=_pic(k,72+z/2,m,z)
+        y=fin+34+i*blk;m=y+blk/2-8;zz=z*1.14 if k=='jour' else z
+        v+=_pic(k,72+z/2,m,zz)
         o+=tx(m-72,a,36,CR,800,72+z+24,1.1)+tx(m+16,b,30,CR,600,72+z+24,1.2,'opacity:.75')
         o+=tx(m-74,c,62,K,800,508,1.05,'letter-spacing:-.04em')+tx(m-4,d,30,CR,600,510,1.22)
         if i:v+=f'<path d="M72 {y-8:.0f}H1008" stroke="{CR}" stroke-width="2" opacity=".18"/>'
