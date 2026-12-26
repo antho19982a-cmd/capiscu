@@ -183,13 +183,18 @@ def _pic(k,cx,cy,z):
            f'<rect x="66" y="64" width="68" height="34" rx="14" fill="{CR}"/><circle cx="100" cy="106" r="17" fill="{CR}"/><circle cx="100" cy="106" r="8" fill="{K}"/>')
     return f'<g transform="translate({cx-z/2:.0f} {cy-z/2:.0f}) scale({z/200:.3f})">{g}</g>'
 def s7a(H):
-    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','Cors’Express prévoit<br>'+C('4 mesures de protection'),88,'La vitesse serait adaptée si une baleine est vue.<br>L’efficacité de ces mesures reste à démontrer.',44,'Sources : Corse Net Infos ; Accobams, 2022 ; étude Quiet-Oceans pour le WWF, limitée à l’été 2018 et à 21 navires équipés.')
-    L=(('jour','Naviguer de jour','Faisable','La baleine peut plonger'),('equipage','Former l’équipage','Faisable','Peu de temps pour réagir'),('positions','Partager les positions','Existe déjà','Aucun ralentissement en 2018'),('drone','Utiliser un drone','À l’essai','Autonomie non précisée'))
-    blk=(bas-fin-40)/2;v='';z=min(190,blk-200)
-    for i,(k,a,b,c) in enumerate(L):
-        cx=(296,784)[i%2];y=fin+36+i//2*blk;m='transform:translateX(-50%);text-align:center'
-        v+=_pic(k,cx,y+z/2,z)
-        o+=tx(y+z+14,a,42,CR,800,cx,1.15,m)+tx(y+z+66,b,38,K,800,cx,1.15,m)+tx(y+z+116,c,33,CR,600,cx,1.15,m+';opacity:.9')
+    o,ty,fin,bas=cadre(H,'Que propose la compagnie ?','4 mesures sont prévues<br>'+C('chacune a une limite'),90,'La vitesse serait aussi adaptée si une baleine<br>est vue. L’efficacité reste à démontrer.',44,'Sources : Corse Net Infos ; Drouot et autres, 2004, et Watwood et autres, 2006, pour les plongées ; Quiet-Oceans pour le WWF, été 2018,<br>dans les zones à risque. Durées calculées à 65 km/h, vitesse maximale du bateau.')
+    L=(('jour','Naviguer<br>de jour','Faisable','45 minutes','C’est le temps moyen que passe un<br>cachalot sous l’eau à chaque plongée.'),
+       ('equipage','Former<br>l’équipage','Faisable','1 km','Le bateau le parcourt en moins<br>d’1 minute, il faut donc réagir vite.'),
+       ('positions','Partager<br>les positions','Existe déjà','0 sur 21','Aucun des 21 navires équipés suivis<br>en 2018 n’avait ralenti.'),
+       ('drone','Utiliser<br>un drone','À l’essai','6 secondes','C’est l’avance maximale du drone,<br>s’il vole à 100 m devant le bateau.'))
+    blk=(bas-fin-38)/4;v='';z=min(132,blk-44)
+    for i,(k,a,b,c,d) in enumerate(L):
+        y=fin+34+i*blk;m=y+blk/2-8
+        v+=_pic(k,72+z/2,m,z)
+        o+=tx(m-72,a,36,CR,800,72+z+24,1.1)+tx(m+16,b,30,CR,600,72+z+24,1.2,'opacity:.75')
+        o+=tx(m-74,c,62,K,800,508,1.05,'letter-spacing:-.04em')+tx(m-4,d,30,CR,600,510,1.22)
+        if i:v+=f'<path d="M72 {y-8:.0f}H1008" stroke="{CR}" stroke-width="2" opacity=".18"/>'
     return FONDI+f'<svg style="position:absolute;left:0;top:0" width="1080" height="{H}">{v}</svg>'+o
 def s7(H):
     o,ty,fin,bas=cadre(H,'Et qu’est-ce qui est démontré ?','Réduire la vitesse est<br>'+C('la seule mesure prouvée'),88,'C’est la conclusion de l’accord Accobams, quand<br>un bateau ne peut pas contourner les baleines.<br>'+C('17 organisations')+' veulent interdire la grande<br>vitesse. '+C('Cors’Express')+' se dit ouverte au dialogue.',44,'Sources : Accobams, accord international de protection des cétacés, résolution 8.18, 2022, sur les chocs mortels ; Corse Net Infos.<br>Photo d’illustration, un autre hydroptère, Petr Vykoukal, Wikimedia Commons, CC BY 2.5, recadrée.')
