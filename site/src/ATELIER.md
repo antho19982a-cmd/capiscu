@@ -114,4 +114,4 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 - Carrousels : viser 8 slides au plus, la photo la plus forte dès la 2e. Les détails vont dans le texte (26 décembre 2026).
 
 ## Page baleines, en ligne depuis le 26 déc. 2026
-- Validée par Anthony. Tout est dans `src/baleines/` (texte, script, formes, images). Première dans « Les décryptages » et sur l’accueil (menu.py, `_li`). Copies de travail : `attente/baleines/`, ne plus y toucher.
+- Validée par Anthony. Tout est dans `src/baleines/` (texte, script, formes, images). Première dans « Les décryptages » et sur l’accueil (menu.py, `_li`). Copies de travail : `supprimées.

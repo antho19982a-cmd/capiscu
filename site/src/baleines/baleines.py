@@ -44,7 +44,7 @@ SILH='<div class="sil" id="sil" role="img" aria-label="33 rorquals, dont 17 pour
 ECHELLE=f'<svg viewBox="-6 -6 {_F["bw"]+12:.0f} {_F["bh"]+12:.0f}" role="img" aria-label="Un rorqual de 20 mètres et un plongeur à la même échelle"><path fill="{_CR}" d="{_F["DB"]}"/><path fill="#0A3439" fill-rule="evenodd" d="{_F["DL"]}"/><path fill="{K}" d="{_F["DP"]}"/></svg>'
 _mes=lambda n,st,des,x:f'<li><div class="bqt"><h3>{n}</h3><b>{st}</b></div>{des}{x}</li>'
 BALEI=f'''<article class="art vx bq">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><path id="bln" d="{_F["DB"]}"/></svg>
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false"><defs><path id="bln" d="{_F["DB"]}"/></defs></svg>
 <div class="ph"><img src="@img/rorqual.jpg" srcset="@img/rorqual.jpg 1200w, @img/rorqual-grand.webp 2400w" sizes="100vw" alt="Un rorqual commun souffle à la surface, vu du ciel" width="1200" height="800"></div>
 <div class="tx te"><h1>Le bateau rapide qui inquiète pour les baleines</h1>
 <p class="chapo">Au printemps 2027, un bateau pouvant atteindre 65 km/h doit relier Bastia à l’Italie. La Corse y gagnerait du temps. Des associations y voient un danger pour les baleines. On a vérifié les arguments des 2 côtés, puis cherché ce qui marche vraiment.</p>
