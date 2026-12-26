@@ -197,7 +197,7 @@ def s7a(H):
     L=(('Naviguer de jour','Faisable','On voit mieux, mais pas toujours<br>une baleine juste sous l’eau.'),
        ('Former l’équipage','Faisable','Une baleine vue à 1 km est rejointe<br>en moins d’1 minute.'),
        ('Partager les positions','Existe déjà','21 navires équipés suivis en 2018,<br>aucun n’avait ralenti.'),
-       ('Utiliser un drone','À l’essai','Il aurait au plus 6 secondes<br>d’avance sur le bateau.'))
+       ('Utiliser un drone','À l’essai','À 65 km/h, le bateau parcourt ces<br>100 mètres en moins de 6 secondes.'))
     blk=(bas-fin-26)/2;v='';W_=440;sh=min(190,blk-190)
     for i,(a,b,d) in enumerate(L):
         x=(72,568)[i%2];y=fin+24+i//2*blk
