@@ -125,3 +125,5 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 - Texte des visuels flash (26 déc. 2026) : ton de presse. Dire qui décide et ce qui est décidé (« La préfecture ordonne la fermeture du Lamparo pour 1 mois »), puis le motif officiel, puis la suite. Pas de mots parlés comme « bagarre » ou « est fermé ».
 - Flash : citer un seul média, celui qui a sorti l'info (demande d'Anthony, 26 déc. 2026), plus le crédit photo s'il est obligatoire.
 - 26 déc. 2026 : Anthony a publié le flash Lamparo avec 🔴 seul, sans 2e emoji. Pour un sujet grave, proposer 🔴 seul.
+
+- Météo du matin (27 déc. 2026) : à la demande d’Anthony, publication vers 7 h 05 au lieu de 8 h 05, avec les températures mesurées à 7 h. Réglages : la tâche programmée et le passage de 6 h 25 dans outils/meteo.yml.
