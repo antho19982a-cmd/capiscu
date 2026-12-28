@@ -128,3 +128,8 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 
 - Météo du matin (27 déc. 2026) : à la demande d’Anthony, publication vers 7 h 05 au lieu de 8 h 05, avec les températures mesurées à 7 h. Réglages : la tâche programmée et le passage de 6 h 25 dans outils/meteo.yml.
 - Visuel flash, nouvelle mise en page (28 déc. 2026, demande d'Anthony) : le lieu entre dans le titre, plus de lieu en gros tout seul. Date en petit, puis une seule phrase en 95 px, le lieu au début (« Au Monte d’Oru, »), tout le titre en corail, une seule couleur, puis le motif et le détail. Modèle : outils_locaux/oru/oru.py (branche recherche).
+
+## Audit croisières à Ajaccio (28 déc. 2026), idée de décryptage
+- Série 2000-2026 et notes de méthode : `outils_locaux/croisieres/donnees.json` (branche recherche).
+- Piège : l'Insee compte chaque croisiériste 2 fois (entrée et sortie). Diviser par 2. Les « rotations » du port aussi.
+- Manquent : escales d'Ajaccio de 2005 à 2021, liste des navires par année (longueur, tonnage), à demander à la CCI.
