@@ -133,3 +133,7 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 - Série 2000-2026 et notes de méthode : `outils_locaux/croisieres/donnees.json` (branche recherche).
 - Piège : l'Insee compte chaque croisiériste 2 fois (entrée et sortie). Diviser par 2. Les « rotations » du port aussi.
 - Manquent : escales d'Ajaccio de 2005 à 2021, liste des navires par année (longueur, tonnage), à demander à la CCI.
+- Carrousel fait le 28 déc. 2026 : `outils_locaux/croisieres/car.py`, photos dans `res/croisiere/` (branche recherche). Pas encore publié, pas encore de page sur le site.
+- Air : Qualitair, port 19,6 et Canetto environ 15 µg/m³ de dioxyde d'azote (août à décembre 2023). Aucune étude ne sépare ferries et croisières. Terra : 321 000 particules/cm³, 1er oct. 2023, un seul après-midi.
+- Branchement à quai en 2030 : exception pour les îles non reliées au réseau du continent (règlement 2023/1804, article 9). Statut d'Ajaccio non trouvé.
+- Wikimedia limite les téléchargements : demander les tailles 1280, 1920 ou 3840 et attendre 15 s entre chaque photo.
