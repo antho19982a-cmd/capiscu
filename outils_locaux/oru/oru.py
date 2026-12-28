@@ -13,8 +13,8 @@ b=(f'<div style="position:absolute;inset:0;background:#071E22"></div><img src="{
  f'<div style="position:absolute;left:0;top:0;width:1080px;height:120px;background:linear-gradient(180deg,rgb({CR}) 0,rgb({CR}) 28px,rgba({CR},0) 120px)"></div>'
  +'<div style="position:absolute;left:0;top:0;width:1080px;height:1350px;background:linear-gradient(0deg,rgb(7,30,34) 0,rgb(7,30,34) 29%,rgba(7,30,34,.97) 38%,rgba(7,30,34,.88) 45%,rgba(7,30,34,.62) 52%,rgba(7,30,34,.24) 60%,rgba(7,30,34,0) 68%)"></div>'
  +f'<div style="position:absolute;right:58px;top:54px;filter:drop-shadow(0 0 8px rgba(0,0,0,.4))">{wm2(40,W)}</div>'
- +'<div style="position:absolute;left:57px;top:706px;display:flex;align-items:baseline;gap:20px;color:#fff;white-space:nowrap"><span style="font-size:54px;font-weight:800;letter-spacing:-.035em;line-height:1">Monte d’Oru</span><span style="font-size:33px;font-weight:500;letter-spacing:-.015em;opacity:.92">Dimanche 27 décembre 2026</span></div>'
- +T('Une personne survit<br>à une glissade de près<br>de 200 mètres',54,776,104,800,K,-.048,1.02)
+ +T('Dimanche 27 décembre 2026',58,668,34,600,'#fff',-.02)
+ +T('<span style="color:#fff">Au Monte d’Oru,</span><br>une personne survit<br>à une glissade de près<br>de 200 mètres',54,714,95,800,K,-.047,1.02)
  +T('Légèrement blessée, elle n’avait pas le matériel<br>adapté à la neige dure, selon les gendarmes',57,1118,43,700,'#fff',-.028,1.18)
  +T('Ils jugent les crampons d’alpinisme et le piolet indispensables',58,1230,34,500,'#fff',-.015,1.2,'opacity:.92')
  +T('PGHM de Corse. Photo d’archive Pierre Bona, Wikimedia Commons, CC BY-SA 3.0, recadrée.',58,1296,20,500,'#fff',0,1.2,'opacity:.8'))
