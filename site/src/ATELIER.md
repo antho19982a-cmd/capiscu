@@ -127,4 +127,4 @@ Toujours peser le pour et le contre. Dans l'ordre : le problème, l'intérêt du
 - 26 déc. 2026 : Anthony a publié le flash Lamparo avec 🔴 seul, sans 2e emoji. Pour un sujet grave, proposer 🔴 seul.
 
 - Météo du matin (27 déc. 2026) : à la demande d’Anthony, publication vers 7 h 05 au lieu de 8 h 05, avec les températures mesurées à 7 h. Réglages : la tâche programmée et le passage de 6 h 25 dans outils/meteo.yml.
-- Visuel flash, nouvelle mise en page (28 déc. 2026, demande d'Anthony) : le lieu entre dans le titre, plus de lieu en gros tout seul. Date en petit, puis une seule phrase en 95 px, le lieu en blanc au début (« Au Monte d’Oru, ») et le reste en corail, puis le motif et le détail. Modèle : outils_locaux/oru/oru.py (branche recherche).
+- Visuel flash, nouvelle mise en page (28 déc. 2026, demande d'Anthony) : le lieu entre dans le titre, plus de lieu en gros tout seul. Date en petit, puis une seule phrase en 95 px, le lieu au début (« Au Monte d’Oru, »), tout le titre en corail, une seule couleur, puis le motif et le détail. Modèle : outils_locaux/oru/oru.py (branche recherche).
