@@ -1,7 +1,7 @@
 import urllib.request,urllib.error,json,time,re
 L=json.load(open('res/croisiere/liste.json'));n=0
 for i in (2,0,4,8,6):
-    u=re.sub(r'/\d+px-','/2560px-',L[i]['m'].split('?')[0]) if L[i]['w']>2560 else L[i]['u']
+    u=re.sub(r'/\d+px-','/3840px-',L[i]['m'].split('?')[0]) if L[i]['w']>3840 else L[i]['u']
     for e in range(4):
         time.sleep(15)
         try:
