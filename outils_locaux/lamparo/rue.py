@@ -22,7 +22,7 @@ b=(f'<img src="{u}" style="position:absolute;left:0;top:0;width:1080px;height:13
  +T('La préfecture ordonne<br>la fermeture du Lamparo<br>pour 1 mois',55,832,86,800,K,-.045,1.03)
  +T('Elle invoque un risque persistant de trouble<br>à l’ordre public, après 2 rixes depuis octobre',57,1116,43,700,'#fff',-.028,1.18)
  +T('Les gérants s’engagent à fermer à 22 h 30 chaque soir',58,1228,34,500,'#fff',-.015,1.2,'opacity:.92')
- +T('Sources : Corse-Matin, ICI RCFM. Photo IGN, Panoramax, mars 2025, Licence Ouverte 2.0.',58,1296,20,500,'#fff',0,1.2,'opacity:.8'))
+ +T('Corse-Matin. Photo IGN, Panoramax, mars 2025.',58,1296,20,500,'#fff',0,1.2,'opacity:.8'))
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     br=p.chromium.launch(); pg=br.new_page(viewport={'width':1080,'height':1350}); pg.set_content(doc(N,W,FT+b)); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300)
