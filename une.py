@@ -11,10 +11,15 @@ def add(d):
         e=i['extmetadata'];t=lambda n:re.sub('<[^>]+>','',str(e.get(n,{}).get('value','')))[:200]
         D[p['title']]=dict(t=p['title'],w=i['width'],h=i['height'],u=i['url'],m=i.get('thumburl'),lic=t('LicenseShortName'),aut=t('Artist'),desc=t('ImageDescription'),date=t('DateTimeOriginal'))
 P=dict(prop='imageinfo',iiprop='url|size|mime|extmetadata',iiurlwidth=500)
-for q in ('Cannes centre-ville','Cannes rue d\'Antibes','Cannes Croisette vue','Cannes vieux port Suquet','Cannes night','Cannes hôtel de ville'):
-    try:add(api(action='query',generator='search',gsrsearch=q,gsrnamespace=6,gsrlimit=20,**P))
-    except Exception as x:print(q,x)
-    time.sleep(2)
+def run(**k):
+    for e in range(3):
+        d=api(action='query',**k,**P)
+        if 'query' in d:add(d);return
+        print(k.get('gsrsearch') or k.get('gcmtitle'),str(d)[:200]);time.sleep(12)
+for q in ('Cannes centre-ville','Cannes rue Antibes','Cannes Croisette','Cannes vieux port'):
+    run(generator='search',gsrsearch=q,gsrnamespace=6,gsrlimit=20);time.sleep(4)
+for c in ("Rue d'Antibes (Cannes)",'Streets in Cannes','Views of Cannes','Cannes at night'):
+    run(generator='categorymembers',gcmtitle='Category:'+c,gcmtype='file',gcmlimit=30);time.sleep(4)
 S=[v for v in D.values() if 'annes' in v['t']+v['desc'] and 'estival' not in v['t'] and v['lic']!='Public domain'][:40];print(len(D),len(S))
 for i,v in enumerate(S):
     try:open(f'{O}{i:03d}.jpg','wb').write(g(v['m']))
