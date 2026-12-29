@@ -9,8 +9,8 @@ b=(f'<div style="position:absolute;inset:0;background:#071E22"></div><img src="{
  +f'<div style="position:absolute;right:58px;top:54px;filter:drop-shadow(0 0 8px rgba(0,0,0,.4))">{wm2(40,W)}</div>'
  +T('Lundi 28 décembre 2026',58,650,34,600,'#fff',-.02)
  +T('À Barrettali,<br>2 personnes bloquées<br>sur une falaise sont<br>secourues de nuit',54,714,95,800,K,-.047,1.02)
- +T('L’une était suspendue dans le vide. Elles sont<br>indemnes, selon les pompiers de Haute-Corse',57,1118,43,700,'#fff',-.028,1.18)
- +T('L’hélicoptère Dragon 2B est intervenu après une alerte peu avant 17 h',58,1230,33,500,'#fff',-.015,1.2,'opacity:.92')
+ +T('L’une était suspendue dans le vide, selon<br>les pompiers de Haute-Corse. Elles sont indemnes',57,1118,43,700,'#fff',-.028,1.18)
+ +T('L’hélicoptère Dragon 2B est intervenu après une alerte peu avant 17 h',58,1230,32,500,'#fff',-.015,1.2,'opacity:.92')
  +T('Pompiers de Haute-Corse. Photo d’illustration à Barrettali, Gzen92, Wikimedia, CC BY-SA 4.0, recadrée.',58,1296,20,500,'#fff',0,1.2,'opacity:.8'))
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
