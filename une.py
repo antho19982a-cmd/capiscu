@@ -15,7 +15,7 @@ for q in ('Cannes centre-ville','Cannes rue d\'Antibes','Cannes Croisette vue','
     try:add(api(action='query',generator='search',gsrsearch=q,gsrnamespace=6,gsrlimit=20,**P))
     except Exception as x:print(q,x)
     time.sleep(2)
-S=[v for v in D.values() if 'annes' in v['t']+v['desc'] and not re.search('estival|1[89]\d\d',v['t']+v['date'])][:42]
+S=[v for v in D.values() if 'annes' in v['t']+v['desc'] and 'estival' not in v['t'] and v['lic']!='Public domain'][:40];print(len(D),len(S))
 for i,v in enumerate(S):
     try:open(f'{O}{i:03d}.jpg','wb').write(g(v['m']))
     except Exception as x:print(i,x)
