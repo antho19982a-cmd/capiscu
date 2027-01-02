@@ -22,18 +22,25 @@ for (const [nom, u] of Object.entries(S.cartes)) { const v = await lire(nom); if
 
 // 2. la vigilance de Météo-France, transmise par MeteoAlarm
 const DEP = { FR832: '2B', FR831: '2A' }, COUL = { Yellow: 'jaune', Orange: 'orange', Red: 'rouge' };
-const PH = [[/avalanche/i, 'les avalanches'], [/snow|ice/i, 'la neige et le verglas'], [/thunder/i, 'les orages'], [/flood/i, 'la pluie et les inondations'], [/rain/i, 'la pluie'], [/coast/i, 'les vagues'], [/high.?temp/i, 'la canicule'], [/low.?temp/i, 'le grand froid'], [/fire/i, 'les feux de forêt'], [/wind/i, 'le vent']];
+const PH = [[/avalanche/i, 'les avalanches'], [/snow|ice/i, 'la neige et le verglas'], [/thunder/i, 'les orages'], [/rain.?flood/i, 'la pluie et les inondations'], [/flood/i, 'les crues'], [/rain/i, 'la pluie'], [/coast/i, 'les vagues'], [/high.?temp/i, 'la canicule'], [/low.?temp/i, 'le grand froid'], [/fire/i, 'les feux de forêt'], [/wind/i, 'le vent']];
 const paris = (d, o) => new Intl.DateTimeFormat('fr-CA', { timeZone: 'Europe/Paris', ...o }).format(d);
 const jour = d => paris(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
 export const lireVigilance = (xml, now) => {
   const tag = (e, n) => (e.match(new RegExp(`<${n}>([^<]*)</${n}>`)) || [])[1];
-  const L = xml.split('<entry>').slice(1).map(e => { const m = (tag(e, 'title') || '').match(/^(Yellow|Orange|Red) (.+?) Warning issued/); return m && { d: DEP[tag(e, 'value')], c: COUL[m[1]], p: (PH.find(x => x[0].test(m[2])) || [])[1] || null, debut: tag(e, 'cap:onset'), fin: tag(e, 'cap:expires'), emise: tag(e, 'cap:sent'), type: tag(e, 'cap:message_type'), st: tag(e, 'cap:status') } }).filter(x => x && x.type !== 'Cancel' && x.st === 'Actual');
+  const L = xml.split('<entry>').slice(1).map(e => { const m = (tag(e, 'title') || '').match(/^(Yellow|Orange|Red) (.+?) Warning issued/); return m && { d: DEP[tag(e, 'value')] || (m[0] && { 'Haute-Corse': '2B', 'Corse-du-Sud': '2A' }[(tag(e, 'title').match(/ - (.+)$/) || [])[1]]), c: COUL[m[1]], p: (PH.find(x => x[0].test(m[2])) || [])[1] || null, debut: tag(e, 'cap:onset'), fin: tag(e, 'cap:expires'), emise: tag(e, 'cap:sent'), type: tag(e, 'cap:message_type'), st: tag(e, 'cap:status') } }).filter(x => x && x.type !== 'Cancel' && x.st === 'Actual');
   if (!/<feed/.test(xml)) throw Error('flux illisible');
-  // dernier bulletin régulier (6 h ou 16 h) : il remplace tout ce qui a été émis avant
-  const reg = L.map(x => new Date(x.emise)).filter(d => { const [h, m] = paris(d, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).split(/\D+/).map(Number); return (h === 6 || h === 16) && m < 40 });
-  const bul = reg.length ? Math.max(...reg) : 0, neuf = x => Date.parse(x.emise) >= bul - 12e5, dem = jour(new Date(now + 864e5));
+  // dernier bulletin national, quelle que soit l'heure (6 h et 16 h, mais aussi 8 h ou 22 h quand le temps se gâte) : il remplace les précédents.
+  // un envoi partiel, bien plus petit que les autres, complète le bulletin sans effacer le reste
+  const T = L.map(x => Date.parse(x.emise)).sort((a, b) => a - b), lots = [];
+  for (const t of T) { const k = lots.at(-1); if (k && t - k.t < 12e5) k.n++; else lots.push({ t, n: 1 }) }
+  const gros = Math.max(0, ...lots.map(k => k.n)), plein = lots.filter(k => k.n * 4 >= gros), bul = plein.length ? plein.at(-1).t : 0;
+  const neuf = x => Date.parse(x.emise) >= bul, dem = jour(new Date(now + 864e5)), NV = { jaune: 1, orange: 2, rouge: 3 };
   const C = L.filter(x => x.d && neuf(x) && Date.parse(x.fin) > now), vu = {};
-  for (const x of C) { const k = x.d + x.p + jour(new Date(Date.parse(x.fin) - 1)); if (!vu[k] || x.emise > vu[k].emise) vu[k] = x }
+  // même phénomène, même jour, même département : l'envoi le plus récent, et dans un même envoi toujours le niveau le plus fort
+  for (const x of C) {
+    const k = x.d + x.p + jour(new Date(Date.parse(x.fin) - 1)), v = vu[k], dt = v && Date.parse(x.emise) - Date.parse(v.emise);
+    if (!v || dt >= 12e5 || Math.abs(dt) < 12e5 && NV[x.c] > NV[v.c]) vu[k] = x;
+  }
   return { emise: bul ? new Date(bul).toISOString() : null, demain: L.some(x => neuf(x) && jour(new Date(x.debut)) === dem), l: Object.values(vu).map(({ d, c, p, debut, fin }) => ({ d, c, p, debut, fin })) };
 };
 // risque d'avalanche par massif, bulletins de Météo-France diffusés au format européen (EAWS)
