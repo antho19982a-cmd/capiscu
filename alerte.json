@@ -1,0 +1,15 @@
+{
+ "t": 1798891651721,
+ "jour": "2027-01-02",
+ "couleur": "orange",
+ "cle": [
+  "orange 2A la pluie et les inondations 02/01/2027",
+  "orange 2B la pluie et les inondations 02/01/2027"
+ ],
+ "emise": "2027-01-02T11:00:27.000Z",
+ "zones": false,
+ "titre": "Vigilance orange, fortes pluies",
+ "texte": "🔴🌧️ VIGILANCE ORANGE - Toute la Corse est concernée par un risque de fortes pluies et d’inondations jusqu’à minuit.\n\nNe vous engagez jamais sur une route inondée, même à pied.\n\n(Météo-France)",
+ "facebook": "Vigilance orange en Corse, samedi 2 janvier\n\n⚠️ Toute la Corse est concernée par un risque de fortes pluies et d’inondations jusqu’à minuit.\n\nNe vous engagez jamais sur une route inondée, même à pied.\n\nLa vigilance peut changer à tout moment. Les conseils complets sont sur https://vigilance.meteofrance.fr, et la météo de votre commune sur https://capiscu.fr/meteo/\n\n(Météo-France, vigilance transmise par MeteoAlarm)",
+ "alt": "Carte de la vigilance en Corse. Haute-Corse en orange, Corse-du-Sud en orange. Toute la Corse est concernée par un risque de fortes pluies et d’inondations jusqu’à minuit."
+}

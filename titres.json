@@ -1,0 +1,256 @@
+{
+ "t": 1798891645722,
+ "maj": "2027-01-02 13:07",
+ "medias": [
+  {
+   "media": "Corse Net Infos",
+   "lus": 100
+  },
+  {
+   "media": "France 3 Corse",
+   "lus": 30
+  },
+  {
+   "media": "ICI RCFM",
+   "lus": 40
+  },
+  {
+   "media": "Alta Frequenza",
+   "lus": 30
+  },
+  {
+   "media": "Revue de presse corse",
+   "lus": 5
+  },
+  {
+   "media": "Isula.corsica",
+   "lus": 5
+  }
+ ],
+ "titres": [
+  {
+   "heure": "2027-01-02 12:03",
+   "media": "France 3 Corse",
+   "titre": "Assassinat d’Alexandre Faggiani : les deux hommes mis en examen remis en liberté",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/propriano/assassinat-d-alexandre-faggiani-les-deux-hommes-mis-en-examen-remis-en-liberte-3474389.html"
+  },
+  {
+   "heure": "2027-01-02 12:03",
+   "media": "Revue de presse corse",
+   "titre": "Assassinat d’Alexandre Faggiani : les deux hommes mis en examen remis en liberté",
+   "lien": "https://www.revuedepressecorse.org/19523102/assassinat-dalexandre-faggiani-les-deux-hommes-mis-en-examen-remis-en-liberte/2027/"
+  },
+  {
+   "heure": "2027-01-02 12:02",
+   "media": "France 3 Corse",
+   "titre": "Tempête Éric : la Corse en vigilance orange \"pluie-inondation\" ce samedi",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/tempete-eric-la-corse-en-vigilance-orange-pluie-inondation-ce-samedi-3474305.html"
+  },
+  {
+   "heure": "2027-01-02 10:53",
+   "media": "ICI RCFM",
+   "titre": "Tourner la page : quand faut-il se faire aider ? Les conseils de Joseph Agostini",
+   "lien": "https://www.ici.fr/emissions/question-expert/tourner-la-page-quand-faut-il-se-faire-aider-les-conseils-de-joseph-agostini-6573655"
+  },
+  {
+   "heure": "2027-01-02 10:53",
+   "media": "Revue de presse corse",
+   "titre": "Tourner la page : quand faut-il se faire aider ? Les conseils de Joseph Agostini",
+   "lien": "https://www.revuedepressecorse.org/19522908/tourner-la-page-quand-faut-il-se-faire-aider-les-conseils-de-joseph-agostini/2027/"
+  },
+  {
+   "heure": "2027-01-02 09:49",
+   "media": "Corse Net Infos",
+   "titre": "Assassinat d'un restaurateur à Propriano : deux proches de la victime remis en liberté",
+   "lien": "https://www.corsenetinfos.corsica/Assassinat-d-un-restaurateur-a-Propriano-deux-proches-de-la-victime-remis-en-liberte_a94451.html",
+   "afp": true
+  },
+  {
+   "heure": "2027-01-02 09:49",
+   "media": "Revue de presse corse",
+   "titre": "Assassinat d’un restaurateur à Propriano : deux proches de la victime remis en liberté",
+   "lien": "https://www.revuedepressecorse.org/19522713/assassinat-dun-restaurateur-a-propriano-deux-proches-de-la-victime-remis-en-liberte/2027/",
+   "afp": true
+  },
+  {
+   "heure": "2027-01-02 09:15",
+   "media": "ICI RCFM",
+   "titre": "Vigilance orange pluie-inondation, en Corse la tempête Éric sans impact direct mais des risques de crues",
+   "lien": "https://www.ici.fr/corse/vigilance-orange-pluie-inondation-en-corse-la-tempete-eric-sans-impact-direct-mais-des-risques-de-crues-2922929"
+  },
+  {
+   "heure": "2027-01-02 09:15",
+   "media": "Revue de presse corse",
+   "titre": "Vigilance orange pluie-inondation, en Corse la tempête Eric sans impact direct mais des risques de crues",
+   "lien": "https://www.revuedepressecorse.org/19522706/vigilance-orange-pluie-inondation-en-corse-la-tempete-eric-sans-impact-direct-mais-des-risques-de-crues/2027/"
+  },
+  {
+   "heure": "2027-01-02 09:14",
+   "media": "Corse Net Infos",
+   "titre": "À Borgo, une formation de neuf mois pour se lancer dans l'agriculture",
+   "lien": "https://www.corsenetinfos.corsica/A-Borgo-une-formation-de-neuf-mois-pour-se-lancer-dans-l-agriculture_a94091.html"
+  },
+  {
+   "heure": "2027-01-02 09:14",
+   "media": "Revue de presse corse",
+   "titre": "À Borgo, une formation de neuf mois pour se lancer dans l’agriculture",
+   "lien": "https://www.revuedepressecorse.org/19522709/a-borgo-une-formation-de-neuf-mois-pour-se-lancer-dans-lagriculture/2027/"
+  },
+  {
+   "heure": "2027-01-02 08:43",
+   "media": "Corse Net Infos",
+   "titre": "Météo en Corse : les deux départements placés en vigilance orange pluie-inondation ce samedi",
+   "lien": "https://www.corsenetinfos.corsica/Meteo-en-Corse-les-deux-departements-places-en-vigilance-orange-pluie-inondation-ce-samedi_a94450.html"
+  },
+  {
+   "heure": "2027-01-02 08:18",
+   "media": "ICI RCFM",
+   "titre": "Tempête Éric : crues dans le Sud-Ouest, trois blessés graves dans les Alpes, 290.000 foyers toujours sans électricité",
+   "lien": "https://www.ici.fr/infos/meteo/risque-de-crues-dans-le-Sud-Ouest-trois-blesses-graves-dans-les-Alpes-a-cause-de-la-neige-9494263"
+  },
+  {
+   "heure": "2027-01-02 07:39",
+   "media": "Alta Frequenza",
+   "titre": "Des intempéries à l’autonomie, les vœux de Gilles Giovannangeli ont balayé la Corse de 2026 pour se projeter sur 2027",
+   "lien": "https://www.alta-frequenza.corsica/des-intemperies-a-lautonomie-les-voeux-de-gilles-giovannangeli-ont-balaye-la-corse-de-2026-pour-se-projeter-sur-2027"
+  },
+  {
+   "heure": "2027-01-02 07:06",
+   "media": "Alta Frequenza",
+   "titre": "La Corse passe en vigilance orange pluie et inondations",
+   "lien": "https://www.alta-frequenza.corsica/la-corse-passe-en-vigilance-orange-pluie-et-inondations"
+  },
+  {
+   "heure": "2027-01-02 06:15",
+   "media": "Alta Frequenza",
+   "titre": "À Tè Carlucciu : l’association finance à nouveau le dispositif Music Care",
+   "lien": "https://www.alta-frequenza.corsica/a-te-carlucciu-lassociation-finance-a-nouveau-le-dispositif-music-care"
+  },
+  {
+   "heure": "2027-01-02 06:00",
+   "media": "Alta Frequenza",
+   "titre": "Propriano : un baigneur, victime d’un début de noyade, secouru",
+   "lien": "https://www.alta-frequenza.corsica/propriano-un-baigneur-victime-dun-debut-de-noyade-secouru"
+  },
+  {
+   "heure": "2027-01-01 19:43",
+   "media": "Corse Net Infos",
+   "titre": "À Ajaccio, la pâtisserie Pantalacci perpétue une histoire familiale depuis 1935",
+   "lien": "https://www.corsenetinfos.corsica/A-Ajaccio-la-patisserie-Pantalacci-perpetue-une-histoire-familiale-depuis-1935_a94438.html"
+  },
+  {
+   "heure": "2027-01-01 19:26",
+   "media": "France 3 Corse",
+   "titre": "VIDÉO. Les moments forts qui ont marqué l'année 2026, en Corse",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/video-les-moments-forts-qui-ont-marque-l-annee-2026-en-corse-3474290.html"
+  },
+  {
+   "heure": "2027-01-01 19:17",
+   "media": "France 3 Corse",
+   "titre": "\"Enfin quelqu'un qui pense à nous\" : le sans gluten gagne du terrain en Corse",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/enfin-quelqu-un-qui-pense-a-nous-le-sans-gluten-gagne-du-terrain-en-corse-3473780.html"
+  },
+  {
+   "heure": "2027-01-01 19:15",
+   "media": "Alta Frequenza",
+   "titre": "Vigilance crues niveau jaune – Le Tavignanu sous surveillance",
+   "lien": "https://www.alta-frequenza.corsica/vigilance-crues-niveau-jaune-le-tavignanu-sous-surveillance"
+  },
+  {
+   "heure": "2027-01-01 18:33",
+   "media": "Corse Net Infos",
+   "titre": "Corse - Les vœux des élus pour 2027",
+   "lien": "https://www.corsenetinfos.corsica/Corse-Les-voeux-des-elus-pour-2027_a94439.html"
+  },
+  {
+   "heure": "2027-01-01 18:21",
+   "media": "Corse Net Infos",
+   "titre": "À 23 ans, Ilwann Balout veut parcourir le GR20 en moins de 40 heures",
+   "lien": "https://www.corsenetinfos.corsica/A-23-ans-Ilwann-Balout-veut-parcourir-le-GR20-en-moins-de-40-heures_a94421.html"
+  },
+  {
+   "heure": "2027-01-01 17:53",
+   "media": "Corse Net Infos",
+   "titre": "Pene in capu - 2027, la Corse en a assez d’attendre",
+   "lien": "https://www.corsenetinfos.corsica/Pene-in-capu-2027-la-Corse-en-a-assez-d-attendre_a94449.html"
+  },
+  {
+   "heure": "2027-01-01 17:21",
+   "media": "France 3 Corse",
+   "titre": "Tempête Eric. La Corse en vigilance jaune pluie-inondation et vague submersion",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/tempete-eric-la-corse-en-vigilance-jaune-pluie-inondation-et-vague-submersion-3474041.html"
+  },
+  {
+   "heure": "2027-01-01 17:12",
+   "media": "Corse Net Infos",
+   "titre": "Propriano : un baigneur victime d’un début de noyade ce 1er janvier",
+   "lien": "https://www.corsenetinfos.corsica/Propriano-un-baigneur-victime-d-un-debut-de-noyade-ce-1er-janvier_a94448.html"
+  },
+  {
+   "heure": "2027-01-01 17:09",
+   "media": "France 3 Corse",
+   "titre": "\"Des actes de vandalisme injustifiables\". Une dizaine de voitures dégradées à Bastia",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/bastia/des-actes-de-vandalisme-injustifiables-une-dizaine-de-voitures-degradees-a-bastia-3474203.html"
+  },
+  {
+   "heure": "2027-01-01 16:55",
+   "media": "Corse Net Infos",
+   "titre": "Haute-Corse : le Tavignanu placé en vigilance jaune pour risque de crues",
+   "lien": "https://www.corsenetinfos.corsica/Haute-Corse-le-Tavignanu-place-en-vigilance-jaune-pour-risque-de-crues_a94447.html"
+  },
+  {
+   "heure": "2027-01-01 16:41",
+   "media": "ICI RCFM",
+   "titre": "Assassinat de Joseph Menconi : le tireur présumé présenté à un juge d'instruction samedi, son profil se précise",
+   "lien": "https://www.ici.fr/corse/assassinat-de-joseph-menconi-la-garde-a-vue-du-tireur-presume-se-poursuit-son-profil-se-dessine-4801199"
+  },
+  {
+   "heure": "2027-01-01 15:06",
+   "media": "France 3 Corse",
+   "titre": "\"C'est la meilleure manière de commencer l'année !\" Depuis quinze ans ils pratiquent le traditionnel bain du Nouvel An à Ajaccio",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/c-est-la-meilleure-maniere-de-commencer-l-annee-depuis-quinze-ans-ils-pratiquent-le-traditionnel-bain-du-nouvel-an-a-ajaccio-3474146.html"
+  },
+  {
+   "heure": "2027-01-01 13:18",
+   "media": "France 3 Corse",
+   "titre": "Propriano : un baigneur secouru après un début de noyade, la prudence appelée face à la tempête Éric",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/propriano-un-baigneur-secouru-apres-un-debut-de-noyade-la-prudence-appelee-face-a-la-tempete-eric-3474134.html"
+  },
+  {
+   "heure": "2027-01-01 13:08",
+   "media": "France 3 Corse",
+   "titre": "À Bastia, le réveillon du Nouvel An entre plaisirs gastronomiques et fête dans les rues",
+   "lien": "https://france3-regions.franceinfo.fr/corse/haute-corse/a-bastia-le-reveillon-du-nouvel-an-entre-plaisirs-gastronomiques-et-fete-dans-les-rues-3474131.html"
+  },
+  {
+   "heure": "2027-01-01 12:55",
+   "media": "France 3 Corse",
+   "titre": "Nouvel An : les pompiers d'Ajaccio fortement mobilisés pour assurer la sécurité de la population",
+   "lien": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/nouvel-an-les-pompiers-d-ajaccio-fortement-mobilises-pour-assurer-la-securite-de-la-population-3474125.html"
+  },
+  {
+   "heure": "2027-01-01 12:54",
+   "media": "France 3 Corse",
+   "titre": "Tempête Éric : sept départements d’Auvergne-Rhône-Alpes en vigilance orange ce vendredi",
+   "lien": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/tempete-eric-sept-departements-d-auvergne-rhone-alpes-en-vigilance-orange-ce-vendredi-3474119.html"
+  },
+  {
+   "heure": "2027-01-01 09:26",
+   "media": "Corse Net Infos",
+   "titre": "Corse-du-Sud : double vigilance jaune pour pluie-inondation et vagues-submersion",
+   "lien": "https://www.corsenetinfos.corsica/Corse-du-Sud-double-vigilance-jaune-pour-pluie-inondation-et-vagues-submersion_a94446.html"
+  },
+  {
+   "heure": "2027-01-01 09:03",
+   "media": "Corse Net Infos",
+   "titre": "Le premier soleil de 2027 au-dessus de la mer Tyrrhénienne",
+   "lien": "https://www.corsenetinfos.corsica/Le-premier-soleil-de-2027-au-dessus-de-la-mer-Tyrrhenienne_a94445.html"
+  },
+  {
+   "heure": "2027-01-01 06:40",
+   "media": "ICI RCFM",
+   "titre": "Maxime Barboni : quel avenir pour Mimoria, le jeu vidéo consacré à l'histoire et à la culture corses ?",
+   "lien": "https://www.ici.fr/emissions/l-eco-d-ici-ici-rcfm/maxime-barboni-quel-avenir-pour-mimoria-le-jeu-video-consacre-a-l-histoire-et-a-la-culture-corses-3868638"
+  }
+ ]
+}
