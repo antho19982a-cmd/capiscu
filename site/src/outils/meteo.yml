@@ -33,21 +33,33 @@ jobs:
         continue-on-error: true
         timeout-minutes: 2
         run: node outils/veille.mjs donnees
-      - name: Récupérer les rivières et les nappes
-        if: inputs.rapide != 'oui'
-        continue-on-error: true
-        timeout-minutes: 11
-        run: node outils/eau.mjs donnees
       - name: Dessiner la carte du jour
         continue-on-error: true
         run: |
           npm i --no-save --no-package-lock --silent playwright-core@1.49.1
           node outils/carte.mjs donnees
-      - name: Ranger dans la branche donnees
+      - name: Ranger tout de suite, sans attendre les rivières
         env:
           TOKEN: ${{ github.token }}
         run: |
           cd donnees
+          rm -rf .git
+          git init -q -b donnees
+          git add -A
+          git -c user.name="Capiscu" -c user.email="antho19982a-cmd@users.noreply.github.com" commit -qm "Météo et vigilance"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" donnees
+      - name: Récupérer les rivières et les nappes
+        if: inputs.rapide != 'oui'
+        continue-on-error: true
+        timeout-minutes: 11
+        run: node outils/eau.mjs donnees
+      - name: Ajouter les rivières à la branche donnees
+        if: inputs.rapide != 'oui'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd donnees
+          rm -rf .git
           git init -q -b donnees
           git add -A
           git -c user.name="Capiscu" -c user.email="antho19982a-cmd@users.noreply.github.com" commit -qm "Météo et vigilance"

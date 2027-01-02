@@ -66,6 +66,7 @@ else{for(let i=0;i<30;i++)pas(.05);const tour=t=>{const dt=Math.min(.05,(t-av)/1
 // ===== une commune, heure par heure
 if(document.body.dataset.c)(async()=>{
 const[nom,la,lo]=JSON.parse(document.body.dataset.c),px=innerWidth<960?31:36;let r;
+lireVigi().then(bandeauV);
 try{r=await get(`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&hourly=temperature_2m,apparent_temperature,precipitation,snowfall,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m,is_day,sunshine_duration&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=4${MF}`,'communes/'+location.pathname.split('/')[2])}catch(_){$('np').textContent='La météo est indisponible pour le moment.';$('fr').hidden=$('jh').parentNode.hidden=$('ms').hidden=true;return}
 const M=await MES,mes=recaler(r,M,la,lo),pres=!mes&&r.elevation<=130?M.filter(m=>loin(m,la,lo)<=20).sort((a,b)=>loin(a,la,lo)-loin(b,la,lo))[0]:null;
 const w=r.hourly,T=w.time,t=w.temperature_2m,fin=Math.min(95,t.findLastIndex(x=>x!=null)),i0=Math.max(0,T.findLastIndex(x=>paris(x)<=Date.now()+18e5)),mn=n=>Math.round(n*10)/10,tx=n=>String(mn(n)).replace('.',',');

@@ -9,7 +9,7 @@ if(!v){$('vx').textContent='Elle est indisponible pour le moment.';return}
 const P=v.texte.match(/[^.]+\.?/g).map(s=>s.trim()).filter(Boolean),vert=/^vert/i.test(v.titre),av=/avalanches$/.test(v.titre)&&!/ et /.test(v.titre)&&P.find(s=>s.startsWith('Risque d’avalanche'));
 $('vt_').textContent=vert?'Aucune vigilance en cours':'Vigilance '+v.titre[0].toLowerCase()+v.titre.slice(1);$('vx').textContent=vert?P[1]||'Toute la Corse est en vert.':av?av.replace('Risque d’avalanche','Risque'):P[0];
 // orange ou rouge : bandeau tout en haut de la page
-if(/^(orange|rouge)$/.test(v.couleur)&&!$('al').innerHTML)$('al').innerHTML=`<a href="/meteo/#vi" class="al" role="alert" style="display:block;text-decoration:none"><div class="w"><b>Vigilance ${h(v.titre[0].toLowerCase()+v.titre.slice(1))}</b><p>${h(P[0])}</p></div></a>`})();
+if(/^(orange|rouge)$/.test(v.couleur)&&!$('al').innerHTML)$('al').innerHTML=htmlV(v,'href="/meteo/#vi"')})();
 (async()=>{const T=frais?rr.lignes.filter(l=>l.etat!=='ouvert').slice(0,2).map(l=>{const t=l.detail||ET[l.etat][0];return`${l.nom}, ${t[0].toLowerCase()+t.slice(1)}.`}):[];
 try{const c=await lireCols();$('i3').innerHTML=DC[c.pire];T.push(c.texte)}catch(_){T.length||T.push(INDISPO)}$('rt').textContent=T.join(' ')})();
 // brèves : le titre d'abord, le texte s'ouvre quand on appuie. Elles restent 2 jours, ou jusqu'à leur heure de fin
